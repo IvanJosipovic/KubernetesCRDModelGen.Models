@@ -129,7 +129,7 @@ class ProjectGenerator
                 </ItemGroup>
 
                 <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
-                    <PackageReference Include="System.Text.Json" Version="11.0.0" />
+                    <PackageReference Include="System.Text.Json" Version="11.0.1" />
                 </ItemGroup>
             </Project>
             """;
