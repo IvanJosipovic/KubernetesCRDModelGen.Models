@@ -10,9 +10,13 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.kusto.azure.upbound.io;
-/// <summary>AttachedDatabaseConfiguration is the Schema for the AttachedDatabaseConfigurations API. Manages Kusto / Data Explorer Attached Database Configuration</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>
+/// AttachedDatabaseConfiguration is the Schema for the AttachedDatabaseConfigurations API. Manages Kusto / Data Explorer Attached Database Configuration
+/// Deprecated: This API version (v1beta2) has been deprecated in release v3.0.0.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta2AttachedDatabaseConfigurationList : IKubernetesObject<V1ListMeta>, IItems<V1beta2AttachedDatabaseConfiguration>
 {
@@ -46,8 +50,9 @@ public partial class V1beta2AttachedDatabaseConfigurationList : IKubernetesObjec
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecDeletionPolicyEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecDeletionPolicyEnum
 {
     [EnumMember(Value = "Orphan"), JsonStringEnumMemberName("Orphan")]
@@ -62,8 +67,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecDeletionPolicyEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -78,8 +84,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdRefPolic
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -89,8 +96,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdRefPolic
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdRefPolicy
 {
     /// <summary>
@@ -113,8 +121,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterI
 }
 
 /// <summary>Reference to a Cluster in kusto to populate clusterId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -132,8 +141,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterI
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -148,8 +158,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdSelector
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -159,8 +170,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdSelector
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdSelectorPolicy
 {
     /// <summary>
@@ -183,8 +195,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterI
 }
 
 /// <summary>Selector for a Cluster in kusto to populate clusterId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterIdSelector
 {
     /// <summary>
@@ -209,8 +222,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterI
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -225,8 +239,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameRefPol
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -236,8 +251,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameRefPol
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameRefPolicy
 {
     /// <summary>
@@ -260,8 +276,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterN
 }
 
 /// <summary>Reference to a Cluster in kusto to populate clusterName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -279,8 +296,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterN
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -295,8 +313,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameSelect
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -306,8 +325,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameSelect
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameSelectorPolicy
 {
     /// <summary>
@@ -330,8 +350,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterN
 }
 
 /// <summary>Selector for a Cluster in kusto to populate clusterName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterNameSelector
 {
     /// <summary>
@@ -356,8 +377,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterN
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceIdRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceIdRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -372,8 +394,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceId
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceIdRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceIdRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -383,8 +406,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceId
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceIdRefPolicy
 {
     /// <summary>
@@ -407,8 +431,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterR
 }
 
 /// <summary>Reference to a Cluster in kusto to populate clusterResourceId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceIdRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -426,8 +451,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterR
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceIdSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceIdSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -442,8 +468,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceId
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceIdSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceIdSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -453,8 +480,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceId
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceIdSelectorPolicy
 {
     /// <summary>
@@ -477,8 +505,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterR
 }
 
 /// <summary>Selector for a Cluster in kusto to populate clusterResourceId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterResourceIdSelector
 {
     /// <summary>
@@ -503,8 +532,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderClusterR
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -519,8 +549,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameRefPo
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -530,8 +561,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameRefPo
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameRefPolicy
 {
     /// <summary>
@@ -554,8 +586,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderDatabase
 }
 
 /// <summary>Reference to a Database in kusto to populate databaseName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -573,8 +606,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderDatabase
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -589,8 +623,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameSelec
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -600,8 +635,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameSelec
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameSelectorPolicy
 {
     /// <summary>
@@ -624,8 +660,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderDatabase
 }
 
 /// <summary>Selector for a Database in kusto to populate databaseName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderDatabaseNameSelector
 {
     /// <summary>
@@ -650,8 +687,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderDatabase
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupNameRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupNameRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -666,8 +704,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupName
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupNameRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupNameRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -677,8 +716,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupName
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupNameRefPolicy
 {
     /// <summary>
@@ -701,8 +741,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderResource
 }
 
 /// <summary>Reference to a ResourceGroup in azure to populate resourceGroupName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupNameRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -720,8 +761,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderResource
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupNameSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupNameSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -736,8 +778,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupName
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupNameSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupNameSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -747,8 +790,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupName
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupNameSelectorPolicy
 {
     /// <summary>
@@ -771,8 +815,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderResource
 }
 
 /// <summary>Selector for a ResourceGroup in azure to populate resourceGroupName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderResourceGroupNameSelector
 {
     /// <summary>
@@ -792,8 +837,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderResource
 }
 
 /// <summary>A sharing block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderSharing
 {
     /// <summary>List of external tables exclude from the follower database.</summary>
@@ -829,8 +875,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProviderSharing
     public IList<string>? TablesToInclude { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecForProvider
 {
     /// <summary>The resource id of the cluster where the databases you would like to attach reside.</summary>
@@ -924,8 +971,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecForProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -940,8 +988,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdRefPoli
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -951,8 +1000,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdRefPoli
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdRefPolicy
 {
     /// <summary>
@@ -975,8 +1025,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderCluster
 }
 
 /// <summary>Reference to a Cluster in kusto to populate clusterId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -994,8 +1045,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderCluster
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -1010,8 +1062,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdSelecto
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -1021,8 +1074,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdSelecto
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdSelectorPolicy
 {
     /// <summary>
@@ -1045,8 +1099,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderCluster
 }
 
 /// <summary>Selector for a Cluster in kusto to populate clusterId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterIdSelector
 {
     /// <summary>
@@ -1071,8 +1126,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderCluster
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -1087,8 +1143,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameRefPo
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -1098,8 +1155,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameRefPo
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameRefPolicy
 {
     /// <summary>
@@ -1122,8 +1180,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderCluster
 }
 
 /// <summary>Reference to a Cluster in kusto to populate clusterName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -1141,8 +1200,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderCluster
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -1157,8 +1217,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameSelec
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -1168,8 +1229,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameSelec
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameSelectorPolicy
 {
     /// <summary>
@@ -1192,8 +1254,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderCluster
 }
 
 /// <summary>Selector for a Cluster in kusto to populate clusterName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterNameSelector
 {
     /// <summary>
@@ -1218,8 +1281,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderCluster
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceIdRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceIdRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -1234,8 +1298,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceI
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceIdRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceIdRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -1245,8 +1310,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceI
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceIdRefPolicy
 {
     /// <summary>
@@ -1269,8 +1335,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderCluster
 }
 
 /// <summary>Reference to a Cluster in kusto to populate clusterResourceId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceIdRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -1288,8 +1355,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderCluster
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceIdSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceIdSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -1304,8 +1372,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceI
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceIdSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceIdSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -1315,8 +1384,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceI
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceIdSelectorPolicy
 {
     /// <summary>
@@ -1339,8 +1409,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderCluster
 }
 
 /// <summary>Selector for a Cluster in kusto to populate clusterResourceId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderClusterResourceIdSelector
 {
     /// <summary>
@@ -1365,8 +1436,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderCluster
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -1381,8 +1453,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameRefP
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -1392,8 +1465,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameRefP
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameRefPolicy
 {
     /// <summary>
@@ -1416,8 +1490,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabas
 }
 
 /// <summary>Reference to a Database in kusto to populate databaseName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -1435,8 +1510,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabas
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -1451,8 +1527,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameSele
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -1462,8 +1539,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameSele
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameSelectorPolicy
 {
     /// <summary>
@@ -1486,8 +1564,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabas
 }
 
 /// <summary>Selector for a Database in kusto to populate databaseName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabaseNameSelector
 {
     /// <summary>
@@ -1512,8 +1591,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderDatabas
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNameRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNameRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -1528,8 +1608,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNam
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNameRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNameRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -1539,8 +1620,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNam
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNameRefPolicy
 {
     /// <summary>
@@ -1563,8 +1645,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderResourc
 }
 
 /// <summary>Reference to a ResourceGroup in azure to populate resourceGroupName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNameRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -1582,8 +1665,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderResourc
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNameSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNameSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -1598,8 +1682,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNam
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNameSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNameSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -1609,8 +1694,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNam
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNameSelectorPolicy
 {
     /// <summary>
@@ -1633,8 +1719,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderResourc
 }
 
 /// <summary>Selector for a ResourceGroup in azure to populate resourceGroupName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderResourceGroupNameSelector
 {
     /// <summary>
@@ -1654,8 +1741,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderResourc
 }
 
 /// <summary>A sharing block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderSharing
 {
     /// <summary>List of external tables exclude from the follower database.</summary>
@@ -1703,8 +1791,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProviderSharing
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecInitProvider
 {
     /// <summary>The resource id of the cluster where the databases you would like to attach reside.</summary>
@@ -1796,8 +1885,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecManagementPoliciesEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecManagementPoliciesEnum
 {
     [EnumMember(Value = "Observe"), JsonStringEnumMemberName("Observe")]
@@ -1820,8 +1910,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecProviderConfigRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecProviderConfigRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -1836,8 +1927,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecProviderConfigRefPolicyResol
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2AttachedDatabaseConfigurationSpecProviderConfigRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public enum V1beta2AttachedDatabaseConfigurationSpecProviderConfigRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -1847,8 +1939,9 @@ public enum V1beta2AttachedDatabaseConfigurationSpecProviderConfigRefPolicyResol
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecProviderConfigRefPolicy
 {
     /// <summary>
@@ -1875,8 +1968,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecProviderConfigRefPo
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecProviderConfigRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -1894,8 +1988,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpecWriteConnectionSecretToRef
 {
     /// <summary>Name of the secret.</summary>
@@ -1908,8 +2003,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpecWriteConnectionSecr
 }
 
 /// <summary>AttachedDatabaseConfigurationSpec defines the desired state of AttachedDatabaseConfiguration</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationSpec
 {
     /// <summary>
@@ -1976,8 +2072,9 @@ public partial class V1beta2AttachedDatabaseConfigurationSpec
 }
 
 /// <summary>A sharing block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationStatusAtProviderSharing
 {
     /// <summary>List of external tables exclude from the follower database.</summary>
@@ -2013,8 +2110,9 @@ public partial class V1beta2AttachedDatabaseConfigurationStatusAtProviderSharing
     public IList<string>? TablesToInclude { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationStatusAtProvider
 {
     /// <summary>The list of databases from the cluster_resource_id which are currently attached to the cluster.</summary>
@@ -2071,8 +2169,9 @@ public partial class V1beta2AttachedDatabaseConfigurationStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationStatusConditions
 {
     /// <summary>
@@ -2114,8 +2213,9 @@ public partial class V1beta2AttachedDatabaseConfigurationStatusConditions
 }
 
 /// <summary>AttachedDatabaseConfigurationStatus defines the observed state of AttachedDatabaseConfiguration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 public partial class V1beta2AttachedDatabaseConfigurationStatus
 {
     [JsonPropertyName("atProvider")]
@@ -2143,9 +2243,13 @@ public partial class V1beta2AttachedDatabaseConfigurationStatus
     public long? ObservedGeneration { get; set; }
 }
 
-/// <summary>AttachedDatabaseConfiguration is the Schema for the AttachedDatabaseConfigurations API. Manages Kusto / Data Explorer Attached Database Configuration</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>
+/// AttachedDatabaseConfiguration is the Schema for the AttachedDatabaseConfigurations API. Manages Kusto / Data Explorer Attached Database Configuration
+/// Deprecated: This API version (v1beta2) has been deprecated in release v3.0.0.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.")]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta2AttachedDatabaseConfiguration : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta2AttachedDatabaseConfigurationSpec>, IStatus<V1beta2AttachedDatabaseConfigurationStatus?>
 {

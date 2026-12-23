@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.authorization.azure.upbound.io;
 /// <summary>RoleAssignment is the Schema for the RoleAssignments API. Assigns a given Principal (User or Group) to a given Role.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1RoleAssignmentList : IKubernetesObject<V1ListMeta>, IItems<V1beta1RoleAssignment>
@@ -46,7 +46,7 @@ public partial class V1beta1RoleAssignmentList : IKubernetesObject<V1ListMeta>, 
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1RoleAssignmentSpecDeletionPolicyEnum>))]
 public enum V1beta1RoleAssignmentSpecDeletionPolicyEnum
 {
@@ -62,7 +62,7 @@ public enum V1beta1RoleAssignmentSpecDeletionPolicyEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdRefPolicyResolutionEnum>))]
 public enum V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdRefPolicyResolutionEnum
 {
@@ -78,7 +78,7 @@ public enum V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdRefPolicyResolut
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdRefPolicyResolveEnum>))]
 public enum V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdRefPolicyResolveEnum
 {
@@ -89,7 +89,7 @@ public enum V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdRefPolicyResolve
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdRefPolicy
 {
@@ -113,7 +113,7 @@ public partial class V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdRefPoli
 }
 
 /// <summary>Reference to a RoleDefinition in authorization to populate roleDefinitionId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdRef
 {
@@ -132,7 +132,7 @@ public partial class V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdSelectorPolicyResolutionEnum
 {
@@ -148,7 +148,7 @@ public enum V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdSelectorPolicyRe
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdSelectorPolicyResolveEnum>))]
 public enum V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdSelectorPolicyResolveEnum
 {
@@ -159,7 +159,7 @@ public enum V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdSelectorPolicyRe
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdSelectorPolicy
 {
@@ -183,7 +183,7 @@ public partial class V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdSelecto
 }
 
 /// <summary>Selector for a RoleDefinition in authorization to populate roleDefinitionId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdSelector
 {
@@ -203,15 +203,15 @@ public partial class V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdSelecto
     public V1beta1RoleAssignmentSpecForProviderRoleDefinitionIdSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecForProvider
 {
-    /// <summary>The condition that limits the resources that the role can be assigned to. Changing this forces a new resource to be created.</summary>
+    /// <summary>The condition that limits the resources that the role can be assigned to.</summary>
     [JsonPropertyName("condition")]
     public string? Condition { get; set; }
 
-    /// <summary>The version of the condition. Possible values are 1.0 or 2.0. Changing this forces a new resource to be created.</summary>
+    /// <summary>The version of the condition. Possible values are 1.0 or 2.0.</summary>
     [JsonPropertyName("conditionVersion")]
     public string? ConditionVersion { get; set; }
 
@@ -219,11 +219,11 @@ public partial class V1beta1RoleAssignmentSpecForProvider
     [JsonPropertyName("delegatedManagedIdentityResourceId")]
     public string? DelegatedManagedIdentityResourceId { get; set; }
 
-    /// <summary>The description for this Role Assignment. Changing this forces a new resource to be created.</summary>
+    /// <summary>The description for this Role Assignment.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; set; }
 
-    /// <summary>A unique UUID/GUID for this Role Assignment - one will be generated if not specified. Changing this forces a new resource to be created.</summary>
+    /// <summary>The UUID for this Role Assignment. If omitted, a UUID will be generated. Changing this forces a new resource to be created.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
@@ -266,7 +266,7 @@ public partial class V1beta1RoleAssignmentSpecForProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdRefPolicyResolutionEnum>))]
 public enum V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdRefPolicyResolutionEnum
 {
@@ -282,7 +282,7 @@ public enum V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdRefPolicyResolu
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdRefPolicyResolveEnum>))]
 public enum V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdRefPolicyResolveEnum
 {
@@ -293,7 +293,7 @@ public enum V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdRefPolicyResolv
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdRefPolicy
 {
@@ -317,7 +317,7 @@ public partial class V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdRefPol
 }
 
 /// <summary>Reference to a RoleDefinition in authorization to populate roleDefinitionId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdRef
 {
@@ -336,7 +336,7 @@ public partial class V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdSelectorPolicyResolutionEnum
 {
@@ -352,7 +352,7 @@ public enum V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdSelectorPolicyR
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdSelectorPolicyResolveEnum>))]
 public enum V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdSelectorPolicyResolveEnum
 {
@@ -363,7 +363,7 @@ public enum V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdSelectorPolicyR
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdSelectorPolicy
 {
@@ -387,7 +387,7 @@ public partial class V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdSelect
 }
 
 /// <summary>Selector for a RoleDefinition in authorization to populate roleDefinitionId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdSelector
 {
@@ -419,15 +419,15 @@ public partial class V1beta1RoleAssignmentSpecInitProviderRoleDefinitionIdSelect
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecInitProvider
 {
-    /// <summary>The condition that limits the resources that the role can be assigned to. Changing this forces a new resource to be created.</summary>
+    /// <summary>The condition that limits the resources that the role can be assigned to.</summary>
     [JsonPropertyName("condition")]
     public string? Condition { get; set; }
 
-    /// <summary>The version of the condition. Possible values are 1.0 or 2.0. Changing this forces a new resource to be created.</summary>
+    /// <summary>The version of the condition. Possible values are 1.0 or 2.0.</summary>
     [JsonPropertyName("conditionVersion")]
     public string? ConditionVersion { get; set; }
 
@@ -435,11 +435,11 @@ public partial class V1beta1RoleAssignmentSpecInitProvider
     [JsonPropertyName("delegatedManagedIdentityResourceId")]
     public string? DelegatedManagedIdentityResourceId { get; set; }
 
-    /// <summary>The description for this Role Assignment. Changing this forces a new resource to be created.</summary>
+    /// <summary>The description for this Role Assignment.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; set; }
 
-    /// <summary>A unique UUID/GUID for this Role Assignment - one will be generated if not specified. Changing this forces a new resource to be created.</summary>
+    /// <summary>The UUID for this Role Assignment. If omitted, a UUID will be generated. Changing this forces a new resource to be created.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
@@ -480,7 +480,7 @@ public partial class V1beta1RoleAssignmentSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1RoleAssignmentSpecManagementPoliciesEnum>))]
 public enum V1beta1RoleAssignmentSpecManagementPoliciesEnum
 {
@@ -504,7 +504,7 @@ public enum V1beta1RoleAssignmentSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1RoleAssignmentSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1beta1RoleAssignmentSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -520,7 +520,7 @@ public enum V1beta1RoleAssignmentSpecProviderConfigRefPolicyResolutionEnum
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1RoleAssignmentSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1beta1RoleAssignmentSpecProviderConfigRefPolicyResolveEnum
 {
@@ -531,7 +531,7 @@ public enum V1beta1RoleAssignmentSpecProviderConfigRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecProviderConfigRefPolicy
 {
@@ -559,7 +559,7 @@ public partial class V1beta1RoleAssignmentSpecProviderConfigRefPolicy
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecProviderConfigRef
 {
@@ -578,7 +578,7 @@ public partial class V1beta1RoleAssignmentSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpecWriteConnectionSecretToRef
 {
@@ -592,7 +592,7 @@ public partial class V1beta1RoleAssignmentSpecWriteConnectionSecretToRef
 }
 
 /// <summary>RoleAssignmentSpec defines the desired state of RoleAssignment</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentSpec
 {
@@ -659,15 +659,15 @@ public partial class V1beta1RoleAssignmentSpec
     public V1beta1RoleAssignmentSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentStatusAtProvider
 {
-    /// <summary>The condition that limits the resources that the role can be assigned to. Changing this forces a new resource to be created.</summary>
+    /// <summary>The condition that limits the resources that the role can be assigned to.</summary>
     [JsonPropertyName("condition")]
     public string? Condition { get; set; }
 
-    /// <summary>The version of the condition. Possible values are 1.0 or 2.0. Changing this forces a new resource to be created.</summary>
+    /// <summary>The version of the condition. Possible values are 1.0 or 2.0.</summary>
     [JsonPropertyName("conditionVersion")]
     public string? ConditionVersion { get; set; }
 
@@ -675,7 +675,7 @@ public partial class V1beta1RoleAssignmentStatusAtProvider
     [JsonPropertyName("delegatedManagedIdentityResourceId")]
     public string? DelegatedManagedIdentityResourceId { get; set; }
 
-    /// <summary>The description for this Role Assignment. Changing this forces a new resource to be created.</summary>
+    /// <summary>The description for this Role Assignment.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; set; }
 
@@ -683,7 +683,7 @@ public partial class V1beta1RoleAssignmentStatusAtProvider
     [JsonPropertyName("id")]
     public string? Id { get; set; }
 
-    /// <summary>A unique UUID/GUID for this Role Assignment - one will be generated if not specified. Changing this forces a new resource to be created.</summary>
+    /// <summary>The UUID for this Role Assignment. If omitted, a UUID will be generated. Changing this forces a new resource to be created.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
@@ -713,7 +713,7 @@ public partial class V1beta1RoleAssignmentStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentStatusConditions
 {
@@ -756,7 +756,7 @@ public partial class V1beta1RoleAssignmentStatusConditions
 }
 
 /// <summary>RoleAssignmentStatus defines the observed state of RoleAssignment.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1RoleAssignmentStatus
 {
@@ -786,7 +786,7 @@ public partial class V1beta1RoleAssignmentStatus
 }
 
 /// <summary>RoleAssignment is the Schema for the RoleAssignments API. Assigns a given Principal (User or Group) to a given Role.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1RoleAssignment : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1RoleAssignmentSpec>, IStatus<V1beta1RoleAssignmentStatus?>

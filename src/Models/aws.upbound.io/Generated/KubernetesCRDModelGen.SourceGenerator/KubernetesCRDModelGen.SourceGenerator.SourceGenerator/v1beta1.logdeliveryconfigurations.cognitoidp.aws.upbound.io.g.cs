@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.cognitoidp.aws.upbound.io;
 /// <summary>LogDeliveryConfiguration is the Schema for the LogDeliveryConfigurations API. Manages an AWS Cognito IDP (Identity Provider) Log Delivery Configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1LogDeliveryConfigurationList : IKubernetesObject<V1ListMeta>, IItems<V1beta1LogDeliveryConfiguration>
@@ -46,7 +46,7 @@ public partial class V1beta1LogDeliveryConfigurationList : IKubernetesObject<V1L
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecDeletionPolicyEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecDeletionPolicyEnum
 {
@@ -62,7 +62,7 @@ public enum V1beta1LogDeliveryConfigurationSpecDeletionPolicyEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnRefPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnRefPolicyResolutionEnum
 {
@@ -78,7 +78,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloud
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnRefPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnRefPolicyResolveEnum
 {
@@ -89,7 +89,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloud
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnRefPolicy
 {
@@ -113,7 +113,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 }
 
 /// <summary>Reference to a Group in cloudwatchlogs to populate logGroupArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnRef
 {
@@ -132,7 +132,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnSelectorPolicyResolutionEnum
 {
@@ -148,7 +148,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloud
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnSelectorPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnSelectorPolicyResolveEnum
 {
@@ -159,7 +159,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloud
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnSelectorPolicy
 {
@@ -183,7 +183,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 }
 
 /// <summary>Selector for a Group in cloudwatchlogs to populate logGroupArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnSelector
 {
@@ -204,7 +204,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 }
 
 /// <summary>Configuration for CloudWatch Logs delivery. See CloudWatch Logs Configuration below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsCloudWatchLogsConfiguration
 {
@@ -227,7 +227,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfigurationStreamArnRefPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfigurationStreamArnRefPolicyResolutionEnum
 {
@@ -243,7 +243,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFireh
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfigurationStreamArnRefPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfigurationStreamArnRefPolicyResolveEnum
 {
@@ -254,7 +254,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFireh
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfigurationStreamArnRefPolicy
 {
@@ -278,7 +278,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 }
 
 /// <summary>Reference to a DeliveryStream in firehose to populate streamArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfigurationStreamArnRef
 {
@@ -297,7 +297,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfigurationStreamArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfigurationStreamArnSelectorPolicyResolutionEnum
 {
@@ -313,7 +313,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFireh
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfigurationStreamArnSelectorPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfigurationStreamArnSelectorPolicyResolveEnum
 {
@@ -324,7 +324,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFireh
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfigurationStreamArnSelectorPolicy
 {
@@ -348,7 +348,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 }
 
 /// <summary>Selector for a DeliveryStream in firehose to populate streamArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfigurationStreamArnSelector
 {
@@ -369,7 +369,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 }
 
 /// <summary>Configuration for Kinesis Data Firehose delivery. See Firehose Configuration below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsFirehoseConfiguration
 {
@@ -392,7 +392,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnRefPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnRefPolicyResolutionEnum
 {
@@ -408,7 +408,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3Con
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnRefPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnRefPolicyResolveEnum
 {
@@ -419,7 +419,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3Con
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnRefPolicy
 {
@@ -443,7 +443,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 }
 
 /// <summary>Reference to a Bucket in s3 to populate bucketArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnRef
 {
@@ -462,7 +462,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnSelectorPolicyResolutionEnum
 {
@@ -478,7 +478,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3Con
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnSelectorPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnSelectorPolicyResolveEnum
 {
@@ -489,7 +489,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3Con
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnSelectorPolicy
 {
@@ -513,7 +513,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 }
 
 /// <summary>Selector for a Bucket in s3 to populate bucketArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnSelector
 {
@@ -534,7 +534,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 }
 
 /// <summary>Configuration for S3 delivery. See S3 Configuration below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3Configuration
 {
@@ -551,7 +551,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
     public V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurationsS3ConfigurationBucketArnSelector? BucketArnSelector { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurations
 {
@@ -582,7 +582,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderLogConfigurat
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdRefPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdRefPolicyResolutionEnum
 {
@@ -598,7 +598,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdRefPolicyRes
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdRefPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdRefPolicyResolveEnum
 {
@@ -609,7 +609,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdRefPolicyRes
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdRefPolicy
 {
@@ -633,7 +633,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdRef
 }
 
 /// <summary>Reference to a UserPool in cognitoidp to populate userPoolId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdRef
 {
@@ -652,7 +652,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdSelectorPolicyResolutionEnum
 {
@@ -668,7 +668,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdSelectorPoli
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdSelectorPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdSelectorPolicyResolveEnum
 {
@@ -679,7 +679,7 @@ public enum V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdSelectorPoli
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdSelectorPolicy
 {
@@ -703,7 +703,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdSel
 }
 
 /// <summary>Selector for a UserPool in cognitoidp to populate userPoolId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdSelector
 {
@@ -723,7 +723,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdSel
     public V1beta1LogDeliveryConfigurationSpecForProviderUserPoolIdSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecForProvider
 {
@@ -757,7 +757,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecForProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnRefPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnRefPolicyResolutionEnum
 {
@@ -773,7 +773,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsClou
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnRefPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnRefPolicyResolveEnum
 {
@@ -784,7 +784,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsClou
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnRefPolicy
 {
@@ -808,7 +808,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 }
 
 /// <summary>Reference to a Group in cloudwatchlogs to populate logGroupArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnRef
 {
@@ -827,7 +827,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnSelectorPolicyResolutionEnum
 {
@@ -843,7 +843,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsClou
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnSelectorPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnSelectorPolicyResolveEnum
 {
@@ -854,7 +854,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsClou
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnSelectorPolicy
 {
@@ -878,7 +878,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 }
 
 /// <summary>Selector for a Group in cloudwatchlogs to populate logGroupArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfigurationLogGroupArnSelector
 {
@@ -899,7 +899,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 }
 
 /// <summary>Configuration for CloudWatch Logs delivery. See CloudWatch Logs Configuration below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsCloudWatchLogsConfiguration
 {
@@ -922,7 +922,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfigurationStreamArnRefPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfigurationStreamArnRefPolicyResolutionEnum
 {
@@ -938,7 +938,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFire
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfigurationStreamArnRefPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfigurationStreamArnRefPolicyResolveEnum
 {
@@ -949,7 +949,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFire
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfigurationStreamArnRefPolicy
 {
@@ -973,7 +973,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 }
 
 /// <summary>Reference to a DeliveryStream in firehose to populate streamArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfigurationStreamArnRef
 {
@@ -992,7 +992,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfigurationStreamArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfigurationStreamArnSelectorPolicyResolutionEnum
 {
@@ -1008,7 +1008,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFire
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfigurationStreamArnSelectorPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfigurationStreamArnSelectorPolicyResolveEnum
 {
@@ -1019,7 +1019,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFire
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfigurationStreamArnSelectorPolicy
 {
@@ -1043,7 +1043,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 }
 
 /// <summary>Selector for a DeliveryStream in firehose to populate streamArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfigurationStreamArnSelector
 {
@@ -1064,7 +1064,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 }
 
 /// <summary>Configuration for Kinesis Data Firehose delivery. See Firehose Configuration below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsFirehoseConfiguration
 {
@@ -1087,7 +1087,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnRefPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnRefPolicyResolutionEnum
 {
@@ -1103,7 +1103,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3Co
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnRefPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnRefPolicyResolveEnum
 {
@@ -1114,7 +1114,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3Co
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnRefPolicy
 {
@@ -1138,7 +1138,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 }
 
 /// <summary>Reference to a Bucket in s3 to populate bucketArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnRef
 {
@@ -1157,7 +1157,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnSelectorPolicyResolutionEnum
 {
@@ -1173,7 +1173,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3Co
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnSelectorPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnSelectorPolicyResolveEnum
 {
@@ -1184,7 +1184,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3Co
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnSelectorPolicy
 {
@@ -1208,7 +1208,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 }
 
 /// <summary>Selector for a Bucket in s3 to populate bucketArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnSelector
 {
@@ -1229,7 +1229,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 }
 
 /// <summary>Configuration for S3 delivery. See S3 Configuration below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3Configuration
 {
@@ -1246,7 +1246,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
     public V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurationsS3ConfigurationBucketArnSelector? BucketArnSelector { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigurations
 {
@@ -1277,7 +1277,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderLogConfigura
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdRefPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdRefPolicyResolutionEnum
 {
@@ -1293,7 +1293,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdRefPolicyRe
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdRefPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdRefPolicyResolveEnum
 {
@@ -1304,7 +1304,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdRefPolicyRe
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdRefPolicy
 {
@@ -1328,7 +1328,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdRe
 }
 
 /// <summary>Reference to a UserPool in cognitoidp to populate userPoolId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdRef
 {
@@ -1347,7 +1347,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdRe
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdSelectorPolicyResolutionEnum
 {
@@ -1363,7 +1363,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdSelectorPol
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdSelectorPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdSelectorPolicyResolveEnum
 {
@@ -1374,7 +1374,7 @@ public enum V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdSelectorPol
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdSelectorPolicy
 {
@@ -1398,7 +1398,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdSe
 }
 
 /// <summary>Selector for a UserPool in cognitoidp to populate userPoolId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdSelector
 {
@@ -1430,7 +1430,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProviderUserPoolIdSe
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecInitProvider
 {
@@ -1455,7 +1455,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecManagementPoliciesEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecManagementPoliciesEnum
 {
@@ -1479,7 +1479,7 @@ public enum V1beta1LogDeliveryConfigurationSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -1495,7 +1495,7 @@ public enum V1beta1LogDeliveryConfigurationSpecProviderConfigRefPolicyResolution
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogDeliveryConfigurationSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1beta1LogDeliveryConfigurationSpecProviderConfigRefPolicyResolveEnum
 {
@@ -1506,7 +1506,7 @@ public enum V1beta1LogDeliveryConfigurationSpecProviderConfigRefPolicyResolveEnu
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecProviderConfigRefPolicy
 {
@@ -1534,7 +1534,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecProviderConfigRefPolicy
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecProviderConfigRef
 {
@@ -1553,7 +1553,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpecWriteConnectionSecretToRef
 {
@@ -1567,7 +1567,7 @@ public partial class V1beta1LogDeliveryConfigurationSpecWriteConnectionSecretToR
 }
 
 /// <summary>LogDeliveryConfigurationSpec defines the desired state of LogDeliveryConfiguration</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationSpec
 {
@@ -1635,7 +1635,7 @@ public partial class V1beta1LogDeliveryConfigurationSpec
 }
 
 /// <summary>Configuration for CloudWatch Logs delivery. See CloudWatch Logs Configuration below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationStatusAtProviderLogConfigurationsCloudWatchLogsConfiguration
 {
@@ -1645,7 +1645,7 @@ public partial class V1beta1LogDeliveryConfigurationStatusAtProviderLogConfigura
 }
 
 /// <summary>Configuration for Kinesis Data Firehose delivery. See Firehose Configuration below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationStatusAtProviderLogConfigurationsFirehoseConfiguration
 {
@@ -1655,7 +1655,7 @@ public partial class V1beta1LogDeliveryConfigurationStatusAtProviderLogConfigura
 }
 
 /// <summary>Configuration for S3 delivery. See S3 Configuration below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationStatusAtProviderLogConfigurationsS3Configuration
 {
@@ -1664,7 +1664,7 @@ public partial class V1beta1LogDeliveryConfigurationStatusAtProviderLogConfigura
     public string? BucketArn { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationStatusAtProviderLogConfigurations
 {
@@ -1689,7 +1689,7 @@ public partial class V1beta1LogDeliveryConfigurationStatusAtProviderLogConfigura
     public V1beta1LogDeliveryConfigurationStatusAtProviderLogConfigurationsS3Configuration? S3Configuration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationStatusAtProvider
 {
@@ -1713,7 +1713,7 @@ public partial class V1beta1LogDeliveryConfigurationStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationStatusConditions
 {
@@ -1756,7 +1756,7 @@ public partial class V1beta1LogDeliveryConfigurationStatusConditions
 }
 
 /// <summary>LogDeliveryConfigurationStatus defines the observed state of LogDeliveryConfiguration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogDeliveryConfigurationStatus
 {
@@ -1786,7 +1786,7 @@ public partial class V1beta1LogDeliveryConfigurationStatus
 }
 
 /// <summary>LogDeliveryConfiguration is the Schema for the LogDeliveryConfigurations API. Manages an AWS Cognito IDP (Identity Provider) Log Delivery Configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1LogDeliveryConfiguration : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1LogDeliveryConfigurationSpec>, IStatus<V1beta1LogDeliveryConfigurationStatus?>

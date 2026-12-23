@@ -57,6 +57,9 @@ spec:
               concurrencyMode:
                 description: The concurrency control mode to use for this database. See https://cloud.google.com/firestore/docs/reference/rest/v1/projects.databases#concurrencymode for more info.
                 type: string
+              deleteProtectionState:
+                description: State of delete protection for the database.
+                type: string
               locationID:
                 description: The location of the database. Available locations are listed at https://cloud.google.com/firestore/docs/locations.
                 type: string
@@ -95,6 +98,9 @@ spec:
                 type: object
               resourceID:
                 description: The FirestoreDatabase name. If not given, the metadata.name will be used.
+                type: string
+              type:
+                description: The type of the database. See https://cloud.google.com/datastore/docs/firestore-or-datastore for information about how to choose.
                 type: string
             required:
             - projectRef
@@ -221,6 +227,9 @@ spec:
               concurrencyMode:
                 description: The concurrency control mode to use for this database. See https://cloud.google.com/firestore/docs/reference/rest/v1/projects.databases#concurrencymode for more info.
                 type: string
+              deleteProtectionState:
+                description: State of delete protection for the database.
+                type: string
               locationID:
                 description: The location of the database. Available locations are listed at https://cloud.google.com/firestore/docs/locations.
                 type: string
@@ -259,6 +268,9 @@ spec:
                 type: object
               resourceID:
                 description: The FirestoreDatabase name. If not given, the metadata.name will be used.
+                type: string
+              type:
+                description: The type of the database. See https://cloud.google.com/datastore/docs/firestore-or-datastore for information about how to choose.
                 type: string
             required:
             - projectRef

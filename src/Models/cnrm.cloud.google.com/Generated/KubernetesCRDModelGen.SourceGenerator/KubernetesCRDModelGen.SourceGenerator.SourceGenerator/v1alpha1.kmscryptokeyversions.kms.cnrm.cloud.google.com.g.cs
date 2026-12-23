@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.kms.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>KMSCryptoKeyVersion is the Schema for the kms API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1KMSCryptoKeyVersionList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1KMSCryptoKeyVersion>
@@ -36,14 +37,12 @@ public partial class V1alpha1KMSCryptoKeyVersionList : IKubernetesObject<V1ListM
     public required IList<V1alpha1KMSCryptoKeyVersion> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>KMSCryptoKeyVersionSpec defines the desired state of KMSCryptoKeyVersion</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1KMSCryptoKeyVersionSpec
 {
-    /// <summary>
-    /// Immutable. The name of the cryptoKey associated with the CryptoKeyVersions.
-    /// Format: &apos; &apos;projects/{{project}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptoKey}}&apos; &apos;.
-    /// </summary>
+    /// <summary>Immutable. The name of the cryptoKey associated with the CryptoKeyVersions. Format: &apos; &apos;projects/{{project}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptoKey}}&apos; &apos;.</summary>
     [JsonPropertyName("cryptoKey")]
     public required string CryptoKey { get; set; }
 
@@ -57,7 +56,7 @@ public partial class V1alpha1KMSCryptoKeyVersionSpec
 }
 
 /// <summary>The certificate chains needed to validate the attestation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1KMSCryptoKeyVersionStatusAttestationCertChains
 {
@@ -75,7 +74,7 @@ public partial class V1alpha1KMSCryptoKeyVersionStatusAttestationCertChains
 }
 
 /// <summary>ExternalProtectionLevelOptions stores a group of additional fields for configuring a CryptoKeyVersion that are specific to the EXTERNAL protection level and EXTERNAL_VPC protection levels.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1KMSCryptoKeyVersionStatusAttestationExternalProtectionLevelOptions
 {
@@ -88,7 +87,7 @@ public partial class V1alpha1KMSCryptoKeyVersionStatusAttestationExternalProtect
     public string? ExternalKeyUri { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1KMSCryptoKeyVersionStatusAttestation
 {
@@ -109,7 +108,7 @@ public partial class V1alpha1KMSCryptoKeyVersionStatusAttestation
     public string? Format { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1KMSCryptoKeyVersionStatusConditions
 {
@@ -134,7 +133,7 @@ public partial class V1alpha1KMSCryptoKeyVersionStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1KMSCryptoKeyVersionStatus
 {
@@ -142,14 +141,11 @@ public partial class V1alpha1KMSCryptoKeyVersionStatus
     [JsonPropertyName("algorithm")]
     public string? Algorithm { get; set; }
 
-    /// <summary>
-    /// Statement that was generated and signed by the HSM at key creation time. Use this statement to verify attributes of the key as stored on the HSM, independently of Google.
-    /// Only provided for key versions with protectionLevel HSM.
-    /// </summary>
+    /// <summary>Statement that was generated and signed by the HSM at key creation time. Use this statement to verify attributes of the key as stored on the HSM, independently of Google. Only provided for key versions with protectionLevel HSM.</summary>
     [JsonPropertyName("attestation")]
     public IList<V1alpha1KMSCryptoKeyVersionStatusAttestation>? Attestation { get; set; }
 
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the KMSCryptoKeyVersion&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1alpha1KMSCryptoKeyVersionStatusConditions>? Conditions { get; set; }
 
@@ -163,14 +159,15 @@ public partial class V1alpha1KMSCryptoKeyVersionStatus
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 
     /// <summary>The ProtectionLevel describing how crypto operations are performed with this CryptoKeyVersion.</summary>
     [JsonPropertyName("protectionLevel")]
     public string? ProtectionLevel { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>KMSCryptoKeyVersion is the Schema for the kms API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1KMSCryptoKeyVersion : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1KMSCryptoKeyVersionSpec>, IStatus<V1alpha1KMSCryptoKeyVersionStatus?>
@@ -191,6 +188,7 @@ public partial class V1alpha1KMSCryptoKeyVersion : IKubernetesObject<V1ObjectMet
     [JsonPropertyName("metadata")]
     public V1ObjectMeta Metadata { get; set; }
 
+    /// <summary>KMSCryptoKeyVersionSpec defines the desired state of KMSCryptoKeyVersion</summary>
     [JsonPropertyName("spec")]
     public required V1alpha1KMSCryptoKeyVersionSpec Spec { get; set; }
 

@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.hub.traefik.io;
 /// <summary>APICatalogItem defines APIs that will be part of the API catalog on the portal.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1APICatalogItemList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1APICatalogItem>
@@ -38,7 +38,7 @@ public partial class V1alpha1APICatalogItemList : IKubernetesObject<V1ListMeta>,
 }
 
 /// <summary>APIBundleReference references an APIBundle.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APICatalogItemSpecApiBundles
 {
@@ -52,7 +52,7 @@ public partial class V1alpha1APICatalogItemSpecApiBundles
 /// If multiple APICatalogItem specify the same API with different APIPlan, the API consumer will be able to pick
 /// a plan from this list.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APICatalogItemSpecApiPlan
 {
@@ -65,7 +65,7 @@ public partial class V1alpha1APICatalogItemSpecApiPlan
 /// A label selector requirement is a selector that contains values, a key, and an operator that
 /// relates the key and values.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APICatalogItemSpecApiSelectorMatchExpressions
 {
@@ -96,7 +96,7 @@ public partial class V1alpha1APICatalogItemSpecApiSelectorMatchExpressions
 /// This field is optional and follows standard label selector semantics.
 /// An empty APISelector matches any API.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APICatalogItemSpecApiSelector
 {
@@ -114,7 +114,7 @@ public partial class V1alpha1APICatalogItemSpecApiSelector
 }
 
 /// <summary>APIReference references an API.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APICatalogItemSpecApis
 {
@@ -128,7 +128,7 @@ public partial class V1alpha1APICatalogItemSpecApis
 /// If not set, all operations are available.
 /// An empty OperationFilter prohibits all operations.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APICatalogItemSpecOperationFilter
 {
@@ -137,8 +137,25 @@ public partial class V1alpha1APICatalogItemSpecOperationFilter
     public IList<string>? Include { get; set; }
 }
 
+/// <summary>APIPortalReference references an APIPortal.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1APICatalogItemSpecParentRefs
+{
+    /// <summary>Name of the APIPortal.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>
+    /// Namespace of the APIPortal.
+    /// If not set, the namespace of the APICatalogItem applies.
+    /// </summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
 /// <summary>The desired behavior of this APICatalogItem.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APICatalogItemSpec
 {
@@ -189,10 +206,19 @@ public partial class V1alpha1APICatalogItemSpec
     /// </summary>
     [JsonPropertyName("operationFilter")]
     public V1alpha1APICatalogItemSpecOperationFilter? OperationFilter { get; set; }
+
+    /// <summary>
+    /// ParentRefs references the APIPortals that expose this APICatalogItem.
+    /// If not set, all the APIPortals of the namespace of this APICatalogItem expose it.
+    /// An APIPortal can refuse this APICatalogItem with its `allowedApiCatalogItems` field.
+    /// Each reference must be unique.
+    /// </summary>
+    [JsonPropertyName("parentRefs")]
+    public IList<V1alpha1APICatalogItemSpecParentRefs>? ParentRefs { get; set; }
 }
 
 /// <summary>status of the condition, one of True, False, Unknown.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1APICatalogItemStatusConditionsStatusEnum>))]
 public enum V1alpha1APICatalogItemStatusConditionsStatusEnum
 {
@@ -205,7 +231,7 @@ public enum V1alpha1APICatalogItemStatusConditionsStatusEnum
 }
 
 /// <summary>Condition contains details for one aspect of the current state of this API Resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APICatalogItemStatusConditions
 {
@@ -251,7 +277,7 @@ public partial class V1alpha1APICatalogItemStatusConditions
 }
 
 /// <summary>ResolvedAPIReference references a resolved API.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APICatalogItemStatusResolvedApis
 {
@@ -260,8 +286,22 @@ public partial class V1alpha1APICatalogItemStatusResolvedApis
     public required string Name { get; set; }
 }
 
+/// <summary>ResolvedAPIPortalReference references a resolved APIPortal.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1APICatalogItemStatusResolvedParentRefs
+{
+    /// <summary>Name of the APIPortal.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Namespace of the APIPortal.</summary>
+    [JsonPropertyName("namespace")]
+    public required string Namespace { get; set; }
+}
+
 /// <summary>ResolvedAPIReference references a resolved API.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APICatalogItemStatusUnresolvedApis
 {
@@ -270,8 +310,22 @@ public partial class V1alpha1APICatalogItemStatusUnresolvedApis
     public required string Name { get; set; }
 }
 
+/// <summary>ResolvedAPIPortalReference references a resolved APIPortal.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1APICatalogItemStatusUnresolvedParentRefs
+{
+    /// <summary>Name of the APIPortal.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Namespace of the APIPortal.</summary>
+    [JsonPropertyName("namespace")]
+    public required string Namespace { get; set; }
+}
+
 /// <summary>The current status of this APICatalogItem.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APICatalogItemStatus
 {
@@ -287,6 +341,10 @@ public partial class V1alpha1APICatalogItemStatus
     [JsonPropertyName("resolvedApis")]
     public IList<V1alpha1APICatalogItemStatusResolvedApis>? ResolvedApis { get; set; }
 
+    /// <summary>ResolvedParentRefs is the list of APIPortals that expose this APICatalogItem.</summary>
+    [JsonPropertyName("resolvedParentRefs")]
+    public IList<V1alpha1APICatalogItemStatusResolvedParentRefs>? ResolvedParentRefs { get; set; }
+
     [JsonPropertyName("syncedAt")]
     public DateTime? SyncedAt { get; set; }
 
@@ -294,12 +352,16 @@ public partial class V1alpha1APICatalogItemStatus
     [JsonPropertyName("unresolvedApis")]
     public IList<V1alpha1APICatalogItemStatusUnresolvedApis>? UnresolvedApis { get; set; }
 
+    /// <summary>UnresolvedParentRefs is the list of APIPortals that do not exist or that do not allow this APICatalogItem.</summary>
+    [JsonPropertyName("unresolvedParentRefs")]
+    public IList<V1alpha1APICatalogItemStatusUnresolvedParentRefs>? UnresolvedParentRefs { get; set; }
+
     [JsonPropertyName("version")]
     public string? Version { get; set; }
 }
 
 /// <summary>APICatalogItem defines APIs that will be part of the API catalog on the portal.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1APICatalogItem : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1APICatalogItemSpec?>, IStatus<V1alpha1APICatalogItemStatus?>

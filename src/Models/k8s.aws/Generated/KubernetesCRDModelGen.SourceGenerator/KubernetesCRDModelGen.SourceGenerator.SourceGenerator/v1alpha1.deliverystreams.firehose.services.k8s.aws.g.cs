@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.firehose.services.k8s.aws;
 /// <summary>DeliveryStream is the Schema for the DeliveryStreams API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DeliveryStreamList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1DeliveryStream>
@@ -41,7 +41,7 @@ public partial class V1alpha1DeliveryStreamList : IKubernetesObject<V1ListMeta>,
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecDeliveryStreamEncryptionConfigurationKeyRefFrom
 {
@@ -53,7 +53,7 @@ public partial class V1alpha1DeliveryStreamSpecDeliveryStreamEncryptionConfigura
 }
 
 /// <summary>Reference field for KeyARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecDeliveryStreamEncryptionConfigurationKeyRef
 {
@@ -69,7 +69,7 @@ public partial class V1alpha1DeliveryStreamSpecDeliveryStreamEncryptionConfigura
 /// Used to specify the type and Amazon Resource Name (ARN) of the KMS key needed
 /// for Server-Side Encryption (SSE).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecDeliveryStreamEncryptionConfiguration
 {
@@ -88,7 +88,7 @@ public partial class V1alpha1DeliveryStreamSpecDeliveryStreamEncryptionConfigura
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationBucketRefFrom
 {
@@ -100,7 +100,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Reference field for BucketARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationBucketRef
 {
@@ -119,7 +119,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// parameters are optional. However, if specify a value for one of them, you
 /// must also provide a value for the other.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationBufferingHints
 {
@@ -131,7 +131,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Describes the Amazon CloudWatch logging options for your Firehose stream.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationCloudWatchLoggingOptions
 {
@@ -152,7 +152,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// choose, depending on which one offers the functionality you need. The other
 /// option is the OpenX SerDe.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationDataFormatConversionConfigurationInputFormatConfigurationDeserializerHiveJSONSerDe
 {
@@ -167,7 +167,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// on which one offers the functionality you need. The other option is the native
 /// Hive / HCatalog JsonSerDe.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationDataFormatConversionConfigurationInputFormatConfigurationDeserializerOpenXJSONSerDe
 {
@@ -188,7 +188,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// (https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DDL#LanguageManualDDL-JSON)
 /// and the OpenX JSON SerDe (https://github.com/rcongiu/Hive-JSON-Serde).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationDataFormatConversionConfigurationInputFormatConfigurationDeserializer
 {
@@ -217,7 +217,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// Specifies the deserializer you want to use to convert the format of the input
 /// data. This parameter is required if Enabled is set to true.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationDataFormatConversionConfigurationInputFormatConfiguration
 {
@@ -236,7 +236,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// A serializer to use for converting data to the ORC format before storing
 /// it in Amazon S3. For more information, see Apache ORC (https://orc.apache.org/docs/).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationDataFormatConversionConfigurationOutputFormatConfigurationSerializerOrcSerDe
 {
@@ -275,7 +275,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// A serializer to use for converting data to the Parquet format before storing
 /// it in Amazon S3. For more information, see Apache Parquet (https://parquet.apache.org/docs/).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationDataFormatConversionConfigurationOutputFormatConfigurationSerializerParquetSerDe
 {
@@ -303,7 +303,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// format before writing it to Amazon S3. Firehose supports two types of serializers:
 /// the ORC SerDe and the Parquet SerDe.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationDataFormatConversionConfigurationOutputFormatConfigurationSerializer
 {
@@ -327,7 +327,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// of your data before it writes it to Amazon S3. This parameter is required
 /// if Enabled is set to true.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationDataFormatConversionConfigurationOutputFormatConfiguration
 {
@@ -345,7 +345,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// it writes it to Amazon S3. This parameter is required if Enabled is set to
 /// true.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationDataFormatConversionConfigurationSchemaConfiguration
 {
@@ -376,7 +376,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// JSON and then serialize it to the Parquet or ORC format. For more information,
 /// see Firehose Record Format Conversion (https://docs.aws.amazon.com/firehose/latest/dev/record-format-conversion.html).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationDataFormatConversionConfiguration
 {
@@ -408,7 +408,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>The retry behavior in case Firehose is unable to deliver data to a destination.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptions
 {
@@ -421,7 +421,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// data sets from the streaming data by partitioning it based on partition keys.
 /// Currently, dynamic partitioning is only supported for Amazon S3 destinations.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationDynamicPartitioningConfiguration
 {
@@ -437,7 +437,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigAwsKMSKeyRefFrom
 {
@@ -449,7 +449,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Reference field for AWSKMSKeyARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigAwsKMSKeyRef
 {
@@ -462,7 +462,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Describes an encryption key for a destination in Amazon S3.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfig
 {
@@ -475,7 +475,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Describes the encryption for a destination in Amazon S3.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationEncryptionConfiguration
 {
@@ -488,7 +488,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Describes the processor parameter.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParameters
 {
@@ -506,7 +506,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// delivered to Amazon S3, choose AppendDelimiterToRecord as a processor type.
 /// You don’t have to put a processor parameter when you select AppendDelimiterToRecord.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationProcessingConfigurationProcessors
 {
@@ -518,7 +518,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Describes a data processing configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationProcessingConfiguration
 {
@@ -533,7 +533,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationRoleRefFrom
 {
@@ -545,7 +545,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Reference field for RoleARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationRoleRef
 {
@@ -561,7 +561,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationS3BackupConfigurationBucketRefFrom
 {
@@ -573,7 +573,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Reference field for BucketARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationS3BackupConfigurationBucketRef
 {
@@ -592,7 +592,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// parameters are optional. However, if specify a value for one of them, you
 /// must also provide a value for the other.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHints
 {
@@ -604,7 +604,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Describes the Amazon CloudWatch logging options for your Firehose stream.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationS3BackupConfigurationCloudWatchLoggingOptions
 {
@@ -622,7 +622,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigAwsKMSKeyRefFrom
 {
@@ -634,7 +634,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Reference field for AWSKMSKeyARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigAwsKMSKeyRef
 {
@@ -647,7 +647,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Describes an encryption key for a destination in Amazon S3.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig
 {
@@ -660,7 +660,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Describes the encryption for a destination in Amazon S3.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfiguration
 {
@@ -676,7 +676,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationS3BackupConfigurationRoleRefFrom
 {
@@ -688,7 +688,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Reference field for RoleARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationS3BackupConfigurationRoleRef
 {
@@ -701,7 +701,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>Describes the configuration of a destination in Amazon S3.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfigurationS3BackupConfiguration
 {
@@ -748,7 +748,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 }
 
 /// <summary>The destination in Amazon S3. You can specify only one destination.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguration
 {
@@ -837,7 +837,7 @@ public partial class V1alpha1DeliveryStreamSpecExtendedS3DestinationConfiguratio
 /// parameters are optional. However, if specify a value for one of them, you
 /// must also provide a value for the other.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationBufferingHints
 {
@@ -849,7 +849,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Describes the Amazon CloudWatch logging options for your Firehose stream.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationCloudWatchLoggingOptions
 {
@@ -867,7 +867,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 /// SecretKeyReference combines a k8s corev1.SecretReference with a
 /// specific key within the referred-to Secret
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationEndpointConfigurationAccessKey
 {
@@ -888,7 +888,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 /// Describes the configuration of the HTTP endpoint to which Kinesis Firehose
 /// delivers data.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationEndpointConfiguration
 {
@@ -907,7 +907,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Describes the processor parameter.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParameters
 {
@@ -925,7 +925,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 /// delivered to Amazon S3, choose AppendDelimiterToRecord as a processor type.
 /// You don’t have to put a processor parameter when you select AppendDelimiterToRecord.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationProcessingConfigurationProcessors
 {
@@ -937,7 +937,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Describes a data processing configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationProcessingConfiguration
 {
@@ -949,7 +949,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Describes the metadata that&apos;s delivered to the specified HTTP endpoint destination.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationRequestConfigurationCommonAttributes
 {
@@ -961,7 +961,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>The configuration of the HTTP endpoint request.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationRequestConfiguration
 {
@@ -977,7 +977,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 /// the specified HTTP endpoint destination, or if it doesn&apos;t receive a valid
 /// acknowledgment of receipt from the specified HTTP endpoint destination.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationRetryOptions
 {
@@ -989,7 +989,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationRoleRefFrom
 {
@@ -1001,7 +1001,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Reference field for RoleARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationRoleRef
 {
@@ -1017,7 +1017,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationS3ConfigurationBucketRefFrom
 {
@@ -1029,7 +1029,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Reference field for BucketARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationS3ConfigurationBucketRef
 {
@@ -1048,7 +1048,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 /// parameters are optional. However, if specify a value for one of them, you
 /// must also provide a value for the other.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationS3ConfigurationBufferingHints
 {
@@ -1060,7 +1060,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Describes the Amazon CloudWatch logging options for your Firehose stream.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationS3ConfigurationCloudWatchLoggingOptions
 {
@@ -1078,7 +1078,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigAwsKMSKeyRefFrom
 {
@@ -1090,7 +1090,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Reference field for AWSKMSKeyARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigAwsKMSKeyRef
 {
@@ -1103,7 +1103,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Describes an encryption key for a destination in Amazon S3.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig
 {
@@ -1116,7 +1116,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Describes the encryption for a destination in Amazon S3.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfiguration
 {
@@ -1132,7 +1132,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationS3ConfigurationRoleRefFrom
 {
@@ -1144,7 +1144,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Reference field for RoleARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationS3ConfigurationRoleRef
 {
@@ -1157,7 +1157,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Describes the configuration of a destination in Amazon S3.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationS3Configuration
 {
@@ -1207,7 +1207,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationSecretsManagerConfigurationRoleRefFrom
 {
@@ -1219,7 +1219,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Reference field for RoleARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationSecretsManagerConfigurationRoleRef
 {
@@ -1235,7 +1235,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationSecretsManagerConfigurationSecretRefFrom
 {
@@ -1247,7 +1247,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>Reference field for SecretARN</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationSecretsManagerConfigurationSecretRef
 {
@@ -1260,7 +1260,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>The structure that defines how Firehose accesses the secret.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurationSecretsManagerConfiguration
 {
@@ -1286,7 +1286,7 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 /// Enables configuring Kinesis Firehose to deliver data to any HTTP endpoint
 /// destination. You can specify only one destination.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfiguration
 {
@@ -1347,10 +1347,439 @@ public partial class V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfigurat
 }
 
 /// <summary>
+/// The buffering options. If no value is specified, the default values for Splunk
+/// are used.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationBufferingHints
+{
+    [JsonPropertyName("intervalInSeconds")]
+    public long? IntervalInSeconds { get; set; }
+
+    [JsonPropertyName("sizeInMBs")]
+    public long? SizeInMBs { get; set; }
+}
+
+/// <summary>Describes the Amazon CloudWatch logging options for your Firehose stream.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationCloudWatchLoggingOptions
+{
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+
+    [JsonPropertyName("logGroupName")]
+    public string? LogGroupName { get; set; }
+
+    [JsonPropertyName("logStreamName")]
+    public string? LogStreamName { get; set; }
+}
+
+/// <summary>
+/// SecretKeyReference combines a k8s corev1.SecretReference with a
+/// specific key within the referred-to Secret
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationHecToken
+{
+    /// <summary>Key is the key within the secret</summary>
+    [JsonPropertyName("key")]
+    public required string Key { get; set; }
+
+    /// <summary>name is unique within a namespace to reference a secret resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>namespace defines the space within which the secret name must be unique.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Describes the processor parameter.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationProcessingConfigurationProcessorsParameters
+{
+    [JsonPropertyName("parameterName")]
+    public string? ParameterName { get; set; }
+
+    [JsonPropertyName("parameterValue")]
+    public string? ParameterValue { get; set; }
+}
+
+/// <summary>
+/// Describes a data processor.
+/// 
+/// If you want to add a new line delimiter between records in objects that are
+/// delivered to Amazon S3, choose AppendDelimiterToRecord as a processor type.
+/// You don’t have to put a processor parameter when you select AppendDelimiterToRecord.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationProcessingConfigurationProcessors
+{
+    [JsonPropertyName("parameters")]
+    public IList<V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationProcessingConfigurationProcessorsParameters>? Parameters { get; set; }
+
+    [JsonPropertyName("type")]
+    public string? Type { get; set; }
+}
+
+/// <summary>Describes a data processing configuration.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationProcessingConfiguration
+{
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+
+    [JsonPropertyName("processors")]
+    public IList<V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationProcessingConfigurationProcessors>? Processors { get; set; }
+}
+
+/// <summary>
+/// Configures retry behavior in case Firehose is unable to deliver documents
+/// to Splunk, or if it doesn&apos;t receive an acknowledgment from Splunk.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationRetryOptions
+{
+    [JsonPropertyName("durationInSeconds")]
+    public long? DurationInSeconds { get; set; }
+}
+
+/// <summary>
+/// AWSResourceReference provides all the values necessary to reference another
+/// k8s resource for finding the identifier(Id/ARN/Name)
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationBucketRefFrom
+{
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Reference field for BucketARN</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationBucketRef
+{
+    /// <summary>
+    /// AWSResourceReference provides all the values necessary to reference another
+    /// k8s resource for finding the identifier(Id/ARN/Name)
+    /// </summary>
+    [JsonPropertyName("from")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationBucketRefFrom? From { get; set; }
+}
+
+/// <summary>
+/// Describes hints for the buffering to perform before delivering data to the
+/// destination. These options are treated as hints, and therefore Firehose might
+/// choose to use different values when it is optimal. The SizeInMBs and IntervalInSeconds
+/// parameters are optional. However, if specify a value for one of them, you
+/// must also provide a value for the other.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationBufferingHints
+{
+    [JsonPropertyName("intervalInSeconds")]
+    public long? IntervalInSeconds { get; set; }
+
+    [JsonPropertyName("sizeInMBs")]
+    public long? SizeInMBs { get; set; }
+}
+
+/// <summary>Describes the Amazon CloudWatch logging options for your Firehose stream.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationCloudWatchLoggingOptions
+{
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+
+    [JsonPropertyName("logGroupName")]
+    public string? LogGroupName { get; set; }
+
+    [JsonPropertyName("logStreamName")]
+    public string? LogStreamName { get; set; }
+}
+
+/// <summary>
+/// AWSResourceReference provides all the values necessary to reference another
+/// k8s resource for finding the identifier(Id/ARN/Name)
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigAwsKMSKeyRefFrom
+{
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Reference field for AWSKMSKeyARN</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigAwsKMSKeyRef
+{
+    /// <summary>
+    /// AWSResourceReference provides all the values necessary to reference another
+    /// k8s resource for finding the identifier(Id/ARN/Name)
+    /// </summary>
+    [JsonPropertyName("from")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigAwsKMSKeyRefFrom? From { get; set; }
+}
+
+/// <summary>Describes an encryption key for a destination in Amazon S3.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig
+{
+    [JsonPropertyName("awsKMSKeyARN")]
+    public string? AwsKMSKeyARN { get; set; }
+
+    /// <summary>Reference field for AWSKMSKeyARN</summary>
+    [JsonPropertyName("awsKMSKeyRef")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigAwsKMSKeyRef? AwsKMSKeyRef { get; set; }
+}
+
+/// <summary>Describes the encryption for a destination in Amazon S3.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationEncryptionConfiguration
+{
+    /// <summary>Describes an encryption key for a destination in Amazon S3.</summary>
+    [JsonPropertyName("kmsEncryptionConfig")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig? KmsEncryptionConfig { get; set; }
+
+    [JsonPropertyName("noEncryptionConfig")]
+    public string? NoEncryptionConfig { get; set; }
+}
+
+/// <summary>
+/// AWSResourceReference provides all the values necessary to reference another
+/// k8s resource for finding the identifier(Id/ARN/Name)
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationRoleRefFrom
+{
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Reference field for RoleARN</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationRoleRef
+{
+    /// <summary>
+    /// AWSResourceReference provides all the values necessary to reference another
+    /// k8s resource for finding the identifier(Id/ARN/Name)
+    /// </summary>
+    [JsonPropertyName("from")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationRoleRefFrom? From { get; set; }
+}
+
+/// <summary>Describes the configuration of a destination in Amazon S3.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3Configuration
+{
+    [JsonPropertyName("bucketARN")]
+    public string? BucketARN { get; set; }
+
+    /// <summary>Reference field for BucketARN</summary>
+    [JsonPropertyName("bucketRef")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationBucketRef? BucketRef { get; set; }
+
+    /// <summary>
+    /// Describes hints for the buffering to perform before delivering data to the
+    /// destination. These options are treated as hints, and therefore Firehose might
+    /// choose to use different values when it is optimal. The SizeInMBs and IntervalInSeconds
+    /// parameters are optional. However, if specify a value for one of them, you
+    /// must also provide a value for the other.
+    /// </summary>
+    [JsonPropertyName("bufferingHints")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationBufferingHints? BufferingHints { get; set; }
+
+    /// <summary>Describes the Amazon CloudWatch logging options for your Firehose stream.</summary>
+    [JsonPropertyName("cloudWatchLoggingOptions")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationCloudWatchLoggingOptions? CloudWatchLoggingOptions { get; set; }
+
+    [JsonPropertyName("compressionFormat")]
+    public string? CompressionFormat { get; set; }
+
+    /// <summary>Describes the encryption for a destination in Amazon S3.</summary>
+    [JsonPropertyName("encryptionConfiguration")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationEncryptionConfiguration? EncryptionConfiguration { get; set; }
+
+    [JsonPropertyName("errorOutputPrefix")]
+    public string? ErrorOutputPrefix { get; set; }
+
+    [JsonPropertyName("prefix")]
+    public string? Prefix { get; set; }
+
+    [JsonPropertyName("roleARN")]
+    public string? RoleARN { get; set; }
+
+    /// <summary>Reference field for RoleARN</summary>
+    [JsonPropertyName("roleRef")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3ConfigurationRoleRef? RoleRef { get; set; }
+}
+
+/// <summary>
+/// AWSResourceReference provides all the values necessary to reference another
+/// k8s resource for finding the identifier(Id/ARN/Name)
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationSecretsManagerConfigurationRoleRefFrom
+{
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Reference field for RoleARN</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationSecretsManagerConfigurationRoleRef
+{
+    /// <summary>
+    /// AWSResourceReference provides all the values necessary to reference another
+    /// k8s resource for finding the identifier(Id/ARN/Name)
+    /// </summary>
+    [JsonPropertyName("from")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationSecretsManagerConfigurationRoleRefFrom? From { get; set; }
+}
+
+/// <summary>
+/// AWSResourceReference provides all the values necessary to reference another
+/// k8s resource for finding the identifier(Id/ARN/Name)
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationSecretsManagerConfigurationSecretRefFrom
+{
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Reference field for SecretARN</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationSecretsManagerConfigurationSecretRef
+{
+    /// <summary>
+    /// AWSResourceReference provides all the values necessary to reference another
+    /// k8s resource for finding the identifier(Id/ARN/Name)
+    /// </summary>
+    [JsonPropertyName("from")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationSecretsManagerConfigurationSecretRefFrom? From { get; set; }
+}
+
+/// <summary>The structure that defines how Firehose accesses the secret.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationSecretsManagerConfiguration
+{
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+
+    [JsonPropertyName("roleARN")]
+    public string? RoleARN { get; set; }
+
+    /// <summary>Reference field for RoleARN</summary>
+    [JsonPropertyName("roleRef")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationSecretsManagerConfigurationRoleRef? RoleRef { get; set; }
+
+    [JsonPropertyName("secretARN")]
+    public string? SecretARN { get; set; }
+
+    /// <summary>Reference field for SecretARN</summary>
+    [JsonPropertyName("secretRef")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationSecretsManagerConfigurationSecretRef? SecretRef { get; set; }
+}
+
+/// <summary>The destination in Splunk. You can specify only one destination.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1DeliveryStreamSpecSplunkDestinationConfiguration
+{
+    /// <summary>
+    /// The buffering options. If no value is specified, the default values for Splunk
+    /// are used.
+    /// </summary>
+    [JsonPropertyName("bufferingHints")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationBufferingHints? BufferingHints { get; set; }
+
+    /// <summary>Describes the Amazon CloudWatch logging options for your Firehose stream.</summary>
+    [JsonPropertyName("cloudWatchLoggingOptions")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationCloudWatchLoggingOptions? CloudWatchLoggingOptions { get; set; }
+
+    [JsonPropertyName("hecAcknowledgmentTimeoutInSeconds")]
+    public long? HecAcknowledgmentTimeoutInSeconds { get; set; }
+
+    [JsonPropertyName("hecEndpoint")]
+    public string? HecEndpoint { get; set; }
+
+    [JsonPropertyName("hecEndpointType")]
+    public string? HecEndpointType { get; set; }
+
+    /// <summary>
+    /// SecretKeyReference combines a k8s corev1.SecretReference with a
+    /// specific key within the referred-to Secret
+    /// </summary>
+    [JsonPropertyName("hecToken")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationHecToken? HecToken { get; set; }
+
+    /// <summary>Describes a data processing configuration.</summary>
+    [JsonPropertyName("processingConfiguration")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationProcessingConfiguration? ProcessingConfiguration { get; set; }
+
+    /// <summary>
+    /// Configures retry behavior in case Firehose is unable to deliver documents
+    /// to Splunk, or if it doesn&apos;t receive an acknowledgment from Splunk.
+    /// </summary>
+    [JsonPropertyName("retryOptions")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationRetryOptions? RetryOptions { get; set; }
+
+    [JsonPropertyName("s3BackupMode")]
+    public string? S3BackupMode { get; set; }
+
+    /// <summary>Describes the configuration of a destination in Amazon S3.</summary>
+    [JsonPropertyName("s3Configuration")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationS3Configuration? S3Configuration { get; set; }
+
+    /// <summary>The structure that defines how Firehose accesses the secret.</summary>
+    [JsonPropertyName("secretsManagerConfiguration")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfigurationSecretsManagerConfiguration? SecretsManagerConfiguration { get; set; }
+}
+
+/// <summary>
 /// Metadata that you can assign to a Firehose stream, consisting of a key-value
 /// pair.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpecTags
 {
@@ -1362,7 +1791,7 @@ public partial class V1alpha1DeliveryStreamSpecTags
 }
 
 /// <summary>DeliveryStreamSpec defines the desired state of DeliveryStream.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamSpec
 {
@@ -1406,6 +1835,10 @@ public partial class V1alpha1DeliveryStreamSpec
     [JsonPropertyName("httpEndpointDestinationConfiguration")]
     public V1alpha1DeliveryStreamSpecHttpEndpointDestinationConfiguration? HttpEndpointDestinationConfiguration { get; set; }
 
+    /// <summary>The destination in Splunk. You can specify only one destination.</summary>
+    [JsonPropertyName("splunkDestinationConfiguration")]
+    public V1alpha1DeliveryStreamSpecSplunkDestinationConfiguration? SplunkDestinationConfiguration { get; set; }
+
     /// <summary>
     /// A set of tags to assign to the Firehose stream. A tag is a key-value pair
     /// that you can define and assign to Amazon Web Services resources. Tags are
@@ -1439,7 +1872,7 @@ public partial class V1alpha1DeliveryStreamSpec
 /// that is used to contain resource sync state, account ownership,
 /// constructed ARN for the resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamStatusAckResourceMetadata
 {
@@ -1476,7 +1909,7 @@ public partial class V1alpha1DeliveryStreamStatusAckResourceMetadata
 /// controllers to indicate terminal states  of the CR and its backend AWS
 /// service API resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamStatusConditions
 {
@@ -1514,7 +1947,7 @@ public partial class V1alpha1DeliveryStreamStatusConditions
 /// error related to KMS: CreateDeliveryStream, DeleteDeliveryStream, StartDeliveryStreamEncryption,
 /// StopDeliveryStreamEncryption.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamStatusDeliveryStreamEncryptionConfigurationFailureDescription
 {
@@ -1526,7 +1959,7 @@ public partial class V1alpha1DeliveryStreamStatusDeliveryStreamEncryptionConfigu
 }
 
 /// <summary>DeliveryStreamStatus defines the observed state of DeliveryStream</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DeliveryStreamStatus
 {
@@ -1602,7 +2035,7 @@ public partial class V1alpha1DeliveryStreamStatus
 }
 
 /// <summary>DeliveryStream is the Schema for the DeliveryStreams API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DeliveryStream : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1DeliveryStreamSpec?>, IStatus<V1alpha1DeliveryStreamStatus?>

@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.aiplatform.cnrm.cloud.google.com;
 /// <summary>AIPlatformModel is the Schema for the AIPlatformModel API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1AIPlatformModelList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1AIPlatformModel>
@@ -38,7 +38,7 @@ public partial class V1alpha1AIPlatformModelList : IKubernetesObject<V1ListMeta>
 }
 
 /// <summary>Information about the base model of Genie models.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecBaseModelSourceGenieSource
 {
@@ -48,17 +48,25 @@ public partial class V1alpha1AIPlatformModelSpecBaseModelSourceGenieSource
 }
 
 /// <summary>Source information of Model Garden models.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecBaseModelSourceModelGardenSource
 {
     /// <summary>Required. The model garden source model resource name.</summary>
     [JsonPropertyName("publicModelName")]
     public string? PublicModelName { get; set; }
+
+    /// <summary>Optional. Whether to avoid pulling the model from the HF cache.</summary>
+    [JsonPropertyName("skipHfModelCache")]
+    public bool? SkipHfModelCache { get; set; }
+
+    /// <summary>Optional. The model garden source model version ID.</summary>
+    [JsonPropertyName("versionID")]
+    public string? VersionID { get; set; }
 }
 
 /// <summary>Optional. User input field to specify the base model source. Currently it only supports specifying the Model Garden models and Genie models.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecBaseModelSource
 {
@@ -71,7 +79,7 @@ public partial class V1alpha1AIPlatformModelSpecBaseModelSource
     public V1alpha1AIPlatformModelSpecBaseModelSourceModelGardenSource? ModelGardenSource { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecContainerSpecEnv
 {
@@ -84,7 +92,7 @@ public partial class V1alpha1AIPlatformModelSpecContainerSpecEnv
     public string? Value { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecContainerSpecGrpcPorts
 {
@@ -94,7 +102,7 @@ public partial class V1alpha1AIPlatformModelSpecContainerSpecGrpcPorts
 }
 
 /// <summary>ExecAction probes the health of a container by executing a command.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecContainerSpecHealthProbeExec
 {
@@ -103,14 +111,113 @@ public partial class V1alpha1AIPlatformModelSpecContainerSpecHealthProbeExec
     public IList<string>? Command { get; set; }
 }
 
+/// <summary>GrpcAction probes the health of a container by sending a gRPC request.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecHealthProbeGrpc
+{
+    /// <summary>Port number of the gRPC service. Number must be in the range 1 to 65535.</summary>
+    [JsonPropertyName("port")]
+    public int? Port { get; set; }
+
+    /// <summary>
+    /// Service is the name of the service to place in the gRPC
+    ///  HealthCheckRequest (see
+    ///  https://github.com/grpc/grpc/blob/master/doc/health-checking.md).
+    /// 
+    ///  If this is not specified, the default behavior is defined by gRPC.
+    /// </summary>
+    [JsonPropertyName("service")]
+    public string? Service { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecHealthProbeHttpGetHttpHeaders
+{
+    /// <summary>The header field name. This will be canonicalized upon output, so case-variant names will be understood as the same header.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The header field value</summary>
+    [JsonPropertyName("value")]
+    public string? Value { get; set; }
+}
+
+/// <summary>HttpGetAction probes the health of a container by sending an HTTP GET request.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecHealthProbeHttpGet
+{
+    /// <summary>Host name to connect to, defaults to the model serving container&apos;s IP. You probably want to set &quot;Host&quot; in httpHeaders instead.</summary>
+    [JsonPropertyName("host")]
+    public string? Host { get; set; }
+
+    /// <summary>Custom headers to set in the request. HTTP allows repeated headers.</summary>
+    [JsonPropertyName("httpHeaders")]
+    public IList<V1alpha1AIPlatformModelSpecContainerSpecHealthProbeHttpGetHttpHeaders>? HttpHeaders { get; set; }
+
+    /// <summary>Path to access on the HTTP server.</summary>
+    [JsonPropertyName("path")]
+    public string? Path { get; set; }
+
+    /// <summary>Number of the port to access on the container. Number must be in the range 1 to 65535.</summary>
+    [JsonPropertyName("port")]
+    public int? Port { get; set; }
+
+    /// <summary>Scheme to use for connecting to the host. Defaults to HTTP. Acceptable values are &quot;HTTP&quot; or &quot;HTTPS&quot;.</summary>
+    [JsonPropertyName("scheme")]
+    public string? Scheme { get; set; }
+}
+
+/// <summary>TcpSocketAction probes the health of a container by opening a TCP socket connection.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecHealthProbeTcpSocket
+{
+    /// <summary>Optional: Host name to connect to, defaults to the model serving container&apos;s IP.</summary>
+    [JsonPropertyName("host")]
+    public string? Host { get; set; }
+
+    /// <summary>Number of the port to access on the container. Number must be in the range 1 to 65535.</summary>
+    [JsonPropertyName("port")]
+    public int? Port { get; set; }
+}
+
 /// <summary>Immutable. Specification for Kubernetes readiness probe.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecContainerSpecHealthProbe
 {
     /// <summary>ExecAction probes the health of a container by executing a command.</summary>
     [JsonPropertyName("exec")]
     public V1alpha1AIPlatformModelSpecContainerSpecHealthProbeExec? Exec { get; set; }
+
+    /// <summary>
+    /// Number of consecutive failures before the probe is considered failed.
+    ///  Defaults to 3. Minimum value is 1.
+    /// 
+    ///  Maps to Kubernetes probe argument &apos;failureThreshold&apos;.
+    /// </summary>
+    [JsonPropertyName("failureThreshold")]
+    public int? FailureThreshold { get; set; }
+
+    /// <summary>GrpcAction probes the health of a container by sending a gRPC request.</summary>
+    [JsonPropertyName("grpc")]
+    public V1alpha1AIPlatformModelSpecContainerSpecHealthProbeGrpc? Grpc { get; set; }
+
+    /// <summary>HttpGetAction probes the health of a container by sending an HTTP GET request.</summary>
+    [JsonPropertyName("httpGet")]
+    public V1alpha1AIPlatformModelSpecContainerSpecHealthProbeHttpGet? HttpGet { get; set; }
+
+    /// <summary>
+    /// Number of seconds to wait before starting the probe. Defaults to 0.
+    ///  Minimum value is 0.
+    /// 
+    ///  Maps to Kubernetes probe argument &apos;initialDelaySeconds&apos;.
+    /// </summary>
+    [JsonPropertyName("initialDelaySeconds")]
+    public int? InitialDelaySeconds { get; set; }
 
     /// <summary>
     /// How often (in seconds) to perform the probe. Default to 10 seconds.
@@ -120,6 +227,19 @@ public partial class V1alpha1AIPlatformModelSpecContainerSpecHealthProbe
     /// </summary>
     [JsonPropertyName("periodSeconds")]
     public int? PeriodSeconds { get; set; }
+
+    /// <summary>
+    /// Number of consecutive successes before the probe is considered successful.
+    ///  Defaults to 1. Minimum value is 1.
+    /// 
+    ///  Maps to Kubernetes probe argument &apos;successThreshold&apos;.
+    /// </summary>
+    [JsonPropertyName("successThreshold")]
+    public int? SuccessThreshold { get; set; }
+
+    /// <summary>TcpSocketAction probes the health of a container by opening a TCP socket connection.</summary>
+    [JsonPropertyName("tcpSocket")]
+    public V1alpha1AIPlatformModelSpecContainerSpecHealthProbeTcpSocket? TcpSocket { get; set; }
 
     /// <summary>
     /// Number of seconds after which the probe times out. Defaults to 1 second.
@@ -131,33 +251,123 @@ public partial class V1alpha1AIPlatformModelSpecContainerSpecHealthProbe
     public int? TimeoutSeconds { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1AIPlatformModelSpecContainerSpecPorts
-{
-    /// <summary>The number of the port to expose on the pod&apos;s IP address. Must be a valid port number, between 1 and 65535 inclusive.</summary>
-    [JsonPropertyName("containerPort")]
-    public int? ContainerPort { get; set; }
-}
-
 /// <summary>ExecAction probes the health of a container by executing a command.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1AIPlatformModelSpecContainerSpecStartupProbeExec
+public partial class V1alpha1AIPlatformModelSpecContainerSpecLivenessProbeExec
 {
     /// <summary>Command is the command line to execute inside the container, the working directory for the command is root (&apos;/&apos;) in the container&apos;s filesystem. The command is simply exec&apos;d, it is not run inside a shell, so traditional shell instructions (&apos;|&apos;, etc) won&apos;t work. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.</summary>
     [JsonPropertyName("command")]
     public IList<string>? Command { get; set; }
 }
 
-/// <summary>Immutable. Specification for Kubernetes startup probe.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>GrpcAction probes the health of a container by sending a gRPC request.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1AIPlatformModelSpecContainerSpecStartupProbe
+public partial class V1alpha1AIPlatformModelSpecContainerSpecLivenessProbeGrpc
+{
+    /// <summary>Port number of the gRPC service. Number must be in the range 1 to 65535.</summary>
+    [JsonPropertyName("port")]
+    public int? Port { get; set; }
+
+    /// <summary>
+    /// Service is the name of the service to place in the gRPC
+    ///  HealthCheckRequest (see
+    ///  https://github.com/grpc/grpc/blob/master/doc/health-checking.md).
+    /// 
+    ///  If this is not specified, the default behavior is defined by gRPC.
+    /// </summary>
+    [JsonPropertyName("service")]
+    public string? Service { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecLivenessProbeHttpGetHttpHeaders
+{
+    /// <summary>The header field name. This will be canonicalized upon output, so case-variant names will be understood as the same header.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The header field value</summary>
+    [JsonPropertyName("value")]
+    public string? Value { get; set; }
+}
+
+/// <summary>HttpGetAction probes the health of a container by sending an HTTP GET request.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecLivenessProbeHttpGet
+{
+    /// <summary>Host name to connect to, defaults to the model serving container&apos;s IP. You probably want to set &quot;Host&quot; in httpHeaders instead.</summary>
+    [JsonPropertyName("host")]
+    public string? Host { get; set; }
+
+    /// <summary>Custom headers to set in the request. HTTP allows repeated headers.</summary>
+    [JsonPropertyName("httpHeaders")]
+    public IList<V1alpha1AIPlatformModelSpecContainerSpecLivenessProbeHttpGetHttpHeaders>? HttpHeaders { get; set; }
+
+    /// <summary>Path to access on the HTTP server.</summary>
+    [JsonPropertyName("path")]
+    public string? Path { get; set; }
+
+    /// <summary>Number of the port to access on the container. Number must be in the range 1 to 65535.</summary>
+    [JsonPropertyName("port")]
+    public int? Port { get; set; }
+
+    /// <summary>Scheme to use for connecting to the host. Defaults to HTTP. Acceptable values are &quot;HTTP&quot; or &quot;HTTPS&quot;.</summary>
+    [JsonPropertyName("scheme")]
+    public string? Scheme { get; set; }
+}
+
+/// <summary>TcpSocketAction probes the health of a container by opening a TCP socket connection.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecLivenessProbeTcpSocket
+{
+    /// <summary>Optional: Host name to connect to, defaults to the model serving container&apos;s IP.</summary>
+    [JsonPropertyName("host")]
+    public string? Host { get; set; }
+
+    /// <summary>Number of the port to access on the container. Number must be in the range 1 to 65535.</summary>
+    [JsonPropertyName("port")]
+    public int? Port { get; set; }
+}
+
+/// <summary>Immutable. Specification for Kubernetes liveness probe.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecLivenessProbe
 {
     /// <summary>ExecAction probes the health of a container by executing a command.</summary>
     [JsonPropertyName("exec")]
-    public V1alpha1AIPlatformModelSpecContainerSpecStartupProbeExec? Exec { get; set; }
+    public V1alpha1AIPlatformModelSpecContainerSpecLivenessProbeExec? Exec { get; set; }
+
+    /// <summary>
+    /// Number of consecutive failures before the probe is considered failed.
+    ///  Defaults to 3. Minimum value is 1.
+    /// 
+    ///  Maps to Kubernetes probe argument &apos;failureThreshold&apos;.
+    /// </summary>
+    [JsonPropertyName("failureThreshold")]
+    public int? FailureThreshold { get; set; }
+
+    /// <summary>GrpcAction probes the health of a container by sending a gRPC request.</summary>
+    [JsonPropertyName("grpc")]
+    public V1alpha1AIPlatformModelSpecContainerSpecLivenessProbeGrpc? Grpc { get; set; }
+
+    /// <summary>HttpGetAction probes the health of a container by sending an HTTP GET request.</summary>
+    [JsonPropertyName("httpGet")]
+    public V1alpha1AIPlatformModelSpecContainerSpecLivenessProbeHttpGet? HttpGet { get; set; }
+
+    /// <summary>
+    /// Number of seconds to wait before starting the probe. Defaults to 0.
+    ///  Minimum value is 0.
+    /// 
+    ///  Maps to Kubernetes probe argument &apos;initialDelaySeconds&apos;.
+    /// </summary>
+    [JsonPropertyName("initialDelaySeconds")]
+    public int? InitialDelaySeconds { get; set; }
 
     /// <summary>
     /// How often (in seconds) to perform the probe. Default to 10 seconds.
@@ -167,6 +377,178 @@ public partial class V1alpha1AIPlatformModelSpecContainerSpecStartupProbe
     /// </summary>
     [JsonPropertyName("periodSeconds")]
     public int? PeriodSeconds { get; set; }
+
+    /// <summary>
+    /// Number of consecutive successes before the probe is considered successful.
+    ///  Defaults to 1. Minimum value is 1.
+    /// 
+    ///  Maps to Kubernetes probe argument &apos;successThreshold&apos;.
+    /// </summary>
+    [JsonPropertyName("successThreshold")]
+    public int? SuccessThreshold { get; set; }
+
+    /// <summary>TcpSocketAction probes the health of a container by opening a TCP socket connection.</summary>
+    [JsonPropertyName("tcpSocket")]
+    public V1alpha1AIPlatformModelSpecContainerSpecLivenessProbeTcpSocket? TcpSocket { get; set; }
+
+    /// <summary>
+    /// Number of seconds after which the probe times out. Defaults to 1 second.
+    ///  Minimum value is 1. Must be greater or equal to period_seconds.
+    /// 
+    ///  Maps to Kubernetes probe argument &apos;timeoutSeconds&apos;.
+    /// </summary>
+    [JsonPropertyName("timeoutSeconds")]
+    public int? TimeoutSeconds { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecPorts
+{
+    /// <summary>The number of the port to expose on the pod&apos;s IP address. Must be a valid port number, between 1 and 65535 inclusive.</summary>
+    [JsonPropertyName("containerPort")]
+    public int? ContainerPort { get; set; }
+}
+
+/// <summary>ExecAction probes the health of a container by executing a command.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecStartupProbeExec
+{
+    /// <summary>Command is the command line to execute inside the container, the working directory for the command is root (&apos;/&apos;) in the container&apos;s filesystem. The command is simply exec&apos;d, it is not run inside a shell, so traditional shell instructions (&apos;|&apos;, etc) won&apos;t work. To use a shell, you need to explicitly call out to that shell. Exit status of 0 is treated as live/healthy and non-zero is unhealthy.</summary>
+    [JsonPropertyName("command")]
+    public IList<string>? Command { get; set; }
+}
+
+/// <summary>GrpcAction probes the health of a container by sending a gRPC request.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecStartupProbeGrpc
+{
+    /// <summary>Port number of the gRPC service. Number must be in the range 1 to 65535.</summary>
+    [JsonPropertyName("port")]
+    public int? Port { get; set; }
+
+    /// <summary>
+    /// Service is the name of the service to place in the gRPC
+    ///  HealthCheckRequest (see
+    ///  https://github.com/grpc/grpc/blob/master/doc/health-checking.md).
+    /// 
+    ///  If this is not specified, the default behavior is defined by gRPC.
+    /// </summary>
+    [JsonPropertyName("service")]
+    public string? Service { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecStartupProbeHttpGetHttpHeaders
+{
+    /// <summary>The header field name. This will be canonicalized upon output, so case-variant names will be understood as the same header.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The header field value</summary>
+    [JsonPropertyName("value")]
+    public string? Value { get; set; }
+}
+
+/// <summary>HttpGetAction probes the health of a container by sending an HTTP GET request.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecStartupProbeHttpGet
+{
+    /// <summary>Host name to connect to, defaults to the model serving container&apos;s IP. You probably want to set &quot;Host&quot; in httpHeaders instead.</summary>
+    [JsonPropertyName("host")]
+    public string? Host { get; set; }
+
+    /// <summary>Custom headers to set in the request. HTTP allows repeated headers.</summary>
+    [JsonPropertyName("httpHeaders")]
+    public IList<V1alpha1AIPlatformModelSpecContainerSpecStartupProbeHttpGetHttpHeaders>? HttpHeaders { get; set; }
+
+    /// <summary>Path to access on the HTTP server.</summary>
+    [JsonPropertyName("path")]
+    public string? Path { get; set; }
+
+    /// <summary>Number of the port to access on the container. Number must be in the range 1 to 65535.</summary>
+    [JsonPropertyName("port")]
+    public int? Port { get; set; }
+
+    /// <summary>Scheme to use for connecting to the host. Defaults to HTTP. Acceptable values are &quot;HTTP&quot; or &quot;HTTPS&quot;.</summary>
+    [JsonPropertyName("scheme")]
+    public string? Scheme { get; set; }
+}
+
+/// <summary>TcpSocketAction probes the health of a container by opening a TCP socket connection.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecStartupProbeTcpSocket
+{
+    /// <summary>Optional: Host name to connect to, defaults to the model serving container&apos;s IP.</summary>
+    [JsonPropertyName("host")]
+    public string? Host { get; set; }
+
+    /// <summary>Number of the port to access on the container. Number must be in the range 1 to 65535.</summary>
+    [JsonPropertyName("port")]
+    public int? Port { get; set; }
+}
+
+/// <summary>Immutable. Specification for Kubernetes startup probe.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecContainerSpecStartupProbe
+{
+    /// <summary>ExecAction probes the health of a container by executing a command.</summary>
+    [JsonPropertyName("exec")]
+    public V1alpha1AIPlatformModelSpecContainerSpecStartupProbeExec? Exec { get; set; }
+
+    /// <summary>
+    /// Number of consecutive failures before the probe is considered failed.
+    ///  Defaults to 3. Minimum value is 1.
+    /// 
+    ///  Maps to Kubernetes probe argument &apos;failureThreshold&apos;.
+    /// </summary>
+    [JsonPropertyName("failureThreshold")]
+    public int? FailureThreshold { get; set; }
+
+    /// <summary>GrpcAction probes the health of a container by sending a gRPC request.</summary>
+    [JsonPropertyName("grpc")]
+    public V1alpha1AIPlatformModelSpecContainerSpecStartupProbeGrpc? Grpc { get; set; }
+
+    /// <summary>HttpGetAction probes the health of a container by sending an HTTP GET request.</summary>
+    [JsonPropertyName("httpGet")]
+    public V1alpha1AIPlatformModelSpecContainerSpecStartupProbeHttpGet? HttpGet { get; set; }
+
+    /// <summary>
+    /// Number of seconds to wait before starting the probe. Defaults to 0.
+    ///  Minimum value is 0.
+    /// 
+    ///  Maps to Kubernetes probe argument &apos;initialDelaySeconds&apos;.
+    /// </summary>
+    [JsonPropertyName("initialDelaySeconds")]
+    public int? InitialDelaySeconds { get; set; }
+
+    /// <summary>
+    /// How often (in seconds) to perform the probe. Default to 10 seconds.
+    ///  Minimum value is 1. Must be less than timeout_seconds.
+    /// 
+    ///  Maps to Kubernetes probe argument &apos;periodSeconds&apos;.
+    /// </summary>
+    [JsonPropertyName("periodSeconds")]
+    public int? PeriodSeconds { get; set; }
+
+    /// <summary>
+    /// Number of consecutive successes before the probe is considered successful.
+    ///  Defaults to 1. Minimum value is 1.
+    /// 
+    ///  Maps to Kubernetes probe argument &apos;successThreshold&apos;.
+    /// </summary>
+    [JsonPropertyName("successThreshold")]
+    public int? SuccessThreshold { get; set; }
+
+    /// <summary>TcpSocketAction probes the health of a container by opening a TCP socket connection.</summary>
+    [JsonPropertyName("tcpSocket")]
+    public V1alpha1AIPlatformModelSpecContainerSpecStartupProbeTcpSocket? TcpSocket { get; set; }
 
     /// <summary>
     /// Number of seconds after which the probe times out. Defaults to 1 second.
@@ -179,7 +561,7 @@ public partial class V1alpha1AIPlatformModelSpecContainerSpecStartupProbe
 }
 
 /// <summary>Input only. The specification of the container that is to be used when deploying this Model. The specification is ingested upon [ModelService.UploadModel][google.cloud.aiplatform.v1.ModelService.UploadModel], and all binaries it contains are copied and stored internally by Vertex AI. Not required for AutoML Models.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecContainerSpec
 {
@@ -377,6 +759,23 @@ public partial class V1alpha1AIPlatformModelSpecContainerSpec
     public string? ImageURI { get; set; }
 
     /// <summary>
+    /// Immutable. Invoke route prefix for the custom container. &quot;/*&quot; is the only
+    ///  supported value right now. By setting this field, any non-root route on
+    ///  this model will be accessible with invoke http call eg: &quot;/invoke/foo/bar&quot;,
+    ///  however the [PredictionService.Invoke] RPC is not supported yet.
+    /// 
+    ///  Only one of `predict_route` or `invoke_route_prefix` can be set, and we
+    ///  default to using `predict_route` if this field is not set. If this field
+    ///  is set, the Model can only be deployed to dedicated endpoint.
+    /// </summary>
+    [JsonPropertyName("invokeRoutePrefix")]
+    public string? InvokeRoutePrefix { get; set; }
+
+    /// <summary>Immutable. Specification for Kubernetes liveness probe.</summary>
+    [JsonPropertyName("livenessProbe")]
+    public V1alpha1AIPlatformModelSpecContainerSpecLivenessProbe? LivenessProbe { get; set; }
+
+    /// <summary>
     /// Immutable. List of ports to expose from the container. Vertex AI sends any
     ///  prediction requests that it receives to the first port on this list. Vertex
     ///  AI also sends
@@ -452,7 +851,7 @@ public partial class V1alpha1AIPlatformModelSpecContainerSpec
 ///  Only populated when the Model is trained by a TrainingPipeline with
 ///  [data_input_config][google.cloud.aiplatform.v1.TrainingPipeline.input_data_config].
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecDataStats
 {
@@ -481,17 +880,35 @@ public partial class V1alpha1AIPlatformModelSpecDataStats
     public long? ValidationDataItemsCount { get; set; }
 }
 
+/// <summary>Required. The Cloud KMS resource identifier of the customer managed encryption key used to protect a resource. Has the form: `projects/my-project/locations/my-region/keyRings/my-kr/cryptoKeys/my-key`. The key needs to be in the same region as where the compute resource is created.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AIPlatformModelSpecEncryptionSpecKmsKeyRef
+{
+    /// <summary>A reference to an externally managed KMSCryptoKey resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a KMSCryptoKey resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a KMSCryptoKey resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
 /// <summary>Customer-managed encryption key spec for a Model. If set, this Model and all sub-resources of this Model will be secured by this key.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecEncryptionSpec
 {
     /// <summary>Required. The Cloud KMS resource identifier of the customer managed encryption key used to protect a resource. Has the form: `projects/my-project/locations/my-region/keyRings/my-kr/cryptoKeys/my-key`. The key needs to be in the same region as where the compute resource is created.</summary>
-    [JsonPropertyName("kmsKeyName")]
-    public string? KmsKeyName { get; set; }
+    [JsonPropertyName("kmsKeyRef")]
+    public V1alpha1AIPlatformModelSpecEncryptionSpecKmsKeyRef? KmsKeyRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataInputsEncodedBaselines
 {
@@ -513,11 +930,11 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataInputsEnc
 
     /// <summary>Represents a structured value.</summary>
     [JsonPropertyName("structValue")]
-    public IDictionary<string, string>? StructValue { get; set; }
+    public JsonNode? StructValue { get; set; }
 }
 
 /// <summary>The domain details of the input feature value. Like min/max, original mean or standard deviation if normalized.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataInputsFeatureValueDomain
 {
@@ -538,7 +955,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataInputsFea
     public double? OriginalStddev { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataInputsInputBaselines
 {
@@ -560,11 +977,11 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataInputsInp
 
     /// <summary>Represents a structured value.</summary>
     [JsonPropertyName("structValue")]
-    public IDictionary<string, string>? StructValue { get; set; }
+    public JsonNode? StructValue { get; set; }
 }
 
 /// <summary>Visualization configurations for image explanation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataInputsVisualization
 {
@@ -606,7 +1023,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataInputsVis
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataInputs
 {
@@ -711,7 +1128,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataInputs
 ///  is populated by locating in the mapping with
 ///  [Attribution.output_index][google.cloud.aiplatform.v1.Attribution.output_index].
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataOutputsIndexDisplayNameMapping
 {
@@ -733,10 +1150,10 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataOutputsIn
 
     /// <summary>Represents a structured value.</summary>
     [JsonPropertyName("structValue")]
-    public IDictionary<string, string>? StructValue { get; set; }
+    public JsonNode? StructValue { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataOutputs
 {
@@ -778,7 +1195,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadataOutputs
 }
 
 /// <summary>Optional. Metadata describing the Model&apos;s input and output for explanation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadata
 {
@@ -826,17 +1243,17 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecMetadata
 }
 
 /// <summary>The Cloud Storage location for the input instances.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersExamplesExampleGCSSourceGcsSource
 {
-    /// <summary>Required. Google Cloud Storage URI(-s) to the input file(s). May contain wildcards. For more information on wildcards, see https://cloud.google.com/storage/docs/gsutil/addlhelp/WildcardNames.</summary>
+    /// <summary>Required. Google Cloud Storage URI(-s) to the input file(s). May contain wildcards. For more information on wildcards, see https://cloud.google.com/storage/docs/wildcards.</summary>
     [JsonPropertyName("uris")]
     public IList<string>? Uris { get; set; }
 }
 
 /// <summary>The Cloud Storage input instances.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersExamplesExampleGCSSource
 {
@@ -850,7 +1267,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersExample
 }
 
 /// <summary>The full configuration for the generated index, the semantics are the same as [metadata][google.cloud.aiplatform.v1.Index.metadata] and should match [NearestNeighborSearchConfig](https://cloud.google.com/vertex-ai/docs/explainable-ai/configuring-explanations-example-based#nearest-neighbor-search-config).</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersExamplesNearestNeighborSearchConfig
 {
@@ -872,11 +1289,11 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersExample
 
     /// <summary>Represents a structured value.</summary>
     [JsonPropertyName("structValue")]
-    public IDictionary<string, string>? StructValue { get; set; }
+    public JsonNode? StructValue { get; set; }
 }
 
 /// <summary>Simplified preset configuration, which automatically sets configuration values based on the desired query speed-precision trade-off and modality.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersExamplesPresets
 {
@@ -890,7 +1307,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersExample
 }
 
 /// <summary>Example-based explanations that returns the nearest neighbors from the provided dataset.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersExamples
 {
@@ -919,7 +1336,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersExample
 ///  motivated by the BlurIG approach explained here:
 ///  https://arxiv.org/abs/2004.03383
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersIntegratedGradientsAttributionBlurBaselineConfig
 {
@@ -928,7 +1345,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersIntegra
     public double? MaxBlurSigma { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersIntegratedGradientsAttributionSmoothGradConfigFeatureNoiseSigmaNoiseSigma
 {
@@ -942,7 +1359,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersIntegra
 }
 
 /// <summary>This is similar to [noise_sigma][google.cloud.aiplatform.v1.SmoothGradConfig.noise_sigma], but provides additional flexibility. A separate noise sigma can be provided for each feature, which is useful if their distributions are different. No noise is added to features that are not set. If this field is unset, [noise_sigma][google.cloud.aiplatform.v1.SmoothGradConfig.noise_sigma] will be used for all features.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersIntegratedGradientsAttributionSmoothGradConfigFeatureNoiseSigma
 {
@@ -959,7 +1376,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersIntegra
 ///  noise can help improve the computed gradients. Refer to this paper for more
 ///  details: https://arxiv.org/pdf/1706.03825.pdf
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersIntegratedGradientsAttributionSmoothGradConfig
 {
@@ -991,7 +1408,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersIntegra
 }
 
 /// <summary>An attribution method that computes Aumann-Shapley values taking advantage of the model&apos;s fully differentiable structure. Refer to this paper for more details: https://arxiv.org/abs/1703.01365</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersIntegratedGradientsAttribution
 {
@@ -1029,7 +1446,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersIntegra
 }
 
 /// <summary>An attribution method that approximates Shapley values for features that contribute to the label being predicted. A sampling strategy is used to approximate the value rather than considering all subsets of features. Refer to this paper for model details: https://arxiv.org/abs/1306.4265.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersSampledShapleyAttribution
 {
@@ -1051,7 +1468,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersSampled
 ///  motivated by the BlurIG approach explained here:
 ///  https://arxiv.org/abs/2004.03383
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersXraiAttributionBlurBaselineConfig
 {
@@ -1060,7 +1477,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersXraiAtt
     public double? MaxBlurSigma { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersXraiAttributionSmoothGradConfigFeatureNoiseSigmaNoiseSigma
 {
@@ -1074,7 +1491,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersXraiAtt
 }
 
 /// <summary>This is similar to [noise_sigma][google.cloud.aiplatform.v1.SmoothGradConfig.noise_sigma], but provides additional flexibility. A separate noise sigma can be provided for each feature, which is useful if their distributions are different. No noise is added to features that are not set. If this field is unset, [noise_sigma][google.cloud.aiplatform.v1.SmoothGradConfig.noise_sigma] will be used for all features.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersXraiAttributionSmoothGradConfigFeatureNoiseSigma
 {
@@ -1091,7 +1508,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersXraiAtt
 ///  noise can help improve the computed gradients. Refer to this paper for more
 ///  details: https://arxiv.org/pdf/1706.03825.pdf
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersXraiAttributionSmoothGradConfig
 {
@@ -1133,7 +1550,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersXraiAtt
 ///  like a lab or manufacturing line, or from diagnostic equipment, like
 ///  x-rays or quality-control cameras, use Integrated Gradients instead.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersXraiAttribution
 {
@@ -1171,7 +1588,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParametersXraiAtt
 }
 
 /// <summary>Required. Parameters that configure explaining of the Model&apos;s predictions.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpecParameters
 {
@@ -1239,7 +1656,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpecParameters
 ///  [explanation_spec][google.cloud.aiplatform.v1.BatchPredictionJob.explanation_spec]
 ///  of [BatchPredictionJob][google.cloud.aiplatform.v1.BatchPredictionJob].
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecExplanationSpec
 {
@@ -1253,7 +1670,7 @@ public partial class V1alpha1AIPlatformModelSpecExplanationSpec
 }
 
 /// <summary>Immutable. An additional information about the Model; the schema of the metadata can be found in [metadata_schema][google.cloud.aiplatform.v1.Model.metadata_schema_uri]. Unset if the Model does not have any additional information.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecMetadata
 {
@@ -1275,11 +1692,11 @@ public partial class V1alpha1AIPlatformModelSpecMetadata
 
     /// <summary>Represents a structured value.</summary>
     [JsonPropertyName("structValue")]
-    public IDictionary<string, string>? StructValue { get; set; }
+    public JsonNode? StructValue { get; set; }
 }
 
 /// <summary>The schemata that describe formats of the Model&apos;s predictions and explanations as given and returned via [PredictionService.Predict][google.cloud.aiplatform.v1.PredictionService.Predict] and [PredictionService.Explain][google.cloud.aiplatform.v1.PredictionService.Explain].</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecPredictSchemata
 {
@@ -1297,7 +1714,7 @@ public partial class V1alpha1AIPlatformModelSpecPredictSchemata
 }
 
 /// <summary>The project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpecProjectRef
 {
@@ -1319,7 +1736,7 @@ public partial class V1alpha1AIPlatformModelSpecProjectRef
 }
 
 /// <summary>AIPlatformModelSpec defines the desired state of AIPlatformModel</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelSpec
 {
@@ -1432,7 +1849,7 @@ public partial class V1alpha1AIPlatformModelSpec
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
 
-    /// <summary>User provided version aliases so that a model version can be referenced via alias (i.e. `projects/{project}/locations/{location}/models/{model_id}@{version_alias}` instead of auto-generated version id (i.e. `projects/{project}/locations/{location}/models/{model_id}@{version_id})`. The format is [a-z][a-zA-Z0-9-]{0,126}[a-z0-9] to distinguish from version_id. A default version alias will be created for the first version of the model, and there must be exactly one default version alias for a model.</summary>
+    /// <summary>User provided version aliases so that a model version can be referenced via alias (i.e. `projects/PROJECT/locations/LOCATION/models/MODEL_ID@VERSION_ALIAS` instead of auto-generated version id (i.e. `projects/PROJECT/locations/LOCATION/models/MODEL_ID@VERSION_ID`). The format is [a-z][a-zA-Z0-9-]{0,126}[a-z0-9] to distinguish from version_id. A default version alias will be created for the first version of the model, and there must be exactly one default version alias for a model.</summary>
     [JsonPropertyName("versionAliases")]
     public IList<string>? VersionAliases { get; set; }
 
@@ -1441,7 +1858,7 @@ public partial class V1alpha1AIPlatformModelSpec
     public string? VersionDescription { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelStatusConditions
 {
@@ -1466,7 +1883,7 @@ public partial class V1alpha1AIPlatformModelStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelStatusObservedStateDeployedModels
 {
@@ -1480,7 +1897,7 @@ public partial class V1alpha1AIPlatformModelStatusObservedStateDeployedModels
 }
 
 /// <summary>Output only. Source of a model. It can either be automl training pipeline, custom training pipeline, BigQuery ML, or saved and tuned from Genie or Model Garden.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelStatusObservedStateModelSourceInfo
 {
@@ -1494,20 +1911,20 @@ public partial class V1alpha1AIPlatformModelStatusObservedStateModelSourceInfo
 }
 
 /// <summary>Output only. If this Model is a copy of another Model, this contains info about the original.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelStatusObservedStateOriginalModelInfo
 {
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelStatusObservedStateSupportedExportFormats
 {
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelStatusObservedState
 {
@@ -1661,7 +2078,7 @@ public partial class V1alpha1AIPlatformModelStatusObservedState
 }
 
 /// <summary>AIPlatformModelStatus defines the config connector machine state of AIPlatformModel</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AIPlatformModelStatus
 {
@@ -1683,7 +2100,7 @@ public partial class V1alpha1AIPlatformModelStatus
 }
 
 /// <summary>AIPlatformModel is the Schema for the AIPlatformModel API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1AIPlatformModel : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1AIPlatformModelSpec>, IStatus<V1alpha1AIPlatformModelStatus?>

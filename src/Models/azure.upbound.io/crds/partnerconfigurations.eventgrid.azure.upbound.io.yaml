@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: partnerconfigurations.eventgrid.azure.upbound.io
 spec:
   group: eventgrid.azure.upbound.io
@@ -82,7 +82,7 @@ spec:
                           description: 'Expiration time of the partner authorization. Value should be in RFC 3339 format in UTC time zone, for example: "2025-02-04T00:00:00Z".'
                           type: string
                         partnerName:
-                          description: The partner name.
+                          description: The name of a verified partner.
                           type: string
                         partnerRegistrationId:
                           description: The immutable id of the corresponding partner registration.
@@ -196,7 +196,7 @@ spec:
                           description: 'Expiration time of the partner authorization. Value should be in RFC 3339 format in UTC time zone, for example: "2025-02-04T00:00:00Z".'
                           type: string
                         partnerName:
-                          description: The partner name.
+                          description: The name of a verified partner.
                           type: string
                         partnerRegistrationId:
                           description: The immutable id of the corresponding partner registration.
@@ -315,7 +315,7 @@ spec:
                           description: 'Expiration time of the partner authorization. Value should be in RFC 3339 format in UTC time zone, for example: "2025-02-04T00:00:00Z".'
                           type: string
                         partnerName:
-                          description: The partner name.
+                          description: The name of a verified partner.
                           type: string
                         partnerRegistrationId:
                           description: The immutable id of the corresponding partner registration.

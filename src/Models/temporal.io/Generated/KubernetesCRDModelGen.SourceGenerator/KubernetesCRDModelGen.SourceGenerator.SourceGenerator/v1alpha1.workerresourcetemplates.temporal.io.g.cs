@@ -10,7 +10,7 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.temporal.io;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1WorkerResourceTemplateList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1WorkerResourceTemplate>
@@ -36,7 +36,7 @@ public partial class V1alpha1WorkerResourceTemplateList : IKubernetesObject<V1Li
     public required IList<V1alpha1WorkerResourceTemplate> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WorkerResourceTemplateSpecTemporalWorkerDeploymentRef
 {
@@ -44,7 +44,23 @@ public partial class V1alpha1WorkerResourceTemplateSpecTemporalWorkerDeploymentR
     public required string Name { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1alpha1WorkerResourceTemplateSpecVersionStatusesEnum>))]
+public enum V1alpha1WorkerResourceTemplateSpecVersionStatusesEnum
+{
+    [EnumMember(Value = "Inactive"), JsonStringEnumMemberName("Inactive")]
+    Inactive,
+    [EnumMember(Value = "Ramping"), JsonStringEnumMemberName("Ramping")]
+    Ramping,
+    [EnumMember(Value = "Current"), JsonStringEnumMemberName("Current")]
+    Current,
+    [EnumMember(Value = "Draining"), JsonStringEnumMemberName("Draining")]
+    Draining,
+    [EnumMember(Value = "Drained"), JsonStringEnumMemberName("Drained")]
+    Drained
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WorkerResourceTemplateSpecWorkerDeploymentRef
 {
@@ -52,7 +68,7 @@ public partial class V1alpha1WorkerResourceTemplateSpecWorkerDeploymentRef
     public required string Name { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WorkerResourceTemplateSpec
 {
@@ -62,11 +78,14 @@ public partial class V1alpha1WorkerResourceTemplateSpec
     [JsonPropertyName("temporalWorkerDeploymentRef")]
     public V1alpha1WorkerResourceTemplateSpecTemporalWorkerDeploymentRef? TemporalWorkerDeploymentRef { get; set; }
 
+    [JsonPropertyName("versionStatuses")]
+    public IList<V1alpha1WorkerResourceTemplateSpecVersionStatusesEnum>? VersionStatuses { get; set; }
+
     [JsonPropertyName("workerDeploymentRef")]
     public V1alpha1WorkerResourceTemplateSpecWorkerDeploymentRef? WorkerDeploymentRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1WorkerResourceTemplateStatusConditionsStatusEnum>))]
 public enum V1alpha1WorkerResourceTemplateStatusConditionsStatusEnum
 {
@@ -78,7 +97,7 @@ public enum V1alpha1WorkerResourceTemplateStatusConditionsStatusEnum
     Unknown
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WorkerResourceTemplateStatusConditions
 {
@@ -101,7 +120,7 @@ public partial class V1alpha1WorkerResourceTemplateStatusConditions
     public required string Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WorkerResourceTemplateStatusVersions
 {
@@ -124,7 +143,7 @@ public partial class V1alpha1WorkerResourceTemplateStatusVersions
     public string? ResourceName { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WorkerResourceTemplateStatus
 {
@@ -138,7 +157,7 @@ public partial class V1alpha1WorkerResourceTemplateStatus
     public IList<V1alpha1WorkerResourceTemplateStatusVersions>? Versions { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1WorkerResourceTemplate : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1WorkerResourceTemplateSpec?>, IStatus<V1alpha1WorkerResourceTemplateStatus?>

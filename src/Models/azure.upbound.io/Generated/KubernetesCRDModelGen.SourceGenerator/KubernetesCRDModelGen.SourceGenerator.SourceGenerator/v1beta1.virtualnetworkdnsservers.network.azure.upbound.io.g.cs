@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.network.azure.upbound.io;
 /// <summary>VirtualNetworkDNSServers is the Schema for the VirtualNetworkDNSServerss API. Manages the DNS servers associated with a virtual network.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1VirtualNetworkDNSServersList : IKubernetesObject<V1ListMeta>, IItems<V1beta1VirtualNetworkDNSServers>
@@ -46,7 +46,7 @@ public partial class V1beta1VirtualNetworkDNSServersList : IKubernetesObject<V1L
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1VirtualNetworkDNSServersSpecDeletionPolicyEnum>))]
 public enum V1beta1VirtualNetworkDNSServersSpecDeletionPolicyEnum
 {
@@ -62,7 +62,7 @@ public enum V1beta1VirtualNetworkDNSServersSpecDeletionPolicyEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdRefPolicyResolutionEnum>))]
 public enum V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdRefPolicyResolutionEnum
 {
@@ -78,7 +78,7 @@ public enum V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdRefPol
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdRefPolicyResolveEnum>))]
 public enum V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdRefPolicyResolveEnum
 {
@@ -89,7 +89,7 @@ public enum V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdRefPol
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdRefPolicy
 {
@@ -113,7 +113,7 @@ public partial class V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetwor
 }
 
 /// <summary>Reference to a VirtualNetwork in network to populate virtualNetworkId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdRef
 {
@@ -132,7 +132,7 @@ public partial class V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetwor
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdSelectorPolicyResolutionEnum
 {
@@ -148,7 +148,7 @@ public enum V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdSelect
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdSelectorPolicyResolveEnum>))]
 public enum V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdSelectorPolicyResolveEnum
 {
@@ -159,7 +159,7 @@ public enum V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdSelect
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdSelectorPolicy
 {
@@ -183,7 +183,7 @@ public partial class V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetwor
 }
 
 /// <summary>Selector for a VirtualNetwork in network to populate virtualNetworkId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdSelector
 {
@@ -203,7 +203,7 @@ public partial class V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetwor
     public V1beta1VirtualNetworkDNSServersSpecForProviderVirtualNetworkIdSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersSpecForProvider
 {
@@ -225,153 +225,6 @@ public partial class V1beta1VirtualNetworkDNSServersSpecForProvider
 }
 
 /// <summary>
-/// Resolution specifies whether resolution of this reference is required.
-/// The default is &apos;Required&apos;, which means the reconcile will fail if the
-/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
-/// a no-op if it cannot be resolved.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[JsonConverter(typeof(JsonStringEnumConverter<V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdRefPolicyResolutionEnum>))]
-public enum V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdRefPolicyResolutionEnum
-{
-    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
-    Required,
-    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
-    Optional
-}
-
-/// <summary>
-/// Resolve specifies when this reference should be resolved. The default
-/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
-/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
-/// reference on every reconcile.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[JsonConverter(typeof(JsonStringEnumConverter<V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdRefPolicyResolveEnum>))]
-public enum V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdRefPolicyResolveEnum
-{
-    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
-    Always,
-    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
-    IfNotPresent
-}
-
-/// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdRefPolicy
-{
-    /// <summary>
-    /// Resolution specifies whether resolution of this reference is required.
-    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
-    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
-    /// a no-op if it cannot be resolved.
-    /// </summary>
-    [JsonPropertyName("resolution")]
-    public V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdRefPolicyResolutionEnum? Resolution { get; set; }
-
-    /// <summary>
-    /// Resolve specifies when this reference should be resolved. The default
-    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
-    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
-    /// reference on every reconcile.
-    /// </summary>
-    [JsonPropertyName("resolve")]
-    public V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdRefPolicyResolveEnum? Resolve { get; set; }
-}
-
-/// <summary>Reference to a VirtualNetwork in network to populate virtualNetworkId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdRef
-{
-    /// <summary>Name of the referenced object.</summary>
-    [JsonPropertyName("name")]
-    public required string Name { get; set; }
-
-    /// <summary>Policies for referencing.</summary>
-    [JsonPropertyName("policy")]
-    public V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdRefPolicy? Policy { get; set; }
-}
-
-/// <summary>
-/// Resolution specifies whether resolution of this reference is required.
-/// The default is &apos;Required&apos;, which means the reconcile will fail if the
-/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
-/// a no-op if it cannot be resolved.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[JsonConverter(typeof(JsonStringEnumConverter<V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdSelectorPolicyResolutionEnum>))]
-public enum V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdSelectorPolicyResolutionEnum
-{
-    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
-    Required,
-    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
-    Optional
-}
-
-/// <summary>
-/// Resolve specifies when this reference should be resolved. The default
-/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
-/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
-/// reference on every reconcile.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[JsonConverter(typeof(JsonStringEnumConverter<V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdSelectorPolicyResolveEnum>))]
-public enum V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdSelectorPolicyResolveEnum
-{
-    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
-    Always,
-    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
-    IfNotPresent
-}
-
-/// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdSelectorPolicy
-{
-    /// <summary>
-    /// Resolution specifies whether resolution of this reference is required.
-    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
-    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
-    /// a no-op if it cannot be resolved.
-    /// </summary>
-    [JsonPropertyName("resolution")]
-    public V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdSelectorPolicyResolutionEnum? Resolution { get; set; }
-
-    /// <summary>
-    /// Resolve specifies when this reference should be resolved. The default
-    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
-    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
-    /// reference on every reconcile.
-    /// </summary>
-    [JsonPropertyName("resolve")]
-    public V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdSelectorPolicyResolveEnum? Resolve { get; set; }
-}
-
-/// <summary>Selector for a VirtualNetwork in network to populate virtualNetworkId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdSelector
-{
-    /// <summary>
-    /// MatchControllerRef ensures an object with the same controller reference
-    /// as the selecting object is selected.
-    /// </summary>
-    [JsonPropertyName("matchControllerRef")]
-    public bool? MatchControllerRef { get; set; }
-
-    /// <summary>MatchLabels ensures an object with matching labels is selected.</summary>
-    [JsonPropertyName("matchLabels")]
-    public IDictionary<string, string>? MatchLabels { get; set; }
-
-    /// <summary>Policies for selection.</summary>
-    [JsonPropertyName("policy")]
-    public V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdSelectorPolicy? Policy { get; set; }
-}
-
-/// <summary>
 /// THIS IS A BETA FIELD. It will be honored
 /// unless the Management Policies feature flag is disabled.
 /// InitProvider holds the same fields as ForProvider, with the exception
@@ -383,32 +236,20 @@ public partial class V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetwo
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersSpecInitProvider
 {
     /// <summary>List of IP addresses of DNS servers</summary>
     [JsonPropertyName("dnsServers")]
     public IList<string>? DnsServers { get; set; }
-
-    /// <summary>The ID of the Virtual Network that should be linked to the DNS Zone. Changing this forces a new resource to be created.</summary>
-    [JsonPropertyName("virtualNetworkId")]
-    public string? VirtualNetworkId { get; set; }
-
-    /// <summary>Reference to a VirtualNetwork in network to populate virtualNetworkId.</summary>
-    [JsonPropertyName("virtualNetworkIdRef")]
-    public V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdRef? VirtualNetworkIdRef { get; set; }
-
-    /// <summary>Selector for a VirtualNetwork in network to populate virtualNetworkId.</summary>
-    [JsonPropertyName("virtualNetworkIdSelector")]
-    public V1beta1VirtualNetworkDNSServersSpecInitProviderVirtualNetworkIdSelector? VirtualNetworkIdSelector { get; set; }
 }
 
 /// <summary>
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1VirtualNetworkDNSServersSpecManagementPoliciesEnum>))]
 public enum V1beta1VirtualNetworkDNSServersSpecManagementPoliciesEnum
 {
@@ -432,7 +273,7 @@ public enum V1beta1VirtualNetworkDNSServersSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1VirtualNetworkDNSServersSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1beta1VirtualNetworkDNSServersSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -448,7 +289,7 @@ public enum V1beta1VirtualNetworkDNSServersSpecProviderConfigRefPolicyResolution
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1VirtualNetworkDNSServersSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1beta1VirtualNetworkDNSServersSpecProviderConfigRefPolicyResolveEnum
 {
@@ -459,7 +300,7 @@ public enum V1beta1VirtualNetworkDNSServersSpecProviderConfigRefPolicyResolveEnu
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersSpecProviderConfigRefPolicy
 {
@@ -487,7 +328,7 @@ public partial class V1beta1VirtualNetworkDNSServersSpecProviderConfigRefPolicy
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersSpecProviderConfigRef
 {
@@ -506,7 +347,7 @@ public partial class V1beta1VirtualNetworkDNSServersSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersSpecWriteConnectionSecretToRef
 {
@@ -520,7 +361,7 @@ public partial class V1beta1VirtualNetworkDNSServersSpecWriteConnectionSecretToR
 }
 
 /// <summary>VirtualNetworkDNSServersSpec defines the desired state of VirtualNetworkDNSServers</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersSpec
 {
@@ -587,7 +428,7 @@ public partial class V1beta1VirtualNetworkDNSServersSpec
     public V1beta1VirtualNetworkDNSServersSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersStatusAtProvider
 {
@@ -605,7 +446,7 @@ public partial class V1beta1VirtualNetworkDNSServersStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersStatusConditions
 {
@@ -648,7 +489,7 @@ public partial class V1beta1VirtualNetworkDNSServersStatusConditions
 }
 
 /// <summary>VirtualNetworkDNSServersStatus defines the observed state of VirtualNetworkDNSServers.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1VirtualNetworkDNSServersStatus
 {
@@ -678,7 +519,7 @@ public partial class V1beta1VirtualNetworkDNSServersStatus
 }
 
 /// <summary>VirtualNetworkDNSServers is the Schema for the VirtualNetworkDNSServerss API. Manages the DNS servers associated with a virtual network.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1VirtualNetworkDNSServers : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1VirtualNetworkDNSServersSpec>, IStatus<V1beta1VirtualNetworkDNSServersStatus?>

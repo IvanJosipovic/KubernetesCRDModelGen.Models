@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: linuxvirtualmachines.compute.azure.upbound.io
 spec:
   group: compute.azure.upbound.io
@@ -31,13 +31,13 @@ spec:
       name: AGE
       type: date
     deprecated: true
-    deprecationWarning: This API version is deprecated. Deprecated since v2.6.0.
-    name: v1beta1
+    deprecationWarning: v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.
+    name: v1beta2
     schema:
       openAPIV3Schema:
         description: |-
           LinuxVirtualMachine is the Schema for the LinuxVirtualMachines API. Manages a Linux Virtual Machine.
-          Deprecated: This API version (v1beta1) has been deprecated in release v2.6.0.
+          Deprecated: This API version (v1beta2) has been deprecated in release v3.0.0.
         properties:
           apiVersion:
             description: |-
@@ -77,16 +77,14 @@ spec:
                 properties:
                   additionalCapabilities:
                     description: A additional_capabilities block as defined below.
-                    items:
-                      properties:
-                        hibernationEnabled:
-                          description: Whether to enable the hibernation capability or not.
-                          type: boolean
-                        ultraSsdEnabled:
-                          description: Should the capacity to enable Data Disks of the UltraSSD_LRS storage account type be supported on this Virtual Machine? Defaults to false.
-                          type: boolean
-                      type: object
-                    type: array
+                    properties:
+                      hibernationEnabled:
+                        description: Whether to enable the hibernation capability or not.
+                        type: boolean
+                      ultraSsdEnabled:
+                        description: Should the capacity to enable Data Disks of the UltraSSD_LRS storage account type be supported on this Virtual Machine? Defaults to false.
+                        type: boolean
+                    type: object
                   adminPasswordSecretRef:
                     description: The Password which should be used for the local-administrator on this Virtual Machine. Changing this forces a new resource to be created.
                     properties:
@@ -127,13 +125,11 @@ spec:
                     type: string
                   bootDiagnostics:
                     description: A boot_diagnostics block as defined below.
-                    items:
-                      properties:
-                        storageAccountUri:
-                          description: The Primary/Secondary Endpoint for the Azure Storage Account which should be used to store Boot Diagnostics, including Console Output and Screenshots from the Hypervisor.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      storageAccountUri:
+                        description: The Primary/Secondary Endpoint for the Azure Storage Account which should be used to store Boot Diagnostics, including Console Output and Screenshots from the Hypervisor.
+                        type: string
+                    type: object
                   bypassPlatformSafetyChecksOnUserScheduleEnabled:
                     description: Specifies whether to skip platform scheduled patching when a user schedule is associated with the VM. Defaults to false.
                     type: boolean
@@ -210,19 +206,17 @@ spec:
                     type: array
                   identity:
                     description: An identity block as documented below.
-                    items:
-                      properties:
-                        identityIds:
-                          description: Specifies a list of User Assigned Managed Identity IDs to be assigned to this Linux Virtual Machine.
-                          items:
-                            type: string
-                          type: array
-                          x-kubernetes-list-type: set
-                        type:
-                          description: Specifies the type of Managed Service Identity that should be configured on this Linux Virtual Machine. Possible values are SystemAssigned, UserAssigned, SystemAssigned, UserAssigned (to enable both).
+                    properties:
+                      identityIds:
+                        description: Specifies a list of User Assigned Managed Identity IDs to be assigned to this Linux Virtual Machine.
+                        items:
                           type: string
-                      type: object
-                    type: array
+                        type: array
+                        x-kubernetes-list-type: set
+                      type:
+                        description: Specifies the type of Managed Service Identity that should be configured on this Linux Virtual Machine. Possible values are SystemAssigned, UserAssigned, SystemAssigned, UserAssigned (to enable both).
+                        type: string
+                    type: object
                   licenseType:
                     description: Specifies the License Type for this Virtual Machine. Possible values are RHEL_BYOS, RHEL_BASE, RHEL_EUS, RHEL_SAPAPPS, RHEL_SAPHA, RHEL_BASESAPAPPS, RHEL_BASESAPHA, SLES_BYOS, SLES_SAP, SLES_HPC, UBUNTU_PRO.
                     type: string
@@ -315,55 +309,49 @@ spec:
                     type: object
                   osDisk:
                     description: A os_disk block as defined below.
-                    items:
-                      properties:
-                        caching:
-                          description: The Type of Caching which should be used for the Internal OS Disk. Possible values are None, ReadOnly and ReadWrite.
-                          type: string
-                        diffDiskSettings:
-                          description: A diff_disk_settings block as defined above. Changing this forces a new resource to be created.
-                          items:
-                            properties:
-                              option:
-                                description: Specifies the Ephemeral Disk Settings for the OS Disk. At this time the only possible value is Local. Changing this forces a new resource to be created.
-                                type: string
-                              placement:
-                                description: Specifies where to store the Ephemeral Disk. Possible values are CacheDisk, ResourceDisk and NvmeDisk. Defaults to CacheDisk. Changing this forces a new resource to be created.
-                                type: string
-                            type: object
-                          type: array
-                        diskEncryptionSetId:
-                          description: The ID of the Disk Encryption Set which should be used to Encrypt this OS Disk. Conflicts with secure_vm_disk_encryption_set_id.
-                          type: string
-                        diskSizeGb:
-                          description: The Size of the Internal OS Disk in GB, if you wish to vary from the size used in the image this Virtual Machine is sourced from.
-                          type: number
-                        name:
-                          description: The name which should be used for the Internal OS Disk. Changing this forces a new resource to be created.
-                          type: string
-                        secureVmDiskEncryptionSetId:
-                          description: The ID of the Disk Encryption Set which should be used to Encrypt this OS Disk when the Virtual Machine is a Confidential VM. Conflicts with disk_encryption_set_id. Changing this forces a new resource to be created.
-                          type: string
-                        securityEncryptionType:
-                          description: Encryption Type when the Virtual Machine is a Confidential VM. Possible values are VMGuestStateOnly and DiskWithVMGuestState. Changing this forces a new resource to be created.
-                          type: string
-                        storageAccountType:
-                          description: The Type of Storage Account which should back this the Internal OS Disk. Possible values are Standard_LRS, StandardSSD_LRS, Premium_LRS, StandardSSD_ZRS and Premium_ZRS. Changing this forces a new resource to be created.
-                          type: string
-                        writeAcceleratorEnabled:
-                          description: Should Write Accelerator be Enabled for this OS Disk? Defaults to false.
-                          type: boolean
-                      type: object
-                    type: array
+                    properties:
+                      caching:
+                        description: The Type of Caching which should be used for the Internal OS Disk. Possible values are None, ReadOnly and ReadWrite.
+                        type: string
+                      diffDiskSettings:
+                        description: A diff_disk_settings block as defined above. Changing this forces a new resource to be created.
+                        properties:
+                          option:
+                            description: Specifies the Ephemeral Disk Settings for the OS Disk. At this time the only possible value is Local. Changing this forces a new resource to be created.
+                            type: string
+                          placement:
+                            description: Specifies where to store the Ephemeral Disk. Possible values are CacheDisk, ResourceDisk and NvmeDisk. Defaults to CacheDisk. Changing this forces a new resource to be created.
+                            type: string
+                        type: object
+                      diskEncryptionSetId:
+                        description: The ID of the Disk Encryption Set which should be used to Encrypt this OS Disk. Conflicts with secure_vm_disk_encryption_set_id.
+                        type: string
+                      diskSizeGb:
+                        description: The Size of the Internal OS Disk in GB, if you wish to vary from the size used in the image this Virtual Machine is sourced from.
+                        type: number
+                      name:
+                        description: The name which should be used for the Internal OS Disk. Changing this forces a new resource to be created.
+                        type: string
+                      secureVmDiskEncryptionSetId:
+                        description: The ID of the Disk Encryption Set which should be used to Encrypt this OS Disk when the Virtual Machine is a Confidential VM. Conflicts with disk_encryption_set_id. Changing this forces a new resource to be created.
+                        type: string
+                      securityEncryptionType:
+                        description: Encryption Type when the Virtual Machine is a Confidential VM. Possible values are VMGuestStateOnly and DiskWithVMGuestState. Changing this forces a new resource to be created.
+                        type: string
+                      storageAccountType:
+                        description: The Type of Storage Account which should back this the Internal OS Disk. Possible values are Standard_LRS, StandardSSD_LRS, Premium_LRS, StandardSSD_ZRS and Premium_ZRS. Changing this forces a new resource to be created.
+                        type: string
+                      writeAcceleratorEnabled:
+                        description: Should Write Accelerator be Enabled for this OS Disk? Defaults to false.
+                        type: boolean
+                    type: object
                   osImageNotification:
                     description: A os_image_notification block as defined below.
-                    items:
-                      properties:
-                        timeout:
-                          description: Length of time a notification to be sent to the VM on the instance metadata server till the VM gets OS upgraded. The only possible value is PT15M. Defaults to PT15M.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      timeout:
+                        description: Length of time a notification to be sent to the VM on the instance metadata server till the VM gets OS upgraded. The only possible value is PT15M. Defaults to PT15M.
+                        type: string
+                    type: object
                   osManagedDiskId:
                     description: The ID of an existing Managed Disk to use as the OS Disk for this Linux Virtual Machine. Changing this forces a new resource to be created.
                     type: string
@@ -375,19 +363,17 @@ spec:
                     type: string
                   plan:
                     description: A plan block as defined below. Changing this forces a new resource to be created.
-                    items:
-                      properties:
-                        name:
-                          description: Specifies the Name of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
-                          type: string
-                        product:
-                          description: Specifies the Product of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
-                          type: string
-                        publisher:
-                          description: Specifies the Publisher of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      name:
+                        description: Specifies the Name of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
+                        type: string
+                      product:
+                        description: Specifies the Product of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
+                        type: string
+                      publisher:
+                        description: Specifies the Publisher of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
+                        type: string
+                    type: object
                   platformFaultDomain:
                     description: Specifies the Platform Fault Domain in which this Linux Virtual Machine should be created. Defaults to -1, which means this will be automatically assigned to a fault domain that best maintains balance across the available fault domains. Changing this forces a new Linux Virtual Machine to be created.
                     type: number
@@ -508,22 +494,20 @@ spec:
                     type: string
                   sourceImageReference:
                     description: A source_image_reference block as defined below. Changing this forces a new resource to be created.
-                    items:
-                      properties:
-                        offer:
-                          description: Specifies the offer of the image used to create the virtual machines. Changing this forces a new resource to be created.
-                          type: string
-                        publisher:
-                          description: Specifies the publisher of the image used to create the virtual machines. Changing this forces a new resource to be created.
-                          type: string
-                        sku:
-                          description: Specifies the SKU of the image used to create the virtual machines. Changing this forces a new resource to be created.
-                          type: string
-                        version:
-                          description: Specifies the version of the image used to create the virtual machines. Changing this forces a new resource to be created.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      offer:
+                        description: Specifies the offer of the image used to create the virtual machines. Changing this forces a new resource to be created.
+                        type: string
+                      publisher:
+                        description: Specifies the publisher of the image used to create the virtual machines. Changing this forces a new resource to be created.
+                        type: string
+                      sku:
+                        description: Specifies the SKU of the image used to create the virtual machines. Changing this forces a new resource to be created.
+                        type: string
+                      version:
+                        description: Specifies the version of the image used to create the virtual machines. Changing this forces a new resource to be created.
+                        type: string
+                    type: object
                   tags:
                     additionalProperties:
                       type: string
@@ -532,16 +516,14 @@ spec:
                     x-kubernetes-map-type: granular
                   terminationNotification:
                     description: A termination_notification block as defined below.
-                    items:
-                      properties:
-                        enabled:
-                          description: Should the termination notification be enabled on this Virtual Machine?
-                          type: boolean
-                        timeout:
-                          description: Length of time (in minutes, between 5 and 15) a notification to be sent to the VM on the instance metadata server till the VM gets deleted. The time duration should be specified in ISO 8601 format. Defaults to PT5M.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      enabled:
+                        description: Should the termination notification be enabled on this Virtual Machine?
+                        type: boolean
+                      timeout:
+                        description: Length of time (in minutes, between 5 and 15) a notification to be sent to the VM on the instance metadata server till the VM gets deleted. The time duration should be specified in ISO 8601 format. Defaults to PT5M.
+                        type: string
+                    type: object
                   userData:
                     description: The Base64-Encoded User Data which should be used for this Virtual Machine.
                     type: string
@@ -573,16 +555,14 @@ spec:
                 properties:
                   additionalCapabilities:
                     description: A additional_capabilities block as defined below.
-                    items:
-                      properties:
-                        hibernationEnabled:
-                          description: Whether to enable the hibernation capability or not.
-                          type: boolean
-                        ultraSsdEnabled:
-                          description: Should the capacity to enable Data Disks of the UltraSSD_LRS storage account type be supported on this Virtual Machine? Defaults to false.
-                          type: boolean
-                      type: object
-                    type: array
+                    properties:
+                      hibernationEnabled:
+                        description: Whether to enable the hibernation capability or not.
+                        type: boolean
+                      ultraSsdEnabled:
+                        description: Should the capacity to enable Data Disks of the UltraSSD_LRS storage account type be supported on this Virtual Machine? Defaults to false.
+                        type: boolean
+                    type: object
                   adminPasswordSecretRef:
                     description: The Password which should be used for the local-administrator on this Virtual Machine. Changing this forces a new resource to be created.
                     properties:
@@ -623,13 +603,11 @@ spec:
                     type: string
                   bootDiagnostics:
                     description: A boot_diagnostics block as defined below.
-                    items:
-                      properties:
-                        storageAccountUri:
-                          description: The Primary/Secondary Endpoint for the Azure Storage Account which should be used to store Boot Diagnostics, including Console Output and Screenshots from the Hypervisor.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      storageAccountUri:
+                        description: The Primary/Secondary Endpoint for the Azure Storage Account which should be used to store Boot Diagnostics, including Console Output and Screenshots from the Hypervisor.
+                        type: string
+                    type: object
                   bypassPlatformSafetyChecksOnUserScheduleEnabled:
                     description: Specifies whether to skip platform scheduled patching when a user schedule is associated with the VM. Defaults to false.
                     type: boolean
@@ -706,19 +684,17 @@ spec:
                     type: array
                   identity:
                     description: An identity block as documented below.
-                    items:
-                      properties:
-                        identityIds:
-                          description: Specifies a list of User Assigned Managed Identity IDs to be assigned to this Linux Virtual Machine.
-                          items:
-                            type: string
-                          type: array
-                          x-kubernetes-list-type: set
-                        type:
-                          description: Specifies the type of Managed Service Identity that should be configured on this Linux Virtual Machine. Possible values are SystemAssigned, UserAssigned, SystemAssigned, UserAssigned (to enable both).
+                    properties:
+                      identityIds:
+                        description: Specifies a list of User Assigned Managed Identity IDs to be assigned to this Linux Virtual Machine.
+                        items:
                           type: string
-                      type: object
-                    type: array
+                        type: array
+                        x-kubernetes-list-type: set
+                      type:
+                        description: Specifies the type of Managed Service Identity that should be configured on this Linux Virtual Machine. Possible values are SystemAssigned, UserAssigned, SystemAssigned, UserAssigned (to enable both).
+                        type: string
+                    type: object
                   licenseType:
                     description: Specifies the License Type for this Virtual Machine. Possible values are RHEL_BYOS, RHEL_BASE, RHEL_EUS, RHEL_SAPAPPS, RHEL_SAPHA, RHEL_BASESAPAPPS, RHEL_BASESAPHA, SLES_BYOS, SLES_SAP, SLES_HPC, UBUNTU_PRO.
                     type: string
@@ -811,55 +787,49 @@ spec:
                     type: object
                   osDisk:
                     description: A os_disk block as defined below.
-                    items:
-                      properties:
-                        caching:
-                          description: The Type of Caching which should be used for the Internal OS Disk. Possible values are None, ReadOnly and ReadWrite.
-                          type: string
-                        diffDiskSettings:
-                          description: A diff_disk_settings block as defined above. Changing this forces a new resource to be created.
-                          items:
-                            properties:
-                              option:
-                                description: Specifies the Ephemeral Disk Settings for the OS Disk. At this time the only possible value is Local. Changing this forces a new resource to be created.
-                                type: string
-                              placement:
-                                description: Specifies where to store the Ephemeral Disk. Possible values are CacheDisk, ResourceDisk and NvmeDisk. Defaults to CacheDisk. Changing this forces a new resource to be created.
-                                type: string
-                            type: object
-                          type: array
-                        diskEncryptionSetId:
-                          description: The ID of the Disk Encryption Set which should be used to Encrypt this OS Disk. Conflicts with secure_vm_disk_encryption_set_id.
-                          type: string
-                        diskSizeGb:
-                          description: The Size of the Internal OS Disk in GB, if you wish to vary from the size used in the image this Virtual Machine is sourced from.
-                          type: number
-                        name:
-                          description: The name which should be used for the Internal OS Disk. Changing this forces a new resource to be created.
-                          type: string
-                        secureVmDiskEncryptionSetId:
-                          description: The ID of the Disk Encryption Set which should be used to Encrypt this OS Disk when the Virtual Machine is a Confidential VM. Conflicts with disk_encryption_set_id. Changing this forces a new resource to be created.
-                          type: string
-                        securityEncryptionType:
-                          description: Encryption Type when the Virtual Machine is a Confidential VM. Possible values are VMGuestStateOnly and DiskWithVMGuestState. Changing this forces a new resource to be created.
-                          type: string
-                        storageAccountType:
-                          description: The Type of Storage Account which should back this the Internal OS Disk. Possible values are Standard_LRS, StandardSSD_LRS, Premium_LRS, StandardSSD_ZRS and Premium_ZRS. Changing this forces a new resource to be created.
-                          type: string
-                        writeAcceleratorEnabled:
-                          description: Should Write Accelerator be Enabled for this OS Disk? Defaults to false.
-                          type: boolean
-                      type: object
-                    type: array
+                    properties:
+                      caching:
+                        description: The Type of Caching which should be used for the Internal OS Disk. Possible values are None, ReadOnly and ReadWrite.
+                        type: string
+                      diffDiskSettings:
+                        description: A diff_disk_settings block as defined above. Changing this forces a new resource to be created.
+                        properties:
+                          option:
+                            description: Specifies the Ephemeral Disk Settings for the OS Disk. At this time the only possible value is Local. Changing this forces a new resource to be created.
+                            type: string
+                          placement:
+                            description: Specifies where to store the Ephemeral Disk. Possible values are CacheDisk, ResourceDisk and NvmeDisk. Defaults to CacheDisk. Changing this forces a new resource to be created.
+                            type: string
+                        type: object
+                      diskEncryptionSetId:
+                        description: The ID of the Disk Encryption Set which should be used to Encrypt this OS Disk. Conflicts with secure_vm_disk_encryption_set_id.
+                        type: string
+                      diskSizeGb:
+                        description: The Size of the Internal OS Disk in GB, if you wish to vary from the size used in the image this Virtual Machine is sourced from.
+                        type: number
+                      name:
+                        description: The name which should be used for the Internal OS Disk. Changing this forces a new resource to be created.
+                        type: string
+                      secureVmDiskEncryptionSetId:
+                        description: The ID of the Disk Encryption Set which should be used to Encrypt this OS Disk when the Virtual Machine is a Confidential VM. Conflicts with disk_encryption_set_id. Changing this forces a new resource to be created.
+                        type: string
+                      securityEncryptionType:
+                        description: Encryption Type when the Virtual Machine is a Confidential VM. Possible values are VMGuestStateOnly and DiskWithVMGuestState. Changing this forces a new resource to be created.
+                        type: string
+                      storageAccountType:
+                        description: The Type of Storage Account which should back this the Internal OS Disk. Possible values are Standard_LRS, StandardSSD_LRS, Premium_LRS, StandardSSD_ZRS and Premium_ZRS. Changing this forces a new resource to be created.
+                        type: string
+                      writeAcceleratorEnabled:
+                        description: Should Write Accelerator be Enabled for this OS Disk? Defaults to false.
+                        type: boolean
+                    type: object
                   osImageNotification:
                     description: A os_image_notification block as defined below.
-                    items:
-                      properties:
-                        timeout:
-                          description: Length of time a notification to be sent to the VM on the instance metadata server till the VM gets OS upgraded. The only possible value is PT15M. Defaults to PT15M.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      timeout:
+                        description: Length of time a notification to be sent to the VM on the instance metadata server till the VM gets OS upgraded. The only possible value is PT15M. Defaults to PT15M.
+                        type: string
+                    type: object
                   osManagedDiskId:
                     description: The ID of an existing Managed Disk to use as the OS Disk for this Linux Virtual Machine. Changing this forces a new resource to be created.
                     type: string
@@ -871,19 +841,17 @@ spec:
                     type: string
                   plan:
                     description: A plan block as defined below. Changing this forces a new resource to be created.
-                    items:
-                      properties:
-                        name:
-                          description: Specifies the Name of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
-                          type: string
-                        product:
-                          description: Specifies the Product of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
-                          type: string
-                        publisher:
-                          description: Specifies the Publisher of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      name:
+                        description: Specifies the Name of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
+                        type: string
+                      product:
+                        description: Specifies the Product of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
+                        type: string
+                      publisher:
+                        description: Specifies the Publisher of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
+                        type: string
+                    type: object
                   platformFaultDomain:
                     description: Specifies the Platform Fault Domain in which this Linux Virtual Machine should be created. Defaults to -1, which means this will be automatically assigned to a fault domain that best maintains balance across the available fault domains. Changing this forces a new Linux Virtual Machine to be created.
                     type: number
@@ -928,22 +896,20 @@ spec:
                     type: string
                   sourceImageReference:
                     description: A source_image_reference block as defined below. Changing this forces a new resource to be created.
-                    items:
-                      properties:
-                        offer:
-                          description: Specifies the offer of the image used to create the virtual machines. Changing this forces a new resource to be created.
-                          type: string
-                        publisher:
-                          description: Specifies the publisher of the image used to create the virtual machines. Changing this forces a new resource to be created.
-                          type: string
-                        sku:
-                          description: Specifies the SKU of the image used to create the virtual machines. Changing this forces a new resource to be created.
-                          type: string
-                        version:
-                          description: Specifies the version of the image used to create the virtual machines. Changing this forces a new resource to be created.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      offer:
+                        description: Specifies the offer of the image used to create the virtual machines. Changing this forces a new resource to be created.
+                        type: string
+                      publisher:
+                        description: Specifies the publisher of the image used to create the virtual machines. Changing this forces a new resource to be created.
+                        type: string
+                      sku:
+                        description: Specifies the SKU of the image used to create the virtual machines. Changing this forces a new resource to be created.
+                        type: string
+                      version:
+                        description: Specifies the version of the image used to create the virtual machines. Changing this forces a new resource to be created.
+                        type: string
+                    type: object
                   tags:
                     additionalProperties:
                       type: string
@@ -952,16 +918,14 @@ spec:
                     x-kubernetes-map-type: granular
                   terminationNotification:
                     description: A termination_notification block as defined below.
-                    items:
-                      properties:
-                        enabled:
-                          description: Should the termination notification be enabled on this Virtual Machine?
-                          type: boolean
-                        timeout:
-                          description: Length of time (in minutes, between 5 and 15) a notification to be sent to the VM on the instance metadata server till the VM gets deleted. The time duration should be specified in ISO 8601 format. Defaults to PT5M.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      enabled:
+                        description: Should the termination notification be enabled on this Virtual Machine?
+                        type: boolean
+                      timeout:
+                        description: Length of time (in minutes, between 5 and 15) a notification to be sent to the VM on the instance metadata server till the VM gets deleted. The time duration should be specified in ISO 8601 format. Defaults to PT5M.
+                        type: string
+                    type: object
                   userData:
                     description: The Base64-Encoded User Data which should be used for this Virtual Machine.
                     type: string
@@ -1078,16 +1042,14 @@ spec:
                 properties:
                   additionalCapabilities:
                     description: A additional_capabilities block as defined below.
-                    items:
-                      properties:
-                        hibernationEnabled:
-                          description: Whether to enable the hibernation capability or not.
-                          type: boolean
-                        ultraSsdEnabled:
-                          description: Should the capacity to enable Data Disks of the UltraSSD_LRS storage account type be supported on this Virtual Machine? Defaults to false.
-                          type: boolean
-                      type: object
-                    type: array
+                    properties:
+                      hibernationEnabled:
+                        description: Whether to enable the hibernation capability or not.
+                        type: boolean
+                      ultraSsdEnabled:
+                        description: Should the capacity to enable Data Disks of the UltraSSD_LRS storage account type be supported on this Virtual Machine? Defaults to false.
+                        type: boolean
+                    type: object
                   adminSshKey:
                     description: One or more admin_ssh_key blocks as defined below. Changing this forces a new resource to be created.
                     items:
@@ -1111,13 +1073,11 @@ spec:
                     type: string
                   bootDiagnostics:
                     description: A boot_diagnostics block as defined below.
-                    items:
-                      properties:
-                        storageAccountUri:
-                          description: The Primary/Secondary Endpoint for the Azure Storage Account which should be used to store Boot Diagnostics, including Console Output and Screenshots from the Hypervisor.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      storageAccountUri:
+                        description: The Primary/Secondary Endpoint for the Azure Storage Account which should be used to store Boot Diagnostics, including Console Output and Screenshots from the Hypervisor.
+                        type: string
+                    type: object
                   bypassPlatformSafetyChecksOnUserScheduleEnabled:
                     description: Specifies whether to skip platform scheduled patching when a user schedule is associated with the VM. Defaults to false.
                     type: boolean
@@ -1180,25 +1140,23 @@ spec:
                     type: string
                   identity:
                     description: An identity block as documented below.
-                    items:
-                      properties:
-                        identityIds:
-                          description: Specifies a list of User Assigned Managed Identity IDs to be assigned to this Linux Virtual Machine.
-                          items:
-                            type: string
-                          type: array
-                          x-kubernetes-list-type: set
-                        principalId:
-                          description: The Principal ID associated with this Managed Service Identity.
+                    properties:
+                      identityIds:
+                        description: Specifies a list of User Assigned Managed Identity IDs to be assigned to this Linux Virtual Machine.
+                        items:
                           type: string
-                        tenantId:
-                          description: The Tenant ID associated with this Managed Service Identity.
-                          type: string
-                        type:
-                          description: Specifies the type of Managed Service Identity that should be configured on this Linux Virtual Machine. Possible values are SystemAssigned, UserAssigned, SystemAssigned, UserAssigned (to enable both).
-                          type: string
-                      type: object
-                    type: array
+                        type: array
+                        x-kubernetes-list-type: set
+                      principalId:
+                        description: The Principal ID associated with this Managed Service Identity.
+                        type: string
+                      tenantId:
+                        description: The Tenant ID associated with this Managed Service Identity.
+                        type: string
+                      type:
+                        description: Specifies the type of Managed Service Identity that should be configured on this Linux Virtual Machine. Possible values are SystemAssigned, UserAssigned, SystemAssigned, UserAssigned (to enable both).
+                        type: string
+                    type: object
                   licenseType:
                     description: Specifies the License Type for this Virtual Machine. Possible values are RHEL_BYOS, RHEL_BASE, RHEL_EUS, RHEL_SAPAPPS, RHEL_SAPHA, RHEL_BASESAPAPPS, RHEL_BASESAPHA, SLES_BYOS, SLES_SAP, SLES_HPC, UBUNTU_PRO.
                     type: string
@@ -1215,58 +1173,52 @@ spec:
                     type: array
                   osDisk:
                     description: A os_disk block as defined below.
-                    items:
-                      properties:
-                        caching:
-                          description: The Type of Caching which should be used for the Internal OS Disk. Possible values are None, ReadOnly and ReadWrite.
-                          type: string
-                        diffDiskSettings:
-                          description: A diff_disk_settings block as defined above. Changing this forces a new resource to be created.
-                          items:
-                            properties:
-                              option:
-                                description: Specifies the Ephemeral Disk Settings for the OS Disk. At this time the only possible value is Local. Changing this forces a new resource to be created.
-                                type: string
-                              placement:
-                                description: Specifies where to store the Ephemeral Disk. Possible values are CacheDisk, ResourceDisk and NvmeDisk. Defaults to CacheDisk. Changing this forces a new resource to be created.
-                                type: string
-                            type: object
-                          type: array
-                        diskEncryptionSetId:
-                          description: The ID of the Disk Encryption Set which should be used to Encrypt this OS Disk. Conflicts with secure_vm_disk_encryption_set_id.
-                          type: string
-                        diskSizeGb:
-                          description: The Size of the Internal OS Disk in GB, if you wish to vary from the size used in the image this Virtual Machine is sourced from.
-                          type: number
-                        id:
-                          description: The ID of the OS disk.
-                          type: string
-                        name:
-                          description: The name which should be used for the Internal OS Disk. Changing this forces a new resource to be created.
-                          type: string
-                        secureVmDiskEncryptionSetId:
-                          description: The ID of the Disk Encryption Set which should be used to Encrypt this OS Disk when the Virtual Machine is a Confidential VM. Conflicts with disk_encryption_set_id. Changing this forces a new resource to be created.
-                          type: string
-                        securityEncryptionType:
-                          description: Encryption Type when the Virtual Machine is a Confidential VM. Possible values are VMGuestStateOnly and DiskWithVMGuestState. Changing this forces a new resource to be created.
-                          type: string
-                        storageAccountType:
-                          description: The Type of Storage Account which should back this the Internal OS Disk. Possible values are Standard_LRS, StandardSSD_LRS, Premium_LRS, StandardSSD_ZRS and Premium_ZRS. Changing this forces a new resource to be created.
-                          type: string
-                        writeAcceleratorEnabled:
-                          description: Should Write Accelerator be Enabled for this OS Disk? Defaults to false.
-                          type: boolean
-                      type: object
-                    type: array
+                    properties:
+                      caching:
+                        description: The Type of Caching which should be used for the Internal OS Disk. Possible values are None, ReadOnly and ReadWrite.
+                        type: string
+                      diffDiskSettings:
+                        description: A diff_disk_settings block as defined above. Changing this forces a new resource to be created.
+                        properties:
+                          option:
+                            description: Specifies the Ephemeral Disk Settings for the OS Disk. At this time the only possible value is Local. Changing this forces a new resource to be created.
+                            type: string
+                          placement:
+                            description: Specifies where to store the Ephemeral Disk. Possible values are CacheDisk, ResourceDisk and NvmeDisk. Defaults to CacheDisk. Changing this forces a new resource to be created.
+                            type: string
+                        type: object
+                      diskEncryptionSetId:
+                        description: The ID of the Disk Encryption Set which should be used to Encrypt this OS Disk. Conflicts with secure_vm_disk_encryption_set_id.
+                        type: string
+                      diskSizeGb:
+                        description: The Size of the Internal OS Disk in GB, if you wish to vary from the size used in the image this Virtual Machine is sourced from.
+                        type: number
+                      id:
+                        description: The ID of the OS disk.
+                        type: string
+                      name:
+                        description: The name which should be used for the Internal OS Disk. Changing this forces a new resource to be created.
+                        type: string
+                      secureVmDiskEncryptionSetId:
+                        description: The ID of the Disk Encryption Set which should be used to Encrypt this OS Disk when the Virtual Machine is a Confidential VM. Conflicts with disk_encryption_set_id. Changing this forces a new resource to be created.
+                        type: string
+                      securityEncryptionType:
+                        description: Encryption Type when the Virtual Machine is a Confidential VM. Possible values are VMGuestStateOnly and DiskWithVMGuestState. Changing this forces a new resource to be created.
+                        type: string
+                      storageAccountType:
+                        description: The Type of Storage Account which should back this the Internal OS Disk. Possible values are Standard_LRS, StandardSSD_LRS, Premium_LRS, StandardSSD_ZRS and Premium_ZRS. Changing this forces a new resource to be created.
+                        type: string
+                      writeAcceleratorEnabled:
+                        description: Should Write Accelerator be Enabled for this OS Disk? Defaults to false.
+                        type: boolean
+                    type: object
                   osImageNotification:
                     description: A os_image_notification block as defined below.
-                    items:
-                      properties:
-                        timeout:
-                          description: Length of time a notification to be sent to the VM on the instance metadata server till the VM gets OS upgraded. The only possible value is PT15M. Defaults to PT15M.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      timeout:
+                        description: Length of time a notification to be sent to the VM on the instance metadata server till the VM gets OS upgraded. The only possible value is PT15M. Defaults to PT15M.
+                        type: string
+                    type: object
                   osManagedDiskId:
                     description: The ID of an existing Managed Disk to use as the OS Disk for this Linux Virtual Machine. Changing this forces a new resource to be created.
                     type: string
@@ -1278,19 +1230,17 @@ spec:
                     type: string
                   plan:
                     description: A plan block as defined below. Changing this forces a new resource to be created.
-                    items:
-                      properties:
-                        name:
-                          description: Specifies the Name of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
-                          type: string
-                        product:
-                          description: Specifies the Product of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
-                          type: string
-                        publisher:
-                          description: Specifies the Publisher of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      name:
+                        description: Specifies the Name of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
+                        type: string
+                      product:
+                        description: Specifies the Product of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
+                        type: string
+                      publisher:
+                        description: Specifies the Publisher of the Marketplace Image this Virtual Machine should be created from. Changing this forces a new resource to be created.
+                        type: string
+                    type: object
                   platformFaultDomain:
                     description: Specifies the Platform Fault Domain in which this Linux Virtual Machine should be created. Defaults to -1, which means this will be automatically assigned to a fault domain that best maintains balance across the available fault domains. Changing this forces a new Linux Virtual Machine to be created.
                     type: number
@@ -1354,22 +1304,20 @@ spec:
                     type: string
                   sourceImageReference:
                     description: A source_image_reference block as defined below. Changing this forces a new resource to be created.
-                    items:
-                      properties:
-                        offer:
-                          description: Specifies the offer of the image used to create the virtual machines. Changing this forces a new resource to be created.
-                          type: string
-                        publisher:
-                          description: Specifies the publisher of the image used to create the virtual machines. Changing this forces a new resource to be created.
-                          type: string
-                        sku:
-                          description: Specifies the SKU of the image used to create the virtual machines. Changing this forces a new resource to be created.
-                          type: string
-                        version:
-                          description: Specifies the version of the image used to create the virtual machines. Changing this forces a new resource to be created.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      offer:
+                        description: Specifies the offer of the image used to create the virtual machines. Changing this forces a new resource to be created.
+                        type: string
+                      publisher:
+                        description: Specifies the publisher of the image used to create the virtual machines. Changing this forces a new resource to be created.
+                        type: string
+                      sku:
+                        description: Specifies the SKU of the image used to create the virtual machines. Changing this forces a new resource to be created.
+                        type: string
+                      version:
+                        description: Specifies the version of the image used to create the virtual machines. Changing this forces a new resource to be created.
+                        type: string
+                    type: object
                   tags:
                     additionalProperties:
                       type: string
@@ -1378,16 +1326,14 @@ spec:
                     x-kubernetes-map-type: granular
                   terminationNotification:
                     description: A termination_notification block as defined below.
-                    items:
-                      properties:
-                        enabled:
-                          description: Should the termination notification be enabled on this Virtual Machine?
-                          type: boolean
-                        timeout:
-                          description: Length of time (in minutes, between 5 and 15) a notification to be sent to the VM on the instance metadata server till the VM gets deleted. The time duration should be specified in ISO 8601 format. Defaults to PT5M.
-                          type: string
-                      type: object
-                    type: array
+                    properties:
+                      enabled:
+                        description: Should the termination notification be enabled on this Virtual Machine?
+                        type: boolean
+                      timeout:
+                        description: Length of time (in minutes, between 5 and 15) a notification to be sent to the VM on the instance metadata server till the VM gets deleted. The time duration should be specified in ISO 8601 format. Defaults to PT5M.
+                        type: string
+                    type: object
                   userData:
                     description: The Base64-Encoded User Data which should be used for this Virtual Machine.
                     type: string
@@ -1486,7 +1432,7 @@ spec:
     - jsonPath: .metadata.creationTimestamp
       name: AGE
       type: date
-    name: v1beta2
+    name: v1beta3
     schema:
       openAPIV3Schema:
         description: LinuxVirtualMachine is the Schema for the LinuxVirtualMachines API. Manages a Linux Virtual Machine.
@@ -1657,7 +1603,7 @@ spec:
                       type: object
                     type: array
                   identity:
-                    description: An identity block as documented below.
+                    description: An identity block as defined below.
                     properties:
                       identityIds:
                         description: Specifies a list of User Assigned Managed Identity IDs to be assigned to this Linux Virtual Machine.
@@ -1982,9 +1928,6 @@ spec:
                   virtualMachineScaleSetId:
                     description: Specifies the Orchestrated Virtual Machine Scale Set that this Virtual Machine should be created within.
                     type: string
-                  vmAgentPlatformUpdatesEnabled:
-                    description: Are Virtual Machine Agent Platform Updates enabled on this Virtual Machine?
-                    type: boolean
                   vtpmEnabled:
                     description: Specifies whether vTPM should be enabled on the virtual machine. Changing this forces a new resource to be created.
                     type: boolean
@@ -2135,7 +2078,7 @@ spec:
                       type: object
                     type: array
                   identity:
-                    description: An identity block as documented below.
+                    description: An identity block as defined below.
                     properties:
                       identityIds:
                         description: Specifies a list of User Assigned Managed Identity IDs to be assigned to this Linux Virtual Machine.
@@ -2384,9 +2327,6 @@ spec:
                   virtualMachineScaleSetId:
                     description: Specifies the Orchestrated Virtual Machine Scale Set that this Virtual Machine should be created within.
                     type: string
-                  vmAgentPlatformUpdatesEnabled:
-                    description: Are Virtual Machine Agent Platform Updates enabled on this Virtual Machine?
-                    type: boolean
                   vtpmEnabled:
                     description: Specifies whether vTPM should be enabled on the virtual machine. Changing this forces a new resource to be created.
                     type: boolean
@@ -2591,7 +2531,7 @@ spec:
                     description: The ID of the Linux Virtual Machine.
                     type: string
                   identity:
-                    description: An identity block as documented below.
+                    description: An identity block as defined below.
                     properties:
                       identityIds:
                         description: Specifies a list of User Assigned Managed Identity IDs to be assigned to this Linux Virtual Machine.

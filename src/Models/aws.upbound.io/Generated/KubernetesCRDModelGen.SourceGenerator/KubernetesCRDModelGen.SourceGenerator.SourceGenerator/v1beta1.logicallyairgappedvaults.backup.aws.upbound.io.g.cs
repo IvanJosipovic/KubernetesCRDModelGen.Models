@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.backup.aws.upbound.io;
 /// <summary>LogicallyAirGappedVault is the Schema for the LogicallyAirGappedVaults API.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1LogicallyAirGappedVaultList : IKubernetesObject<V1ListMeta>, IItems<V1beta1LogicallyAirGappedVault>
@@ -46,7 +46,7 @@ public partial class V1beta1LogicallyAirGappedVaultList : IKubernetesObject<V1Li
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogicallyAirGappedVaultSpecDeletionPolicyEnum>))]
 public enum V1beta1LogicallyAirGappedVaultSpecDeletionPolicyEnum
 {
@@ -62,7 +62,7 @@ public enum V1beta1LogicallyAirGappedVaultSpecDeletionPolicyEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnRefPolicyResolutionEnum>))]
 public enum V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnRefPolicyResolutionEnum
 {
@@ -78,7 +78,7 @@ public enum V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnRefPoli
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnRefPolicyResolveEnum>))]
 public enum V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnRefPolicyResolveEnum
 {
@@ -89,7 +89,7 @@ public enum V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnRefPoli
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnRefPolicy
 {
@@ -113,7 +113,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyA
 }
 
 /// <summary>Reference to a Key in kms to populate encryptionKeyArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnRef
 {
@@ -132,7 +132,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyA
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnSelectorPolicyResolutionEnum
 {
@@ -148,7 +148,7 @@ public enum V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnSelecto
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnSelectorPolicyResolveEnum>))]
 public enum V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnSelectorPolicyResolveEnum
 {
@@ -159,7 +159,7 @@ public enum V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnSelecto
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnSelectorPolicy
 {
@@ -183,7 +183,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyA
 }
 
 /// <summary>Selector for a Key in kms to populate encryptionKeyArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnSelector
 {
@@ -203,7 +203,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyA
     public V1beta1LogicallyAirGappedVaultSpecForProviderEncryptionKeyArnSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecForProvider
 {
@@ -245,7 +245,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecForProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnRefPolicyResolutionEnum>))]
 public enum V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnRefPolicyResolutionEnum
 {
@@ -261,7 +261,7 @@ public enum V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnRefPol
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnRefPolicyResolveEnum>))]
 public enum V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnRefPolicyResolveEnum
 {
@@ -272,7 +272,7 @@ public enum V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnRefPol
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnRefPolicy
 {
@@ -296,7 +296,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKey
 }
 
 /// <summary>Reference to a Key in kms to populate encryptionKeyArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnRef
 {
@@ -315,7 +315,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKey
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnSelectorPolicyResolutionEnum
 {
@@ -331,7 +331,7 @@ public enum V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnSelect
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnSelectorPolicyResolveEnum>))]
 public enum V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnSelectorPolicyResolveEnum
 {
@@ -342,7 +342,7 @@ public enum V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnSelect
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnSelectorPolicy
 {
@@ -366,7 +366,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKey
 }
 
 /// <summary>Selector for a Key in kms to populate encryptionKeyArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKeyArnSelector
 {
@@ -398,7 +398,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecInitProviderEncryptionKey
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecInitProvider
 {
@@ -431,7 +431,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogicallyAirGappedVaultSpecManagementPoliciesEnum>))]
 public enum V1beta1LogicallyAirGappedVaultSpecManagementPoliciesEnum
 {
@@ -455,7 +455,7 @@ public enum V1beta1LogicallyAirGappedVaultSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogicallyAirGappedVaultSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1beta1LogicallyAirGappedVaultSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -471,7 +471,7 @@ public enum V1beta1LogicallyAirGappedVaultSpecProviderConfigRefPolicyResolutionE
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1LogicallyAirGappedVaultSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1beta1LogicallyAirGappedVaultSpecProviderConfigRefPolicyResolveEnum
 {
@@ -482,7 +482,7 @@ public enum V1beta1LogicallyAirGappedVaultSpecProviderConfigRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecProviderConfigRefPolicy
 {
@@ -510,7 +510,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecProviderConfigRefPolicy
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecProviderConfigRef
 {
@@ -529,7 +529,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpecWriteConnectionSecretToRef
 {
@@ -543,7 +543,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpecWriteConnectionSecretToRe
 }
 
 /// <summary>LogicallyAirGappedVaultSpec defines the desired state of LogicallyAirGappedVault</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultSpec
 {
@@ -610,7 +610,7 @@ public partial class V1beta1LogicallyAirGappedVaultSpec
     public V1beta1LogicallyAirGappedVaultSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultStatusAtProvider
 {
@@ -651,7 +651,7 @@ public partial class V1beta1LogicallyAirGappedVaultStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultStatusConditions
 {
@@ -694,7 +694,7 @@ public partial class V1beta1LogicallyAirGappedVaultStatusConditions
 }
 
 /// <summary>LogicallyAirGappedVaultStatus defines the observed state of LogicallyAirGappedVault.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1LogicallyAirGappedVaultStatus
 {
@@ -724,7 +724,7 @@ public partial class V1beta1LogicallyAirGappedVaultStatus
 }
 
 /// <summary>LogicallyAirGappedVault is the Schema for the LogicallyAirGappedVaults API.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1LogicallyAirGappedVault : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1LogicallyAirGappedVaultSpec>, IStatus<V1beta1LogicallyAirGappedVaultStatus?>

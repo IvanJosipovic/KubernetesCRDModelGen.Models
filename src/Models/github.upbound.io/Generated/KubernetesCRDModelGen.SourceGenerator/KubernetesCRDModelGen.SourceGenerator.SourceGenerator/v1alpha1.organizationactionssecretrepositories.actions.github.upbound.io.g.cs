@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.actions.github.upbound.io;
 /// <summary>OrganizationActionsSecretRepository is the Schema for the OrganizationActionsSecretRepositorys API. Add access for a repository to an Actions Secret within a GitHub organization.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1OrganizationActionsSecretRepositoryList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1OrganizationActionsSecretRepository>
@@ -46,7 +46,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositoryList : IKubernet
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationActionsSecretRepositorySpecDeletionPolicyEnum>))]
 public enum V1alpha1OrganizationActionsSecretRepositorySpecDeletionPolicyEnum
 {
@@ -62,7 +62,7 @@ public enum V1alpha1OrganizationActionsSecretRepositorySpecDeletionPolicyEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameRefPolicyResolutionEnum>))]
 public enum V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameRefPolicyResolutionEnum
 {
@@ -78,7 +78,7 @@ public enum V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretName
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameRefPolicyResolveEnum>))]
 public enum V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameRefPolicyResolveEnum
 {
@@ -89,7 +89,7 @@ public enum V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretName
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameRefPolicy
 {
@@ -113,7 +113,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecForProviderS
 }
 
 /// <summary>Reference to a OrganizationActionsSecret in actions to populate secretName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameRef
 {
@@ -132,7 +132,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecForProviderS
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameSelectorPolicyResolutionEnum>))]
 public enum V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameSelectorPolicyResolutionEnum
 {
@@ -148,7 +148,7 @@ public enum V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretName
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameSelectorPolicyResolveEnum>))]
 public enum V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameSelectorPolicyResolveEnum
 {
@@ -159,7 +159,7 @@ public enum V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretName
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameSelectorPolicy
 {
@@ -183,7 +183,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecForProviderS
 }
 
 /// <summary>Selector for a OrganizationActionsSecret in actions to populate secretName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameSelector
 {
@@ -203,7 +203,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecForProviderS
     public V1alpha1OrganizationActionsSecretRepositorySpecForProviderSecretNameSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecForProvider
 {
@@ -236,7 +236,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecForProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNameRefPolicyResolutionEnum>))]
 public enum V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNameRefPolicyResolutionEnum
 {
@@ -252,7 +252,7 @@ public enum V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNam
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNameRefPolicyResolveEnum>))]
 public enum V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNameRefPolicyResolveEnum
 {
@@ -263,7 +263,7 @@ public enum V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNam
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNameRefPolicy
 {
@@ -287,7 +287,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecInitProvider
 }
 
 /// <summary>Reference to a OrganizationActionsSecret in actions to populate secretName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNameRef
 {
@@ -306,7 +306,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecInitProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNameSelectorPolicyResolutionEnum>))]
 public enum V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNameSelectorPolicyResolutionEnum
 {
@@ -322,7 +322,7 @@ public enum V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNam
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNameSelectorPolicyResolveEnum>))]
 public enum V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNameSelectorPolicyResolveEnum
 {
@@ -333,7 +333,7 @@ public enum V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNam
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNameSelectorPolicy
 {
@@ -357,7 +357,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecInitProvider
 }
 
 /// <summary>Selector for a OrganizationActionsSecret in actions to populate secretName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecInitProviderSecretNameSelector
 {
@@ -389,7 +389,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecInitProvider
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecInitProvider
 {
@@ -420,7 +420,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationActionsSecretRepositorySpecManagementPoliciesEnum>))]
 public enum V1alpha1OrganizationActionsSecretRepositorySpecManagementPoliciesEnum
 {
@@ -444,7 +444,7 @@ public enum V1alpha1OrganizationActionsSecretRepositorySpecManagementPoliciesEnu
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationActionsSecretRepositorySpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1alpha1OrganizationActionsSecretRepositorySpecProviderConfigRefPolicyResolutionEnum
 {
@@ -460,7 +460,7 @@ public enum V1alpha1OrganizationActionsSecretRepositorySpecProviderConfigRefPoli
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationActionsSecretRepositorySpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1alpha1OrganizationActionsSecretRepositorySpecProviderConfigRefPolicyResolveEnum
 {
@@ -471,7 +471,7 @@ public enum V1alpha1OrganizationActionsSecretRepositorySpecProviderConfigRefPoli
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecProviderConfigRefPolicy
 {
@@ -499,7 +499,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecProviderConf
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecProviderConfigRef
 {
@@ -518,7 +518,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecProviderConf
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpecWriteConnectionSecretToRef
 {
@@ -532,7 +532,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpecWriteConnect
 }
 
 /// <summary>OrganizationActionsSecretRepositorySpec defines the desired state of OrganizationActionsSecretRepository</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositorySpec
 {
@@ -599,7 +599,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositorySpec
     public V1alpha1OrganizationActionsSecretRepositorySpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositoryStatusAtProvider
 {
@@ -622,7 +622,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositoryStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositoryStatusConditions
 {
@@ -665,7 +665,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositoryStatusConditions
 }
 
 /// <summary>OrganizationActionsSecretRepositoryStatus defines the observed state of OrganizationActionsSecretRepository.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationActionsSecretRepositoryStatus
 {
@@ -695,7 +695,7 @@ public partial class V1alpha1OrganizationActionsSecretRepositoryStatus
 }
 
 /// <summary>OrganizationActionsSecretRepository is the Schema for the OrganizationActionsSecretRepositorys API. Add access for a repository to an Actions Secret within a GitHub organization.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1OrganizationActionsSecretRepository : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1OrganizationActionsSecretRepositorySpec>, IStatus<V1alpha1OrganizationActionsSecretRepositoryStatus?>

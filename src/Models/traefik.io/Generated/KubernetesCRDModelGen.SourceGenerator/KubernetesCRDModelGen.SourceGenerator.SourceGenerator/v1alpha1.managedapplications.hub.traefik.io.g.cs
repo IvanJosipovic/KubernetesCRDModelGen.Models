@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.hub.traefik.io;
 /// <summary>ManagedApplication represents a managed application.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ManagedApplicationList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1ManagedApplication>
@@ -38,7 +38,7 @@ public partial class V1alpha1ManagedApplicationList : IKubernetesObject<V1ListMe
 }
 
 /// <summary>APIKey describes an API key used to authenticate the application when calling APIs.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ManagedApplicationSpecApiKeys
 {
@@ -58,7 +58,7 @@ public partial class V1alpha1ManagedApplicationSpecApiKeys
 }
 
 /// <summary>ManagedApplicationSpec describes the ManagedApplication.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ManagedApplicationSpec
 {
@@ -78,6 +78,13 @@ public partial class V1alpha1ManagedApplicationSpec
     public string? Notes { get; set; }
 
     /// <summary>
+    /// OrganizationID represents the organization of the ManagedApplication.
+    /// It should be the organization ID in the JWT claims.
+    /// </summary>
+    [JsonPropertyName("organizationId")]
+    public string? OrganizationId { get; set; }
+
+    /// <summary>
     /// Owner represents the owner of the ManagedApplication.
     /// It should be:
     /// - `sub` when using OIDC
@@ -88,7 +95,7 @@ public partial class V1alpha1ManagedApplicationSpec
 }
 
 /// <summary>status of the condition, one of True, False, Unknown.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1ManagedApplicationStatusConditionsStatusEnum>))]
 public enum V1alpha1ManagedApplicationStatusConditionsStatusEnum
 {
@@ -101,7 +108,7 @@ public enum V1alpha1ManagedApplicationStatusConditionsStatusEnum
 }
 
 /// <summary>Condition contains details for one aspect of the current state of this API Resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ManagedApplicationStatusConditions
 {
@@ -147,7 +154,7 @@ public partial class V1alpha1ManagedApplicationStatusConditions
 }
 
 /// <summary>The current status of this ManagedApplication.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ManagedApplicationStatus
 {
@@ -169,7 +176,7 @@ public partial class V1alpha1ManagedApplicationStatus
 }
 
 /// <summary>ManagedApplication represents a managed application.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ManagedApplication : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1ManagedApplicationSpec?>, IStatus<V1alpha1ManagedApplicationStatus?>

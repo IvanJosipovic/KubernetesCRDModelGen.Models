@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.memorystore.cnrm.cloud.google.com;
 /// <summary>MemorystoreInstance is the Schema for the MemorystoreInstance API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1MemorystoreInstanceList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1MemorystoreInstance>
@@ -37,26 +37,164 @@ public partial class V1alpha1MemorystoreInstanceList : IKubernetesObject<V1ListM
     public required IList<V1alpha1MemorystoreInstance> Items { get; set; }
 }
 
-/// <summary>Required. The network where the PSC endpoints are created, in the form of projects/{project_id}/global/networks/{network_id}.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Required. The start time of every automated backup in UTC. It must be set to the start of an hour. This field is required.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscAutoConnectionNetworkRef
+public partial class V1alpha1MemorystoreInstanceSpecAutomatedBackupConfigFixedFrequencyScheduleStartTime
 {
-    /// <summary>A reference to an externally-managed Compute Network resource. Should be in the format `projects/{{projectID}}/global/networks/{{network}}`.</summary>
+    /// <summary>Hours of a day in 24 hour format. Must be greater than or equal to 0 and typically must be less than or equal to 23. An API may choose to allow the value &quot;24:00:00&quot; for scenarios like business closing time.</summary>
+    [JsonPropertyName("hours")]
+    public int? Hours { get; set; }
+
+    /// <summary>Minutes of an hour. Must be greater than or equal to 0 and less than or equal to 59.</summary>
+    [JsonPropertyName("minutes")]
+    public int? Minutes { get; set; }
+
+    /// <summary>Fractions of seconds, in nanoseconds. Must be greater than or equal to 0 and less than or equal to 999,999,999.</summary>
+    [JsonPropertyName("nanos")]
+    public int? Nanos { get; set; }
+
+    /// <summary>Seconds of a minute. Must be greater than or equal to 0 and typically must be less than or equal to 59. An API may allow the value 60 if it allows leap-seconds.</summary>
+    [JsonPropertyName("seconds")]
+    public int? Seconds { get; set; }
+}
+
+/// <summary>Optional. Trigger automated backups at a fixed frequency.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecAutomatedBackupConfigFixedFrequencySchedule
+{
+    /// <summary>Required. The start time of every automated backup in UTC. It must be set to the start of an hour. This field is required.</summary>
+    [JsonPropertyName("startTime")]
+    public V1alpha1MemorystoreInstanceSpecAutomatedBackupConfigFixedFrequencyScheduleStartTime? StartTime { get; set; }
+}
+
+/// <summary>Optional. The automated backup config for the instance.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecAutomatedBackupConfig
+{
+    /// <summary>Optional. The automated backup mode. If the mode is disabled, the other fields will be ignored.</summary>
+    [JsonPropertyName("automatedBackupMode")]
+    public string? AutomatedBackupMode { get; set; }
+
+    /// <summary>Optional. Trigger automated backups at a fixed frequency.</summary>
+    [JsonPropertyName("fixedFrequencySchedule")]
+    public V1alpha1MemorystoreInstanceSpecAutomatedBackupConfigFixedFrequencySchedule? FixedFrequencySchedule { get; set; }
+
+    /// <summary>Optional. How long to keep automated backups before the backups are deleted. The value should be between 1 day and 365 days. If not specified, the default value is 35 days.</summary>
+    [JsonPropertyName("retention")]
+    public string? Retention { get; set; }
+}
+
+/// <summary>Optional. The full resource path of the remote instance.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecCrossInstanceReplicationConfigPrimaryInstanceInstanceRef
+{
+    /// <summary>A reference to an externally managed MemorystoreInstance resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/instances/{{instanceID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `name` field of a `ComputeNetwork` resource.</summary>
+    /// <summary>The name of a MemorystoreInstance resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `namespace` field of a `ComputeNetwork` resource.</summary>
+    /// <summary>The namespace of a MemorystoreInstance resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>
+/// Optional. Details of the primary instance that is used as the replication
+///  source for this secondary instance.
+/// 
+///  This field is only set for a secondary instance.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecCrossInstanceReplicationConfigPrimaryInstance
+{
+    /// <summary>Optional. The full resource path of the remote instance.</summary>
+    [JsonPropertyName("instanceRef")]
+    public V1alpha1MemorystoreInstanceSpecCrossInstanceReplicationConfigPrimaryInstanceInstanceRef? InstanceRef { get; set; }
+}
+
+/// <summary>Optional. The full resource path of the remote instance.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecCrossInstanceReplicationConfigSecondaryInstancesInstanceRef
+{
+    /// <summary>A reference to an externally managed MemorystoreInstance resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/instances/{{instanceID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a MemorystoreInstance resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a MemorystoreInstance resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecCrossInstanceReplicationConfigSecondaryInstances
+{
+    /// <summary>Optional. The full resource path of the remote instance.</summary>
+    [JsonPropertyName("instanceRef")]
+    public V1alpha1MemorystoreInstanceSpecCrossInstanceReplicationConfigSecondaryInstancesInstanceRef? InstanceRef { get; set; }
+}
+
+/// <summary>Optional. The cross instance replication config for the instance.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecCrossInstanceReplicationConfig
+{
+    /// <summary>Required. The role of the instance in cross instance replication.</summary>
+    [JsonPropertyName("instanceRole")]
+    public string? InstanceRole { get; set; }
+
+    /// <summary>
+    /// Optional. Details of the primary instance that is used as the replication
+    ///  source for this secondary instance.
+    /// 
+    ///  This field is only set for a secondary instance.
+    /// </summary>
+    [JsonPropertyName("primaryInstance")]
+    public V1alpha1MemorystoreInstanceSpecCrossInstanceReplicationConfigPrimaryInstance? PrimaryInstance { get; set; }
+
+    /// <summary>
+    /// Optional. List of secondary instances that are replicating from this
+    ///  primary instance.
+    /// 
+    ///  This field is only set for a primary instance.
+    /// </summary>
+    [JsonPropertyName("secondaryInstances")]
+    public IList<V1alpha1MemorystoreInstanceSpecCrossInstanceReplicationConfigSecondaryInstances>? SecondaryInstances { get; set; }
+}
+
+/// <summary>Required. The network where the PSC endpoints are created, in the form of projects/{project_id}/global/networks/{network_id}.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscAutoConnectionNetworkRef
+{
+    /// <summary>A reference to an externally managed ComputeNetwork resource. Should be in the format &quot;projects/{{projectID}}/global/networks/{{networkID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a ComputeNetwork resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a ComputeNetwork resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Required. The consumer project_id where PSC connections are established. This should be the same project_id that the instance is being created in.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscAutoConnectionProjectRef
 {
@@ -78,10 +216,14 @@ public partial class V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscAutoC
 }
 
 /// <summary>Detailed information of a PSC connection that is created through service connectivity automation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscAutoConnection
 {
+    /// <summary>Optional. Immutable. The IP version used for the PSC auto-created endpoint. If not specified, defaults to IPV4.</summary>
+    [JsonPropertyName("ipVersion")]
+    public string? IpVersion { get; set; }
+
     /// <summary>Required. The network where the PSC endpoints are created, in the form of projects/{project_id}/global/networks/{network_id}.</summary>
     [JsonPropertyName("networkRef")]
     public required V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscAutoConnectionNetworkRef NetworkRef { get; set; }
@@ -91,78 +233,16 @@ public partial class V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscAutoC
     public required V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscAutoConnectionProjectRef ProjectRef { get; set; }
 }
 
-/// <summary>Required. The consumer network where the IP address resides, in the form of projects/{project_id}/global/networks/{network_id}.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscConnectionNetworkRef
-{
-    /// <summary>A reference to an externally-managed Compute Network resource. Should be in the format `projects/{{projectID}}/global/networks/{{network}}`.</summary>
-    [JsonPropertyName("external")]
-    public string? External { get; set; }
-
-    /// <summary>The `name` field of a `ComputeNetwork` resource.</summary>
-    [JsonPropertyName("name")]
-    public string? Name { get; set; }
-
-    /// <summary>The `namespace` field of a `ComputeNetwork` resource.</summary>
-    [JsonPropertyName("namespace")]
-    public string? Namespace { get; set; }
-}
-
-/// <summary>Required. The service attachment which is the target of the PSC connection, in the form of projects/{project-id}/regions/{region}/serviceAttachments/{service-attachment-id}.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscConnectionServiceAttachmentRef
-{
-    /// <summary>The ComputeServiceAttachment selflink in the form &quot;projects/{{project}}/regions/{{region}}/serviceAttachments/{{name}}&quot; when not managed by Config Connector.</summary>
-    [JsonPropertyName("external")]
-    public string? External { get; set; }
-
-    /// <summary>The `name` field of a `ComputeServiceAttachment` resource.</summary>
-    [JsonPropertyName("name")]
-    public string? Name { get; set; }
-
-    /// <summary>The `namespace` field of a `ComputeServiceAttachment` resource.</summary>
-    [JsonPropertyName("namespace")]
-    public string? Namespace { get; set; }
-}
-
-/// <summary>Detailed information of a PSC connection that is created by the user.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscConnection
-{
-    /// <summary>Required. The IP allocated on the consumer network for the PSC forwarding rule.</summary>
-    [JsonPropertyName("ipAddress")]
-    public required string IpAddress { get; set; }
-
-    /// <summary>Required. The consumer network where the IP address resides, in the form of projects/{project_id}/global/networks/{network_id}.</summary>
-    [JsonPropertyName("networkRef")]
-    public required V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscConnectionNetworkRef NetworkRef { get; set; }
-
-    /// <summary>Required. The PSC connection id of the forwarding rule connected to the service attachment.</summary>
-    [JsonPropertyName("pscConnectionID")]
-    public string? PscConnectionID { get; set; }
-
-    /// <summary>Required. The service attachment which is the target of the PSC connection, in the form of projects/{project-id}/regions/{region}/serviceAttachments/{service-attachment-id}.</summary>
-    [JsonPropertyName("serviceAttachmentRef")]
-    public required V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscConnectionServiceAttachmentRef ServiceAttachmentRef { get; set; }
-}
-
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceSpecEndpointsConnections
 {
     /// <summary>Detailed information of a PSC connection that is created through service connectivity automation.</summary>
     [JsonPropertyName("pscAutoConnection")]
     public V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscAutoConnection? PscAutoConnection { get; set; }
-
-    /// <summary>Detailed information of a PSC connection that is created by the user.</summary>
-    [JsonPropertyName("pscConnection")]
-    public V1alpha1MemorystoreInstanceSpecEndpointsConnectionsPscConnection? PscConnection { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceSpecEndpoints
 {
@@ -171,8 +251,81 @@ public partial class V1alpha1MemorystoreInstanceSpecEndpoints
     public IList<V1alpha1MemorystoreInstanceSpecEndpointsConnections>? Connections { get; set; }
 }
 
+/// <summary>Optional. Immutable. Backups that stored in Cloud Storage buckets. The Cloud Storage buckets need to be the same region as the instances. Read permission is required to import from the provided Cloud Storage Objects.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecGcsSource
+{
+    /// <summary>Optional. Example: gs://bucket1/object1, gs://bucket2/folder2/object2</summary>
+    [JsonPropertyName("uris")]
+    public IList<string>? Uris { get; set; }
+}
+
+/// <summary>Optional. The KMS key reference for the instance.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecKmsKeyRef
+{
+    /// <summary>A reference to an externally managed KMSCryptoKey resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a KMSCryptoKey resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a KMSCryptoKey resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Optional. Start time of the window in UTC.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecMaintenancePolicyWeeklyMaintenanceWindowStartTime
+{
+    /// <summary>Hours of a day in 24 hour format. Must be greater than or equal to 0 and typically must be less than or equal to 23. An API may choose to allow the value &quot;24:00:00&quot; for scenarios like business closing time.</summary>
+    [JsonPropertyName("hours")]
+    public int? Hours { get; set; }
+
+    /// <summary>Minutes of an hour. Must be greater than or equal to 0 and less than or equal to 59.</summary>
+    [JsonPropertyName("minutes")]
+    public int? Minutes { get; set; }
+
+    /// <summary>Fractions of seconds, in nanoseconds. Must be greater than or equal to 0 and less than or equal to 999,999,999.</summary>
+    [JsonPropertyName("nanos")]
+    public int? Nanos { get; set; }
+
+    /// <summary>Seconds of a minute. Must be greater than or equal to 0 and typically must be less than or equal to 59. An API may allow the value 60 if it allows leap-seconds.</summary>
+    [JsonPropertyName("seconds")]
+    public int? Seconds { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecMaintenancePolicyWeeklyMaintenanceWindow
+{
+    /// <summary>Optional. Allows to define schedule that runs specified day of the week.</summary>
+    [JsonPropertyName("day")]
+    public string? Day { get; set; }
+
+    /// <summary>Optional. Start time of the window in UTC.</summary>
+    [JsonPropertyName("startTime")]
+    public V1alpha1MemorystoreInstanceSpecMaintenancePolicyWeeklyMaintenanceWindowStartTime? StartTime { get; set; }
+}
+
+/// <summary>Optional. The maintenance policy for the instance.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceSpecMaintenancePolicy
+{
+    /// <summary>Optional. Maintenance window that is applied to resources covered by this policy. Minimum 1. For the current version, the maximum number of weekly_window is expected to be one.</summary>
+    [JsonPropertyName("weeklyMaintenanceWindow")]
+    public IList<V1alpha1MemorystoreInstanceSpecMaintenancePolicyWeeklyMaintenanceWindow>? WeeklyMaintenanceWindow { get; set; }
+}
+
 /// <summary>Optional. AOF configuration. This field will be ignored if mode is not AOF.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceSpecPersistenceConfigAofConfig
 {
@@ -182,7 +335,7 @@ public partial class V1alpha1MemorystoreInstanceSpecPersistenceConfigAofConfig
 }
 
 /// <summary>Optional. RDB configuration. This field will be ignored if mode is not RDB.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceSpecPersistenceConfigRdbConfig
 {
@@ -196,7 +349,7 @@ public partial class V1alpha1MemorystoreInstanceSpecPersistenceConfigRdbConfig
 }
 
 /// <summary>Optional. Persistence configuration of the instance.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceSpecPersistenceConfig
 {
@@ -214,7 +367,7 @@ public partial class V1alpha1MemorystoreInstanceSpecPersistenceConfig
 }
 
 /// <summary>The Project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceSpecProjectRef
 {
@@ -236,7 +389,7 @@ public partial class V1alpha1MemorystoreInstanceSpecProjectRef
 }
 
 /// <summary>Optional. Immutable. Zone distribution configuration of the instance for node allocation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceSpecZoneDistributionConfig
 {
@@ -247,16 +400,28 @@ public partial class V1alpha1MemorystoreInstanceSpecZoneDistributionConfig
     /// <summary>Optional. Defines zone where all resources will be allocated with SINGLE_ZONE mode. Ignored for MULTI_ZONE mode.</summary>
     [JsonPropertyName("zone")]
     public string? Zone { get; set; }
+
+    /// <summary>Optional. Immutable. Specify the zones of a multi-zone instance where Memorystore instance allocates resources. This flag isn&apos;t applicable for single-zone instances.</summary>
+    [JsonPropertyName("zones")]
+    public IList<string>? Zones { get; set; }
 }
 
 /// <summary>MemorystoreInstanceSpec defines the desired state of MemorystoreInstance</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceSpec
 {
     /// <summary>Optional. Immutable. Authorization mode of the instance.</summary>
     [JsonPropertyName("authorizationMode")]
     public string? AuthorizationMode { get; set; }
+
+    /// <summary>Optional. The automated backup config for the instance.</summary>
+    [JsonPropertyName("automatedBackupConfig")]
+    public V1alpha1MemorystoreInstanceSpecAutomatedBackupConfig? AutomatedBackupConfig { get; set; }
+
+    /// <summary>Optional. The cross instance replication config for the instance.</summary>
+    [JsonPropertyName("crossInstanceReplicationConfig")]
+    public V1alpha1MemorystoreInstanceSpecCrossInstanceReplicationConfig? CrossInstanceReplicationConfig { get; set; }
 
     /// <summary>Optional. If set to true deletion of the instance will fail.</summary>
     [JsonPropertyName("deletionProtectionEnabled")]
@@ -274,6 +439,14 @@ public partial class V1alpha1MemorystoreInstanceSpec
     [JsonPropertyName("engineVersion")]
     public string? EngineVersion { get; set; }
 
+    /// <summary>Optional. Immutable. Backups that stored in Cloud Storage buckets. The Cloud Storage buckets need to be the same region as the instances. Read permission is required to import from the provided Cloud Storage Objects.</summary>
+    [JsonPropertyName("gcsSource")]
+    public V1alpha1MemorystoreInstanceSpecGcsSource? GcsSource { get; set; }
+
+    /// <summary>Optional. The KMS key reference for the instance.</summary>
+    [JsonPropertyName("kmsKeyRef")]
+    public V1alpha1MemorystoreInstanceSpecKmsKeyRef? KmsKeyRef { get; set; }
+
     /// <summary>Optional. Labels to represent user-provided metadata.</summary>
     [JsonPropertyName("labels")]
     public IDictionary<string, string>? Labels { get; set; }
@@ -281,6 +454,14 @@ public partial class V1alpha1MemorystoreInstanceSpec
     /// <summary>Immutable.</summary>
     [JsonPropertyName("location")]
     public required string Location { get; set; }
+
+    /// <summary>Optional. The maintenance policy for the instance.</summary>
+    [JsonPropertyName("maintenancePolicy")]
+    public V1alpha1MemorystoreInstanceSpecMaintenancePolicy? MaintenancePolicy { get; set; }
+
+    /// <summary>Optional. The maintenance version of the instance.</summary>
+    [JsonPropertyName("maintenanceVersion")]
+    public string? MaintenanceVersion { get; set; }
 
     /// <summary>Optional. The mode config for the instance.</summary>
     [JsonPropertyName("mode")]
@@ -319,7 +500,7 @@ public partial class V1alpha1MemorystoreInstanceSpec
     public V1alpha1MemorystoreInstanceSpecZoneDistributionConfig? ZoneDistributionConfig { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceStatusConditions
 {
@@ -344,8 +525,135 @@ public partial class V1alpha1MemorystoreInstanceStatusConditions
     public string? Type { get; set; }
 }
 
+/// <summary>Output only. The primary instance that acts as the source of replication for the secondary instances.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceStatusObservedStateCrossInstanceReplicationConfigMembershipPrimaryInstance
+{
+    /// <summary>Optional. The full resource path of the remote instance.</summary>
+    [JsonPropertyName("instance")]
+    public string? Instance { get; set; }
+
+    /// <summary>Output only. The unique identifier of the remote instance.</summary>
+    [JsonPropertyName("uid")]
+    public string? Uid { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceStatusObservedStateCrossInstanceReplicationConfigMembershipSecondaryInstances
+{
+    /// <summary>Optional. The full resource path of the remote instance.</summary>
+    [JsonPropertyName("instance")]
+    public string? Instance { get; set; }
+
+    /// <summary>Output only. The unique identifier of the remote instance.</summary>
+    [JsonPropertyName("uid")]
+    public string? Uid { get; set; }
+}
+
+/// <summary>Output only. An output only view of all the member instances participating in the cross instance replication. This view will be provided by every member instance irrespective of its instance role(primary or secondary).</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceStatusObservedStateCrossInstanceReplicationConfigMembership
+{
+    /// <summary>Output only. The primary instance that acts as the source of replication for the secondary instances.</summary>
+    [JsonPropertyName("primaryInstance")]
+    public V1alpha1MemorystoreInstanceStatusObservedStateCrossInstanceReplicationConfigMembershipPrimaryInstance? PrimaryInstance { get; set; }
+
+    /// <summary>Output only. The list of secondary instances replicating from the primary instance.</summary>
+    [JsonPropertyName("secondaryInstances")]
+    public IList<V1alpha1MemorystoreInstanceStatusObservedStateCrossInstanceReplicationConfigMembershipSecondaryInstances>? SecondaryInstances { get; set; }
+}
+
+/// <summary>
+/// Optional. Details of the primary instance that is used as the replication
+///  source for this secondary instance.
+/// 
+///  This field is only set for a secondary instance.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceStatusObservedStateCrossInstanceReplicationConfigPrimaryInstance
+{
+    /// <summary>Optional. The full resource path of the remote instance.</summary>
+    [JsonPropertyName("instance")]
+    public string? Instance { get; set; }
+
+    /// <summary>Output only. The unique identifier of the remote instance.</summary>
+    [JsonPropertyName("uid")]
+    public string? Uid { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceStatusObservedStateCrossInstanceReplicationConfigSecondaryInstances
+{
+    /// <summary>Optional. The full resource path of the remote instance.</summary>
+    [JsonPropertyName("instance")]
+    public string? Instance { get; set; }
+
+    /// <summary>Output only. The unique identifier of the remote instance.</summary>
+    [JsonPropertyName("uid")]
+    public string? Uid { get; set; }
+}
+
+/// <summary>Optional. The cross instance replication config for the instance.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceStatusObservedStateCrossInstanceReplicationConfig
+{
+    /// <summary>Output only. An output only view of all the member instances participating in the cross instance replication. This view will be provided by every member instance irrespective of its instance role(primary or secondary).</summary>
+    [JsonPropertyName("membership")]
+    public V1alpha1MemorystoreInstanceStatusObservedStateCrossInstanceReplicationConfigMembership? Membership { get; set; }
+
+    /// <summary>
+    /// Optional. Details of the primary instance that is used as the replication
+    ///  source for this secondary instance.
+    /// 
+    ///  This field is only set for a secondary instance.
+    /// </summary>
+    [JsonPropertyName("primaryInstance")]
+    public V1alpha1MemorystoreInstanceStatusObservedStateCrossInstanceReplicationConfigPrimaryInstance? PrimaryInstance { get; set; }
+
+    /// <summary>
+    /// Optional. List of secondary instances that are replicating from this
+    ///  primary instance.
+    /// 
+    ///  This field is only set for a primary instance.
+    /// </summary>
+    [JsonPropertyName("secondaryInstances")]
+    public IList<V1alpha1MemorystoreInstanceStatusObservedStateCrossInstanceReplicationConfigSecondaryInstances>? SecondaryInstances { get; set; }
+
+    /// <summary>Output only. The last time cross instance replication config was updated.</summary>
+    [JsonPropertyName("updateTime")]
+    public string? UpdateTime { get; set; }
+}
+
+/// <summary>Output only. Encryption information for the instance.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceStatusObservedStateEncryptionInfo
+{
+    /// <summary>Output only. Type of encryption.</summary>
+    [JsonPropertyName("encryptionType")]
+    public string? EncryptionType { get; set; }
+
+    /// <summary>Output only. The state of the primary KMS key.</summary>
+    [JsonPropertyName("kmsKeyPrimaryState")]
+    public string? KmsKeyPrimaryState { get; set; }
+
+    /// <summary>Output only. KMS key versions that are being used to protect the instance.</summary>
+    [JsonPropertyName("kmsKeyVersions")]
+    public IList<string>? KmsKeyVersions { get; set; }
+
+    /// <summary>Output only. Latest update timestamp of the encryption info.</summary>
+    [JsonPropertyName("lastUpdateTime")]
+    public string? LastUpdateTime { get; set; }
+}
+
 /// <summary>Detailed information of a PSC connection that is created through service connectivity automation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceStatusObservedStateEndpointsConnectionsPscAutoConnection
 {
@@ -360,6 +668,10 @@ public partial class V1alpha1MemorystoreInstanceStatusObservedStateEndpointsConn
     /// <summary>Output only. The IP allocated on the consumer network for the PSC forwarding rule.</summary>
     [JsonPropertyName("ipAddress")]
     public string? IpAddress { get; set; }
+
+    /// <summary>Output only. The IP version used for the PSC connection.</summary>
+    [JsonPropertyName("ipVersion")]
+    public string? IpVersion { get; set; }
 
     /// <summary>Optional. Output only. port will only be set for Primary/Reader or Discovery endpoint.</summary>
     [JsonPropertyName("port")]
@@ -378,38 +690,16 @@ public partial class V1alpha1MemorystoreInstanceStatusObservedStateEndpointsConn
     public string? ServiceAttachment { get; set; }
 }
 
-/// <summary>Detailed information of a PSC connection that is created by the user.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1MemorystoreInstanceStatusObservedStateEndpointsConnectionsPscConnection
-{
-    /// <summary>Output only. Type of the PSC connection.</summary>
-    [JsonPropertyName("connectionType")]
-    public string? ConnectionType { get; set; }
-
-    /// <summary>Output only. The consumer project_id where the forwarding rule is created from.</summary>
-    [JsonPropertyName("projectID")]
-    public string? ProjectID { get; set; }
-
-    /// <summary>Output only. The status of the PSC connection: whether a connection exists and ACTIVE or it no longer exists. Please note that this value is updated periodically. Please use Private Service Connect APIs for the latest status.</summary>
-    [JsonPropertyName("pscConnectionStatus")]
-    public string? PscConnectionStatus { get; set; }
-}
-
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceStatusObservedStateEndpointsConnections
 {
     /// <summary>Detailed information of a PSC connection that is created through service connectivity automation.</summary>
     [JsonPropertyName("pscAutoConnection")]
     public V1alpha1MemorystoreInstanceStatusObservedStateEndpointsConnectionsPscAutoConnection? PscAutoConnection { get; set; }
-
-    /// <summary>Detailed information of a PSC connection that is created by the user.</summary>
-    [JsonPropertyName("pscConnection")]
-    public V1alpha1MemorystoreInstanceStatusObservedStateEndpointsConnectionsPscConnection? PscConnection { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceStatusObservedStateEndpoints
 {
@@ -418,8 +708,36 @@ public partial class V1alpha1MemorystoreInstanceStatusObservedStateEndpoints
     public IList<V1alpha1MemorystoreInstanceStatusObservedStateEndpointsConnections>? Connections { get; set; }
 }
 
+/// <summary>Output only. User-defined weekly maintenance windows in which space is reserved for maintenance.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceStatusObservedStateMaintenancePolicy
+{
+    /// <summary>Output only. The time when the policy was created.</summary>
+    [JsonPropertyName("createTime")]
+    public string? CreateTime { get; set; }
+
+    /// <summary>Output only. The time when the policy was updated.</summary>
+    [JsonPropertyName("updateTime")]
+    public string? UpdateTime { get; set; }
+}
+
+/// <summary>Output only. Upcoming maintenance schedule.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceStatusObservedStateMaintenanceSchedule
+{
+    /// <summary>Output only. The end time of any upcoming scheduled maintenance for this instance.</summary>
+    [JsonPropertyName("endTime")]
+    public string? EndTime { get; set; }
+
+    /// <summary>Output only. The start time of any upcoming scheduled maintenance for this instance.</summary>
+    [JsonPropertyName("startTime")]
+    public string? StartTime { get; set; }
+}
+
 /// <summary>Output only. Configuration of individual nodes of the instance.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceStatusObservedStateNodeConfig
 {
@@ -428,15 +746,35 @@ public partial class V1alpha1MemorystoreInstanceStatusObservedStateNodeConfig
     public double? SizeGB { get; set; }
 }
 
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceStatusObservedStatePscAttachmentDetails
+{
+    /// <summary>Output only. Type of Psc endpoint.</summary>
+    [JsonPropertyName("connectionType")]
+    public string? ConnectionType { get; set; }
+
+    /// <summary>Output only. Service attachment URI which your self-created PscConnection should use as target.</summary>
+    [JsonPropertyName("serviceAttachment")]
+    public string? ServiceAttachment { get; set; }
+}
+
 /// <summary>Output only. Describes ongoing update when instance state is UPDATING.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceStatusObservedStateStateInfoUpdateInfo
 {
+    /// <summary>Output only. Target number of replica nodes per shard for the instance.</summary>
+    [JsonPropertyName("targetReplicaCount")]
+    public int? TargetReplicaCount { get; set; }
+
+    /// <summary>Output only. Target number of shards for the instance.</summary>
+    [JsonPropertyName("targetShardCount")]
+    public int? TargetShardCount { get; set; }
 }
 
 /// <summary>Output only. Additional information about the state of the instance.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceStatusObservedStateStateInfo
 {
@@ -445,22 +783,60 @@ public partial class V1alpha1MemorystoreInstanceStatusObservedStateStateInfo
     public V1alpha1MemorystoreInstanceStatusObservedStateStateInfoUpdateInfo? UpdateInfo { get; set; }
 }
 
+/// <summary>Output only. Zone distribution configuration for allocation of instance resources.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1MemorystoreInstanceStatusObservedStateZoneDistributionConfig
+{
+    /// <summary>Output only. The exact list of zones where the instance currently has active VMs.</summary>
+    [JsonPropertyName("activeZones")]
+    public IList<string>? ActiveZones { get; set; }
+}
+
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceStatusObservedState
 {
+    /// <summary>Output only. The list of available maintenance versions for the instance.</summary>
+    [JsonPropertyName("availableMaintenanceVersions")]
+    public IList<string>? AvailableMaintenanceVersions { get; set; }
+
     /// <summary>Output only. Creation timestamp of the instance.</summary>
     [JsonPropertyName("createTime")]
     public string? CreateTime { get; set; }
+
+    /// <summary>Optional. The cross instance replication config for the instance.</summary>
+    [JsonPropertyName("crossInstanceReplicationConfig")]
+    public V1alpha1MemorystoreInstanceStatusObservedStateCrossInstanceReplicationConfig? CrossInstanceReplicationConfig { get; set; }
+
+    /// <summary>Output only. The current version of the maintenance schedule.</summary>
+    [JsonPropertyName("effectiveMaintenanceVersion")]
+    public string? EffectiveMaintenanceVersion { get; set; }
+
+    /// <summary>Output only. Encryption information for the instance.</summary>
+    [JsonPropertyName("encryptionInfo")]
+    public V1alpha1MemorystoreInstanceStatusObservedStateEncryptionInfo? EncryptionInfo { get; set; }
 
     /// <summary>Optional. Endpoints for the instance.</summary>
     [JsonPropertyName("endpoints")]
     public IList<V1alpha1MemorystoreInstanceStatusObservedStateEndpoints>? Endpoints { get; set; }
 
+    /// <summary>Output only. User-defined weekly maintenance windows in which space is reserved for maintenance.</summary>
+    [JsonPropertyName("maintenancePolicy")]
+    public V1alpha1MemorystoreInstanceStatusObservedStateMaintenancePolicy? MaintenancePolicy { get; set; }
+
+    /// <summary>Output only. Upcoming maintenance schedule.</summary>
+    [JsonPropertyName("maintenanceSchedule")]
+    public V1alpha1MemorystoreInstanceStatusObservedStateMaintenanceSchedule? MaintenanceSchedule { get; set; }
+
     /// <summary>Output only. Configuration of individual nodes of the instance.</summary>
     [JsonPropertyName("nodeConfig")]
     public V1alpha1MemorystoreInstanceStatusObservedStateNodeConfig? NodeConfig { get; set; }
+
+    /// <summary>Output only. List of PSC connections for the instance.</summary>
+    [JsonPropertyName("pscAttachmentDetails")]
+    public IList<V1alpha1MemorystoreInstanceStatusObservedStatePscAttachmentDetails>? PscAttachmentDetails { get; set; }
 
     /// <summary>Output only. Current state of the instance.</summary>
     [JsonPropertyName("state")]
@@ -477,10 +853,14 @@ public partial class V1alpha1MemorystoreInstanceStatusObservedState
     /// <summary>Output only. Latest update timestamp of the instance.</summary>
     [JsonPropertyName("updateTime")]
     public string? UpdateTime { get; set; }
+
+    /// <summary>Output only. Zone distribution configuration for allocation of instance resources.</summary>
+    [JsonPropertyName("zoneDistributionConfig")]
+    public V1alpha1MemorystoreInstanceStatusObservedStateZoneDistributionConfig? ZoneDistributionConfig { get; set; }
 }
 
 /// <summary>MemorystoreInstanceStatus defines the config connector machine state of MemorystoreInstance</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1MemorystoreInstanceStatus
 {
@@ -502,7 +882,7 @@ public partial class V1alpha1MemorystoreInstanceStatus
 }
 
 /// <summary>MemorystoreInstance is the Schema for the MemorystoreInstance API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1MemorystoreInstance : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1MemorystoreInstanceSpec>, IStatus<V1alpha1MemorystoreInstanceStatus?>

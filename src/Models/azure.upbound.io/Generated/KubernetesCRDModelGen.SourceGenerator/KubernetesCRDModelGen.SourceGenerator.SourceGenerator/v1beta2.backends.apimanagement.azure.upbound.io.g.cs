@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.apimanagement.azure.upbound.io;
 /// <summary>Backend is the Schema for the Backends API. Manages a backend within an API Management Service.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta2BackendList : IKubernetesObject<V1ListMeta>, IItems<V1beta2Backend>
@@ -46,7 +46,7 @@ public partial class V1beta2BackendList : IKubernetesObject<V1ListMeta>, IItems<
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2BackendSpecDeletionPolicyEnum>))]
 public enum V1beta2BackendSpecDeletionPolicyEnum
 {
@@ -62,7 +62,7 @@ public enum V1beta2BackendSpecDeletionPolicyEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2BackendSpecForProviderApiManagementNameRefPolicyResolutionEnum>))]
 public enum V1beta2BackendSpecForProviderApiManagementNameRefPolicyResolutionEnum
 {
@@ -78,7 +78,7 @@ public enum V1beta2BackendSpecForProviderApiManagementNameRefPolicyResolutionEnu
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2BackendSpecForProviderApiManagementNameRefPolicyResolveEnum>))]
 public enum V1beta2BackendSpecForProviderApiManagementNameRefPolicyResolveEnum
 {
@@ -89,7 +89,7 @@ public enum V1beta2BackendSpecForProviderApiManagementNameRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderApiManagementNameRefPolicy
 {
@@ -113,7 +113,7 @@ public partial class V1beta2BackendSpecForProviderApiManagementNameRefPolicy
 }
 
 /// <summary>Reference to a Management in apimanagement to populate apiManagementName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderApiManagementNameRef
 {
@@ -132,7 +132,7 @@ public partial class V1beta2BackendSpecForProviderApiManagementNameRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2BackendSpecForProviderApiManagementNameSelectorPolicyResolutionEnum>))]
 public enum V1beta2BackendSpecForProviderApiManagementNameSelectorPolicyResolutionEnum
 {
@@ -148,7 +148,7 @@ public enum V1beta2BackendSpecForProviderApiManagementNameSelectorPolicyResoluti
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2BackendSpecForProviderApiManagementNameSelectorPolicyResolveEnum>))]
 public enum V1beta2BackendSpecForProviderApiManagementNameSelectorPolicyResolveEnum
 {
@@ -159,7 +159,7 @@ public enum V1beta2BackendSpecForProviderApiManagementNameSelectorPolicyResolveE
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderApiManagementNameSelectorPolicy
 {
@@ -183,7 +183,7 @@ public partial class V1beta2BackendSpecForProviderApiManagementNameSelectorPolic
 }
 
 /// <summary>Selector for a Management in apimanagement to populate apiManagementName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderApiManagementNameSelector
 {
@@ -203,7 +203,7 @@ public partial class V1beta2BackendSpecForProviderApiManagementNameSelector
     public V1beta2BackendSpecForProviderApiManagementNameSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderCircuitBreakerRuleFailureConditionStatusCodeRange
 {
@@ -217,7 +217,7 @@ public partial class V1beta2BackendSpecForProviderCircuitBreakerRuleFailureCondi
 }
 
 /// <summary>A failure_condition block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderCircuitBreakerRuleFailureCondition
 {
@@ -243,11 +243,11 @@ public partial class V1beta2BackendSpecForProviderCircuitBreakerRuleFailureCondi
 }
 
 /// <summary>A circuit_breaker_rule block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderCircuitBreakerRule
 {
-    /// <summary>Specifies whether the circuit breaker should honor Retry-After requests. Defaults to false.</summary>
+    /// <summary>Specifies whether the circuit breaker should honour Retry-After requests. Defaults to false.</summary>
     [JsonPropertyName("acceptRetryAfterEnabled")]
     public bool? AcceptRetryAfterEnabled { get; set; }
 
@@ -265,7 +265,7 @@ public partial class V1beta2BackendSpecForProviderCircuitBreakerRule
 }
 
 /// <summary>An authorization block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderCredentialsAuthorization
 {
@@ -278,8 +278,8 @@ public partial class V1beta2BackendSpecForProviderCredentialsAuthorization
     public string? Scheme { get; set; }
 }
 
-/// <summary>A credentials block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A credentials block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderCredentials
 {
@@ -301,7 +301,7 @@ public partial class V1beta2BackendSpecForProviderCredentials
 }
 
 /// <summary>The password to connect to the proxy server.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderProxyPasswordSecretRef
 {
@@ -318,8 +318,8 @@ public partial class V1beta2BackendSpecForProviderProxyPasswordSecretRef
     public required string Namespace { get; set; }
 }
 
-/// <summary>A proxy block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A proxy block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderProxy
 {
@@ -342,7 +342,7 @@ public partial class V1beta2BackendSpecForProviderProxy
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2BackendSpecForProviderResourceGroupNameRefPolicyResolutionEnum>))]
 public enum V1beta2BackendSpecForProviderResourceGroupNameRefPolicyResolutionEnum
 {
@@ -358,7 +358,7 @@ public enum V1beta2BackendSpecForProviderResourceGroupNameRefPolicyResolutionEnu
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2BackendSpecForProviderResourceGroupNameRefPolicyResolveEnum>))]
 public enum V1beta2BackendSpecForProviderResourceGroupNameRefPolicyResolveEnum
 {
@@ -369,7 +369,7 @@ public enum V1beta2BackendSpecForProviderResourceGroupNameRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderResourceGroupNameRefPolicy
 {
@@ -393,7 +393,7 @@ public partial class V1beta2BackendSpecForProviderResourceGroupNameRefPolicy
 }
 
 /// <summary>Reference to a ResourceGroup in azure to populate resourceGroupName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderResourceGroupNameRef
 {
@@ -412,7 +412,7 @@ public partial class V1beta2BackendSpecForProviderResourceGroupNameRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2BackendSpecForProviderResourceGroupNameSelectorPolicyResolutionEnum>))]
 public enum V1beta2BackendSpecForProviderResourceGroupNameSelectorPolicyResolutionEnum
 {
@@ -428,7 +428,7 @@ public enum V1beta2BackendSpecForProviderResourceGroupNameSelectorPolicyResoluti
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2BackendSpecForProviderResourceGroupNameSelectorPolicyResolveEnum>))]
 public enum V1beta2BackendSpecForProviderResourceGroupNameSelectorPolicyResolveEnum
 {
@@ -439,7 +439,7 @@ public enum V1beta2BackendSpecForProviderResourceGroupNameSelectorPolicyResolveE
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderResourceGroupNameSelectorPolicy
 {
@@ -463,7 +463,7 @@ public partial class V1beta2BackendSpecForProviderResourceGroupNameSelectorPolic
 }
 
 /// <summary>Selector for a ResourceGroup in azure to populate resourceGroupName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderResourceGroupNameSelector
 {
@@ -483,7 +483,7 @@ public partial class V1beta2BackendSpecForProviderResourceGroupNameSelector
     public V1beta2BackendSpecForProviderResourceGroupNameSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderServiceFabricClusterServerX509Name
 {
@@ -496,8 +496,8 @@ public partial class V1beta2BackendSpecForProviderServiceFabricClusterServerX509
     public string? Name { get; set; }
 }
 
-/// <summary>A service_fabric_cluster block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A service_fabric_cluster block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderServiceFabricCluster
 {
@@ -521,13 +521,13 @@ public partial class V1beta2BackendSpecForProviderServiceFabricCluster
     [JsonPropertyName("serverCertificateThumbprints")]
     public IList<string>? ServerCertificateThumbprints { get; set; }
 
-    /// <summary>One or more server_x509_name blocks as documented below.</summary>
+    /// <summary>One or more server_x509_name blocks as defined below.</summary>
     [JsonPropertyName("serverX509Name")]
     public IList<V1beta2BackendSpecForProviderServiceFabricClusterServerX509Name>? ServerX509Name { get; set; }
 }
 
-/// <summary>A tls block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A tls block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProviderTls
 {
@@ -540,7 +540,7 @@ public partial class V1beta2BackendSpecForProviderTls
     public bool? ValidateCertificateName { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecForProvider
 {
@@ -560,7 +560,7 @@ public partial class V1beta2BackendSpecForProvider
     [JsonPropertyName("circuitBreakerRule")]
     public V1beta2BackendSpecForProviderCircuitBreakerRule? CircuitBreakerRule { get; set; }
 
-    /// <summary>A credentials block as documented below.</summary>
+    /// <summary>A credentials block as defined below.</summary>
     [JsonPropertyName("credentials")]
     public V1beta2BackendSpecForProviderCredentials? Credentials { get; set; }
 
@@ -572,7 +572,7 @@ public partial class V1beta2BackendSpecForProvider
     [JsonPropertyName("protocol")]
     public string? Protocol { get; set; }
 
-    /// <summary>A proxy block as documented below.</summary>
+    /// <summary>A proxy block as defined below.</summary>
     [JsonPropertyName("proxy")]
     public V1beta2BackendSpecForProviderProxy? Proxy { get; set; }
 
@@ -592,7 +592,7 @@ public partial class V1beta2BackendSpecForProvider
     [JsonPropertyName("resourceId")]
     public string? ResourceId { get; set; }
 
-    /// <summary>A service_fabric_cluster block as documented below.</summary>
+    /// <summary>A service_fabric_cluster block as defined below.</summary>
     [JsonPropertyName("serviceFabricCluster")]
     public V1beta2BackendSpecForProviderServiceFabricCluster? ServiceFabricCluster { get; set; }
 
@@ -600,7 +600,7 @@ public partial class V1beta2BackendSpecForProvider
     [JsonPropertyName("title")]
     public string? Title { get; set; }
 
-    /// <summary>A tls block as documented below.</summary>
+    /// <summary>A tls block as defined below.</summary>
     [JsonPropertyName("tls")]
     public V1beta2BackendSpecForProviderTls? Tls { get; set; }
 
@@ -609,7 +609,7 @@ public partial class V1beta2BackendSpecForProvider
     public string? Url { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecInitProviderCircuitBreakerRuleFailureConditionStatusCodeRange
 {
@@ -623,7 +623,7 @@ public partial class V1beta2BackendSpecInitProviderCircuitBreakerRuleFailureCond
 }
 
 /// <summary>A failure_condition block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecInitProviderCircuitBreakerRuleFailureCondition
 {
@@ -649,11 +649,11 @@ public partial class V1beta2BackendSpecInitProviderCircuitBreakerRuleFailureCond
 }
 
 /// <summary>A circuit_breaker_rule block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecInitProviderCircuitBreakerRule
 {
-    /// <summary>Specifies whether the circuit breaker should honor Retry-After requests. Defaults to false.</summary>
+    /// <summary>Specifies whether the circuit breaker should honour Retry-After requests. Defaults to false.</summary>
     [JsonPropertyName("acceptRetryAfterEnabled")]
     public bool? AcceptRetryAfterEnabled { get; set; }
 
@@ -671,7 +671,7 @@ public partial class V1beta2BackendSpecInitProviderCircuitBreakerRule
 }
 
 /// <summary>An authorization block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecInitProviderCredentialsAuthorization
 {
@@ -684,8 +684,8 @@ public partial class V1beta2BackendSpecInitProviderCredentialsAuthorization
     public string? Scheme { get; set; }
 }
 
-/// <summary>A credentials block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A credentials block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecInitProviderCredentials
 {
@@ -707,7 +707,7 @@ public partial class V1beta2BackendSpecInitProviderCredentials
 }
 
 /// <summary>The password to connect to the proxy server.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecInitProviderProxyPasswordSecretRef
 {
@@ -724,8 +724,8 @@ public partial class V1beta2BackendSpecInitProviderProxyPasswordSecretRef
     public required string Namespace { get; set; }
 }
 
-/// <summary>A proxy block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A proxy block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecInitProviderProxy
 {
@@ -742,7 +742,7 @@ public partial class V1beta2BackendSpecInitProviderProxy
     public string? Username { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecInitProviderServiceFabricClusterServerX509Name
 {
@@ -755,8 +755,8 @@ public partial class V1beta2BackendSpecInitProviderServiceFabricClusterServerX50
     public string? Name { get; set; }
 }
 
-/// <summary>A service_fabric_cluster block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A service_fabric_cluster block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecInitProviderServiceFabricCluster
 {
@@ -780,13 +780,13 @@ public partial class V1beta2BackendSpecInitProviderServiceFabricCluster
     [JsonPropertyName("serverCertificateThumbprints")]
     public IList<string>? ServerCertificateThumbprints { get; set; }
 
-    /// <summary>One or more server_x509_name blocks as documented below.</summary>
+    /// <summary>One or more server_x509_name blocks as defined below.</summary>
     [JsonPropertyName("serverX509Name")]
     public IList<V1beta2BackendSpecInitProviderServiceFabricClusterServerX509Name>? ServerX509Name { get; set; }
 }
 
-/// <summary>A tls block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A tls block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecInitProviderTls
 {
@@ -811,7 +811,7 @@ public partial class V1beta2BackendSpecInitProviderTls
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecInitProvider
 {
@@ -819,7 +819,7 @@ public partial class V1beta2BackendSpecInitProvider
     [JsonPropertyName("circuitBreakerRule")]
     public V1beta2BackendSpecInitProviderCircuitBreakerRule? CircuitBreakerRule { get; set; }
 
-    /// <summary>A credentials block as documented below.</summary>
+    /// <summary>A credentials block as defined below.</summary>
     [JsonPropertyName("credentials")]
     public V1beta2BackendSpecInitProviderCredentials? Credentials { get; set; }
 
@@ -831,7 +831,7 @@ public partial class V1beta2BackendSpecInitProvider
     [JsonPropertyName("protocol")]
     public string? Protocol { get; set; }
 
-    /// <summary>A proxy block as documented below.</summary>
+    /// <summary>A proxy block as defined below.</summary>
     [JsonPropertyName("proxy")]
     public V1beta2BackendSpecInitProviderProxy? Proxy { get; set; }
 
@@ -839,7 +839,7 @@ public partial class V1beta2BackendSpecInitProvider
     [JsonPropertyName("resourceId")]
     public string? ResourceId { get; set; }
 
-    /// <summary>A service_fabric_cluster block as documented below.</summary>
+    /// <summary>A service_fabric_cluster block as defined below.</summary>
     [JsonPropertyName("serviceFabricCluster")]
     public V1beta2BackendSpecInitProviderServiceFabricCluster? ServiceFabricCluster { get; set; }
 
@@ -847,7 +847,7 @@ public partial class V1beta2BackendSpecInitProvider
     [JsonPropertyName("title")]
     public string? Title { get; set; }
 
-    /// <summary>A tls block as documented below.</summary>
+    /// <summary>A tls block as defined below.</summary>
     [JsonPropertyName("tls")]
     public V1beta2BackendSpecInitProviderTls? Tls { get; set; }
 
@@ -860,7 +860,7 @@ public partial class V1beta2BackendSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2BackendSpecManagementPoliciesEnum>))]
 public enum V1beta2BackendSpecManagementPoliciesEnum
 {
@@ -884,7 +884,7 @@ public enum V1beta2BackendSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2BackendSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1beta2BackendSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -900,7 +900,7 @@ public enum V1beta2BackendSpecProviderConfigRefPolicyResolutionEnum
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2BackendSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1beta2BackendSpecProviderConfigRefPolicyResolveEnum
 {
@@ -911,7 +911,7 @@ public enum V1beta2BackendSpecProviderConfigRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecProviderConfigRefPolicy
 {
@@ -939,7 +939,7 @@ public partial class V1beta2BackendSpecProviderConfigRefPolicy
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecProviderConfigRef
 {
@@ -958,7 +958,7 @@ public partial class V1beta2BackendSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpecWriteConnectionSecretToRef
 {
@@ -972,7 +972,7 @@ public partial class V1beta2BackendSpecWriteConnectionSecretToRef
 }
 
 /// <summary>BackendSpec defines the desired state of Backend</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendSpec
 {
@@ -1039,7 +1039,7 @@ public partial class V1beta2BackendSpec
     public V1beta2BackendSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendStatusAtProviderCircuitBreakerRuleFailureConditionStatusCodeRange
 {
@@ -1053,7 +1053,7 @@ public partial class V1beta2BackendStatusAtProviderCircuitBreakerRuleFailureCond
 }
 
 /// <summary>A failure_condition block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendStatusAtProviderCircuitBreakerRuleFailureCondition
 {
@@ -1079,11 +1079,11 @@ public partial class V1beta2BackendStatusAtProviderCircuitBreakerRuleFailureCond
 }
 
 /// <summary>A circuit_breaker_rule block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendStatusAtProviderCircuitBreakerRule
 {
-    /// <summary>Specifies whether the circuit breaker should honor Retry-After requests. Defaults to false.</summary>
+    /// <summary>Specifies whether the circuit breaker should honour Retry-After requests. Defaults to false.</summary>
     [JsonPropertyName("acceptRetryAfterEnabled")]
     public bool? AcceptRetryAfterEnabled { get; set; }
 
@@ -1101,7 +1101,7 @@ public partial class V1beta2BackendStatusAtProviderCircuitBreakerRule
 }
 
 /// <summary>An authorization block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendStatusAtProviderCredentialsAuthorization
 {
@@ -1114,8 +1114,8 @@ public partial class V1beta2BackendStatusAtProviderCredentialsAuthorization
     public string? Scheme { get; set; }
 }
 
-/// <summary>A credentials block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A credentials block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendStatusAtProviderCredentials
 {
@@ -1136,8 +1136,8 @@ public partial class V1beta2BackendStatusAtProviderCredentials
     public IDictionary<string, string>? Query { get; set; }
 }
 
-/// <summary>A proxy block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A proxy block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendStatusAtProviderProxy
 {
@@ -1150,7 +1150,7 @@ public partial class V1beta2BackendStatusAtProviderProxy
     public string? Username { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendStatusAtProviderServiceFabricClusterServerX509Name
 {
@@ -1163,8 +1163,8 @@ public partial class V1beta2BackendStatusAtProviderServiceFabricClusterServerX50
     public string? Name { get; set; }
 }
 
-/// <summary>A service_fabric_cluster block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A service_fabric_cluster block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendStatusAtProviderServiceFabricCluster
 {
@@ -1188,13 +1188,13 @@ public partial class V1beta2BackendStatusAtProviderServiceFabricCluster
     [JsonPropertyName("serverCertificateThumbprints")]
     public IList<string>? ServerCertificateThumbprints { get; set; }
 
-    /// <summary>One or more server_x509_name blocks as documented below.</summary>
+    /// <summary>One or more server_x509_name blocks as defined below.</summary>
     [JsonPropertyName("serverX509Name")]
     public IList<V1beta2BackendStatusAtProviderServiceFabricClusterServerX509Name>? ServerX509Name { get; set; }
 }
 
-/// <summary>A tls block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A tls block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendStatusAtProviderTls
 {
@@ -1207,7 +1207,7 @@ public partial class V1beta2BackendStatusAtProviderTls
     public bool? ValidateCertificateName { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendStatusAtProvider
 {
@@ -1219,7 +1219,7 @@ public partial class V1beta2BackendStatusAtProvider
     [JsonPropertyName("circuitBreakerRule")]
     public V1beta2BackendStatusAtProviderCircuitBreakerRule? CircuitBreakerRule { get; set; }
 
-    /// <summary>A credentials block as documented below.</summary>
+    /// <summary>A credentials block as defined below.</summary>
     [JsonPropertyName("credentials")]
     public V1beta2BackendStatusAtProviderCredentials? Credentials { get; set; }
 
@@ -1235,7 +1235,7 @@ public partial class V1beta2BackendStatusAtProvider
     [JsonPropertyName("protocol")]
     public string? Protocol { get; set; }
 
-    /// <summary>A proxy block as documented below.</summary>
+    /// <summary>A proxy block as defined below.</summary>
     [JsonPropertyName("proxy")]
     public V1beta2BackendStatusAtProviderProxy? Proxy { get; set; }
 
@@ -1247,7 +1247,7 @@ public partial class V1beta2BackendStatusAtProvider
     [JsonPropertyName("resourceId")]
     public string? ResourceId { get; set; }
 
-    /// <summary>A service_fabric_cluster block as documented below.</summary>
+    /// <summary>A service_fabric_cluster block as defined below.</summary>
     [JsonPropertyName("serviceFabricCluster")]
     public V1beta2BackendStatusAtProviderServiceFabricCluster? ServiceFabricCluster { get; set; }
 
@@ -1255,7 +1255,7 @@ public partial class V1beta2BackendStatusAtProvider
     [JsonPropertyName("title")]
     public string? Title { get; set; }
 
-    /// <summary>A tls block as documented below.</summary>
+    /// <summary>A tls block as defined below.</summary>
     [JsonPropertyName("tls")]
     public V1beta2BackendStatusAtProviderTls? Tls { get; set; }
 
@@ -1265,7 +1265,7 @@ public partial class V1beta2BackendStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendStatusConditions
 {
@@ -1308,7 +1308,7 @@ public partial class V1beta2BackendStatusConditions
 }
 
 /// <summary>BackendStatus defines the observed state of Backend.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2BackendStatus
 {
@@ -1338,7 +1338,7 @@ public partial class V1beta2BackendStatus
 }
 
 /// <summary>Backend is the Schema for the Backends API. Manages a backend within an API Management Service.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta2Backend : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta2BackendSpec>, IStatus<V1beta2BackendStatus?>

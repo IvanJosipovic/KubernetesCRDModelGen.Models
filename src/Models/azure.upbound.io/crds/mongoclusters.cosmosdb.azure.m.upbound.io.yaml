@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: mongoclusters.cosmosdb.azure.m.upbound.io
 spec:
   group: cosmosdb.azure.m.upbound.io
@@ -81,6 +81,9 @@ spec:
                   computeTier:
                     description: The compute tier to assign to the MongoDB Cluster. Possible values are Free, M10, M20, M25, M30, M40, M50, M60, M80, and M200.
                     type: string
+                  cosmosDbNetworkBypassEnabled:
+                    description: Whether Cosmos DB network bypass is enabled for the MongoDB Cluster. Defaults to false.
+                    type: boolean
                   createMode:
                     description: The creation mode for the MongoDB Cluster. Possible values are Default, GeoReplica and PointInTimeRestore. Defaults to Default. Changing this forces a new resource to be created.
                     type: string
@@ -387,7 +390,7 @@ spec:
                     description: The size of the data disk space for the MongoDB Cluster.
                     type: number
                   storageType:
-                    description: The storage type for the MongoDB Cluster. Possible values are PremiumSSD and PremiumSSDv2. Defaults to PremiumSSD. Changing this forces a new resource to be created.
+                    description: The storage type for the MongoDB Cluster. Possible values are PremiumSSD and PremiumSSDv2. Changing this forces a new resource to be created.
                     type: string
                   tags:
                     additionalProperties:
@@ -436,6 +439,9 @@ spec:
                   computeTier:
                     description: The compute tier to assign to the MongoDB Cluster. Possible values are Free, M10, M20, M25, M30, M40, M50, M60, M80, and M200.
                     type: string
+                  cosmosDbNetworkBypassEnabled:
+                    description: Whether Cosmos DB network bypass is enabled for the MongoDB Cluster. Defaults to false.
+                    type: boolean
                   createMode:
                     description: The creation mode for the MongoDB Cluster. Possible values are Default, GeoReplica and PointInTimeRestore. Defaults to Default. Changing this forces a new resource to be created.
                     type: string
@@ -660,7 +666,7 @@ spec:
                     description: The size of the data disk space for the MongoDB Cluster.
                     type: number
                   storageType:
-                    description: The storage type for the MongoDB Cluster. Possible values are PremiumSSD and PremiumSSDv2. Defaults to PremiumSSD. Changing this forces a new resource to be created.
+                    description: The storage type for the MongoDB Cluster. Possible values are PremiumSSD and PremiumSSDv2. Changing this forces a new resource to be created.
                     type: string
                   tags:
                     additionalProperties:
@@ -750,6 +756,9 @@ spec:
                   computeTier:
                     description: The compute tier to assign to the MongoDB Cluster. Possible values are Free, M10, M20, M25, M30, M40, M50, M60, M80, and M200.
                     type: string
+                  cosmosDbNetworkBypassEnabled:
+                    description: Whether Cosmos DB network bypass is enabled for the MongoDB Cluster. Defaults to false.
+                    type: boolean
                   createMode:
                     description: The creation mode for the MongoDB Cluster. Possible values are Default, GeoReplica and PointInTimeRestore. Defaults to Default. Changing this forces a new resource to be created.
                     type: string
@@ -822,7 +831,7 @@ spec:
                     description: The size of the data disk space for the MongoDB Cluster.
                     type: number
                   storageType:
-                    description: The storage type for the MongoDB Cluster. Possible values are PremiumSSD and PremiumSSDv2. Defaults to PremiumSSD. Changing this forces a new resource to be created.
+                    description: The storage type for the MongoDB Cluster. Possible values are PremiumSSD and PremiumSSDv2. Changing this forces a new resource to be created.
                     type: string
                   tags:
                     additionalProperties:

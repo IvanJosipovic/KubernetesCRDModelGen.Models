@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: rolemanagementpolicies.authorization.azure.upbound.io
 spec:
   group: authorization.azure.upbound.io
@@ -122,7 +122,7 @@ spec:
                         type: boolean
                       requireTicketInfo:
                         description: |-
-                          Is ticket information requrired during activation of the role.
+                          Is ticket information required during activation of the role.
                           Whether ticket information is required during activation
                         type: boolean
                       requiredConditionalAccessAuthenticationContext:
@@ -185,7 +185,7 @@ spec:
                     properties:
                       activeAssignments:
                         description: |-
-                          A notification_target block as defined below to configure notfications on active role assignments.
+                          A notification_target block as defined below to configure notifications on active role assignments.
                           Notifications about active assignments
                         properties:
                           adminNotifications:
@@ -639,7 +639,7 @@ spec:
                         type: boolean
                       requireTicketInfo:
                         description: |-
-                          Is ticket information requrired during activation of the role.
+                          Is ticket information required during activation of the role.
                           Whether ticket information is required during activation
                         type: boolean
                       requiredConditionalAccessAuthenticationContext:
@@ -702,7 +702,7 @@ spec:
                     properties:
                       activeAssignments:
                         description: |-
-                          A notification_target block as defined below to configure notfications on active role assignments.
+                          A notification_target block as defined below to configure notifications on active role assignments.
                           Notifications about active assignments
                         properties:
                           adminNotifications:
@@ -1234,7 +1234,7 @@ spec:
                         type: boolean
                       requireTicketInfo:
                         description: |-
-                          Is ticket information requrired during activation of the role.
+                          Is ticket information required during activation of the role.
                           Whether ticket information is required during activation
                         type: boolean
                       requiredConditionalAccessAuthenticationContext:
@@ -1310,7 +1310,7 @@ spec:
                     properties:
                       activeAssignments:
                         description: |-
-                          A notification_target block as defined below to configure notfications on active role assignments.
+                          A notification_target block as defined below to configure notifications on active role assignments.
                           Notifications about active assignments
                         properties:
                           adminNotifications:

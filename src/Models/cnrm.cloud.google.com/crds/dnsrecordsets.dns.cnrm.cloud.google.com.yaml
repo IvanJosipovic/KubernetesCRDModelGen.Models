@@ -15,6 +15,7 @@ spec:
     kind: DNSRecordSet
     categories:
     - gcp
+    listKind: DNSRecordSetList
     plural: dnsrecordsets
     shortNames:
     - gcpdnsrecordset
@@ -42,25 +43,20 @@ spec:
     name: v1beta1
     schema:
       openAPIV3Schema:
+        description: DNSRecordSet is the Schema for the dns API
         properties:
           apiVersion:
-            description: 'apiVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#resources'
+            description: 'APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources'
             type: string
           kind:
-            description: 'kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#types-kinds'
+            description: 'Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds'
             type: string
           metadata:
             type: object
           spec:
-            oneOf:
-            - required:
-              - rrdatas
-            - required:
-              - rrdatasRefs
-            - required:
-              - routingPolicy
             properties:
               managedZoneRef:
+                description: DNSManagedZoneRef is a reference to a DNSManagedZone.
                 oneOf:
                 - not:
                     required:
@@ -77,13 +73,13 @@ spec:
                   - external
                 properties:
                   external:
-                    description: 'Allowed value: The `name` field of a `DNSManagedZone` resource.'
+                    description: A reference to an externally managed DNSManagedZone resource. Should be in the format "projects/{{projectID}}/managedZones/{{zone_number}}".
                     type: string
                   name:
-                    description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                    description: The name of a DNSManagedZone resource.
                     type: string
                   namespace:
-                    description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                    description: The namespace of a DNSManagedZone resource.
                     type: string
                 type: object
               name:
@@ -102,11 +98,17 @@ spec:
                         healthCheckedTargets:
                           description: For A and AAAA types only. The list of targets to be health checked. These can be specified along with `rrdatas` within this item.
                           properties:
+                            externalEndpoints:
+                              description: The Internet IP addresses to be health checked.
+                              items:
+                                type: string
+                              type: array
                             internalLoadBalancers:
                               description: The list of internal load balancers to health check.
                               items:
                                 properties:
                                   ipAddressRef:
+                                    description: ComputeAddressRef is a reference to a GCP ComputeAddress.
                                     oneOf:
                                     - not:
                                         required:
@@ -123,13 +125,13 @@ spec:
                                       - external
                                     properties:
                                       external:
-                                        description: 'Allowed value: The `address` field of a `ComputeAddress` resource.'
+                                        description: A reference to an externally managed ComputeAddress resource. Should be in the format "projects/{{projectID}}/global/addresses/{{addressID}}" or "projects/{{projectID}}/regions/{{region}}/addresses/{{addressID}}".
                                         type: string
                                       name:
-                                        description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                        description: The name of a ComputeAddress resource.
                                         type: string
                                       namespace:
-                                        description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                        description: The namespace of a ComputeAddress resource.
                                         type: string
                                     type: object
                                   ipProtocol:
@@ -139,6 +141,7 @@ spec:
                                     description: 'The type of load balancer. This value is case-sensitive. Possible values: ["regionalL4ilb", "regionalL7ilb", "globalL7ilb"].'
                                     type: string
                                   networkRef:
+                                    description: ComputeNetworkRef is a reference to a GCP ComputeNetwork.
                                     oneOf:
                                     - not:
                                         required:
@@ -155,19 +158,20 @@ spec:
                                       - external
                                     properties:
                                       external:
-                                        description: 'Allowed value: The `selfLink` field of a `ComputeNetwork` resource.'
+                                        description: A reference to an externally managed ComputeNetwork resource. Should be in the format "projects/{{projectID}}/global/networks/{{networkID}}".
                                         type: string
                                       name:
-                                        description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                        description: The name of a ComputeNetwork resource.
                                         type: string
                                       namespace:
-                                        description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                        description: The namespace of a ComputeNetwork resource.
                                         type: string
                                     type: object
                                   port:
                                     description: The configured port of the load balancer.
                                     type: string
                                   projectRef:
+                                    description: ProjectRef is a reference to a GCP Project.
                                     oneOf:
                                     - not:
                                         required:
@@ -184,13 +188,13 @@ spec:
                                       - external
                                     properties:
                                       external:
-                                        description: 'Allowed value: The `name` field of a `Project` resource.'
+                                        description: The `projectID` field of a project, when not managed by Config Connector.
                                         type: string
                                       name:
-                                        description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                        description: The `name` field of a `Project` resource.
                                         type: string
                                       namespace:
-                                        description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                        description: The `namespace` field of a `Project` resource.
                                         type: string
                                     type: object
                                   regionRef:
@@ -210,13 +214,13 @@ spec:
                                       - external
                                     properties:
                                       external:
-                                        description: 'Allowed value: The `location` field of a `ComputeForwardingRule` resource.'
+                                        description: The compute region name, when not managed by Config Connector.
                                         type: string
                                       name:
-                                        description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                        description: Name of a ComputeRegion object.
                                         type: string
                                       namespace:
-                                        description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                        description: Namespace of a ComputeRegion object
                                         type: string
                                     type: object
                                 required:
@@ -228,8 +232,6 @@ spec:
                                 - projectRef
                                 type: object
                               type: array
-                          required:
-                          - internalLoadBalancers
                           type: object
                         location:
                           description: The location name defined in Google Cloud.
@@ -242,15 +244,12 @@ spec:
                                 - external
                               required:
                               - name
-                              - kind
                             - not:
                                 anyOf:
                                 - required:
                                   - name
                                 - required:
                                   - namespace
-                                - required:
-                                  - kind
                               required:
                               - external
                             properties:
@@ -272,6 +271,32 @@ spec:
                       - location
                       type: object
                     type: array
+                  healthCheckRef:
+                    oneOf:
+                    - not:
+                        required:
+                        - external
+                      required:
+                      - name
+                    - not:
+                        anyOf:
+                        - required:
+                          - name
+                        - required:
+                          - namespace
+                      required:
+                      - external
+                    properties:
+                      external:
+                        description: The compute health check name, when not managed by Config Connector.
+                        type: string
+                      name:
+                        description: Name of a ComputeHealthCheck object.
+                        type: string
+                      namespace:
+                        description: Namespace of a ComputeHealthCheck object
+                        type: string
+                    type: object
                   primaryBackup:
                     description: The configuration for a primary-backup policy with global to regional failover. Queries are responded to with the global primary targets, but if none of the primary targets are healthy, then we fallback to a regional failover policy.
                     properties:
@@ -282,11 +307,17 @@ spec:
                             healthCheckedTargets:
                               description: For A and AAAA types only. The list of targets to be health checked. These can be specified along with `rrdatas` within this item.
                               properties:
+                                externalEndpoints:
+                                  description: The Internet IP addresses to be health checked.
+                                  items:
+                                    type: string
+                                  type: array
                                 internalLoadBalancers:
                                   description: The list of internal load balancers to health check.
                                   items:
                                     properties:
                                       ipAddressRef:
+                                        description: ComputeAddressRef is a reference to a GCP ComputeAddress.
                                         oneOf:
                                         - not:
                                             required:
@@ -303,13 +334,13 @@ spec:
                                           - external
                                         properties:
                                           external:
-                                            description: 'Allowed value: The `address` field of a `ComputeAddress` resource.'
+                                            description: A reference to an externally managed ComputeAddress resource. Should be in the format "projects/{{projectID}}/global/addresses/{{addressID}}" or "projects/{{projectID}}/regions/{{region}}/addresses/{{addressID}}".
                                             type: string
                                           name:
-                                            description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                            description: The name of a ComputeAddress resource.
                                             type: string
                                           namespace:
-                                            description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                            description: The namespace of a ComputeAddress resource.
                                             type: string
                                         type: object
                                       ipProtocol:
@@ -319,6 +350,7 @@ spec:
                                         description: 'The type of load balancer. This value is case-sensitive. Possible values: ["regionalL4ilb", "regionalL7ilb", "globalL7ilb"].'
                                         type: string
                                       networkRef:
+                                        description: ComputeNetworkRef is a reference to a GCP ComputeNetwork.
                                         oneOf:
                                         - not:
                                             required:
@@ -335,19 +367,20 @@ spec:
                                           - external
                                         properties:
                                           external:
-                                            description: 'Allowed value: The `selfLink` field of a `ComputeNetwork` resource.'
+                                            description: A reference to an externally managed ComputeNetwork resource. Should be in the format "projects/{{projectID}}/global/networks/{{networkID}}".
                                             type: string
                                           name:
-                                            description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                            description: The name of a ComputeNetwork resource.
                                             type: string
                                           namespace:
-                                            description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                            description: The namespace of a ComputeNetwork resource.
                                             type: string
                                         type: object
                                       port:
                                         description: The configured port of the load balancer.
                                         type: string
                                       projectRef:
+                                        description: ProjectRef is a reference to a GCP Project.
                                         oneOf:
                                         - not:
                                             required:
@@ -364,13 +397,13 @@ spec:
                                           - external
                                         properties:
                                           external:
-                                            description: 'Allowed value: The `name` field of a `Project` resource.'
+                                            description: The `projectID` field of a project, when not managed by Config Connector.
                                             type: string
                                           name:
-                                            description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                            description: The `name` field of a `Project` resource.
                                             type: string
                                           namespace:
-                                            description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                            description: The `namespace` field of a `Project` resource.
                                             type: string
                                         type: object
                                       regionRef:
@@ -390,13 +423,13 @@ spec:
                                           - external
                                         properties:
                                           external:
-                                            description: 'Allowed value: The `location` field of a `ComputeForwardingRule` resource.'
+                                            description: The compute region name, when not managed by Config Connector.
                                             type: string
                                           name:
-                                            description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                            description: Name of a ComputeRegion object.
                                             type: string
                                           namespace:
-                                            description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                            description: Namespace of a ComputeRegion object
                                             type: string
                                         type: object
                                     required:
@@ -408,8 +441,6 @@ spec:
                                     - projectRef
                                     type: object
                                   type: array
-                              required:
-                              - internalLoadBalancers
                               type: object
                             location:
                               description: The location name defined in Google Cloud.
@@ -434,6 +465,9 @@ spec:
                                   external:
                                     description: 'Allowed value: The `address` field of a `ComputeAddress` resource.'
                                     type: string
+                                  kind:
+                                    description: 'Kind of the referent. Allowed values: ComputeAddress'
+                                    type: string
                                   name:
                                     description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
                                     type: string
@@ -452,11 +486,17 @@ spec:
                       primary:
                         description: The list of global primary targets to be health checked.
                         properties:
+                          externalEndpoints:
+                            description: The Internet IP addresses to be health checked.
+                            items:
+                              type: string
+                            type: array
                           internalLoadBalancers:
                             description: The list of internal load balancers to health check.
                             items:
                               properties:
                                 ipAddressRef:
+                                  description: ComputeAddressRef is a reference to a GCP ComputeAddress.
                                   oneOf:
                                   - not:
                                       required:
@@ -473,13 +513,13 @@ spec:
                                     - external
                                   properties:
                                     external:
-                                      description: 'Allowed value: The `address` field of a `ComputeAddress` resource.'
+                                      description: A reference to an externally managed ComputeAddress resource. Should be in the format "projects/{{projectID}}/global/addresses/{{addressID}}" or "projects/{{projectID}}/regions/{{region}}/addresses/{{addressID}}".
                                       type: string
                                     name:
-                                      description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                      description: The name of a ComputeAddress resource.
                                       type: string
                                     namespace:
-                                      description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                      description: The namespace of a ComputeAddress resource.
                                       type: string
                                   type: object
                                 ipProtocol:
@@ -489,6 +529,7 @@ spec:
                                   description: 'The type of load balancer. This value is case-sensitive. Possible values: ["regionalL4ilb", "regionalL7ilb", "globalL7ilb"].'
                                   type: string
                                 networkRef:
+                                  description: ComputeNetworkRef is a reference to a GCP ComputeNetwork.
                                   oneOf:
                                   - not:
                                       required:
@@ -505,19 +546,20 @@ spec:
                                     - external
                                   properties:
                                     external:
-                                      description: 'Allowed value: The `selfLink` field of a `ComputeNetwork` resource.'
+                                      description: A reference to an externally managed ComputeNetwork resource. Should be in the format "projects/{{projectID}}/global/networks/{{networkID}}".
                                       type: string
                                     name:
-                                      description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                      description: The name of a ComputeNetwork resource.
                                       type: string
                                     namespace:
-                                      description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                      description: The namespace of a ComputeNetwork resource.
                                       type: string
                                   type: object
                                 port:
                                   description: The configured port of the load balancer.
                                   type: string
                                 projectRef:
+                                  description: ProjectRef is a reference to a GCP Project.
                                   oneOf:
                                   - not:
                                       required:
@@ -534,13 +576,13 @@ spec:
                                     - external
                                   properties:
                                     external:
-                                      description: 'Allowed value: The `name` field of a `Project` resource.'
+                                      description: The `projectID` field of a project, when not managed by Config Connector.
                                       type: string
                                     name:
-                                      description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                      description: The `name` field of a `Project` resource.
                                       type: string
                                     namespace:
-                                      description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                      description: The `namespace` field of a `Project` resource.
                                       type: string
                                   type: object
                                 regionRef:
@@ -560,13 +602,13 @@ spec:
                                     - external
                                   properties:
                                     external:
-                                      description: 'Allowed value: The `location` field of a `ComputeForwardingRule` resource.'
+                                      description: The compute region name, when not managed by Config Connector.
                                       type: string
                                     name:
-                                      description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                      description: Name of a ComputeRegion object.
                                       type: string
                                     namespace:
-                                      description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                      description: Namespace of a ComputeRegion object
                                       type: string
                                   type: object
                               required:
@@ -578,8 +620,6 @@ spec:
                               - projectRef
                               type: object
                             type: array
-                        required:
-                        - internalLoadBalancers
                         type: object
                       trickleRatio:
                         description: Specifies the percentage of traffic to send to the backup targets even when the primary targets are healthy.
@@ -595,11 +635,17 @@ spec:
                         healthCheckedTargets:
                           description: The list of targets to be health checked. Note that if DNSSEC is enabled for this zone, only one of `rrdatas` or `health_checked_targets` can be set.
                           properties:
+                            externalEndpoints:
+                              description: The Internet IP addresses to be health checked.
+                              items:
+                                type: string
+                              type: array
                             internalLoadBalancers:
                               description: The list of internal load balancers to health check.
                               items:
                                 properties:
                                   ipAddressRef:
+                                    description: ComputeAddressRef is a reference to a GCP ComputeAddress.
                                     oneOf:
                                     - not:
                                         required:
@@ -616,13 +662,13 @@ spec:
                                       - external
                                     properties:
                                       external:
-                                        description: 'Allowed value: The `address` field of a `ComputeAddress` resource.'
+                                        description: A reference to an externally managed ComputeAddress resource. Should be in the format "projects/{{projectID}}/global/addresses/{{addressID}}" or "projects/{{projectID}}/regions/{{region}}/addresses/{{addressID}}".
                                         type: string
                                       name:
-                                        description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                        description: The name of a ComputeAddress resource.
                                         type: string
                                       namespace:
-                                        description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                        description: The namespace of a ComputeAddress resource.
                                         type: string
                                     type: object
                                   ipProtocol:
@@ -632,6 +678,7 @@ spec:
                                     description: 'The type of load balancer. This value is case-sensitive. Possible values: ["regionalL4ilb", "regionalL7ilb", "globalL7ilb"].'
                                     type: string
                                   networkRef:
+                                    description: ComputeNetworkRef is a reference to a GCP ComputeNetwork.
                                     oneOf:
                                     - not:
                                         required:
@@ -648,19 +695,20 @@ spec:
                                       - external
                                     properties:
                                       external:
-                                        description: 'Allowed value: The `selfLink` field of a `ComputeNetwork` resource.'
+                                        description: A reference to an externally managed ComputeNetwork resource. Should be in the format "projects/{{projectID}}/global/networks/{{networkID}}".
                                         type: string
                                       name:
-                                        description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                        description: The name of a ComputeNetwork resource.
                                         type: string
                                       namespace:
-                                        description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                        description: The namespace of a ComputeNetwork resource.
                                         type: string
                                     type: object
                                   port:
                                     description: The configured port of the load balancer.
                                     type: string
                                   projectRef:
+                                    description: ProjectRef is a reference to a GCP Project.
                                     oneOf:
                                     - not:
                                         required:
@@ -677,13 +725,13 @@ spec:
                                       - external
                                     properties:
                                       external:
-                                        description: 'Allowed value: The `name` field of a `Project` resource.'
+                                        description: The `projectID` field of a project, when not managed by Config Connector.
                                         type: string
                                       name:
-                                        description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                        description: The `name` field of a `Project` resource.
                                         type: string
                                       namespace:
-                                        description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                        description: The `namespace` field of a `Project` resource.
                                         type: string
                                     type: object
                                   regionRef:
@@ -703,13 +751,13 @@ spec:
                                       - external
                                     properties:
                                       external:
-                                        description: 'Allowed value: The `location` field of a `ComputeForwardingRule` resource.'
+                                        description: The compute region name, when not managed by Config Connector.
                                         type: string
                                       name:
-                                        description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                                        description: Name of a ComputeRegion object.
                                         type: string
                                       namespace:
-                                        description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                                        description: Namespace of a ComputeRegion object
                                         type: string
                                     type: object
                                 required:
@@ -721,8 +769,6 @@ spec:
                                 - projectRef
                                 type: object
                               type: array
-                          required:
-                          - internalLoadBalancers
                           type: object
                         rrdatasRefs:
                           items:
@@ -732,15 +778,12 @@ spec:
                                 - external
                               required:
                               - name
-                              - kind
                             - not:
                                 anyOf:
                                 - required:
                                   - name
                                 - required:
                                   - namespace
-                                - required:
-                                  - kind
                               required:
                               - external
                             properties:
@@ -779,15 +822,12 @@ spec:
                       - external
                     required:
                     - name
-                    - kind
                   - not:
                       anyOf:
                       - required:
                         - name
                       - required:
                         - namespace
-                      - required:
-                        - kind
                     required:
                     - external
                   properties:
@@ -807,6 +847,7 @@ spec:
                 type: array
               ttl:
                 description: The time-to-live of this record set (seconds).
+                format: int64
                 type: integer
               type:
                 description: The DNS record set type.
@@ -819,7 +860,7 @@ spec:
           status:
             properties:
               conditions:
-                description: Conditions represent the latest available observation of the resource's current state.
+                description: Conditions represent the latest available observations of the DNSRecordSet's current state.
                 items:
                   properties:
                     lastTransitionTime:
@@ -841,6 +882,7 @@ spec:
                 type: array
               observedGeneration:
                 description: ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.
+                format: int64
                 type: integer
             type: object
         required:
@@ -850,9 +892,3 @@ spec:
     storage: true
     subresources:
       status: {}
-status:
-  acceptedNames:
-    kind: ""
-    plural: ""
-  conditions: []
-  storedVersions: []

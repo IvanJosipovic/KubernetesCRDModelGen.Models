@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.dataplex.cnrm.cloud.google.com;
 /// <summary>DataplexZone is the Schema for the DataplexZone API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DataplexZoneList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1DataplexZone>
@@ -38,7 +38,7 @@ public partial class V1alpha1DataplexZoneList : IKubernetesObject<V1ListMeta>, I
 }
 
 /// <summary>Optional. Configuration for CSV data.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataplexZoneSpecDiscoverySpecCsvOptions
 {
@@ -60,7 +60,7 @@ public partial class V1alpha1DataplexZoneSpecDiscoverySpecCsvOptions
 }
 
 /// <summary>Optional. Configuration for Json data.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataplexZoneSpecDiscoverySpecJsonOptions
 {
@@ -74,7 +74,7 @@ public partial class V1alpha1DataplexZoneSpecDiscoverySpecJsonOptions
 }
 
 /// <summary>Optional. Specification of the discovery feature applied to data in this zone.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataplexZoneSpecDiscoverySpec
 {
@@ -98,13 +98,24 @@ public partial class V1alpha1DataplexZoneSpecDiscoverySpec
     [JsonPropertyName("jsonOptions")]
     public V1alpha1DataplexZoneSpecDiscoverySpecJsonOptions? JsonOptions { get; set; }
 
-    /// <summary>Optional. Cron schedule (https://en.wikipedia.org/wiki/Cron) for running discovery periodically. Successive discovery runs must be scheduled at least 60 minutes apart. The default value is to run discovery every 60 minutes. To explicitly set a timezone to the cron tab, apply a prefix in the cron tab: &quot;CRON_TZ=${IANA_TIME_ZONE}&quot; or TZ=${IANA_TIME_ZONE}&quot;. The ${IANA_TIME_ZONE} may only be a valid string from IANA time zone database. For example, `CRON_TZ=America/New_York 1 * * * *`, or `TZ=America/New_York 1 * * * *`.</summary>
+    /// <summary>
+    /// Optional. Cron schedule (https://en.wikipedia.org/wiki/Cron) for
+    ///  running discovery periodically. Successive discovery runs must be
+    ///  scheduled at least 60 minutes apart. The default value is to run
+    ///  discovery every 60 minutes.
+    /// 
+    ///  To explicitly set a timezone to the cron tab, apply a prefix in the
+    ///  cron tab: &quot;CRON_TZ=${IANA_TIME_ZONE}&quot; or TZ=${IANA_TIME_ZONE}&quot;.
+    ///  The ${IANA_TIME_ZONE} may only be a valid string from IANA time zone
+    ///  database. For example, `CRON_TZ=America/New_York 1 * * * *`, or
+    ///  `TZ=America/New_York 1 * * * *`.
+    /// </summary>
     [JsonPropertyName("schedule")]
     public string? Schedule { get; set; }
 }
 
 /// <summary>Reference to the parent DataplexLake that owns this Zone.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataplexZoneSpecLakeRef
 {
@@ -122,7 +133,7 @@ public partial class V1alpha1DataplexZoneSpecLakeRef
 }
 
 /// <summary>Required. Specification of the resources that are referenced by the assets within this zone.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataplexZoneSpecResourceSpec
 {
@@ -132,7 +143,7 @@ public partial class V1alpha1DataplexZoneSpecResourceSpec
 }
 
 /// <summary>DataplexZoneSpec defines the desired state of DataplexZone</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataplexZoneSpec
 {
@@ -147,10 +158,6 @@ public partial class V1alpha1DataplexZoneSpec
     /// <summary>Optional. User friendly display name.</summary>
     [JsonPropertyName("displayName")]
     public string? DisplayName { get; set; }
-
-    /// <summary>Optional. User defined labels for the zone.</summary>
-    [JsonPropertyName("labels")]
-    public IDictionary<string, string>? Labels { get; set; }
 
     /// <summary>Reference to the parent DataplexLake that owns this Zone.</summary>
     [JsonPropertyName("lakeRef")]
@@ -169,7 +176,7 @@ public partial class V1alpha1DataplexZoneSpec
     public required string Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataplexZoneStatusConditions
 {
@@ -195,7 +202,7 @@ public partial class V1alpha1DataplexZoneStatusConditions
 }
 
 /// <summary>Output only. Aggregated status of the underlying assets of the zone.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataplexZoneStatusObservedStateAssetStatus
 {
@@ -213,7 +220,7 @@ public partial class V1alpha1DataplexZoneStatusObservedStateAssetStatus
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataplexZoneStatusObservedState
 {
@@ -239,7 +246,7 @@ public partial class V1alpha1DataplexZoneStatusObservedState
 }
 
 /// <summary>DataplexZoneStatus defines the config connector machine state of DataplexZone</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataplexZoneStatus
 {
@@ -261,7 +268,7 @@ public partial class V1alpha1DataplexZoneStatus
 }
 
 /// <summary>DataplexZone is the Schema for the DataplexZone API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DataplexZone : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1DataplexZoneSpec>, IStatus<V1alpha1DataplexZoneStatus?>

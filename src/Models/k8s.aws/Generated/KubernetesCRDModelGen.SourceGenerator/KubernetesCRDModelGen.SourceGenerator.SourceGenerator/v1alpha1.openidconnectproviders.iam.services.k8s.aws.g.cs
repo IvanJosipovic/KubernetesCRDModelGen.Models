@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.iam.services.k8s.aws;
 /// <summary>OpenIDConnectProvider is the Schema for the OpenIDConnectProviders API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1OpenIDConnectProviderList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1OpenIDConnectProvider>
@@ -43,7 +43,7 @@ public partial class V1alpha1OpenIDConnectProviderList : IKubernetesObject<V1Lis
 /// resources (https://docs.aws.amazon.com/IAM/latest/UserGuide/id_tags.html)
 /// in the IAM User Guide.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OpenIDConnectProviderSpecTags
 {
@@ -55,7 +55,7 @@ public partial class V1alpha1OpenIDConnectProviderSpecTags
 }
 
 /// <summary>OpenIDConnectProviderSpec defines the desired state of OpenIDConnectProvider.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OpenIDConnectProviderSpec
 {
@@ -110,6 +110,10 @@ public partial class V1alpha1OpenIDConnectProviderSpec
     /// For more information about obtaining the OIDC provider thumbprint, see Obtaining
     /// the thumbprint for an OpenID Connect provider (https://docs.aws.amazon.com/IAM/latest/UserGuide/identity-providers-oidc-obtain-thumbprint.html)
     /// in the IAM user Guide.
+    /// 
+    /// If your OIDC provider&apos;s discovery endpoint and JWKS endpoint (jwks_uri) use
+    /// different certificates or hosts, include the thumbprints for both endpoints
+    /// in this list.
     /// </summary>
     [JsonPropertyName("thumbprints")]
     public IList<string>? Thumbprints { get; set; }
@@ -135,7 +139,7 @@ public partial class V1alpha1OpenIDConnectProviderSpec
 /// that is used to contain resource sync state, account ownership,
 /// constructed ARN for the resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OpenIDConnectProviderStatusAckResourceMetadata
 {
@@ -172,7 +176,7 @@ public partial class V1alpha1OpenIDConnectProviderStatusAckResourceMetadata
 /// controllers to indicate terminal states  of the CR and its backend AWS
 /// service API resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OpenIDConnectProviderStatusConditions
 {
@@ -206,7 +210,7 @@ public partial class V1alpha1OpenIDConnectProviderStatusConditions
 }
 
 /// <summary>OpenIDConnectProviderStatus defines the observed state of OpenIDConnectProvider</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OpenIDConnectProviderStatus
 {
@@ -229,7 +233,7 @@ public partial class V1alpha1OpenIDConnectProviderStatus
 }
 
 /// <summary>OpenIDConnectProvider is the Schema for the OpenIDConnectProviders API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1OpenIDConnectProvider : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1OpenIDConnectProviderSpec?>, IStatus<V1alpha1OpenIDConnectProviderStatus?>

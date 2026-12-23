@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: windowswebapps.web.azure.m.upbound.io
 spec:
   group: web.azure.m.upbound.io
@@ -803,6 +803,9 @@ spec:
                   enabled:
                     description: Should the Windows Web App be enabled? Defaults to true.
                     type: boolean
+                  endToEndTlsEncryptionEnabled:
+                    description: Whether to enable end-to-end TLS encryption. Defaults to false.
+                    type: boolean
                   ftpPublishBasicAuthenticationEnabled:
                     description: Should the default FTP Basic Authentication publishing profile be enabled. Defaults to true.
                     type: boolean
@@ -1121,7 +1124,7 @@ spec:
                             description: The version of Java to use when current_stack is set to java.
                             type: string
                           nodeVersion:
-                            description: The version of node to use when current_stack is set to node. Possible values are ~12, ~14, ~16, ~18, ~20 and ~22.
+                            description: The version of node to use when current_stack is set to node. Possible values are ~12, ~14, ~16, ~18, ~20, ~22 and ~24.
                             type: string
                           phpVersion:
                             description: The version of PHP to use when current_stack is set to php. Possible values are 7.1, 7.4 and Off.
@@ -1708,7 +1711,7 @@ spec:
                     description: Whether backup and restore operations over the linked virtual network are enabled. Defaults to false.
                     type: boolean
                   virtualNetworkImagePullEnabled:
-                    description: Whether traffic for the image pull should be routed over the virtual network.
+                    description: Whether traffic for the image pull should be routed over the virtual network. Defaults to false.
                     type: boolean
                   virtualNetworkSubnetId:
                     description: The subnet id which will be used by this Web App for regional virtual network integration.
@@ -2564,6 +2567,9 @@ spec:
                   enabled:
                     description: Should the Windows Web App be enabled? Defaults to true.
                     type: boolean
+                  endToEndTlsEncryptionEnabled:
+                    description: Whether to enable end-to-end TLS encryption. Defaults to false.
+                    type: boolean
                   ftpPublishBasicAuthenticationEnabled:
                     description: Should the default FTP Basic Authentication publishing profile be enabled. Defaults to true.
                     type: boolean
@@ -2802,7 +2808,7 @@ spec:
                             description: The version of Java to use when current_stack is set to java.
                             type: string
                           nodeVersion:
-                            description: The version of node to use when current_stack is set to node. Possible values are ~12, ~14, ~16, ~18, ~20 and ~22.
+                            description: The version of node to use when current_stack is set to node. Possible values are ~12, ~14, ~16, ~18, ~20, ~22 and ~24.
                             type: string
                           phpVersion:
                             description: The version of PHP to use when current_stack is set to php. Possible values are 7.1, 7.4 and Off.
@@ -3391,7 +3397,7 @@ spec:
                     description: Whether backup and restore operations over the linked virtual network are enabled. Defaults to false.
                     type: boolean
                   virtualNetworkImagePullEnabled:
-                    description: Whether traffic for the image pull should be routed over the virtual network.
+                    description: Whether traffic for the image pull should be routed over the virtual network. Defaults to false.
                     type: boolean
                   virtualNetworkSubnetId:
                     description: The subnet id which will be used by this Web App for regional virtual network integration.
@@ -4227,6 +4233,9 @@ spec:
                   enabled:
                     description: Should the Windows Web App be enabled? Defaults to true.
                     type: boolean
+                  endToEndTlsEncryptionEnabled:
+                    description: Whether to enable end-to-end TLS encryption. Defaults to false.
+                    type: boolean
                   ftpPublishBasicAuthenticationEnabled:
                     description: Should the default FTP Basic Authentication publishing profile be enabled. Defaults to true.
                     type: boolean
@@ -4394,7 +4403,7 @@ spec:
                             description: The version of Java to use when current_stack is set to java.
                             type: string
                           nodeVersion:
-                            description: The version of node to use when current_stack is set to node. Possible values are ~12, ~14, ~16, ~18, ~20 and ~22.
+                            description: The version of node to use when current_stack is set to node. Possible values are ~12, ~14, ~16, ~18, ~20, ~22 and ~24.
                             type: string
                           phpVersion:
                             description: The version of PHP to use when current_stack is set to php. Possible values are 7.1, 7.4 and Off.
@@ -4820,7 +4829,7 @@ spec:
                     description: Whether backup and restore operations over the linked virtual network are enabled. Defaults to false.
                     type: boolean
                   virtualNetworkImagePullEnabled:
-                    description: Whether traffic for the image pull should be routed over the virtual network.
+                    description: Whether traffic for the image pull should be routed over the virtual network. Defaults to false.
                     type: boolean
                   virtualNetworkSubnetId:
                     description: The subnet id which will be used by this Web App for regional virtual network integration.

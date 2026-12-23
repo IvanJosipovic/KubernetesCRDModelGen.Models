@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.firestore.cnrm.cloud.google.com;
 /// <summary>FirestoreDatabase is the Schema for the FirestoreDatabase API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1FirestoreDatabaseList : IKubernetesObject<V1ListMeta>, IItems<V1beta1FirestoreDatabase>
@@ -38,7 +38,7 @@ public partial class V1beta1FirestoreDatabaseList : IKubernetesObject<V1ListMeta
 }
 
 /// <summary>Immutable. The Project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FirestoreDatabaseSpecProjectRef
 {
@@ -60,13 +60,17 @@ public partial class V1beta1FirestoreDatabaseSpecProjectRef
 }
 
 /// <summary>FirestoreDatabaseSpec defines the desired state of FirestoreDatabase</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FirestoreDatabaseSpec
 {
     /// <summary>The concurrency control mode to use for this database. See https://cloud.google.com/firestore/docs/reference/rest/v1/projects.databases#concurrencymode for more info.</summary>
     [JsonPropertyName("concurrencyMode")]
     public string? ConcurrencyMode { get; set; }
+
+    /// <summary>State of delete protection for the database.</summary>
+    [JsonPropertyName("deleteProtectionState")]
+    public string? DeleteProtectionState { get; set; }
 
     /// <summary>The location of the database. Available locations are listed at https://cloud.google.com/firestore/docs/locations.</summary>
     [JsonPropertyName("locationID")]
@@ -83,9 +87,13 @@ public partial class V1beta1FirestoreDatabaseSpec
     /// <summary>The FirestoreDatabase name. If not given, the metadata.name will be used.</summary>
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
+
+    /// <summary>The type of the database. See https://cloud.google.com/datastore/docs/firestore-or-datastore for information about how to choose.</summary>
+    [JsonPropertyName("type")]
+    public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FirestoreDatabaseStatusConditions
 {
@@ -111,7 +119,7 @@ public partial class V1beta1FirestoreDatabaseStatusConditions
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FirestoreDatabaseStatusObservedState
 {
@@ -173,7 +181,7 @@ public partial class V1beta1FirestoreDatabaseStatusObservedState
 }
 
 /// <summary>FirestoreDatabaseStatus defines the config connector machine state of FirestoreDatabase</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FirestoreDatabaseStatus
 {
@@ -195,7 +203,7 @@ public partial class V1beta1FirestoreDatabaseStatus
 }
 
 /// <summary>FirestoreDatabase is the Schema for the FirestoreDatabase API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1FirestoreDatabase : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1FirestoreDatabaseSpec?>, IStatus<V1beta1FirestoreDatabaseStatus?>

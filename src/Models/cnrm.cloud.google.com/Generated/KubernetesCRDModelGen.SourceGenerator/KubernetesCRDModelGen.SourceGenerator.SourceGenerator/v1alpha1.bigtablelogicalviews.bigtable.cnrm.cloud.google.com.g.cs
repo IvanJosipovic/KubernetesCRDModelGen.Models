@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.bigtable.cnrm.cloud.google.com;
 /// <summary>BigtableLogicalView is the Schema for the BigtableLogicalView API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1BigtableLogicalViewList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1BigtableLogicalView>
@@ -37,8 +37,8 @@ public partial class V1alpha1BigtableLogicalViewList : IKubernetesObject<V1ListM
     public required IList<V1alpha1BigtableLogicalView> Items { get; set; }
 }
 
-/// <summary>InstanceRef defines the resource reference to BigtableInstance, which &quot;External&quot; field holds the GCP identifier for the KRM object.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>InstanceRef is a reference to a BigtableInstance.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableLogicalViewSpecInstanceRef
 {
@@ -56,7 +56,7 @@ public partial class V1alpha1BigtableLogicalViewSpecInstanceRef
 }
 
 /// <summary>BigtableLogicalViewSpec defines a state of BigtableLogicalView</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableLogicalViewSpec
 {
@@ -64,7 +64,7 @@ public partial class V1alpha1BigtableLogicalViewSpec
     [JsonPropertyName("deletionProtection")]
     public bool? DeletionProtection { get; set; }
 
-    /// <summary>InstanceRef defines the resource reference to BigtableInstance, which &quot;External&quot; field holds the GCP identifier for the KRM object.</summary>
+    /// <summary>InstanceRef is a reference to a BigtableInstance.</summary>
     [JsonPropertyName("instanceRef")]
     public required V1alpha1BigtableLogicalViewSpecInstanceRef InstanceRef { get; set; }
 
@@ -77,7 +77,7 @@ public partial class V1alpha1BigtableLogicalViewSpec
     public string? ResourceID { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableLogicalViewStatusConditions
 {
@@ -102,15 +102,8 @@ public partial class V1alpha1BigtableLogicalViewStatusConditions
     public string? Type { get; set; }
 }
 
-/// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1BigtableLogicalViewStatusObservedState
-{
-}
-
 /// <summary>BigtableLogicalViewStatus defines the config connector machine state of BigtableLogicalView</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableLogicalViewStatus
 {
@@ -129,14 +122,10 @@ public partial class V1alpha1BigtableLogicalViewStatus
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
     public long? ObservedGeneration { get; set; }
-
-    /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-    [JsonPropertyName("observedState")]
-    public V1alpha1BigtableLogicalViewStatusObservedState? ObservedState { get; set; }
 }
 
 /// <summary>BigtableLogicalView is the Schema for the BigtableLogicalView API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1BigtableLogicalView : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1BigtableLogicalViewSpec>, IStatus<V1alpha1BigtableLogicalViewStatus?>

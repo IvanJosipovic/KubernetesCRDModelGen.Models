@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.composer.cnrm.cloud.google.com;
 /// <summary>ComposerEnvironment is the Schema for the ComposerEnvironment API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ComposerEnvironmentList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1ComposerEnvironment>
@@ -38,7 +38,7 @@ public partial class V1alpha1ComposerEnvironmentList : IKubernetesObject<V1ListM
 }
 
 /// <summary>Optional. The retention policy for airflow metadata database.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigDataRetentionConfigAirflowMetadataRetentionConfig
 {
@@ -52,7 +52,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigDataRetentionConfigAir
 }
 
 /// <summary>Optional. The configuration settings for task logs retention</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigDataRetentionConfigTaskLogsRetentionConfig
 {
@@ -62,7 +62,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigDataRetentionConfigTas
 }
 
 /// <summary>Optional. The configuration setting for Airflow database data retention mechanism.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigDataRetentionConfig
 {
@@ -76,7 +76,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigDataRetentionConfig
 }
 
 /// <summary>Optional. The configuration settings for Cloud SQL instance used internally by Apache Airflow software.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigDatabaseConfig
 {
@@ -90,25 +90,25 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigDatabaseConfig
 }
 
 /// <summary>Optional. Customer-managed Encryption Key available through Google&apos;s Key Management Service. Cannot be updated. If not specified, Google-managed key will be used.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigEncryptionConfigKmsKeyRef
 {
-    /// <summary>A reference to an externally managed KMSCryptoKey. Should be in the format `projects/[kms_project_id]/locations/[region]/keyRings/[key_ring_id]/cryptoKeys/[key]`.</summary>
+    /// <summary>A reference to an externally managed KMSCryptoKey resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `name` of a `KMSCryptoKey` resource.</summary>
+    /// <summary>The name of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `namespace` of a `KMSCryptoKey` resource.</summary>
+    /// <summary>The namespace of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Optional. The encryption options for the Cloud Composer environment and its dependencies. Cannot be updated.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigEncryptionConfig
 {
@@ -134,7 +134,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigEncryptionConfig
 ///  applied. By default, maintenance windows are from 00:00:00 to 04:00:00
 ///  (GMT) on Friday, Saturday, and Sunday every week.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigMaintenanceWindow
 {
@@ -151,7 +151,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigMaintenanceWindow
     public string? StartTime { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigMasterAuthorizedNetworksConfigCidrBlocks
 {
@@ -165,7 +165,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigMasterAuthorizedNetwor
 }
 
 /// <summary>Optional. The configuration options for GKE cluster master authorized networks. By default master authorized networks feature is: - in case of private environment: enabled with no external networks allowlisted. - in case of public environment: disabled.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigMasterAuthorizedNetworksConfig
 {
@@ -191,11 +191,11 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigMasterAuthorizedNetwor
 ///  This field is supported for Cloud Composer environments in versions
 ///  composer-3.*.*-airflow-*.*.* and newer.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigNodeConfigComposerNetworkAttachmentRef
 {
-    /// <summary>The value of an externally managed ComputeNetworkAttachment resource in the form &quot;projects/{{project}}/regions/{{region}}/networkAttachments/{{name}}&quot;.</summary>
+    /// <summary>A reference to an externally managed ComputeNetworkAttachment resource. Should be in the format &quot;projects/{{projectID}}/regions/{{region}}/networkAttachments/{{networkattachmentID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -209,7 +209,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigNodeConfigComposerNetw
 }
 
 /// <summary>Optional. The configuration for controlling how IPs are allocated in the GKE cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigNodeConfigIpAllocationPolicy
 {
@@ -300,25 +300,25 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigNodeConfigIpAllocation
 ///  [Shared VPC](/vpc/docs/shared-vpc) subnetwork requirements, see
 ///  `nodeConfig.subnetwork`.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigNodeConfigNetworkRef
 {
-    /// <summary>A reference to an externally-managed Compute Network resource. Should be in the format `projects/{{projectID}}/global/networks/{{network}}`.</summary>
+    /// <summary>A reference to an externally managed ComputeNetwork resource. Should be in the format &quot;projects/{{projectID}}/global/networks/{{networkID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `name` field of a `ComputeNetwork` resource.</summary>
+    /// <summary>The name of a ComputeNetwork resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `namespace` field of a `ComputeNetwork` resource.</summary>
+    /// <summary>The namespace of a ComputeNetwork resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Optional. The Google Cloud Platform Service Account to be used by the node VMs. If a service account is not specified, the &quot;default&quot; Compute Engine service account is used. Cannot be updated.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigNodeConfigServiceAccountRef
 {
@@ -346,25 +346,25 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigNodeConfigServiceAccou
 ///  and the subnetwork must belong to the enclosing environment&apos;s project and
 ///  location.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigNodeConfigSubnetworkRef
 {
-    /// <summary>The ComputeSubnetwork selflink of form &quot;projects/{{project}}/regions/{{region}}/subnetworks/{{name}}&quot;, when not managed by Config Connector.</summary>
+    /// <summary>A reference to an externally managed ComputeSubnetwork resource. Should be in the format &quot;projects/{{projectID}}/regions/{{region}}/subnetworks/{{subnetworkID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `name` field of a `ComputeSubnetwork` resource.</summary>
+    /// <summary>The name of a ComputeSubnetwork resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `namespace` field of a `ComputeSubnetwork` resource.</summary>
+    /// <summary>The namespace of a ComputeSubnetwork resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Optional. The configuration used for the Kubernetes Engine cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigNodeConfig
 {
@@ -524,25 +524,25 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigNodeConfig
 }
 
 /// <summary>Optional. When specified, the environment will use Private Service Connect instead of VPC peerings to connect to Cloud SQL in the Tenant Project, and the PSC endpoint in the Customer Project will use an IP address from this subnetwork.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigPrivateEnvironmentConfigCloudComposerConnectionSubnetworkRef
 {
-    /// <summary>The ComputeSubnetwork selflink of form &quot;projects/{{project}}/regions/{{region}}/subnetworks/{{name}}&quot;, when not managed by Config Connector.</summary>
+    /// <summary>A reference to an externally managed ComputeSubnetwork resource. Should be in the format &quot;projects/{{projectID}}/regions/{{region}}/subnetworks/{{subnetworkID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `name` field of a `ComputeSubnetwork` resource.</summary>
+    /// <summary>The name of a ComputeSubnetwork resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `namespace` field of a `ComputeSubnetwork` resource.</summary>
+    /// <summary>The namespace of a ComputeSubnetwork resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Optional. Configuration for the network connections configuration in the environment.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigPrivateEnvironmentConfigNetworkingConfig
 {
@@ -552,7 +552,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigPrivateEnvironmentConf
 }
 
 /// <summary>Optional. Configuration for the private GKE cluster for a Private IP Cloud Composer environment.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigPrivateEnvironmentConfigPrivateClusterConfig
 {
@@ -566,7 +566,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigPrivateEnvironmentConf
 }
 
 /// <summary>Optional. The configuration used for the Private IP Cloud Composer environment.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigPrivateEnvironmentConfig
 {
@@ -634,7 +634,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigPrivateEnvironmentConf
 }
 
 /// <summary>Optional. The configuration for scheduled snapshot creation mechanism.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigRecoveryConfigScheduledSnapshotsConfig
 {
@@ -661,7 +661,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigRecoveryConfigSchedule
 ///  This field is supported for Cloud Composer environments in versions
 ///  composer-2.*.*-airflow-*.*.* and newer.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigRecoveryConfig
 {
@@ -671,7 +671,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigRecoveryConfig
 }
 
 /// <summary>Optional. The configuration for Cloud Data Lineage integration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigSoftwareConfigCloudDataLineageIntegration
 {
@@ -681,7 +681,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigSoftwareConfigCloudDat
 }
 
 /// <summary>Optional. The configuration settings for software inside the environment.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigSoftwareConfig
 {
@@ -813,7 +813,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigSoftwareConfig
 }
 
 /// <summary>Optional. The configuration settings for the Airflow web server App Engine instance.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigWebServerConfig
 {
@@ -822,7 +822,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigWebServerConfig
     public string? MachineType { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigWebServerNetworkAccessControlAllowedIPRanges
 {
@@ -845,7 +845,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigWebServerNetworkAccess
 }
 
 /// <summary>Optional. The network-level access control policy for the Airflow web server. If unspecified, no network-level access restrictions will be applied.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigWebServerNetworkAccessControl
 {
@@ -860,7 +860,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigWebServerNetworkAccess
 ///  This field is supported for Cloud Composer environments in versions
 ///  composer-3-airflow-*.*.*-build.* and newer.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfigDagProcessor
 {
@@ -882,7 +882,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfigDagProc
 }
 
 /// <summary>Optional. Resources used by Airflow schedulers.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfigScheduler
 {
@@ -904,7 +904,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfigSchedul
 }
 
 /// <summary>Optional. Resources used by Airflow triggerers.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfigTriggerer
 {
@@ -922,7 +922,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfigTrigger
 }
 
 /// <summary>Optional. Resources used by Airflow web server.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfigWebServer
 {
@@ -940,7 +940,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfigWebServ
 }
 
 /// <summary>Optional. Resources used by Airflow workers.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfigWorker
 {
@@ -973,7 +973,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfigWorker
 ///  This field is supported for Cloud Composer environments in versions
 ///  composer-2.*.*-airflow-*.*.* and newer.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfig
 {
@@ -1004,7 +1004,7 @@ public partial class V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfig
 }
 
 /// <summary>Optional. Configuration parameters for this environment.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecConfig
 {
@@ -1113,8 +1113,8 @@ public partial class V1alpha1ComposerEnvironmentSpecConfig
     public V1alpha1ComposerEnvironmentSpecConfigWorkloadsConfig? WorkloadsConfig { get; set; }
 }
 
-/// <summary>Immutable. The Project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>The Project that this resource belongs to.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecProjectRef
 {
@@ -1136,11 +1136,11 @@ public partial class V1alpha1ComposerEnvironmentSpecProjectRef
 }
 
 /// <summary>Optional. The name of the Cloud Storage bucket used by the environment. No `gs://` prefix.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecStorageConfigBucketRef
 {
-    /// <summary>A reference to an externally-managed StorageBucket resource.</summary>
+    /// <summary>A reference to an externally managed StorageBucket resource. Should be in the format &quot;projects/{{projectID}}/buckets/{{bucketID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -1154,7 +1154,7 @@ public partial class V1alpha1ComposerEnvironmentSpecStorageConfigBucketRef
 }
 
 /// <summary>Optional. Storage configuration for this environment.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpecStorageConfig
 {
@@ -1164,7 +1164,7 @@ public partial class V1alpha1ComposerEnvironmentSpecStorageConfig
 }
 
 /// <summary>ComposerEnvironmentSpec defines the desired state of ComposerEnvironment</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentSpec
 {
@@ -1185,11 +1185,11 @@ public partial class V1alpha1ComposerEnvironmentSpec
     [JsonPropertyName("labels")]
     public IDictionary<string, string>? Labels { get; set; }
 
-    /// <summary>Immutable. The name of the location where the Environment will be created. Required.</summary>
+    /// <summary>The location that this resource belongs to.</summary>
     [JsonPropertyName("location")]
     public required string Location { get; set; }
 
-    /// <summary>Immutable. The Project that this resource belongs to.</summary>
+    /// <summary>The Project that this resource belongs to.</summary>
     [JsonPropertyName("projectRef")]
     public required V1alpha1ComposerEnvironmentSpecProjectRef ProjectRef { get; set; }
 
@@ -1202,7 +1202,7 @@ public partial class V1alpha1ComposerEnvironmentSpec
     public V1alpha1ComposerEnvironmentSpecStorageConfig? StorageConfig { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentStatusConditions
 {
@@ -1228,7 +1228,7 @@ public partial class V1alpha1ComposerEnvironmentStatusConditions
 }
 
 /// <summary>Optional. Configuration for the private GKE cluster for a Private IP Cloud Composer environment.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentStatusObservedStateConfigPrivateEnvironmentConfigPrivateClusterConfig
 {
@@ -1238,7 +1238,7 @@ public partial class V1alpha1ComposerEnvironmentStatusObservedStateConfigPrivate
 }
 
 /// <summary>Optional. The configuration used for the Private IP Cloud Composer environment.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentStatusObservedStateConfigPrivateEnvironmentConfig
 {
@@ -1267,7 +1267,7 @@ public partial class V1alpha1ComposerEnvironmentStatusObservedStateConfigPrivate
 }
 
 /// <summary>Optional. Configuration parameters for this environment.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentStatusObservedStateConfig
 {
@@ -1293,7 +1293,7 @@ public partial class V1alpha1ComposerEnvironmentStatusObservedStateConfig
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentStatusObservedState
 {
@@ -1319,7 +1319,7 @@ public partial class V1alpha1ComposerEnvironmentStatusObservedState
 }
 
 /// <summary>ComposerEnvironmentStatus defines the config connector machine state of ComposerEnvironment</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComposerEnvironmentStatus
 {
@@ -1341,7 +1341,7 @@ public partial class V1alpha1ComposerEnvironmentStatus
 }
 
 /// <summary>ComposerEnvironment is the Schema for the ComposerEnvironment API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ComposerEnvironment : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1ComposerEnvironmentSpec>, IStatus<V1alpha1ComposerEnvironmentStatus?>

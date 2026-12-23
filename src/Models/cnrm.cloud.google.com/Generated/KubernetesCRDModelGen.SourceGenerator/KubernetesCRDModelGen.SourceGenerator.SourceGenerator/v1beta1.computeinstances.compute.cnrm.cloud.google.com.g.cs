@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.compute.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ComputeInstance is the Schema for the ComputeInstance API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ComputeInstanceList : IKubernetesObject<V1ListMeta>, IItems<V1beta1ComputeInstance>
@@ -37,7 +38,7 @@ public partial class V1beta1ComputeInstanceList : IKubernetesObject<V1ListMeta>,
 }
 
 /// <summary>Controls for advanced machine-related behavior features.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecAdvancedMachineFeatures
 {
@@ -47,15 +48,15 @@ public partial class V1beta1ComputeInstanceSpecAdvancedMachineFeatures
 
     /// <summary>The number of threads per physical core. To disable simultaneous multithreading (SMT) set this to 1. If unset, the maximum number of threads supported per core by the underlying processor is assumed.</summary>
     [JsonPropertyName("threadsPerCore")]
-    public int? ThreadsPerCore { get; set; }
+    public long? ThreadsPerCore { get; set; }
 
     /// <summary>The number of physical cores to expose to an instance. Multiply by the number of threads per core to compute the total number of virtual CPUs to expose to the instance. If unset, the number of cores is inferred from the instance\&apos;s nominal CPU count and the underlying platform\&apos;s SMT width.</summary>
     [JsonPropertyName("visibleCoreCount")]
-    public int? VisibleCoreCount { get; set; }
+    public long? VisibleCoreCount { get; set; }
 }
 
 /// <summary>Reference to a value with the given key in the given Secret in the resource&apos;s namespace.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecAttachedDiskDiskEncryptionKeyRawValueFromSecretKeyRef
 {
@@ -69,7 +70,7 @@ public partial class V1beta1ComputeInstanceSpecAttachedDiskDiskEncryptionKeyRawV
 }
 
 /// <summary>Source for the field&apos;s value. Cannot be used if &apos;value&apos; is specified.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecAttachedDiskDiskEncryptionKeyRawValueFrom
 {
@@ -79,7 +80,7 @@ public partial class V1beta1ComputeInstanceSpecAttachedDiskDiskEncryptionKeyRawV
 }
 
 /// <summary>A 256-bit customer-supplied encryption key, encoded in RFC 4648 base64 to encrypt this disk. Only one of kms_key_self_link and disk_encryption_key_raw may be set.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecAttachedDiskDiskEncryptionKeyRaw
 {
@@ -92,11 +93,11 @@ public partial class V1beta1ComputeInstanceSpecAttachedDiskDiskEncryptionKeyRaw
     public V1beta1ComputeInstanceSpecAttachedDiskDiskEncryptionKeyRawValueFrom? ValueFrom { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecAttachedDiskKmsKeyRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `KMSCryptoKey` resource.</summary>
+    /// <summary>The external name of the referenced resource</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -109,11 +110,11 @@ public partial class V1beta1ComputeInstanceSpecAttachedDiskKmsKeyRef
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecAttachedDiskSourceDiskRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `ComputeDisk` resource.</summary>
+    /// <summary>The external name of the referenced resource</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -126,7 +127,7 @@ public partial class V1beta1ComputeInstanceSpecAttachedDiskSourceDiskRef
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecAttachedDisk
 {
@@ -154,7 +155,7 @@ public partial class V1beta1ComputeInstanceSpecAttachedDisk
 }
 
 /// <summary>Reference to a value with the given key in the given Secret in the resource&apos;s namespace.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecBootDiskDiskEncryptionKeyRawValueFromSecretKeyRef
 {
@@ -168,7 +169,7 @@ public partial class V1beta1ComputeInstanceSpecBootDiskDiskEncryptionKeyRawValue
 }
 
 /// <summary>Source for the field&apos;s value. Cannot be used if &apos;value&apos; is specified.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecBootDiskDiskEncryptionKeyRawValueFrom
 {
@@ -178,7 +179,7 @@ public partial class V1beta1ComputeInstanceSpecBootDiskDiskEncryptionKeyRawValue
 }
 
 /// <summary>Immutable. A 256-bit customer-supplied encryption key, encoded in RFC 4648 base64 to encrypt this disk. Only one of kms_key_self_link and disk_encryption_key_raw may be set.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecBootDiskDiskEncryptionKeyRaw
 {
@@ -192,11 +193,11 @@ public partial class V1beta1ComputeInstanceSpecBootDiskDiskEncryptionKeyRaw
 }
 
 /// <summary>Immutable. The image from which to initialize this disk.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecBootDiskInitializeParamsSourceImageRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `ComputeImage` resource.</summary>
+    /// <summary>The external name of the referenced resource</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -210,7 +211,7 @@ public partial class V1beta1ComputeInstanceSpecBootDiskInitializeParamsSourceIma
 }
 
 /// <summary>Immutable. Parameters with which a disk was created alongside the instance.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecBootDiskInitializeParams
 {
@@ -224,7 +225,7 @@ public partial class V1beta1ComputeInstanceSpecBootDiskInitializeParams
 
     /// <summary>Immutable. The size of the image in gigabytes.</summary>
     [JsonPropertyName("size")]
-    public int? Size { get; set; }
+    public long? Size { get; set; }
 
     /// <summary>Immutable. The image from which to initialize this disk.</summary>
     [JsonPropertyName("sourceImageRef")]
@@ -235,11 +236,11 @@ public partial class V1beta1ComputeInstanceSpecBootDiskInitializeParams
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecBootDiskKmsKeyRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `KMSCryptoKey` resource.</summary>
+    /// <summary>The external name of the referenced resource</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -253,11 +254,11 @@ public partial class V1beta1ComputeInstanceSpecBootDiskKmsKeyRef
 }
 
 /// <summary>Immutable. The source disk used to create this disk.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecBootDiskSourceDiskRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `ComputeDisk` resource.</summary>
+    /// <summary>The external name of the referenced resource</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -271,7 +272,7 @@ public partial class V1beta1ComputeInstanceSpecBootDiskSourceDiskRef
 }
 
 /// <summary>Immutable. The boot disk for the instance.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecBootDisk
 {
@@ -308,7 +309,7 @@ public partial class V1beta1ComputeInstanceSpecBootDisk
 }
 
 /// <summary>Immutable. The Confidential VM config being used by the instance.  on_host_maintenance has to be set to TERMINATE or this will fail to create.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecConfidentialInstanceConfig
 {
@@ -317,24 +318,24 @@ public partial class V1beta1ComputeInstanceSpecConfidentialInstanceConfig
     public required bool EnableConfidentialCompute { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecGuestAccelerator
 {
     /// <summary>Immutable. The number of the guest accelerator cards exposed to this instance.</summary>
     [JsonPropertyName("count")]
-    public required int Count { get; set; }
+    public required long Count { get; set; }
 
     /// <summary>Immutable. The accelerator type resource exposed to this instance. E.g. nvidia-tesla-t4.</summary>
     [JsonPropertyName("type")]
     public required string Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecInstanceTemplateRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `ComputeInstanceTemplate` resource.</summary>
+    /// <summary>The external name of the referenced resource</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -347,7 +348,7 @@ public partial class V1beta1ComputeInstanceSpecInstanceTemplateRef
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecMetadata
 {
@@ -358,11 +359,11 @@ public partial class V1beta1ComputeInstanceSpecMetadata
     public required string Value { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecNetworkInterfaceAccessConfigNatIpRef
 {
-    /// <summary>Allowed value: The `address` field of a `ComputeAddress` resource.</summary>
+    /// <summary>The external name of the referenced resource</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -375,7 +376,7 @@ public partial class V1beta1ComputeInstanceSpecNetworkInterfaceAccessConfigNatIp
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecNetworkInterfaceAccessConfig
 {
@@ -391,7 +392,7 @@ public partial class V1beta1ComputeInstanceSpecNetworkInterfaceAccessConfig
     public string? PublicPtrDomainName { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecNetworkInterfaceAliasIpRange
 {
@@ -404,7 +405,7 @@ public partial class V1beta1ComputeInstanceSpecNetworkInterfaceAliasIpRange
     public string? SubnetworkRangeName { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecNetworkInterfaceIpv6AccessConfig
 {
@@ -429,15 +430,15 @@ public partial class V1beta1ComputeInstanceSpecNetworkInterfaceIpv6AccessConfig
     public string? PublicPtrDomainName { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecNetworkInterfaceNetworkIpRef
 {
-    /// <summary>Allowed value: The `address` field of a `ComputeAddress` resource.</summary>
+    /// <summary>The external name of the referenced resource</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Kind of the referent. Allowed values: ComputeAddress</summary>
+    /// <summary>Kind of the referent.</summary>
     [JsonPropertyName("kind")]
     public string? Kind { get; set; }
 
@@ -450,11 +451,11 @@ public partial class V1beta1ComputeInstanceSpecNetworkInterfaceNetworkIpRef
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecNetworkInterfaceNetworkRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `ComputeNetwork` resource.</summary>
+    /// <summary>The external name of the referenced resource</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -467,11 +468,11 @@ public partial class V1beta1ComputeInstanceSpecNetworkInterfaceNetworkRef
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecNetworkInterfaceSubnetworkRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `ComputeSubnetwork` resource.</summary>
+    /// <summary>The external name of the referenced resource</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -484,7 +485,7 @@ public partial class V1beta1ComputeInstanceSpecNetworkInterfaceSubnetworkRef
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecNetworkInterface
 {
@@ -498,7 +499,7 @@ public partial class V1beta1ComputeInstanceSpecNetworkInterface
 
     /// <summary>The prefix length of the primary internal IPv6 range.</summary>
     [JsonPropertyName("internalIpv6PrefixLength")]
-    public int? InternalIpv6PrefixLength { get; set; }
+    public long? InternalIpv6PrefixLength { get; set; }
 
     /// <summary>An array of IPv6 access configurations for this interface. Currently, only one IPv6 access config, DIRECT_IPV6, is supported. If there is no ipv6AccessConfig specified, then this instance will have no external IPv6 Internet access.</summary>
     [JsonPropertyName("ipv6AccessConfig")]
@@ -532,7 +533,7 @@ public partial class V1beta1ComputeInstanceSpecNetworkInterface
 
     /// <summary>Immutable. The networking queue count that&apos;s specified by users for the network interface. Both Rx and Tx queues will be set to this number. It will be empty if not specified.</summary>
     [JsonPropertyName("queueCount")]
-    public int? QueueCount { get; set; }
+    public long? QueueCount { get; set; }
 
     /// <summary>The stack type for this network interface to identify whether the IPv6 feature is enabled or not. If not specified, IPV4_ONLY will be used.</summary>
     [JsonPropertyName("stackType")]
@@ -547,7 +548,7 @@ public partial class V1beta1ComputeInstanceSpecNetworkInterface
 }
 
 /// <summary>Immutable. Configures network performance settings for the instance. If not specified, the instance will be created with its default network performance configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecNetworkPerformanceConfig
 {
@@ -557,7 +558,7 @@ public partial class V1beta1ComputeInstanceSpecNetworkPerformanceConfig
 }
 
 /// <summary>Immutable. Stores additional params passed with the request, but not persisted as part of resource payload.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecParams
 {
@@ -567,7 +568,7 @@ public partial class V1beta1ComputeInstanceSpecParams
 }
 
 /// <summary>Immutable. Specifies the label selector for the reservation to use.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecReservationAffinitySpecificReservation
 {
@@ -581,7 +582,7 @@ public partial class V1beta1ComputeInstanceSpecReservationAffinitySpecificReserv
 }
 
 /// <summary>Immutable. Specifies the reservations that this instance can consume from.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecReservationAffinity
 {
@@ -594,11 +595,11 @@ public partial class V1beta1ComputeInstanceSpecReservationAffinity
     public required string Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecResourcePolicies
 {
-    /// <summary>Allowed value: The `selfLink` field of a `ComputeResourcePolicy` resource.</summary>
+    /// <summary>The external name of the referenced resource</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -611,56 +612,35 @@ public partial class V1beta1ComputeInstanceSpecResourcePolicies
     public string? Namespace { get; set; }
 }
 
-/// <summary>
-/// Immutable. Specifies the maximum amount of time a Local Ssd Vm should wait while
-///   recovery of the Local Ssd state is attempted. Its value should be in
-///   between 0 and 168 hours with hour granularity and the default value being 1
-///   hour.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Immutable. Specifies the maximum amount of time a Local Ssd Vm should wait while recovery of the Local Ssd state is attempted. Its value should be in between 0 and 168 hours with hour granularity and the default value being 1 hour.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecSchedulingLocalSsdRecoveryTimeout
 {
-    /// <summary>
-    /// Immutable. Span of time that&apos;s a fraction of a second at nanosecond
-    /// resolution. Durations less than one second are represented
-    /// with a 0 seconds field and a positive nanos field. Must
-    /// be from 0 to 999,999,999 inclusive.
-    /// </summary>
+    /// <summary>Immutable. Span of time that&apos;s a fraction of a second at nanosecond resolution. Durations less than one second are represented with a 0 seconds field and a positive nanos field. Must be from 0 to 999,999,999 inclusive.</summary>
     [JsonPropertyName("nanos")]
-    public int? Nanos { get; set; }
+    public long? Nanos { get; set; }
 
-    /// <summary>
-    /// Immutable. Span of time at a resolution of a second.
-    /// Must be from 0 to 315,576,000,000 inclusive.
-    /// </summary>
+    /// <summary>Immutable. Span of time at a resolution of a second. Must be from 0 to 315,576,000,000 inclusive.</summary>
     [JsonPropertyName("seconds")]
-    public required int Seconds { get; set; }
+    public required long Seconds { get; set; }
 }
 
 /// <summary>Immutable. The timeout for new network connections to hosts.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecSchedulingMaxRunDuration
 {
-    /// <summary>
-    /// Immutable. Span of time that&apos;s a fraction of a second at nanosecond
-    /// resolution. Durations less than one second are represented
-    /// with a 0 seconds field and a positive nanos field. Must
-    /// be from 0 to 999,999,999 inclusive.
-    /// </summary>
+    /// <summary>Immutable. Span of time that&apos;s a fraction of a second at nanosecond resolution. Durations less than one second are represented with a 0 seconds field and a positive nanos field. Must be from 0 to 999,999,999 inclusive.</summary>
     [JsonPropertyName("nanos")]
-    public int? Nanos { get; set; }
+    public long? Nanos { get; set; }
 
-    /// <summary>
-    /// Immutable. Span of time at a resolution of a second.
-    /// Must be from 0 to 315,576,000,000 inclusive.
-    /// </summary>
+    /// <summary>Immutable. Span of time at a resolution of a second. Must be from 0 to 315,576,000,000 inclusive.</summary>
     [JsonPropertyName("seconds")]
-    public required int Seconds { get; set; }
+    public required long Seconds { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecSchedulingNodeAffinities
 {
@@ -669,7 +649,7 @@ public partial class V1beta1ComputeInstanceSpecSchedulingNodeAffinities
 }
 
 /// <summary>The scheduling strategy being used by the instance.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecScheduling
 {
@@ -681,12 +661,7 @@ public partial class V1beta1ComputeInstanceSpecScheduling
     [JsonPropertyName("instanceTerminationAction")]
     public string? InstanceTerminationAction { get; set; }
 
-    /// <summary>
-    /// Immutable. Specifies the maximum amount of time a Local Ssd Vm should wait while
-    ///   recovery of the Local Ssd state is attempted. Its value should be in
-    ///   between 0 and 168 hours with hour granularity and the default value being 1
-    ///   hour.
-    /// </summary>
+    /// <summary>Immutable. Specifies the maximum amount of time a Local Ssd Vm should wait while recovery of the Local Ssd state is attempted. Its value should be in between 0 and 168 hours with hour granularity and the default value being 1 hour.</summary>
     [JsonPropertyName("localSsdRecoveryTimeout")]
     public V1beta1ComputeInstanceSpecSchedulingLocalSsdRecoveryTimeout? LocalSsdRecoveryTimeout { get; set; }
 
@@ -699,7 +674,7 @@ public partial class V1beta1ComputeInstanceSpecScheduling
     public V1beta1ComputeInstanceSpecSchedulingMaxRunDuration? MaxRunDuration { get; set; }
 
     [JsonPropertyName("minNodeCpus")]
-    public int? MinNodeCpus { get; set; }
+    public long? MinNodeCpus { get; set; }
 
     [JsonPropertyName("nodeAffinities")]
     public IList<V1beta1ComputeInstanceSpecSchedulingNodeAffinities>? NodeAffinities { get; set; }
@@ -717,7 +692,7 @@ public partial class V1beta1ComputeInstanceSpecScheduling
     public string? ProvisioningModel { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecScratchDisk
 {
@@ -727,14 +702,14 @@ public partial class V1beta1ComputeInstanceSpecScratchDisk
 
     /// <summary>Immutable. The size of the disk in gigabytes. One of 375 or 3000.</summary>
     [JsonPropertyName("size")]
-    public int? Size { get; set; }
+    public long? Size { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecServiceAccountServiceAccountRef
 {
-    /// <summary>Allowed value: The `email` field of an `IAMServiceAccount` resource.</summary>
+    /// <summary>The external name of the referenced resource</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -748,7 +723,7 @@ public partial class V1beta1ComputeInstanceSpecServiceAccountServiceAccountRef
 }
 
 /// <summary>The service account to attach to the instance.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecServiceAccount
 {
@@ -761,7 +736,7 @@ public partial class V1beta1ComputeInstanceSpecServiceAccount
 }
 
 /// <summary>The shielded vm config being used by the instance.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpecShieldedInstanceConfig
 {
@@ -778,7 +753,8 @@ public partial class V1beta1ComputeInstanceSpecShieldedInstanceConfig
     public bool? EnableVtpm { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ComputeInstanceSpec defines the desired state of ComputeInstance</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceSpec
 {
@@ -892,7 +868,7 @@ public partial class V1beta1ComputeInstanceSpec
     public string? Zone { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceStatusConditions
 {
@@ -917,11 +893,12 @@ public partial class V1beta1ComputeInstanceStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ComputeInstanceStatus defines the config connector machine state of ComputeInstance</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeInstanceStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the ComputeInstance&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1beta1ComputeInstanceStatusConditions>? Conditions { get; set; }
 
@@ -929,12 +906,7 @@ public partial class V1beta1ComputeInstanceStatus
     [JsonPropertyName("cpuPlatform")]
     public string? CpuPlatform { get; set; }
 
-    /// <summary>
-    /// 
-    /// 					Current status of the instance.
-    /// 					This could be one of the following values: PROVISIONING, STAGING, RUNNING, STOPPING, SUSPENDING, SUSPENDED, REPAIRING, and TERMINATED.
-    /// 					For more information about the status of the instance, see [Instance life cycle](https://cloud.google.com/compute/docs/instances/instance-life-cycle).
-    /// </summary>
+    /// <summary>Current status of the instance. This could be one of the following values: PROVISIONING, STAGING, RUNNING, STOPPING, SUSPENDING, SUSPENDED, REPAIRING, and TERMINATED. For more information about the status of the instance, see [Instance life cycle](https://cloud.google.com/compute/docs/instances/instance-life-cycle).</summary>
     [JsonPropertyName("currentStatus")]
     public string? CurrentStatus { get; set; }
 
@@ -952,7 +924,7 @@ public partial class V1beta1ComputeInstanceStatus
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 
     /// <summary>The URI of the created resource.</summary>
     [JsonPropertyName("selfLink")]
@@ -963,7 +935,8 @@ public partial class V1beta1ComputeInstanceStatus
     public string? TagsFingerprint { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ComputeInstance is the Schema for the ComputeInstance API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ComputeInstance : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1ComputeInstanceSpec>, IStatus<V1beta1ComputeInstanceStatus?>
@@ -984,9 +957,11 @@ public partial class V1beta1ComputeInstance : IKubernetesObject<V1ObjectMeta>, I
     [JsonPropertyName("metadata")]
     public V1ObjectMeta Metadata { get; set; }
 
+    /// <summary>ComputeInstanceSpec defines the desired state of ComputeInstance</summary>
     [JsonPropertyName("spec")]
     public required V1beta1ComputeInstanceSpec Spec { get; set; }
 
+    /// <summary>ComputeInstanceStatus defines the config connector machine state of ComputeInstance</summary>
     [JsonPropertyName("status")]
     public V1beta1ComputeInstanceStatus? Status { get; set; }
 }

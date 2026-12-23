@@ -10,7 +10,7 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.networking.istio.io;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha3SidecarList : IKubernetesObject<V1ListMeta>, IItems<V1alpha3Sidecar>
@@ -41,7 +41,7 @@ public partial class V1alpha3SidecarList : IKubernetesObject<V1ListMeta>, IItems
 /// 
 /// Valid Options: DEFAULT, IPTABLES, NONE
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3SidecarSpecEgressCaptureModeEnum>))]
 public enum V1alpha3SidecarSpecEgressCaptureModeEnum
 {
@@ -54,7 +54,7 @@ public enum V1alpha3SidecarSpecEgressCaptureModeEnum
 }
 
 /// <summary>The port associated with the listener.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecEgressPort
 {
@@ -74,7 +74,7 @@ public partial class V1alpha3SidecarSpecEgressPort
     public int? TargetPort { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecEgress
 {
@@ -104,7 +104,7 @@ public partial class V1alpha3SidecarSpecEgress
 /// 
 /// Valid Options: DEFAULT, DO_NOT_UPGRADE, UPGRADE
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3SidecarSpecInboundConnectionPoolHttpH2UpgradePolicyEnum>))]
 public enum V1alpha3SidecarSpecInboundConnectionPoolHttpH2UpgradePolicyEnum
 {
@@ -116,8 +116,22 @@ public enum V1alpha3SidecarSpecInboundConnectionPoolHttpH2UpgradePolicyEnum
     UPGRADE
 }
 
+/// <summary>Configure HTTP/2 PING frames for upstream connections.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3SidecarSpecInboundConnectionPoolHttpHttp2KeepAlive
+{
+    /// <summary>Send HTTP/2 PING frames at this interval.</summary>
+    [JsonPropertyName("interval")]
+    public string? Interval { get; set; }
+
+    /// <summary>How long to wait for a response to an HTTP/2 PING frame before closing the connection.</summary>
+    [JsonPropertyName("timeout")]
+    public string? Timeout { get; set; }
+}
+
 /// <summary>HTTP connection pool settings.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecInboundConnectionPoolHttp
 {
@@ -132,6 +146,10 @@ public partial class V1alpha3SidecarSpecInboundConnectionPoolHttp
     /// <summary>Maximum number of requests that will be queued while waiting for a ready connection pool connection.</summary>
     [JsonPropertyName("http1MaxPendingRequests")]
     public int? Http1MaxPendingRequests { get; set; }
+
+    /// <summary>Configure HTTP/2 PING frames for upstream connections.</summary>
+    [JsonPropertyName("http2KeepAlive")]
+    public V1alpha3SidecarSpecInboundConnectionPoolHttpHttp2KeepAlive? Http2KeepAlive { get; set; }
 
     /// <summary>Maximum number of active requests to a destination.</summary>
     [JsonPropertyName("http2MaxRequests")]
@@ -159,7 +177,7 @@ public partial class V1alpha3SidecarSpecInboundConnectionPoolHttp
 }
 
 /// <summary>If set then set SO_KEEPALIVE on the socket to enable TCP Keepalives.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecInboundConnectionPoolTcpTcpKeepalive
 {
@@ -177,7 +195,7 @@ public partial class V1alpha3SidecarSpecInboundConnectionPoolTcpTcpKeepalive
 }
 
 /// <summary>Settings common to both HTTP and TCP upstream connections.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecInboundConnectionPoolTcp
 {
@@ -203,7 +221,7 @@ public partial class V1alpha3SidecarSpecInboundConnectionPoolTcp
 }
 
 /// <summary>Settings controlling the volume of connections Envoy will accept from the network.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecInboundConnectionPool
 {
@@ -221,7 +239,7 @@ public partial class V1alpha3SidecarSpecInboundConnectionPool
 /// 
 /// Valid Options: DEFAULT, IPTABLES, NONE
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3SidecarSpecIngressCaptureModeEnum>))]
 public enum V1alpha3SidecarSpecIngressCaptureModeEnum
 {
@@ -238,7 +256,7 @@ public enum V1alpha3SidecarSpecIngressCaptureModeEnum
 /// 
 /// Valid Options: DEFAULT, DO_NOT_UPGRADE, UPGRADE
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3SidecarSpecIngressConnectionPoolHttpH2UpgradePolicyEnum>))]
 public enum V1alpha3SidecarSpecIngressConnectionPoolHttpH2UpgradePolicyEnum
 {
@@ -250,8 +268,22 @@ public enum V1alpha3SidecarSpecIngressConnectionPoolHttpH2UpgradePolicyEnum
     UPGRADE
 }
 
+/// <summary>Configure HTTP/2 PING frames for upstream connections.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3SidecarSpecIngressConnectionPoolHttpHttp2KeepAlive
+{
+    /// <summary>Send HTTP/2 PING frames at this interval.</summary>
+    [JsonPropertyName("interval")]
+    public string? Interval { get; set; }
+
+    /// <summary>How long to wait for a response to an HTTP/2 PING frame before closing the connection.</summary>
+    [JsonPropertyName("timeout")]
+    public string? Timeout { get; set; }
+}
+
 /// <summary>HTTP connection pool settings.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecIngressConnectionPoolHttp
 {
@@ -266,6 +298,10 @@ public partial class V1alpha3SidecarSpecIngressConnectionPoolHttp
     /// <summary>Maximum number of requests that will be queued while waiting for a ready connection pool connection.</summary>
     [JsonPropertyName("http1MaxPendingRequests")]
     public int? Http1MaxPendingRequests { get; set; }
+
+    /// <summary>Configure HTTP/2 PING frames for upstream connections.</summary>
+    [JsonPropertyName("http2KeepAlive")]
+    public V1alpha3SidecarSpecIngressConnectionPoolHttpHttp2KeepAlive? Http2KeepAlive { get; set; }
 
     /// <summary>Maximum number of active requests to a destination.</summary>
     [JsonPropertyName("http2MaxRequests")]
@@ -293,7 +329,7 @@ public partial class V1alpha3SidecarSpecIngressConnectionPoolHttp
 }
 
 /// <summary>If set then set SO_KEEPALIVE on the socket to enable TCP Keepalives.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecIngressConnectionPoolTcpTcpKeepalive
 {
@@ -311,7 +347,7 @@ public partial class V1alpha3SidecarSpecIngressConnectionPoolTcpTcpKeepalive
 }
 
 /// <summary>Settings common to both HTTP and TCP upstream connections.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecIngressConnectionPoolTcp
 {
@@ -337,7 +373,7 @@ public partial class V1alpha3SidecarSpecIngressConnectionPoolTcp
 }
 
 /// <summary>Settings controlling the volume of connections Envoy will accept from the network.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecIngressConnectionPool
 {
@@ -351,7 +387,7 @@ public partial class V1alpha3SidecarSpecIngressConnectionPool
 }
 
 /// <summary>The port associated with the listener.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecIngressPort
 {
@@ -376,7 +412,7 @@ public partial class V1alpha3SidecarSpecIngressPort
 /// 
 /// Valid Options: TLS_AUTO, TLSV1_0, TLSV1_1, TLSV1_2, TLSV1_3
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3SidecarSpecIngressTlsMaxProtocolVersionEnum>))]
 public enum V1alpha3SidecarSpecIngressTlsMaxProtocolVersionEnum
 {
@@ -397,7 +433,7 @@ public enum V1alpha3SidecarSpecIngressTlsMaxProtocolVersionEnum
 /// 
 /// Valid Options: TLS_AUTO, TLSV1_0, TLSV1_1, TLSV1_2, TLSV1_3
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3SidecarSpecIngressTlsMinProtocolVersionEnum>))]
 public enum V1alpha3SidecarSpecIngressTlsMinProtocolVersionEnum
 {
@@ -418,7 +454,7 @@ public enum V1alpha3SidecarSpecIngressTlsMinProtocolVersionEnum
 /// 
 /// Valid Options: PASSTHROUGH, SIMPLE, MUTUAL, AUTO_PASSTHROUGH, ISTIO_MUTUAL, OPTIONAL_MUTUAL
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3SidecarSpecIngressTlsModeEnum>))]
 public enum V1alpha3SidecarSpecIngressTlsModeEnum
 {
@@ -436,7 +472,7 @@ public enum V1alpha3SidecarSpecIngressTlsModeEnum
     OPTIONALMUTUAL
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecIngressTlsTlsCertificates
 {
@@ -453,10 +489,14 @@ public partial class V1alpha3SidecarSpecIngressTlsTlsCertificates
 }
 
 /// <summary>Set of TLS related options that will enable TLS termination on the sidecar for requests originating from outside the mesh.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecIngressTls
 {
+    /// <summary>Optional: If specified, the ALPN protocols advertised by the proxy during the TLS handshake are overridden with this list.</summary>
+    [JsonPropertyName("alpnProtocols")]
+    public IList<string>? AlpnProtocols { get; set; }
+
     /// <summary>For mutual TLS, the name of the secret or the configmap that holds CA certificates.</summary>
     [JsonPropertyName("caCertCredentialName")]
     public string? CaCertCredentialName { get; set; }
@@ -481,9 +521,17 @@ public partial class V1alpha3SidecarSpecIngressTls
     [JsonPropertyName("credentialNames")]
     public IList<string>? CredentialNames { get; set; }
 
+    /// <summary>Optional: If specified, only support the specified ecdh curves.</summary>
+    [JsonPropertyName("ecdhCurves")]
+    public IList<string>? EcdhCurves { get; set; }
+
     /// <summary>If set to true, the load balancer will send a 301 redirect for all http connections, asking the clients to use HTTPS.</summary>
     [JsonPropertyName("httpsRedirect")]
     public bool? HttpsRedirect { get; set; }
+
+    /// <summary>Optional: If set to true, the proxy will try to validate the certificate, but even if the validation fails, it will allow the connection through.</summary>
+    [JsonPropertyName("insecureSkipVerify")]
+    public bool? InsecureSkipVerify { get; set; }
 
     /// <summary>
     /// Optional: Maximum TLS protocol version.
@@ -534,7 +582,7 @@ public partial class V1alpha3SidecarSpecIngressTls
     public IList<string>? VerifyCertificateSpki { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecIngress
 {
@@ -568,7 +616,7 @@ public partial class V1alpha3SidecarSpecIngress
 }
 
 /// <summary>Specifies the port on the host that is being addressed.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecOutboundTrafficPolicyEgressProxyPort
 {
@@ -576,7 +624,7 @@ public partial class V1alpha3SidecarSpecOutboundTrafficPolicyEgressProxyPort
     public int? Number { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecOutboundTrafficPolicyEgressProxy
 {
@@ -598,7 +646,7 @@ public partial class V1alpha3SidecarSpecOutboundTrafficPolicyEgressProxy
 /// 
 /// Valid Options: REGISTRY_ONLY, ALLOW_ANY
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3SidecarSpecOutboundTrafficPolicyModeEnum>))]
 public enum V1alpha3SidecarSpecOutboundTrafficPolicyModeEnum
 {
@@ -609,7 +657,7 @@ public enum V1alpha3SidecarSpecOutboundTrafficPolicyModeEnum
 }
 
 /// <summary>Set the default behavior of the sidecar for handling outbound traffic from the application.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecOutboundTrafficPolicy
 {
@@ -626,7 +674,7 @@ public partial class V1alpha3SidecarSpecOutboundTrafficPolicy
 }
 
 /// <summary>Criteria used to select the specific set of pods/VMs on which this `Sidecar` configuration should be applied.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpecWorkloadSelector
 {
@@ -636,7 +684,7 @@ public partial class V1alpha3SidecarSpecWorkloadSelector
 }
 
 /// <summary>Configuration affecting network reachability of a sidecar. See more details at: https://istio.io/docs/reference/config/networking/sidecar.html</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3SidecarSpec
 {
@@ -661,7 +709,7 @@ public partial class V1alpha3SidecarSpec
     public V1alpha3SidecarSpecWorkloadSelector? WorkloadSelector { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha3Sidecar : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha3SidecarSpec?>, IStatus<JsonNode?>

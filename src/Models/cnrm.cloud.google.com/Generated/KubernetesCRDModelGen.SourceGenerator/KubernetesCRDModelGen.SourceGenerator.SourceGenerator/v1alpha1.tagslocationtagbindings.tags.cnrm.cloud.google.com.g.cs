@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.tags.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>TagsLocationTagBinding is the Schema for the TagsLocationTagBinding API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1TagsLocationTagBindingList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1TagsLocationTagBinding>
@@ -36,7 +37,8 @@ public partial class V1alpha1TagsLocationTagBindingList : IKubernetesObject<V1Li
     public required IList<V1alpha1TagsLocationTagBinding> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ParentRef is a reference to a parent resource.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1TagsLocationTagBindingSpecParentRef
 {
@@ -44,6 +46,10 @@ public partial class V1alpha1TagsLocationTagBindingSpecParentRef
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
+    /// <summary>Kind to which we are binding the tag.  Defaults to Project if not specified.</summary>
+    [JsonPropertyName("kind")]
+    public string? Kind { get; set; }
+
     /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
@@ -53,46 +59,47 @@ public partial class V1alpha1TagsLocationTagBindingSpecParentRef
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>TagsTagValueRef is a reference to a TagsTagValue resource.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1TagsLocationTagBindingSpecTagValueRef
 {
-    /// <summary>Allowed value: string of the format `tagValues/{{value}}`, where {{value}} is the `name` field of a `TagsTagValue` resource.</summary>
+    /// <summary>A reference to an externally managed TagsTagValue resource. Should be in the format &quot;tagValues/{{tagValueID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a TagsTagValue resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a TagsTagValue resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>TagsLocationTagBindingSpec defines the desired state of TagsLocationTagBinding</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1TagsLocationTagBindingSpec
 {
-    /// <summary>
-    /// Immutable. The geographic location where the transfer config should reside.
-    /// Examples: US, EU, asia-northeast1. The default value is US.
-    /// </summary>
+    /// <summary>The location for the resource being tagged.</summary>
     [JsonPropertyName("location")]
     public required string Location { get; set; }
 
+    /// <summary>ParentRef is a reference to a parent resource.</summary>
     [JsonPropertyName("parentRef")]
     public required V1alpha1TagsLocationTagBindingSpecParentRef ParentRef { get; set; }
 
-    /// <summary>Immutable. Optional. The service-generated name of the resource. Used for acquisition only. Leave unset to create a new resource.</summary>
+    /// <summary>The service-generated name of the resource. Used for acquisition only. Leave unset to create a new resource.</summary>
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
 
+    /// <summary>TagsTagValueRef is a reference to a TagsTagValue resource.</summary>
     [JsonPropertyName("tagValueRef")]
     public required V1alpha1TagsLocationTagBindingSpecTagValueRef TagValueRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1TagsLocationTagBindingStatusConditions
 {
@@ -117,24 +124,30 @@ public partial class V1alpha1TagsLocationTagBindingStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>TagsLocationTagBindingStatus defines the config connector machine state of TagsLocationTagBinding</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1TagsLocationTagBindingStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the object&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1alpha1TagsLocationTagBindingStatusConditions>? Conditions { get; set; }
 
-    /// <summary>The generated id for the TagBinding. This is a string of the form: &apos;tagBindings/{full-resource-name}/{tag-value-name}&apos;.</summary>
+    /// <summary>A unique specifier for the TagsLocationTagBinding resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
+    /// <summary>The generated id for the TagBinding. This is a string of the form: tagBindings/{full-resource-name}/{tag-value-name}.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>TagsLocationTagBinding is the Schema for the TagsLocationTagBinding API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1TagsLocationTagBinding : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1TagsLocationTagBindingSpec>, IStatus<V1alpha1TagsLocationTagBindingStatus?>
@@ -155,9 +168,11 @@ public partial class V1alpha1TagsLocationTagBinding : IKubernetesObject<V1Object
     [JsonPropertyName("metadata")]
     public V1ObjectMeta Metadata { get; set; }
 
+    /// <summary>TagsLocationTagBindingSpec defines the desired state of TagsLocationTagBinding</summary>
     [JsonPropertyName("spec")]
     public required V1alpha1TagsLocationTagBindingSpec Spec { get; set; }
 
+    /// <summary>TagsLocationTagBindingStatus defines the config connector machine state of TagsLocationTagBinding</summary>
     [JsonPropertyName("status")]
     public V1alpha1TagsLocationTagBindingStatus? Status { get; set; }
 }

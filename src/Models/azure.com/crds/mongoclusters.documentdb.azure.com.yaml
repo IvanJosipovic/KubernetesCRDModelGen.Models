@@ -6,7 +6,7 @@ metadata:
     controller-gen.kubebuilder.io/version: v0.19.0
   labels:
     app.kubernetes.io/name: azure-service-operator
-    app.kubernetes.io/version: v2.22.0
+    app.kubernetes.io/version: v2.23.0
   name: mongoclusters.documentdb.azure.com
 spec:
   conversion:
@@ -186,7 +186,7 @@ spec:
                 description: 'Properties: The resource-specific properties for this resource.'
                 properties:
                   administrator:
-                    description: 'Administrator: The local administrator properties for the mongo cluster.'
+                    description: 'Administrator: The local administrator properties for the DocumentDB cluster.'
                     properties:
                       password:
                         description: 'Password: The administrator password.'
@@ -208,7 +208,7 @@ spec:
                         type: string
                     type: object
                   compute:
-                    description: 'Compute: The compute properties of the mongo cluster.'
+                    description: 'Compute: The compute properties of the DocumentDB cluster.'
                     properties:
                       tier:
                         description: |-
@@ -217,7 +217,7 @@ spec:
                         type: string
                     type: object
                   createMode:
-                    description: 'CreateMode: The mode to create a mongo cluster.'
+                    description: 'CreateMode: The mode to create a DocumentDB cluster.'
                     enum:
                     - Default
                     - GeoReplica
@@ -225,7 +225,7 @@ spec:
                     - Replica
                     type: string
                   highAvailability:
-                    description: 'HighAvailability: The high availability properties of the mongo cluster.'
+                    description: 'HighAvailability: The high availability properties of the DocumentDB cluster.'
                     properties:
                       targetMode:
                         description: 'TargetMode: The target high availability mode requested for the cluster.'
@@ -238,19 +238,19 @@ spec:
                   previewFeatures:
                     description: 'PreviewFeatures: List of private endpoint connections.'
                     items:
-                      description: Preview features that can be enabled on a mongo cluster.
+                      description: Preview features that can be enabled on a DocumentDB cluster.
                       enum:
                       - GeoReplicas
                       type: string
                     type: array
                   publicNetworkAccess:
-                    description: 'PublicNetworkAccess: Whether or not public endpoint access is allowed for this mongo cluster.'
+                    description: 'PublicNetworkAccess: Whether or not public endpoint access is allowed for this DocumentDB cluster.'
                     enum:
                     - Disabled
                     - Enabled
                     type: string
                   replicaParameters:
-                    description: 'ReplicaParameters: The parameters to create a replica mongo cluster.'
+                    description: 'ReplicaParameters: The parameters to create a replica DocumentDB cluster.'
                     properties:
                       sourceLocation:
                         description: 'SourceLocation: The location of the source cluster'
@@ -280,10 +280,10 @@ spec:
                     - sourceResourceReference
                     type: object
                   restoreParameters:
-                    description: 'RestoreParameters: The parameters to create a point-in-time restore mongo cluster.'
+                    description: 'RestoreParameters: The parameters to create a point-in-time restore DocumentDB cluster.'
                     properties:
                       pointInTimeUTC:
-                        description: 'PointInTimeUTC: UTC point in time to restore a mongo cluster'
+                        description: 'PointInTimeUTC: UTC point in time to restore a DocumentDB cluster'
                         type: string
                       sourceResourceReference:
                         description: 'SourceResourceReference: Resource ID to locate the source cluster to restore'
@@ -310,14 +310,14 @@ spec:
                     description: 'ServerVersion: The Mongo DB server version. Defaults to the latest available version if not specified.'
                     type: string
                   sharding:
-                    description: 'Sharding: The sharding properties of the mongo cluster.'
+                    description: 'Sharding: The sharding properties of the DocumentDB cluster.'
                     properties:
                       shardCount:
                         description: 'ShardCount: Number of shards to provision on the cluster.'
                         type: integer
                     type: object
                   storage:
-                    description: 'Storage: The storage properties of the mongo cluster.'
+                    description: 'Storage: The storage properties of the DocumentDB cluster.'
                     properties:
                       sizeGb:
                         description: 'SizeGb: The size of the data disk assigned to each server.'
@@ -334,7 +334,7 @@ spec:
             - owner
             type: object
           status:
-            description: Represents a mongo cluster resource.
+            description: Represents a DocumentDB cluster resource.
             properties:
               conditions:
                 description: 'Conditions: The observed state of the resource'
@@ -395,24 +395,24 @@ spec:
                 description: 'Properties: The resource-specific properties for this resource.'
                 properties:
                   administrator:
-                    description: 'Administrator: The local administrator properties for the mongo cluster.'
+                    description: 'Administrator: The local administrator properties for the DocumentDB cluster.'
                     properties:
                       userName:
                         description: 'UserName: The administrator user name.'
                         type: string
                     type: object
                   backup:
-                    description: 'Backup: The backup properties of the mongo cluster.'
+                    description: 'Backup: The backup properties of the DocumentDB cluster.'
                     properties:
                       earliestRestoreTime:
                         description: 'EarliestRestoreTime: Earliest restore timestamp in UTC ISO8601 format.'
                         type: string
                     type: object
                   clusterStatus:
-                    description: 'ClusterStatus: The status of the mongo cluster.'
+                    description: 'ClusterStatus: The status of the DocumentDB cluster.'
                     type: string
                   compute:
-                    description: 'Compute: The compute properties of the mongo cluster.'
+                    description: 'Compute: The compute properties of the DocumentDB cluster.'
                     properties:
                       tier:
                         description: |-
@@ -424,10 +424,10 @@ spec:
                     description: 'ConnectionString: The default mongo connection string for the cluster.'
                     type: string
                   createMode:
-                    description: 'CreateMode: The mode to create a mongo cluster.'
+                    description: 'CreateMode: The mode to create a DocumentDB cluster.'
                     type: string
                   highAvailability:
-                    description: 'HighAvailability: The high availability properties of the mongo cluster.'
+                    description: 'HighAvailability: The high availability properties of the DocumentDB cluster.'
                     properties:
                       targetMode:
                         description: 'TargetMode: The target high availability mode requested for the cluster.'
@@ -439,7 +439,7 @@ spec:
                   previewFeatures:
                     description: 'PreviewFeatures: List of private endpoint connections.'
                     items:
-                      description: Preview features that can be enabled on a mongo cluster.
+                      description: Preview features that can be enabled on a DocumentDB cluster.
                       type: string
                     type: array
                   privateEndpointConnections:
@@ -455,13 +455,13 @@ spec:
                       type: object
                     type: array
                   provisioningState:
-                    description: 'ProvisioningState: The provisioning state of the mongo cluster.'
+                    description: 'ProvisioningState: The provisioning state of the DocumentDB cluster.'
                     type: string
                   publicNetworkAccess:
-                    description: 'PublicNetworkAccess: Whether or not public endpoint access is allowed for this mongo cluster.'
+                    description: 'PublicNetworkAccess: Whether or not public endpoint access is allowed for this DocumentDB cluster.'
                     type: string
                   replica:
-                    description: 'Replica: The replication properties for the mongo cluster'
+                    description: 'Replica: The replication properties for the DocumentDB cluster'
                     properties:
                       replicationState:
                         description: 'ReplicationState: The replication link state of the replica cluster.'
@@ -474,7 +474,7 @@ spec:
                         type: string
                     type: object
                   replicaParameters:
-                    description: 'ReplicaParameters: The parameters to create a replica mongo cluster.'
+                    description: 'ReplicaParameters: The parameters to create a replica DocumentDB cluster.'
                     properties:
                       sourceLocation:
                         description: 'SourceLocation: The location of the source cluster'
@@ -484,10 +484,10 @@ spec:
                         type: string
                     type: object
                   restoreParameters:
-                    description: 'RestoreParameters: The parameters to create a point-in-time restore mongo cluster.'
+                    description: 'RestoreParameters: The parameters to create a point-in-time restore DocumentDB cluster.'
                     properties:
                       pointInTimeUTC:
-                        description: 'PointInTimeUTC: UTC point in time to restore a mongo cluster'
+                        description: 'PointInTimeUTC: UTC point in time to restore a DocumentDB cluster'
                         type: string
                       sourceResourceId:
                         description: 'SourceResourceId: Resource ID to locate the source cluster to restore'
@@ -497,14 +497,14 @@ spec:
                     description: 'ServerVersion: The Mongo DB server version. Defaults to the latest available version if not specified.'
                     type: string
                   sharding:
-                    description: 'Sharding: The sharding properties of the mongo cluster.'
+                    description: 'Sharding: The sharding properties of the DocumentDB cluster.'
                     properties:
                       shardCount:
                         description: 'ShardCount: Number of shards to provision on the cluster.'
                         type: integer
                     type: object
                   storage:
-                    description: 'Storage: The storage properties of the mongo cluster.'
+                    description: 'Storage: The storage properties of the DocumentDB cluster.'
                     properties:
                       sizeGb:
                         description: 'SizeGb: The size of the data disk assigned to each server.'
@@ -712,7 +712,7 @@ spec:
               properties:
                 description: |-
                   Storage version of v1api20240701.MongoClusterProperties
-                  The properties of a mongo cluster.
+                  The properties of a DocumentDB cluster.
                 properties:
                   $propertyBag:
                     additionalProperties:
@@ -907,7 +907,7 @@ spec:
           status:
             description: |-
               Storage version of v1api20240701.MongoCluster_STATUS
-              Represents a mongo cluster resource.
+              Represents a DocumentDB cluster resource.
             properties:
               $propertyBag:
                 additionalProperties:
@@ -968,7 +968,7 @@ spec:
               properties:
                 description: |-
                   Storage version of v1api20240701.MongoClusterProperties_STATUS
-                  The properties of a mongo cluster.
+                  The properties of a DocumentDB cluster.
                 properties:
                   $propertyBag:
                     additionalProperties:
@@ -1074,7 +1074,7 @@ spec:
                   replica:
                     description: |-
                       Storage version of v1api20240701.ReplicationProperties_STATUS
-                      Replica properties of the mongo cluster.
+                      Replica properties of the DocumentDB cluster.
                     properties:
                       $propertyBag:
                         additionalProperties:

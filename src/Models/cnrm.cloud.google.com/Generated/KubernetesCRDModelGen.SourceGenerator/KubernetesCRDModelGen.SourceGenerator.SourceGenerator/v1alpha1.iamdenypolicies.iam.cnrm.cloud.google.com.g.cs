@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.iam.cnrm.cloud.google.com;
 /// <summary>IAMDenyPolicy is the Schema for the IAMDenyPolicy API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1IAMDenyPolicyList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1IAMDenyPolicy>
@@ -37,6 +37,56 @@ public partial class V1alpha1IAMDenyPolicyList : IKubernetesObject<V1ListMeta>, 
     public required IList<V1alpha1IAMDenyPolicy> Items { get; set; }
 }
 
+/// <summary>The folder that this resource belongs to.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1IAMDenyPolicySpecFolderRef
+{
+    /// <summary>The &apos;name&apos; field of a folder, when not managed by Config Connector. This field must be set when &apos;name&apos; field is not set.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The &apos;name&apos; field of a &apos;Folder&apos; resource. This field must be set when &apos;external&apos; field is not set.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The &apos;namespace&apos; field of a &apos;Folder&apos; resource. If unset, the namespace is defaulted to the namespace of the referencer resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>The organization that this resource belongs to.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1IAMDenyPolicySpecOrganizationRef
+{
+    /// <summary>The &apos;name&apos; field of an organization, when not managed by Config Connector.</summary>
+    [JsonPropertyName("external")]
+    public required string External { get; set; }
+}
+
+/// <summary>The project that this resource belongs to.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1IAMDenyPolicySpecProjectRef
+{
+    /// <summary>The `projectID` field of a project, when not managed by Config Connector.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The kind of the Project resource; optional but must be `Project` if provided.</summary>
+    [JsonPropertyName("kind")]
+    public string? Kind { get; set; }
+
+    /// <summary>The `name` field of a `Project` resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The `namespace` field of a `Project` resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
 /// <summary>
 /// The condition that determines whether this deny rule applies to a request.
 ///  If the condition expression evaluates to `true`, then the deny rule is
@@ -50,7 +100,7 @@ public partial class V1alpha1IAMDenyPolicyList : IKubernetesObject<V1ListMeta>, 
 ///  tags](https://cloud.google.com/iam/help/conditions/resource-tags). Other
 ///  functions and operators are not supported.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1IAMDenyPolicySpecRulesDenyRuleDenialCondition
 {
@@ -72,7 +122,7 @@ public partial class V1alpha1IAMDenyPolicySpecRulesDenyRuleDenialCondition
 }
 
 /// <summary>A rule for a deny policy.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1IAMDenyPolicySpecRulesDenyRule
 {
@@ -167,7 +217,7 @@ public partial class V1alpha1IAMDenyPolicySpecRulesDenyRule
     public IList<string>? ExceptionPrincipals { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1IAMDenyPolicySpecRules
 {
@@ -181,13 +231,25 @@ public partial class V1alpha1IAMDenyPolicySpecRules
 }
 
 /// <summary>IAMDenyPolicySpec defines the desired state of IAMDenyPolicy</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1IAMDenyPolicySpec
 {
     /// <summary>A user-specified description of the `Policy`. This value can be up to 63 characters.</summary>
     [JsonPropertyName("displayName")]
     public string? DisplayName { get; set; }
+
+    /// <summary>The folder that this resource belongs to.</summary>
+    [JsonPropertyName("folderRef")]
+    public V1alpha1IAMDenyPolicySpecFolderRef? FolderRef { get; set; }
+
+    /// <summary>The organization that this resource belongs to.</summary>
+    [JsonPropertyName("organizationRef")]
+    public V1alpha1IAMDenyPolicySpecOrganizationRef? OrganizationRef { get; set; }
+
+    /// <summary>The project that this resource belongs to.</summary>
+    [JsonPropertyName("projectRef")]
+    public V1alpha1IAMDenyPolicySpecProjectRef? ProjectRef { get; set; }
 
     /// <summary>The IAMDenyPolicy name. If not given, the metadata.name will be used.</summary>
     [JsonPropertyName("resourceID")]
@@ -198,7 +260,7 @@ public partial class V1alpha1IAMDenyPolicySpec
     public IList<V1alpha1IAMDenyPolicySpecRules>? Rules { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1IAMDenyPolicyStatusConditions
 {
@@ -223,15 +285,8 @@ public partial class V1alpha1IAMDenyPolicyStatusConditions
     public string? Type { get; set; }
 }
 
-/// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1IAMDenyPolicyStatusObservedState
-{
-}
-
 /// <summary>IAMDenyPolicyStatus defines the config connector machine state of IAMDenyPolicy</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1IAMDenyPolicyStatus
 {
@@ -246,14 +301,10 @@ public partial class V1alpha1IAMDenyPolicyStatus
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
     public long? ObservedGeneration { get; set; }
-
-    /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-    [JsonPropertyName("observedState")]
-    public V1alpha1IAMDenyPolicyStatusObservedState? ObservedState { get; set; }
 }
 
 /// <summary>IAMDenyPolicy is the Schema for the IAMDenyPolicy API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1IAMDenyPolicy : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1IAMDenyPolicySpec>, IStatus<V1alpha1IAMDenyPolicyStatus?>

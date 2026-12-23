@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.compute.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ComputeOrganizationSecurityPolicyAssociation is the Schema for the compute API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyAssociationList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1ComputeOrganizationSecurityPolicyAssociation>
@@ -36,7 +37,25 @@ public partial class V1alpha1ComputeOrganizationSecurityPolicyAssociationList : 
     public required IList<V1alpha1ComputeOrganizationSecurityPolicyAssociation> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Immutable. The security policy that this association belongs to. Exactly one of policyId or securityPolicyRef must be specified.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1ComputeOrganizationSecurityPolicyAssociationSpecSecurityPolicyRef
+{
+    /// <summary>A reference to an externally managed ComputeOrganizationSecurityPolicy resource. Should be in the format &quot;locations/global/securityPolicies/{{securityPolicyID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a ComputeOrganizationSecurityPolicy resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a ComputeOrganizationSecurityPolicy resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyAssociationSpec
 {
@@ -44,16 +63,20 @@ public partial class V1alpha1ComputeOrganizationSecurityPolicyAssociationSpec
     [JsonPropertyName("attachmentId")]
     public required string AttachmentId { get; set; }
 
-    /// <summary>Immutable. The security policy ID of the association.</summary>
+    /// <summary>Immutable. The security policy ID of the association. Exactly one of policyId or securityPolicyRef must be specified.</summary>
     [JsonPropertyName("policyId")]
-    public required string PolicyId { get; set; }
+    public string? PolicyId { get; set; }
 
     /// <summary>Immutable. Optional. The name of the resource. Used for creation and acquisition. When unset, the value of `metadata.name` is used as the default.</summary>
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
+
+    /// <summary>Immutable. The security policy that this association belongs to. Exactly one of policyId or securityPolicyRef must be specified.</summary>
+    [JsonPropertyName("securityPolicyRef")]
+    public V1alpha1ComputeOrganizationSecurityPolicyAssociationSpecSecurityPolicyRef? SecurityPolicyRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyAssociationStatusConditions
 {
@@ -78,11 +101,11 @@ public partial class V1alpha1ComputeOrganizationSecurityPolicyAssociationStatusC
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyAssociationStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the ComputeOrganizationSecurityPolicyAssociation&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1alpha1ComputeOrganizationSecurityPolicyAssociationStatusConditions>? Conditions { get; set; }
 
@@ -92,10 +115,11 @@ public partial class V1alpha1ComputeOrganizationSecurityPolicyAssociationStatus
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ComputeOrganizationSecurityPolicyAssociation is the Schema for the compute API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyAssociation : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1ComputeOrganizationSecurityPolicyAssociationSpec>, IStatus<V1alpha1ComputeOrganizationSecurityPolicyAssociationStatus?>

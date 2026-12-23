@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: backends.apimanagement.azure.m.upbound.io
 spec:
   group: apimanagement.azure.m.upbound.io
@@ -143,7 +143,7 @@ spec:
                     description: A circuit_breaker_rule block as documented below.
                     properties:
                       acceptRetryAfterEnabled:
-                        description: Specifies whether the circuit breaker should honor Retry-After requests. Defaults to false.
+                        description: Specifies whether the circuit breaker should honour Retry-After requests. Defaults to false.
                         type: boolean
                       failureCondition:
                         description: A failure_condition block as defined below.
@@ -183,7 +183,7 @@ spec:
                         type: string
                     type: object
                   credentials:
-                    description: A credentials block as documented below.
+                    description: A credentials block as defined below.
                     properties:
                       authorization:
                         description: An authorization block as defined below.
@@ -220,7 +220,7 @@ spec:
                     description: The protocol used by the backend host. Possible values are http or soap.
                     type: string
                   proxy:
-                    description: A proxy block as documented below.
+                    description: A proxy block as defined below.
                     properties:
                       passwordSecretRef:
                         description: The password to connect to the proxy server.
@@ -327,7 +327,7 @@ spec:
                     description: The management URI of the backend host in an external system. This URI can be the ARM Resource ID of Logic Apps, Function Apps or API Apps, or the management endpoint of a Service Fabric cluster.
                     type: string
                   serviceFabricCluster:
-                    description: A service_fabric_cluster block as documented below.
+                    description: A service_fabric_cluster block as defined below.
                     properties:
                       clientCertificateId:
                         description: The client certificate resource id for the management endpoint.
@@ -351,7 +351,7 @@ spec:
                         type: array
                         x-kubernetes-list-type: set
                       serverX509Name:
-                        description: One or more server_x509_name blocks as documented below.
+                        description: One or more server_x509_name blocks as defined below.
                         items:
                           properties:
                             issuerCertificateThumbprint:
@@ -367,7 +367,7 @@ spec:
                     description: The title of the backend.
                     type: string
                   tls:
-                    description: A tls block as documented below.
+                    description: A tls block as defined below.
                     properties:
                       validateCertificateChain:
                         description: Flag indicating whether SSL certificate chain validation should be done when using self-signed certificates for the backend host.
@@ -397,7 +397,7 @@ spec:
                     description: A circuit_breaker_rule block as documented below.
                     properties:
                       acceptRetryAfterEnabled:
-                        description: Specifies whether the circuit breaker should honor Retry-After requests. Defaults to false.
+                        description: Specifies whether the circuit breaker should honour Retry-After requests. Defaults to false.
                         type: boolean
                       failureCondition:
                         description: A failure_condition block as defined below.
@@ -437,7 +437,7 @@ spec:
                         type: string
                     type: object
                   credentials:
-                    description: A credentials block as documented below.
+                    description: A credentials block as defined below.
                     properties:
                       authorization:
                         description: An authorization block as defined below.
@@ -474,7 +474,7 @@ spec:
                     description: The protocol used by the backend host. Possible values are http or soap.
                     type: string
                   proxy:
-                    description: A proxy block as documented below.
+                    description: A proxy block as defined below.
                     properties:
                       passwordSecretRef:
                         description: The password to connect to the proxy server.
@@ -499,7 +499,7 @@ spec:
                     description: The management URI of the backend host in an external system. This URI can be the ARM Resource ID of Logic Apps, Function Apps or API Apps, or the management endpoint of a Service Fabric cluster.
                     type: string
                   serviceFabricCluster:
-                    description: A service_fabric_cluster block as documented below.
+                    description: A service_fabric_cluster block as defined below.
                     properties:
                       clientCertificateId:
                         description: The client certificate resource id for the management endpoint.
@@ -523,7 +523,7 @@ spec:
                         type: array
                         x-kubernetes-list-type: set
                       serverX509Name:
-                        description: One or more server_x509_name blocks as documented below.
+                        description: One or more server_x509_name blocks as defined below.
                         items:
                           properties:
                             issuerCertificateThumbprint:
@@ -539,7 +539,7 @@ spec:
                     description: The title of the backend.
                     type: string
                   tls:
-                    description: A tls block as documented below.
+                    description: A tls block as defined below.
                     properties:
                       validateCertificateChain:
                         description: Flag indicating whether SSL certificate chain validation should be done when using self-signed certificates for the backend host.
@@ -627,7 +627,7 @@ spec:
                     description: A circuit_breaker_rule block as documented below.
                     properties:
                       acceptRetryAfterEnabled:
-                        description: Specifies whether the circuit breaker should honor Retry-After requests. Defaults to false.
+                        description: Specifies whether the circuit breaker should honour Retry-After requests. Defaults to false.
                         type: boolean
                       failureCondition:
                         description: A failure_condition block as defined below.
@@ -667,7 +667,7 @@ spec:
                         type: string
                     type: object
                   credentials:
-                    description: A credentials block as documented below.
+                    description: A credentials block as defined below.
                     properties:
                       authorization:
                         description: An authorization block as defined below.
@@ -707,7 +707,7 @@ spec:
                     description: The protocol used by the backend host. Possible values are http or soap.
                     type: string
                   proxy:
-                    description: A proxy block as documented below.
+                    description: A proxy block as defined below.
                     properties:
                       url:
                         description: The URL of the proxy server.
@@ -723,7 +723,7 @@ spec:
                     description: The management URI of the backend host in an external system. This URI can be the ARM Resource ID of Logic Apps, Function Apps or API Apps, or the management endpoint of a Service Fabric cluster.
                     type: string
                   serviceFabricCluster:
-                    description: A service_fabric_cluster block as documented below.
+                    description: A service_fabric_cluster block as defined below.
                     properties:
                       clientCertificateId:
                         description: The client certificate resource id for the management endpoint.
@@ -747,7 +747,7 @@ spec:
                         type: array
                         x-kubernetes-list-type: set
                       serverX509Name:
-                        description: One or more server_x509_name blocks as documented below.
+                        description: One or more server_x509_name blocks as defined below.
                         items:
                           properties:
                             issuerCertificateThumbprint:
@@ -763,7 +763,7 @@ spec:
                     description: The title of the backend.
                     type: string
                   tls:
-                    description: A tls block as documented below.
+                    description: A tls block as defined below.
                     properties:
                       validateCertificateChain:
                         description: Flag indicating whether SSL certificate chain validation should be done when using self-signed certificates for the backend host.

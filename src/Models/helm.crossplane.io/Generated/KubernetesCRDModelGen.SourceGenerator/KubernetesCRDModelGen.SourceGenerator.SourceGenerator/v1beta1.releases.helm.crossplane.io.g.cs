@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.helm.crossplane.io;
 /// <summary>A Release is an example API type</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ReleaseList : IKubernetesObject<V1ListMeta>, IItems<V1beta1Release>
@@ -38,7 +38,7 @@ public partial class V1beta1ReleaseList : IKubernetesObject<V1ListMeta>, IItems<
 }
 
 /// <summary>ConnectionDetail todo</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecConnectionDetails
 {
@@ -110,7 +110,7 @@ public partial class V1beta1ReleaseSpecConnectionDetails
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ReleaseSpecDeletionPolicyEnum>))]
 public enum V1beta1ReleaseSpecDeletionPolicyEnum
 {
@@ -121,7 +121,7 @@ public enum V1beta1ReleaseSpecDeletionPolicyEnum
 }
 
 /// <summary>DataKeySelector defines required spec to access a key of a configmap or secret</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderCaBundleConfigMapKeyRef
 {
@@ -139,7 +139,7 @@ public partial class V1beta1ReleaseSpecForProviderCaBundleConfigMapKeyRef
 }
 
 /// <summary>DataKeySelector defines required spec to access a key of a configmap or secret</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderCaBundleSecretKeyRef
 {
@@ -162,7 +162,7 @@ public partial class V1beta1ReleaseSpecForProviderCaBundleSecretKeyRef
 /// private or otherwise non-system-trusted CA. Read from a Secret or
 /// ConfigMap key, defaulting to the key &quot;ca.crt&quot; if Key is not set.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderCaBundle
 {
@@ -180,7 +180,7 @@ public partial class V1beta1ReleaseSpecForProviderCaBundle
 /// The secret must contain &apos;username&apos; and &apos;password&apos; keys. Optional - if not provided,
 /// the default credential chain is used (AWS IRSA, Azure/GCP Workload Identity, etc.).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderChartPullSecretRef
 {
@@ -194,7 +194,7 @@ public partial class V1beta1ReleaseSpecForProviderChartPullSecretRef
 }
 
 /// <summary>A ChartSpec defines the chart spec for a Release</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderChart
 {
@@ -256,7 +256,7 @@ public partial class V1beta1ReleaseSpecForProviderChart
 }
 
 /// <summary>DataKeySelector defines required spec to access a key of a configmap or secret</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderPatchesFromConfigMapKeyRef
 {
@@ -274,7 +274,7 @@ public partial class V1beta1ReleaseSpecForProviderPatchesFromConfigMapKeyRef
 }
 
 /// <summary>DataKeySelector defines required spec to access a key of a configmap or secret</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderPatchesFromSecretKeyRef
 {
@@ -292,7 +292,7 @@ public partial class V1beta1ReleaseSpecForProviderPatchesFromSecretKeyRef
 }
 
 /// <summary>ValueFromSource represents source of a value</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderPatchesFrom
 {
@@ -306,7 +306,7 @@ public partial class V1beta1ReleaseSpecForProviderPatchesFrom
 }
 
 /// <summary>DataKeySelector defines required spec to access a key of a configmap or secret</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderSetValueFromConfigMapKeyRef
 {
@@ -324,7 +324,7 @@ public partial class V1beta1ReleaseSpecForProviderSetValueFromConfigMapKeyRef
 }
 
 /// <summary>DataKeySelector defines required spec to access a key of a configmap or secret</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderSetValueFromSecretKeyRef
 {
@@ -342,7 +342,7 @@ public partial class V1beta1ReleaseSpecForProviderSetValueFromSecretKeyRef
 }
 
 /// <summary>ValueFromSource represents source of a value</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderSetValueFrom
 {
@@ -356,7 +356,7 @@ public partial class V1beta1ReleaseSpecForProviderSetValueFrom
 }
 
 /// <summary>SetVal represents a &quot;set&quot; value override in a Release</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderSet
 {
@@ -372,7 +372,7 @@ public partial class V1beta1ReleaseSpecForProviderSet
 }
 
 /// <summary>DataKeySelector defines required spec to access a key of a configmap or secret</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderValuesFromConfigMapKeyRef
 {
@@ -390,7 +390,7 @@ public partial class V1beta1ReleaseSpecForProviderValuesFromConfigMapKeyRef
 }
 
 /// <summary>DataKeySelector defines required spec to access a key of a configmap or secret</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderValuesFromSecretKeyRef
 {
@@ -408,7 +408,7 @@ public partial class V1beta1ReleaseSpecForProviderValuesFromSecretKeyRef
 }
 
 /// <summary>ValueFromSource represents source of a value</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProviderValuesFrom
 {
@@ -422,7 +422,7 @@ public partial class V1beta1ReleaseSpecForProviderValuesFrom
 }
 
 /// <summary>ReleaseParameters are the configurable fields of a Release.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecForProvider
 {
@@ -442,6 +442,22 @@ public partial class V1beta1ReleaseSpecForProvider
     /// <summary>InsecureSkipTLSVerify skips tls certificate checks for the chart download</summary>
     [JsonPropertyName("insecureSkipTLSVerify")]
     public bool? InsecureSkipTLSVerify { get; set; }
+
+    /// <summary>
+    /// Labels are added to the Helm release, like helm install --labels, for
+    /// example to select releases with helm list --selector. Changing them
+    /// upgrades the release, which creates a new revision and runs the chart&apos;s
+    /// upgrade hooks. A label removed here is removed from the release, while
+    /// labels anything else put on the release are left alone: each label set
+    /// here comes with a release.helm.crossplane.io/user-&lt;hash&gt; label that
+    /// marks it as the provider&apos;s. Keys and values must be valid Kubernetes
+    /// labels. Helm&apos;s reserved names (name, owner, status, version, createdAt,
+    /// modifiedAt), keys under release.helm.crossplane.io/, where the provider
+    /// keeps its own labels, and the value &quot;null&quot;, which Helm treats as a
+    /// deletion, aren&apos;t allowed. At most 64 labels can be set.
+    /// </summary>
+    [JsonPropertyName("labels")]
+    public IDictionary<string, string>? Labels { get; set; }
 
     /// <summary>MaxHistory limits the maximum number of revisions saved per release. Use 0 for no limit.</summary>
     [JsonPropertyName("maxHistory")]
@@ -469,6 +485,13 @@ public partial class V1beta1ReleaseSpecForProvider
     /// <summary>SkipCreateNamespace won&apos;t create the namespace for the release. This requires the namespace to already exist.</summary>
     [JsonPropertyName("skipCreateNamespace")]
     public bool? SkipCreateNamespace { get; set; }
+
+    /// <summary>
+    /// SkipSchemaValidation skips validating the values against the chart&apos;s
+    /// values.schema.json during install and upgrade.
+    /// </summary>
+    [JsonPropertyName("skipSchemaValidation")]
+    public bool? SkipSchemaValidation { get; set; }
 
     /// <summary>
     /// SSAForceConflicts forces Kubernetes server-side apply to overwrite
@@ -528,7 +551,7 @@ public partial class V1beta1ReleaseSpecForProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ReleaseSpecManagementPoliciesEnum>))]
 public enum V1beta1ReleaseSpecManagementPoliciesEnum
 {
@@ -552,7 +575,7 @@ public enum V1beta1ReleaseSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ReleaseSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1beta1ReleaseSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -568,7 +591,7 @@ public enum V1beta1ReleaseSpecProviderConfigRefPolicyResolutionEnum
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ReleaseSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1beta1ReleaseSpecProviderConfigRefPolicyResolveEnum
 {
@@ -579,7 +602,7 @@ public enum V1beta1ReleaseSpecProviderConfigRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecProviderConfigRefPolicy
 {
@@ -607,7 +630,7 @@ public partial class V1beta1ReleaseSpecProviderConfigRefPolicy
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecProviderConfigRef
 {
@@ -626,7 +649,7 @@ public partial class V1beta1ReleaseSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpecWriteConnectionSecretToRef
 {
@@ -640,7 +663,7 @@ public partial class V1beta1ReleaseSpecWriteConnectionSecretToRef
 }
 
 /// <summary>A ReleaseSpec defines the desired state of a Release.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseSpec
 {
@@ -701,7 +724,7 @@ public partial class V1beta1ReleaseSpec
 }
 
 /// <summary>ReleaseObservation are the observable fields of a Release.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseStatusAtProvider
 {
@@ -734,7 +757,7 @@ public partial class V1beta1ReleaseStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseStatusConditions
 {
@@ -777,7 +800,7 @@ public partial class V1beta1ReleaseStatusConditions
 }
 
 /// <summary>A ReleaseStatus represents the observed state of a Release.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ReleaseStatus
 {
@@ -817,7 +840,7 @@ public partial class V1beta1ReleaseStatus
 }
 
 /// <summary>A Release is an example API type</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1Release : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1ReleaseSpec>, IStatus<V1beta1ReleaseStatus?>

@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.bigtable.cnrm.cloud.google.com;
 /// <summary>BigtableBackup is the Schema for the BigtableBackup API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1BigtableBackupList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1BigtableBackup>
@@ -37,8 +37,8 @@ public partial class V1alpha1BigtableBackupList : IKubernetesObject<V1ListMeta>,
     public required IList<V1alpha1BigtableBackup> Items { get; set; }
 }
 
-/// <summary>ClusterRef defines the resource reference to BigtableCluster, which &quot;External&quot; field holds the GCP identifier for the KRM object.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ClusterRef is a reference to a BigtableCluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableBackupSpecClusterRef
 {
@@ -56,7 +56,7 @@ public partial class V1alpha1BigtableBackupSpecClusterRef
 }
 
 /// <summary>Required. Immutable. Name of the table from which this backup was created. This needs to be in the same instance as the backup. Values are of the form `projects/{project}/instances/{instance}/tables/{source_table}`.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableBackupSpecSourceTableRef
 {
@@ -74,7 +74,7 @@ public partial class V1alpha1BigtableBackupSpecSourceTableRef
 }
 
 /// <summary>BigtableBackupSpec defines the desired state of BigtableBackup</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableBackupSpec
 {
@@ -82,7 +82,7 @@ public partial class V1alpha1BigtableBackupSpec
     [JsonPropertyName("backupType")]
     public string? BackupType { get; set; }
 
-    /// <summary>ClusterRef defines the resource reference to BigtableCluster, which &quot;External&quot; field holds the GCP identifier for the KRM object.</summary>
+    /// <summary>ClusterRef is a reference to a BigtableCluster.</summary>
     [JsonPropertyName("clusterRef")]
     public required V1alpha1BigtableBackupSpecClusterRef ClusterRef { get; set; }
 
@@ -120,7 +120,7 @@ public partial class V1alpha1BigtableBackupSpec
     public V1alpha1BigtableBackupSpecSourceTableRef? SourceTableRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableBackupStatusConditions
 {
@@ -145,49 +145,8 @@ public partial class V1alpha1BigtableBackupStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1BigtableBackupStatusObservedStateEncryptionInfoEncryptionStatusDetails
-{
-    /// <summary>
-    /// A URL/resource name that uniquely identifies the type of the serialized
-    ///  protocol buffer message. This string must contain at least
-    ///  one &quot;/&quot; character. The last segment of the URL&apos;s path must represent
-    ///  the fully qualified name of the type (as in
-    ///  `path/google.protobuf.Duration`). The name should be in a canonical form
-    ///  (e.g., leading &quot;.&quot; is not accepted).
-    /// 
-    ///  In practice, teams usually precompile into the binary all types that they
-    ///  expect it to use in the context of Any. However, for URLs which use the
-    ///  scheme `http`, `https`, or no scheme, one can optionally set up a type
-    ///  server that maps type URLs to message definitions as follows:
-    /// 
-    ///  * If no scheme is provided, `https` is assumed.
-    ///  * An HTTP GET on the URL must yield a [google.protobuf.Type][]
-    ///    value in binary format, or produce an error.
-    ///  * Applications are allowed to cache lookup results based on the
-    ///    URL, or have them precompiled into a binary to avoid any
-    ///    lookup. Therefore, binary compatibility needs to be preserved
-    ///    on changes to types. (Use versioned type names to manage
-    ///    breaking changes.)
-    /// 
-    ///  Note: this functionality is not currently available in the official
-    ///  protobuf release, and it is not used for type URLs beginning with
-    ///  type.googleapis.com.
-    /// 
-    ///  Schemes other than `http`, `https` (or the empty scheme) might be
-    ///  used with implementation specific semantics.
-    /// </summary>
-    [JsonPropertyName("typeURL")]
-    public string? TypeURL { get; set; }
-
-    /// <summary>Must be a valid serialized protocol buffer of the above specified type.</summary>
-    [JsonPropertyName("value")]
-    public byte[]? Value { get; set; }
-}
-
 /// <summary>Output only. The status of encrypt/decrypt calls on underlying data for this resource. Regardless of status, the existing data is always encrypted at rest.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableBackupStatusObservedStateEncryptionInfoEncryptionStatus
 {
@@ -195,17 +154,13 @@ public partial class V1alpha1BigtableBackupStatusObservedStateEncryptionInfoEncr
     [JsonPropertyName("code")]
     public int? Code { get; set; }
 
-    /// <summary>A list of messages that carry the error details.  There is a common set of message types for APIs to use.</summary>
-    [JsonPropertyName("details")]
-    public IList<V1alpha1BigtableBackupStatusObservedStateEncryptionInfoEncryptionStatusDetails>? Details { get; set; }
-
     /// <summary>A developer-facing error message, which should be in English. Any user-facing error message should be localized and sent in the [google.rpc.Status.details][google.rpc.Status.details] field, or localized by the client.</summary>
     [JsonPropertyName("message")]
     public string? Message { get; set; }
 }
 
 /// <summary>Output only. The encryption information for the backup.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableBackupStatusObservedStateEncryptionInfo
 {
@@ -223,7 +178,7 @@ public partial class V1alpha1BigtableBackupStatusObservedStateEncryptionInfo
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableBackupStatusObservedState
 {
@@ -253,7 +208,7 @@ public partial class V1alpha1BigtableBackupStatusObservedState
 }
 
 /// <summary>BigtableBackupStatus defines the config connector machine state of BigtableBackup</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableBackupStatus
 {
@@ -275,7 +230,7 @@ public partial class V1alpha1BigtableBackupStatus
 }
 
 /// <summary>BigtableBackup is the Schema for the BigtableBackup API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1BigtableBackup : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1BigtableBackupSpec>, IStatus<V1alpha1BigtableBackupStatus?>

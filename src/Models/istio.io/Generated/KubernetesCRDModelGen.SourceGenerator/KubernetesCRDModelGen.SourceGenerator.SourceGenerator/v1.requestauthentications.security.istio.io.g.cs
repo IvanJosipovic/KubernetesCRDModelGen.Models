@@ -10,7 +10,7 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.security.istio.io;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1RequestAuthenticationList : IKubernetesObject<V1ListMeta>, IItems<V1RequestAuthentication>
@@ -36,7 +36,7 @@ public partial class V1RequestAuthenticationList : IKubernetesObject<V1ListMeta>
     public required IList<V1RequestAuthentication> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1RequestAuthenticationSpecJwtRulesFromHeaders
 {
@@ -49,7 +49,7 @@ public partial class V1RequestAuthenticationSpecJwtRulesFromHeaders
     public string? Prefix { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1RequestAuthenticationSpecJwtRulesOutputClaimToHeaders
 {
@@ -62,7 +62,22 @@ public partial class V1RequestAuthenticationSpecJwtRulesOutputClaimToHeaders
     public required string Header { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>
+/// Configures whether the JWT token must be present in the request.
+/// 
+/// Valid Options: OPTIONAL, REQUIRED
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1RequestAuthenticationSpecJwtRulesPresenceEnum>))]
+public enum V1RequestAuthenticationSpecJwtRulesPresenceEnum
+{
+    [EnumMember(Value = "OPTIONAL"), JsonStringEnumMemberName("OPTIONAL")]
+    OPTIONAL,
+    [EnumMember(Value = "REQUIRED"), JsonStringEnumMemberName("REQUIRED")]
+    REQUIRED
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1RequestAuthenticationSpecJwtRules
 {
@@ -110,6 +125,14 @@ public partial class V1RequestAuthenticationSpecJwtRules
     [JsonPropertyName("outputPayloadToHeader")]
     public string? OutputPayloadToHeader { get; set; }
 
+    /// <summary>
+    /// Configures whether the JWT token must be present in the request.
+    /// 
+    /// Valid Options: OPTIONAL, REQUIRED
+    /// </summary>
+    [JsonPropertyName("presence")]
+    public V1RequestAuthenticationSpecJwtRulesPresenceEnum? Presence { get; set; }
+
     /// <summary>List of JWT claim names that should be treated as space-delimited strings.</summary>
     [JsonPropertyName("spaceDelimitedClaims")]
     public IList<string>? SpaceDelimitedClaims { get; set; }
@@ -120,7 +143,7 @@ public partial class V1RequestAuthenticationSpecJwtRules
 }
 
 /// <summary>Optional.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1RequestAuthenticationSpecSelector
 {
@@ -129,7 +152,7 @@ public partial class V1RequestAuthenticationSpecSelector
     public IDictionary<string, string>? MatchLabels { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1RequestAuthenticationSpecTargetRef
 {
@@ -150,7 +173,7 @@ public partial class V1RequestAuthenticationSpecTargetRef
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1RequestAuthenticationSpecTargetRefs
 {
@@ -172,7 +195,7 @@ public partial class V1RequestAuthenticationSpecTargetRefs
 }
 
 /// <summary>Request authentication configuration for workloads. See more details at: https://istio.io/docs/reference/config/security/request_authentication.html</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1RequestAuthenticationSpec
 {
@@ -192,7 +215,7 @@ public partial class V1RequestAuthenticationSpec
     public IList<V1RequestAuthenticationSpecTargetRefs>? TargetRefs { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1RequestAuthentication : IKubernetesObject<V1ObjectMeta>, ISpec<V1RequestAuthenticationSpec?>, IStatus<JsonNode?>

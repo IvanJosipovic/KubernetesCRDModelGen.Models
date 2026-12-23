@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.healthcare.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>HealthcareHL7V2Store is the Schema for the healthcare API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1HealthcareHL7V2StoreList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1HealthcareHL7V2Store>
@@ -37,23 +38,16 @@ public partial class V1alpha1HealthcareHL7V2StoreList : IKubernetesObject<V1List
 }
 
 /// <summary>DEPRECATED. `notification_config` is deprecated. Use `notification_configs` instead. A nested object resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1HealthcareHL7V2StoreSpecNotificationConfig
 {
-    /// <summary>
-    /// The Cloud Pub/Sub topic that notifications of changes are published on. Supplied by the client.
-    /// PubsubMessage.Data will contain the resource name. PubsubMessage.MessageId is the ID of this message.
-    /// It is guaranteed to be unique within the topic. PubsubMessage.PublishTime is the time at which the message
-    /// was published. Notifications are only sent if the topic is non-empty. Topic names must be scoped to a
-    /// project. service-PROJECT_NUMBER@gcp-sa-healthcare.iam.gserviceaccount.com must have publisher permissions on the given
-    /// Cloud Pub/Sub topic. Not having adequate permissions will cause the calls that send notifications to fail.
-    /// </summary>
+    /// <summary>The Cloud Pub/Sub topic that notifications of changes are published on. Supplied by the client. PubsubMessage.Data will contain the resource name. PubsubMessage.MessageId is the ID of this message. It is guaranteed to be unique within the topic. PubsubMessage.PublishTime is the time at which the message was published. Notifications are only sent if the topic is non-empty. Topic names must be scoped to a project. service-PROJECT_NUMBER@gcp-sa-healthcare.iam.gserviceaccount.com must have publisher permissions on the given Cloud Pub/Sub topic. Not having adequate permissions will cause the calls that send notifications to fail.</summary>
     [JsonPropertyName("pubsubTopic")]
     public required string PubsubTopic { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1HealthcareHL7V2StoreSpecNotificationConfigs
 {
@@ -88,7 +82,7 @@ public partial class V1alpha1HealthcareHL7V2StoreSpecNotificationConfigs
 }
 
 /// <summary>A nested object resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1HealthcareHL7V2StoreSpecParserConfig
 {
@@ -96,10 +90,7 @@ public partial class V1alpha1HealthcareHL7V2StoreSpecParserConfig
     [JsonPropertyName("allowNullHeader")]
     public bool? AllowNullHeader { get; set; }
 
-    /// <summary>
-    /// JSON encoded string for schemas used to parse messages in this
-    /// store if schematized parsing is desired.
-    /// </summary>
+    /// <summary>JSON encoded string for schemas used to parse messages in this store if schematized parsing is desired.</summary>
     [JsonPropertyName("schema")]
     public string? Schema { get; set; }
 
@@ -116,14 +107,11 @@ public partial class V1alpha1HealthcareHL7V2StoreSpecParserConfig
     public string? Version { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1HealthcareHL7V2StoreSpec
 {
-    /// <summary>
-    /// Immutable. Identifies the dataset addressed by this request. Must be in the format
-    /// &apos;projects/{project}/locations/{location}/datasets/{dataset}&apos;.
-    /// </summary>
+    /// <summary>Immutable. Identifies the dataset addressed by this request. Must be in the format &apos;projects/{project}/locations/{location}/datasets/{dataset}&apos;.</summary>
     [JsonPropertyName("dataset")]
     public required string Dataset { get; set; }
 
@@ -131,11 +119,7 @@ public partial class V1alpha1HealthcareHL7V2StoreSpec
     [JsonPropertyName("notificationConfig")]
     public V1alpha1HealthcareHL7V2StoreSpecNotificationConfig? NotificationConfig { get; set; }
 
-    /// <summary>
-    /// A list of notification configs. Each configuration uses a filter to determine whether to publish a
-    /// message (both Ingest &amp; Create) on the corresponding notification destination. Only the message name
-    /// is sent as part of the notification. Supplied by the client.
-    /// </summary>
+    /// <summary>A list of notification configs. Each configuration uses a filter to determine whether to publish a message (both Ingest &amp; Create) on the corresponding notification destination. Only the message name is sent as part of the notification. Supplied by the client.</summary>
     [JsonPropertyName("notificationConfigs")]
     public IList<V1alpha1HealthcareHL7V2StoreSpecNotificationConfigs>? NotificationConfigs { get; set; }
 
@@ -148,7 +132,7 @@ public partial class V1alpha1HealthcareHL7V2StoreSpec
     public string? ResourceID { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1HealthcareHL7V2StoreStatusConditions
 {
@@ -173,7 +157,7 @@ public partial class V1alpha1HealthcareHL7V2StoreStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1HealthcareHL7V2StoreStatus
 {
@@ -181,16 +165,21 @@ public partial class V1alpha1HealthcareHL7V2StoreStatus
     [JsonPropertyName("conditions")]
     public IList<V1alpha1HealthcareHL7V2StoreStatusConditions>? Conditions { get; set; }
 
+    /// <summary>A unique specifier for the HealthcareHL7V2Store resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 
     /// <summary>The fully qualified name of this dataset.</summary>
     [JsonPropertyName("selfLink")]
     public string? SelfLink { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>HealthcareHL7V2Store is the Schema for the healthcare API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1HealthcareHL7V2Store : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1HealthcareHL7V2StoreSpec>, IStatus<V1alpha1HealthcareHL7V2StoreStatus?>

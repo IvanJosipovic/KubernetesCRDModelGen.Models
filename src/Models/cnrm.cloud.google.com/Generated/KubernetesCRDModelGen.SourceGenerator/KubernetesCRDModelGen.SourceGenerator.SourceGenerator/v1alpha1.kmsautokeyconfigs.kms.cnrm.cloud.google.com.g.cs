@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.kms.cnrm.cloud.google.com;
 /// <summary>KMSAutokeyConfig is the Schema for the KMSAutokeyConfig API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1KMSAutokeyConfigList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1KMSAutokeyConfig>
@@ -38,7 +38,7 @@ public partial class V1alpha1KMSAutokeyConfigList : IKubernetesObject<V1ListMeta
 }
 
 /// <summary>Immutable. The folder that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1KMSAutokeyConfigSpecFolderRef
 {
@@ -56,7 +56,7 @@ public partial class V1alpha1KMSAutokeyConfigSpecFolderRef
 }
 
 /// <summary>The Project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1KMSAutokeyConfigSpecKeyProject
 {
@@ -77,21 +77,50 @@ public partial class V1alpha1KMSAutokeyConfigSpecKeyProject
     public string? Namespace { get; set; }
 }
 
+/// <summary>Immutable. The project that this resource belongs to.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1KMSAutokeyConfigSpecProjectRef
+{
+    /// <summary>The `projectID` field of a project, when not managed by Config Connector.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The kind of the Project resource; optional but must be `Project` if provided.</summary>
+    [JsonPropertyName("kind")]
+    public string? Kind { get; set; }
+
+    /// <summary>The `name` field of a `Project` resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The `namespace` field of a `Project` resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
 /// <summary>KMSAutokeyConfigSpec defines the desired state of KMSAutokeyConfig</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1KMSAutokeyConfigSpec
 {
     /// <summary>Immutable. The folder that this resource belongs to.</summary>
     [JsonPropertyName("folderRef")]
-    public required V1alpha1KMSAutokeyConfigSpecFolderRef FolderRef { get; set; }
+    public V1alpha1KMSAutokeyConfigSpecFolderRef? FolderRef { get; set; }
 
     /// <summary>The Project that this resource belongs to.</summary>
     [JsonPropertyName("keyProject")]
     public V1alpha1KMSAutokeyConfigSpecKeyProject? KeyProject { get; set; }
+
+    [JsonPropertyName("keyProjectResolutionMode")]
+    public string? KeyProjectResolutionMode { get; set; }
+
+    /// <summary>Immutable. The project that this resource belongs to.</summary>
+    [JsonPropertyName("projectRef")]
+    public V1alpha1KMSAutokeyConfigSpecProjectRef? ProjectRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1KMSAutokeyConfigStatusConditions
 {
@@ -117,7 +146,7 @@ public partial class V1alpha1KMSAutokeyConfigStatusConditions
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1KMSAutokeyConfigStatusObservedState
 {
@@ -127,7 +156,7 @@ public partial class V1alpha1KMSAutokeyConfigStatusObservedState
 }
 
 /// <summary>KMSAutokeyConfigStatus defines the config connector machine state of KMSAutokeyConfig</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1KMSAutokeyConfigStatus
 {
@@ -149,7 +178,7 @@ public partial class V1alpha1KMSAutokeyConfigStatus
 }
 
 /// <summary>KMSAutokeyConfig is the Schema for the KMSAutokeyConfig API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1KMSAutokeyConfig : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1KMSAutokeyConfigSpec?>, IStatus<V1alpha1KMSAutokeyConfigStatus?>

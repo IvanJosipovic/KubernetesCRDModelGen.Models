@@ -82,6 +82,21 @@ spec:
                         description: Required. The time zone of the agent from the [time zone database](https://www.iana.org/time-zones), e.g., America/New_York, Europe/Paris.
                         type: string
                     type: object
+                  allowCrossRegion:
+                    description: |-
+                      Optional. If the flag set to true, we allow the agent and engine are in
+                       different locations, otherwise the agent and engine are required to be in
+                       the same location. The flag is set to false by default.
+
+                       Note that the `allow_cross_region` are one-time consumed by and
+                       passed to
+                       [EngineService.CreateEngine][google.cloud.discoveryengine.v1.EngineService.CreateEngine].
+                       It means they cannot be retrieved using
+                       [EngineService.GetEngine][google.cloud.discoveryengine.v1.EngineService.GetEngine]
+                       or
+                       [EngineService.ListEngines][google.cloud.discoveryengine.v1.EngineService.ListEngines]
+                       API after engine creation.
+                    type: boolean
                   dialogflowAgentToLink:
                     description: |-
                       The resource name of an exist Dialogflow agent to link to this Chat
@@ -114,7 +129,7 @@ spec:
               dataStoreRefs:
                 description: The data stores associated with this engine. For SOLUTION_TYPE_SEARCH and SOLUTION_TYPE_RECOMMENDATION type of engines, they can only associate with at most one data store. If solution_type is SOLUTION_TYPE_CHAT, multiple DataStores in the same Collection can be associated here. Note that when used in CreateEngineRequest, one DataStore must be provided as the system will use it for necessary initializations.
                 items:
-                  description: DiscoveryEngineDataStoreRef defines the resource reference to DiscoveryEngineDataStore, which "External" field holds the GCP identifier for the KRM object.
+                  description: DiscoveryEngineDataStoreRef is a reference to a DiscoveryEngineDataStore.
                   oneOf:
                   - not:
                       required:
@@ -247,9 +262,6 @@ spec:
                 description: ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.
                 format: int64
                 type: integer
-              observedState:
-                description: ObservedState is the state of the resource as most recently observed in GCP.
-                type: object
             type: object
         required:
         - spec

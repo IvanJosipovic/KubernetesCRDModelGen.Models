@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.dataproc.cnrm.cloud.google.com;
 /// <summary>DataprocNodeGroup is the Schema for the DataprocNodeGroup API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DataprocNodeGroupList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1DataprocNodeGroup>
@@ -37,7 +37,7 @@ public partial class V1alpha1DataprocNodeGroupList : IKubernetesObject<V1ListMet
     public required IList<V1alpha1DataprocNodeGroup> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfigAccelerators
 {
@@ -68,7 +68,7 @@ public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfigAccelerators
 }
 
 /// <summary>Optional. Disk option config settings.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfigDiskConfig
 {
@@ -107,7 +107,7 @@ public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfigDiskConfig
     public int? NumLocalSSDs { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfigInstanceFlexibilityPolicyInstanceSelectionList
 {
@@ -121,7 +121,7 @@ public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfigInstanceFlexibi
 }
 
 /// <summary>Optional. Defines how the Group selects the provisioning model to ensure required reliability.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfigInstanceFlexibilityPolicyProvisioningModelMix
 {
@@ -135,7 +135,7 @@ public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfigInstanceFlexibi
 }
 
 /// <summary>Optional. Instance flexibility Policy allowing a mixture of VM shapes and provisioning models.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfigInstanceFlexibilityPolicy
 {
@@ -149,7 +149,7 @@ public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfigInstanceFlexibi
 }
 
 /// <summary>Optional. Configuration to handle the startup of instances during cluster create and update process.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfigStartupConfig
 {
@@ -159,7 +159,7 @@ public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfigStartupConfig
 }
 
 /// <summary>Optional. The node group instance group configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfig
 {
@@ -261,7 +261,7 @@ public partial class V1alpha1DataprocNodeGroupSpecNodeGroupConfig
 }
 
 /// <summary>Required.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupSpecProjectRef
 {
@@ -283,7 +283,7 @@ public partial class V1alpha1DataprocNodeGroupSpecProjectRef
 }
 
 /// <summary>DataprocNodeGroupSpec defines the desired state of DataprocNodeGroup</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupSpec
 {
@@ -321,7 +321,7 @@ public partial class V1alpha1DataprocNodeGroupSpec
     public IList<string>? Roles { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupStatusConditions
 {
@@ -346,14 +346,21 @@ public partial class V1alpha1DataprocNodeGroupStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupStatusObservedStateNodeGroupConfigInstanceFlexibilityPolicyInstanceSelectionResults
 {
+    /// <summary>Output only. Full machine-type names, e.g. &quot;n1-standard-16&quot;.</summary>
+    [JsonPropertyName("machineType")]
+    public string? MachineType { get; set; }
+
+    /// <summary>Output only. Number of VM provisioned with the machine_type.</summary>
+    [JsonPropertyName("vmCount")]
+    public int? VmCount { get; set; }
 }
 
 /// <summary>Optional. Instance flexibility Policy allowing a mixture of VM shapes and provisioning models.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupStatusObservedStateNodeGroupConfigInstanceFlexibilityPolicy
 {
@@ -362,7 +369,7 @@ public partial class V1alpha1DataprocNodeGroupStatusObservedStateNodeGroupConfig
     public IList<V1alpha1DataprocNodeGroupStatusObservedStateNodeGroupConfigInstanceFlexibilityPolicyInstanceSelectionResults>? InstanceSelectionResults { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupStatusObservedStateNodeGroupConfigInstanceReferences
 {
@@ -384,14 +391,25 @@ public partial class V1alpha1DataprocNodeGroupStatusObservedStateNodeGroupConfig
 }
 
 /// <summary>Output only. The config for Compute Engine Instance Group Manager that manages this group. This is only used for preemptible instance groups.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupStatusObservedStateNodeGroupConfigManagedGroupConfig
 {
+    /// <summary>Output only. The name of the Instance Group Manager for this group.</summary>
+    [JsonPropertyName("instanceGroupManagerName")]
+    public string? InstanceGroupManagerName { get; set; }
+
+    /// <summary>Output only. The partial URI to the instance group manager for this group. E.g. projects/my-project/regions/us-central1/instanceGroupManagers/my-igm.</summary>
+    [JsonPropertyName("instanceGroupManagerURI")]
+    public string? InstanceGroupManagerURI { get; set; }
+
+    /// <summary>Output only. The name of the Instance Template used for the Managed Instance Group.</summary>
+    [JsonPropertyName("instanceTemplateName")]
+    public string? InstanceTemplateName { get; set; }
 }
 
 /// <summary>Optional. The node group instance group configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupStatusObservedStateNodeGroupConfig
 {
@@ -417,7 +435,7 @@ public partial class V1alpha1DataprocNodeGroupStatusObservedStateNodeGroupConfig
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupStatusObservedState
 {
@@ -427,7 +445,7 @@ public partial class V1alpha1DataprocNodeGroupStatusObservedState
 }
 
 /// <summary>DataprocNodeGroupStatus defines the config connector machine state of DataprocNodeGroup</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DataprocNodeGroupStatus
 {
@@ -449,7 +467,7 @@ public partial class V1alpha1DataprocNodeGroupStatus
 }
 
 /// <summary>DataprocNodeGroup is the Schema for the DataprocNodeGroup API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DataprocNodeGroup : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1DataprocNodeGroupSpec>, IStatus<V1alpha1DataprocNodeGroupStatus?>

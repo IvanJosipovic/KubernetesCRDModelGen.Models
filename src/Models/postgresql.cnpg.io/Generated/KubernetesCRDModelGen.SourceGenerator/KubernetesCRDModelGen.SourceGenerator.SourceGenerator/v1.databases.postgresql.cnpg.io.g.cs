@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.postgresql.cnpg.io;
 /// <summary>Database is the Schema for the databases API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1DatabaseList : IKubernetesObject<V1ListMeta>, IItems<V1Database>
@@ -38,7 +38,7 @@ public partial class V1DatabaseList : IKubernetesObject<V1ListMeta>, IItems<V1Da
 }
 
 /// <summary>The name of the PostgreSQL cluster hosting the database.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseSpecCluster
 {
@@ -54,7 +54,7 @@ public partial class V1DatabaseSpecCluster
 }
 
 /// <summary>The policy for end-of-life maintenance of this database.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecDatabaseReclaimPolicyEnum>))]
 public enum V1DatabaseSpecDatabaseReclaimPolicyEnum
 {
@@ -65,7 +65,7 @@ public enum V1DatabaseSpecDatabaseReclaimPolicyEnum
 }
 
 /// <summary>Ensure the PostgreSQL database is `present` or `absent` - defaults to &quot;present&quot;.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecEnsureEnum>))]
 public enum V1DatabaseSpecEnsureEnum
 {
@@ -81,7 +81,7 @@ public enum V1DatabaseSpecEnsureEnum
 /// it does not exist. If set to `absent`, the extension/schema will be
 /// removed if it exists.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecExtensionsEnsureEnum>))]
 public enum V1DatabaseSpecExtensionsEnsureEnum
 {
@@ -92,7 +92,7 @@ public enum V1DatabaseSpecExtensionsEnsureEnum
 }
 
 /// <summary>ExtensionSpec configures an extension in a database</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseSpecExtensions
 {
@@ -134,7 +134,7 @@ public partial class V1DatabaseSpecExtensions
 /// it does not exist. If set to `absent`, the extension/schema will be
 /// removed if it exists.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecFdwsEnsureEnum>))]
 public enum V1DatabaseSpecFdwsEnsureEnum
 {
@@ -150,7 +150,7 @@ public enum V1DatabaseSpecFdwsEnsureEnum
 /// created if it does not exist. If set to `absent`, the
 /// option will be removed if it exists.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecFdwsOptionsEnsureEnum>))]
 public enum V1DatabaseSpecFdwsOptionsEnsureEnum
 {
@@ -161,7 +161,7 @@ public enum V1DatabaseSpecFdwsOptionsEnsureEnum
 }
 
 /// <summary>OptionSpec holds the name, value and the ensure field for an option</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseSpecFdwsOptions
 {
@@ -183,8 +183,8 @@ public partial class V1DatabaseSpecFdwsOptions
     public required string Value { get; set; }
 }
 
-/// <summary>The type of usage</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Whether the privilege is granted to or revoked from the role</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecFdwsUsageTypeEnum>))]
 public enum V1DatabaseSpecFdwsUsageTypeEnum
 {
@@ -194,22 +194,22 @@ public enum V1DatabaseSpecFdwsUsageTypeEnum
     Revoke
 }
 
-/// <summary>UsageSpec configures a usage for a foreign data wrapper</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>UsageSpec grants or revokes a privilege for a role, or for `public`</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseSpecFdwsUsage
 {
-    /// <summary>Name of the usage</summary>
+    /// <summary>Name of the role, or `public` to target all roles</summary>
     [JsonPropertyName("name")]
     public required string Name { get; set; }
 
-    /// <summary>The type of usage</summary>
+    /// <summary>Whether the privilege is granted to or revoked from the role</summary>
     [JsonPropertyName("type")]
     public V1DatabaseSpecFdwsUsageTypeEnum? Type { get; set; }
 }
 
 /// <summary>FDWSpec configures an Foreign Data Wrapper in a database</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseSpecFdws
 {
@@ -258,13 +258,153 @@ public partial class V1DatabaseSpecFdws
     public string? Validator { get; set; }
 }
 
+/// <summary>Whether the privilege is granted to or revoked from the role</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecPermissionsAllTypeEnum>))]
+public enum V1DatabaseSpecPermissionsAllTypeEnum
+{
+    [EnumMember(Value = "grant"), JsonStringEnumMemberName("grant")]
+    Grant,
+    [EnumMember(Value = "revoke"), JsonStringEnumMemberName("revoke")]
+    Revoke
+}
+
+/// <summary>UsageSpec grants or revokes a privilege for a role, or for `public`</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1DatabaseSpecPermissionsAll
+{
+    /// <summary>Name of the role, or `public` to target all roles</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Whether the privilege is granted to or revoked from the role</summary>
+    [JsonPropertyName("type")]
+    public V1DatabaseSpecPermissionsAllTypeEnum? Type { get; set; }
+}
+
+/// <summary>Whether the privilege is granted to or revoked from the role</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecPermissionsConnectTypeEnum>))]
+public enum V1DatabaseSpecPermissionsConnectTypeEnum
+{
+    [EnumMember(Value = "grant"), JsonStringEnumMemberName("grant")]
+    Grant,
+    [EnumMember(Value = "revoke"), JsonStringEnumMemberName("revoke")]
+    Revoke
+}
+
+/// <summary>UsageSpec grants or revokes a privilege for a role, or for `public`</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1DatabaseSpecPermissionsConnect
+{
+    /// <summary>Name of the role, or `public` to target all roles</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Whether the privilege is granted to or revoked from the role</summary>
+    [JsonPropertyName("type")]
+    public V1DatabaseSpecPermissionsConnectTypeEnum? Type { get; set; }
+}
+
+/// <summary>Whether the privilege is granted to or revoked from the role</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecPermissionsCreateTypeEnum>))]
+public enum V1DatabaseSpecPermissionsCreateTypeEnum
+{
+    [EnumMember(Value = "grant"), JsonStringEnumMemberName("grant")]
+    Grant,
+    [EnumMember(Value = "revoke"), JsonStringEnumMemberName("revoke")]
+    Revoke
+}
+
+/// <summary>UsageSpec grants or revokes a privilege for a role, or for `public`</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1DatabaseSpecPermissionsCreate
+{
+    /// <summary>Name of the role, or `public` to target all roles</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Whether the privilege is granted to or revoked from the role</summary>
+    [JsonPropertyName("type")]
+    public V1DatabaseSpecPermissionsCreateTypeEnum? Type { get; set; }
+}
+
+/// <summary>Whether the privilege is granted to or revoked from the role</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecPermissionsTemporaryTypeEnum>))]
+public enum V1DatabaseSpecPermissionsTemporaryTypeEnum
+{
+    [EnumMember(Value = "grant"), JsonStringEnumMemberName("grant")]
+    Grant,
+    [EnumMember(Value = "revoke"), JsonStringEnumMemberName("revoke")]
+    Revoke
+}
+
+/// <summary>UsageSpec grants or revokes a privilege for a role, or for `public`</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1DatabaseSpecPermissionsTemporary
+{
+    /// <summary>Name of the role, or `public` to target all roles</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Whether the privilege is granted to or revoked from the role</summary>
+    [JsonPropertyName("type")]
+    public V1DatabaseSpecPermissionsTemporaryTypeEnum? Type { get; set; }
+}
+
+/// <summary>
+/// Permissions defines the privileges to grant or revoke on the database
+/// itself, keyed by privilege. Each entry carries a role name and a type of
+/// `grant` (default) or `revoke`, mirroring the existing usage model.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1DatabaseSpecPermissions
+{
+    /// <summary>
+    /// List of roles for which every database privilege (`CONNECT`, `CREATE`
+    /// and `TEMPORARY`) is granted or revoked. This is only a shortcut: it is
+    /// expanded into the three individual privileges before reconciliation, and
+    /// the status reports the expanded entries.
+    /// </summary>
+    [JsonPropertyName("all")]
+    public IList<V1DatabaseSpecPermissionsAll>? All { get; set; }
+
+    /// <summary>
+    /// List of roles for which the `CONNECT` privilege on the database is granted or revoked.
+    /// Maps to `GRANT CONNECT ON DATABASE ... TO ...` / `REVOKE CONNECT ON DATABASE ... FROM ...`.
+    /// </summary>
+    [JsonPropertyName("connect")]
+    public IList<V1DatabaseSpecPermissionsConnect>? Connect { get; set; }
+
+    /// <summary>
+    /// List of roles for which the `CREATE` privilege on the database is granted or revoked.
+    /// Maps to `GRANT CREATE ON DATABASE ... TO ...` / `REVOKE CREATE ON DATABASE ... FROM ...`.
+    /// </summary>
+    [JsonPropertyName("create")]
+    public IList<V1DatabaseSpecPermissionsCreate>? Create { get; set; }
+
+    /// <summary>
+    /// List of roles for which the `TEMPORARY` privilege on the database is granted or revoked.
+    /// Maps to `GRANT TEMPORARY ON DATABASE ... TO ...` / `REVOKE TEMPORARY ON DATABASE ... FROM ...`.
+    /// </summary>
+    [JsonPropertyName("temporary")]
+    public IList<V1DatabaseSpecPermissionsTemporary>? Temporary { get; set; }
+}
+
 /// <summary>
 /// Specifies whether an object (e.g schema) should be present or absent
 /// in the database. If set to `present`, the object will be created if
 /// it does not exist. If set to `absent`, the extension/schema will be
 /// removed if it exists.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecSchemasEnsureEnum>))]
 public enum V1DatabaseSpecSchemasEnsureEnum
 {
@@ -274,8 +414,82 @@ public enum V1DatabaseSpecSchemasEnsureEnum
     Absent
 }
 
+/// <summary>Whether the privilege is granted to or revoked from the role</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecSchemasPermissionsCreateTypeEnum>))]
+public enum V1DatabaseSpecSchemasPermissionsCreateTypeEnum
+{
+    [EnumMember(Value = "grant"), JsonStringEnumMemberName("grant")]
+    Grant,
+    [EnumMember(Value = "revoke"), JsonStringEnumMemberName("revoke")]
+    Revoke
+}
+
+/// <summary>UsageSpec grants or revokes a privilege for a role, or for `public`</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1DatabaseSpecSchemasPermissionsCreate
+{
+    /// <summary>Name of the role, or `public` to target all roles</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Whether the privilege is granted to or revoked from the role</summary>
+    [JsonPropertyName("type")]
+    public V1DatabaseSpecSchemasPermissionsCreateTypeEnum? Type { get; set; }
+}
+
+/// <summary>Whether the privilege is granted to or revoked from the role</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecSchemasPermissionsUsageTypeEnum>))]
+public enum V1DatabaseSpecSchemasPermissionsUsageTypeEnum
+{
+    [EnumMember(Value = "grant"), JsonStringEnumMemberName("grant")]
+    Grant,
+    [EnumMember(Value = "revoke"), JsonStringEnumMemberName("revoke")]
+    Revoke
+}
+
+/// <summary>UsageSpec grants or revokes a privilege for a role, or for `public`</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1DatabaseSpecSchemasPermissionsUsage
+{
+    /// <summary>Name of the role, or `public` to target all roles</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Whether the privilege is granted to or revoked from the role</summary>
+    [JsonPropertyName("type")]
+    public V1DatabaseSpecSchemasPermissionsUsageTypeEnum? Type { get; set; }
+}
+
+/// <summary>
+/// Permissions defines the privileges to grant or revoke on the schema,
+/// keyed by privilege. Each entry carries a role name and a type of
+/// `grant` (default) or `revoke`, mirroring the existing usage model.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1DatabaseSpecSchemasPermissions
+{
+    /// <summary>
+    /// List of roles for which the `CREATE` privilege on the schema is granted or revoked.
+    /// Maps to `GRANT CREATE ON SCHEMA ... TO ...` / `REVOKE CREATE ON SCHEMA ... FROM ...`.
+    /// </summary>
+    [JsonPropertyName("create")]
+    public IList<V1DatabaseSpecSchemasPermissionsCreate>? Create { get; set; }
+
+    /// <summary>
+    /// List of roles for which the `USAGE` privilege on the schema is granted or revoked.
+    /// Maps to `GRANT USAGE ON SCHEMA ... TO ...` / `REVOKE USAGE ON SCHEMA ... FROM ...`.
+    /// </summary>
+    [JsonPropertyName("usage")]
+    public IList<V1DatabaseSpecSchemasPermissionsUsage>? Usage { get; set; }
+}
+
 /// <summary>SchemaSpec configures a schema in a database</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseSpecSchemas
 {
@@ -295,10 +509,20 @@ public partial class V1DatabaseSpecSchemas
     /// <summary>
     /// The role name of the user who owns the schema inside PostgreSQL.
     /// It maps to the `AUTHORIZATION` parameter of `CREATE SCHEMA` and the
-    /// `OWNER TO` command of `ALTER SCHEMA`.
+    /// `OWNER TO` command of `ALTER SCHEMA`. If left empty, the schema is
+    /// owned by `postgres`, the role CloudNativePG uses to connect to the
+    /// database.
     /// </summary>
     [JsonPropertyName("owner")]
     public string? Owner { get; set; }
+
+    /// <summary>
+    /// Permissions defines the privileges to grant or revoke on the schema,
+    /// keyed by privilege. Each entry carries a role name and a type of
+    /// `grant` (default) or `revoke`, mirroring the existing usage model.
+    /// </summary>
+    [JsonPropertyName("permissions")]
+    public V1DatabaseSpecSchemasPermissions? Permissions { get; set; }
 }
 
 /// <summary>
@@ -307,7 +531,7 @@ public partial class V1DatabaseSpecSchemas
 /// it does not exist. If set to `absent`, the extension/schema will be
 /// removed if it exists.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecServersEnsureEnum>))]
 public enum V1DatabaseSpecServersEnsureEnum
 {
@@ -323,7 +547,7 @@ public enum V1DatabaseSpecServersEnsureEnum
 /// created if it does not exist. If set to `absent`, the
 /// option will be removed if it exists.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecServersOptionsEnsureEnum>))]
 public enum V1DatabaseSpecServersOptionsEnsureEnum
 {
@@ -334,7 +558,7 @@ public enum V1DatabaseSpecServersOptionsEnsureEnum
 }
 
 /// <summary>OptionSpec holds the name, value and the ensure field for an option</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseSpecServersOptions
 {
@@ -356,8 +580,8 @@ public partial class V1DatabaseSpecServersOptions
     public required string Value { get; set; }
 }
 
-/// <summary>The type of usage</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Whether the privilege is granted to or revoked from the role</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseSpecServersUsageTypeEnum>))]
 public enum V1DatabaseSpecServersUsageTypeEnum
 {
@@ -367,22 +591,22 @@ public enum V1DatabaseSpecServersUsageTypeEnum
     Revoke
 }
 
-/// <summary>UsageSpec configures a usage for a foreign data wrapper</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>UsageSpec grants or revokes a privilege for a role, or for `public`</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseSpecServersUsage
 {
-    /// <summary>Name of the usage</summary>
+    /// <summary>Name of the role, or `public` to target all roles</summary>
     [JsonPropertyName("name")]
     public required string Name { get; set; }
 
-    /// <summary>The type of usage</summary>
+    /// <summary>Whether the privilege is granted to or revoked from the role</summary>
     [JsonPropertyName("type")]
     public V1DatabaseSpecServersUsageTypeEnum? Type { get; set; }
 }
 
 /// <summary>ServerSpec configures a server of a foreign data wrapper</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseSpecServers
 {
@@ -419,7 +643,7 @@ public partial class V1DatabaseSpecServers
 /// Specification of the desired Database.
 /// More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#spec-and-status
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseSpec
 {
@@ -549,6 +773,14 @@ public partial class V1DatabaseSpec
     [JsonPropertyName("owner")]
     public required string Owner { get; set; }
 
+    /// <summary>
+    /// Permissions defines the privileges to grant or revoke on the database
+    /// itself, keyed by privilege. Each entry carries a role name and a type of
+    /// `grant` (default) or `revoke`, mirroring the existing usage model.
+    /// </summary>
+    [JsonPropertyName("permissions")]
+    public V1DatabaseSpecPermissions? Permissions { get; set; }
+
     /// <summary>The list of schemas to be managed in the database</summary>
     [JsonPropertyName("schemas")]
     public IList<V1DatabaseSpecSchemas>? Schemas { get; set; }
@@ -577,7 +809,7 @@ public partial class V1DatabaseSpec
 }
 
 /// <summary>DatabaseObjectStatus is the status of the managed database objects</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseStatusExtensions
 {
@@ -598,7 +830,7 @@ public partial class V1DatabaseStatusExtensions
 }
 
 /// <summary>DatabaseObjectStatus is the status of the managed database objects</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseStatusFdws
 {
@@ -618,8 +850,40 @@ public partial class V1DatabaseStatusFdws
     public required string Name { get; set; }
 }
 
+/// <summary>
+/// DatabasePermissionStatus is the status of a single privilege granted to
+/// or revoked from a role on the database
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1DatabaseStatusPermissions
+{
+    /// <summary>
+    /// True if the privilege granted by the database owner to the role
+    /// matches the requested change
+    /// </summary>
+    [JsonPropertyName("applied")]
+    public required bool Applied { get; set; }
+
+    /// <summary>Message is the reconciliation message of this entry</summary>
+    [JsonPropertyName("message")]
+    public string? Message { get; set; }
+
+    /// <summary>The name of the role</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>The privilege: `CONNECT`, `CREATE` or `TEMPORARY`</summary>
+    [JsonPropertyName("privilege")]
+    public required string Privilege { get; set; }
+
+    /// <summary>The requested change</summary>
+    [JsonPropertyName("type")]
+    public required string Type { get; set; }
+}
+
 /// <summary>DatabaseObjectStatus is the status of the managed database objects</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseStatusSchemas
 {
@@ -640,7 +904,7 @@ public partial class V1DatabaseStatusSchemas
 }
 
 /// <summary>DatabaseObjectStatus is the status of the managed database objects</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseStatusServers
 {
@@ -665,7 +929,7 @@ public partial class V1DatabaseStatusServers
 /// date. Populated by the system. Read-only.
 /// More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#spec-and-status
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseStatus
 {
@@ -692,6 +956,13 @@ public partial class V1DatabaseStatus
     [JsonPropertyName("observedGeneration")]
     public long? ObservedGeneration { get; set; }
 
+    /// <summary>
+    /// Permissions is the status of the managed database permissions, with
+    /// one entry per privilege and role (`all` is reported expanded)
+    /// </summary>
+    [JsonPropertyName("permissions")]
+    public IList<V1DatabaseStatusPermissions>? Permissions { get; set; }
+
     /// <summary>Schemas is the status of the managed schemas</summary>
     [JsonPropertyName("schemas")]
     public IList<V1DatabaseStatusSchemas>? Schemas { get; set; }
@@ -702,7 +973,7 @@ public partial class V1DatabaseStatus
 }
 
 /// <summary>Database is the Schema for the databases API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1Database : IKubernetesObject<V1ObjectMeta>, ISpec<V1DatabaseSpec>, IStatus<V1DatabaseStatus?>

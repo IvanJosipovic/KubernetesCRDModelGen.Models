@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.opensearch.aws.upbound.io;
 /// <summary>AuthorizeVPCEndpointAccess is the Schema for the AuthorizeVPCEndpointAccesss API.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1AuthorizeVPCEndpointAccessList : IKubernetesObject<V1ListMeta>, IItems<V1beta1AuthorizeVPCEndpointAccess>
@@ -46,7 +46,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessList : IKubernetesObject<V
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AuthorizeVPCEndpointAccessSpecDeletionPolicyEnum>))]
 public enum V1beta1AuthorizeVPCEndpointAccessSpecDeletionPolicyEnum
 {
@@ -62,7 +62,7 @@ public enum V1beta1AuthorizeVPCEndpointAccessSpecDeletionPolicyEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameRefPolicyResolutionEnum>))]
 public enum V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameRefPolicyResolutionEnum
 {
@@ -78,7 +78,7 @@ public enum V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameRefPolicyR
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameRefPolicyResolveEnum>))]
 public enum V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameRefPolicyResolveEnum
 {
@@ -89,7 +89,7 @@ public enum V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameRefPolicyR
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameRefPolicy
 {
@@ -113,7 +113,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameR
 }
 
 /// <summary>Reference to a Domain in opensearch to populate domainName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameRef
 {
@@ -132,7 +132,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameR
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameSelectorPolicyResolutionEnum>))]
 public enum V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameSelectorPolicyResolutionEnum
 {
@@ -148,7 +148,7 @@ public enum V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameSelectorPo
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameSelectorPolicyResolveEnum>))]
 public enum V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameSelectorPolicyResolveEnum
 {
@@ -159,7 +159,7 @@ public enum V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameSelectorPo
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameSelectorPolicy
 {
@@ -183,7 +183,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameS
 }
 
 /// <summary>Selector for a Domain in opensearch to populate domainName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameSelector
 {
@@ -203,7 +203,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameS
     public V1beta1AuthorizeVPCEndpointAccessSpecForProviderDomainNameSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecForProvider
 {
@@ -237,7 +237,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecForProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameRefPolicyResolutionEnum>))]
 public enum V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameRefPolicyResolutionEnum
 {
@@ -253,7 +253,7 @@ public enum V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameRefPolicy
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameRefPolicyResolveEnum>))]
 public enum V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameRefPolicyResolveEnum
 {
@@ -264,7 +264,7 @@ public enum V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameRefPolicy
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameRefPolicy
 {
@@ -288,7 +288,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainName
 }
 
 /// <summary>Reference to a Domain in opensearch to populate domainName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameRef
 {
@@ -307,7 +307,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainName
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameSelectorPolicyResolutionEnum>))]
 public enum V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameSelectorPolicyResolutionEnum
 {
@@ -323,7 +323,7 @@ public enum V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameSelectorP
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameSelectorPolicyResolveEnum>))]
 public enum V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameSelectorPolicyResolveEnum
 {
@@ -334,7 +334,7 @@ public enum V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameSelectorP
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameSelectorPolicy
 {
@@ -358,7 +358,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainName
 }
 
 /// <summary>Selector for a Domain in opensearch to populate domainName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainNameSelector
 {
@@ -390,7 +390,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecInitProviderDomainName
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecInitProvider
 {
@@ -415,7 +415,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AuthorizeVPCEndpointAccessSpecManagementPoliciesEnum>))]
 public enum V1beta1AuthorizeVPCEndpointAccessSpecManagementPoliciesEnum
 {
@@ -439,7 +439,7 @@ public enum V1beta1AuthorizeVPCEndpointAccessSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AuthorizeVPCEndpointAccessSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1beta1AuthorizeVPCEndpointAccessSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -455,7 +455,7 @@ public enum V1beta1AuthorizeVPCEndpointAccessSpecProviderConfigRefPolicyResoluti
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AuthorizeVPCEndpointAccessSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1beta1AuthorizeVPCEndpointAccessSpecProviderConfigRefPolicyResolveEnum
 {
@@ -466,7 +466,7 @@ public enum V1beta1AuthorizeVPCEndpointAccessSpecProviderConfigRefPolicyResolveE
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecProviderConfigRefPolicy
 {
@@ -494,7 +494,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecProviderConfigRefPolic
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecProviderConfigRef
 {
@@ -513,7 +513,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpecWriteConnectionSecretToRef
 {
@@ -527,7 +527,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpecWriteConnectionSecretT
 }
 
 /// <summary>AuthorizeVPCEndpointAccessSpec defines the desired state of AuthorizeVPCEndpointAccess</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessSpec
 {
@@ -594,7 +594,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessSpec
     public V1beta1AuthorizeVPCEndpointAccessSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessStatusAtProviderAuthorizedPrincipal
 {
@@ -607,7 +607,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessStatusAtProviderAuthorized
     public string? PrincipalType { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessStatusAtProvider
 {
@@ -635,7 +635,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessStatusConditions
 {
@@ -678,7 +678,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessStatusConditions
 }
 
 /// <summary>AuthorizeVPCEndpointAccessStatus defines the observed state of AuthorizeVPCEndpointAccess.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AuthorizeVPCEndpointAccessStatus
 {
@@ -708,7 +708,7 @@ public partial class V1beta1AuthorizeVPCEndpointAccessStatus
 }
 
 /// <summary>AuthorizeVPCEndpointAccess is the Schema for the AuthorizeVPCEndpointAccesss API.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1AuthorizeVPCEndpointAccess : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1AuthorizeVPCEndpointAccessSpec>, IStatus<V1beta1AuthorizeVPCEndpointAccessStatus?>

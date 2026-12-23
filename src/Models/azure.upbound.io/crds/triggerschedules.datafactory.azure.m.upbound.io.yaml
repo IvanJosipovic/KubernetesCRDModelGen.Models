@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: triggerschedules.datafactory.azure.m.upbound.io
 spec:
   group: datafactory.azure.m.upbound.io
@@ -286,7 +286,7 @@ spec:
                           type: number
                         type: array
                       monthly:
-                        description: A monthly block as documented below, which specifies the days of the month on which the trigger is scheduled. The value can be specified only with a monthly frequency.
+                        description: A monthly block as defined below, which specifies the days of the month on which the trigger is scheduled. The value can be specified only with a monthly frequency.
                         items:
                           properties:
                             week:
@@ -465,7 +465,7 @@ spec:
                           type: number
                         type: array
                       monthly:
-                        description: A monthly block as documented below, which specifies the days of the month on which the trigger is scheduled. The value can be specified only with a monthly frequency.
+                        description: A monthly block as defined below, which specifies the days of the month on which the trigger is scheduled. The value can be specified only with a monthly frequency.
                         items:
                           properties:
                             week:
@@ -621,7 +621,7 @@ spec:
                           type: number
                         type: array
                       monthly:
-                        description: A monthly block as documented below, which specifies the days of the month on which the trigger is scheduled. The value can be specified only with a monthly frequency.
+                        description: A monthly block as defined below, which specifies the days of the month on which the trigger is scheduled. The value can be specified only with a monthly frequency.
                         items:
                           properties:
                             week:

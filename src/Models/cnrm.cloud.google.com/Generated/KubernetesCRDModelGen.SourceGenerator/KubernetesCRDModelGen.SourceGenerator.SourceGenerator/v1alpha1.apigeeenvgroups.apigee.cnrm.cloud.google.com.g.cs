@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.apigee.cnrm.cloud.google.com;
 /// <summary>ApigeeEnvgroup is the Schema for the ApigeeEnvgroup API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ApigeeEnvgroupList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1ApigeeEnvgroup>
@@ -37,8 +37,8 @@ public partial class V1alpha1ApigeeEnvgroupList : IKubernetesObject<V1ListMeta>,
     public required IList<V1alpha1ApigeeEnvgroup> Items { get; set; }
 }
 
-/// <summary>ApigeeOrganizationRef is a reference to a ApigeeOrganization resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ApigeeOrganizationRef is a reference to an ApigeeOrganization resource.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ApigeeEnvgroupSpecOrganizationRef
 {
@@ -46,17 +46,17 @@ public partial class V1alpha1ApigeeEnvgroupSpecOrganizationRef
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The name of a ApigeeOrganization resource.</summary>
+    /// <summary>The name of an ApigeeOrganization resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The namespace of a ApigeeOrganization resource.</summary>
+    /// <summary>The namespace of an ApigeeOrganization resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>ApigeeEnvgroupSpec defines the desired state of ApigeeEnvgroup</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ApigeeEnvgroupSpec
 {
@@ -64,7 +64,7 @@ public partial class V1alpha1ApigeeEnvgroupSpec
     [JsonPropertyName("hostnames")]
     public IList<string>? Hostnames { get; set; }
 
-    /// <summary>ApigeeOrganizationRef is a reference to a ApigeeOrganization resource.</summary>
+    /// <summary>ApigeeOrganizationRef is a reference to an ApigeeOrganization resource.</summary>
     [JsonPropertyName("organizationRef")]
     public required V1alpha1ApigeeEnvgroupSpecOrganizationRef OrganizationRef { get; set; }
 
@@ -73,7 +73,7 @@ public partial class V1alpha1ApigeeEnvgroupSpec
     public string? ResourceID { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ApigeeEnvgroupStatusConditions
 {
@@ -99,7 +99,7 @@ public partial class V1alpha1ApigeeEnvgroupStatusConditions
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ApigeeEnvgroupStatusObservedState
 {
@@ -121,7 +121,7 @@ public partial class V1alpha1ApigeeEnvgroupStatusObservedState
 }
 
 /// <summary>ApigeeEnvgroupStatus defines the config connector machine state of ApigeeEnvgroup</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ApigeeEnvgroupStatus
 {
@@ -143,7 +143,7 @@ public partial class V1alpha1ApigeeEnvgroupStatus
 }
 
 /// <summary>ApigeeEnvgroup is the Schema for the ApigeeEnvgroup API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ApigeeEnvgroup : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1ApigeeEnvgroupSpec>, IStatus<V1alpha1ApigeeEnvgroupStatus?>

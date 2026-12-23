@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.storage.azure.m.upbound.io;
 /// <summary>ManagementPolicy is the Schema for the ManagementPolicys API. Manages an Azure Storage Account Management Policy.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ManagementPolicyList : IKubernetesObject<V1ListMeta>, IItems<V1beta1ManagementPolicy>
@@ -37,8 +37,8 @@ public partial class V1beta1ManagementPolicyList : IKubernetesObject<V1ListMeta>
     public required IList<V1beta1ManagementPolicy> Items { get; set; }
 }
 
-/// <summary>A base_blob block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A base_blob block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecForProviderRuleActionsBaseBlob
 {
@@ -99,8 +99,8 @@ public partial class V1beta1ManagementPolicySpecForProviderRuleActionsBaseBlob
     public double? TierToCoolAfterDaysSinceModificationGreaterThan { get; set; }
 }
 
-/// <summary>A snapshot block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A snapshot block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecForProviderRuleActionsSnapshot
 {
@@ -125,8 +125,8 @@ public partial class V1beta1ManagementPolicySpecForProviderRuleActionsSnapshot
     public double? TierToColdAfterDaysSinceCreationGreaterThan { get; set; }
 }
 
-/// <summary>A version block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A version block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecForProviderRuleActionsVersion
 {
@@ -151,25 +151,25 @@ public partial class V1beta1ManagementPolicySpecForProviderRuleActionsVersion
     public double? TierToColdAfterDaysSinceCreationGreaterThan { get; set; }
 }
 
-/// <summary>An actions block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>An actions block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecForProviderRuleActions
 {
-    /// <summary>A base_blob block as documented below.</summary>
+    /// <summary>A base_blob block as defined below.</summary>
     [JsonPropertyName("baseBlob")]
     public V1beta1ManagementPolicySpecForProviderRuleActionsBaseBlob? BaseBlob { get; set; }
 
-    /// <summary>A snapshot block as documented below.</summary>
+    /// <summary>A snapshot block as defined below.</summary>
     [JsonPropertyName("snapshot")]
     public V1beta1ManagementPolicySpecForProviderRuleActionsSnapshot? Snapshot { get; set; }
 
-    /// <summary>A version block as documented below.</summary>
+    /// <summary>A version block as defined below.</summary>
     [JsonPropertyName("version")]
     public V1beta1ManagementPolicySpecForProviderRuleActionsVersion? Version { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecForProviderRuleFiltersMatchBlobIndexTag
 {
@@ -186,8 +186,8 @@ public partial class V1beta1ManagementPolicySpecForProviderRuleFiltersMatchBlobI
     public string? Value { get; set; }
 }
 
-/// <summary>A filters block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A filters block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecForProviderRuleFilters
 {
@@ -204,11 +204,11 @@ public partial class V1beta1ManagementPolicySpecForProviderRuleFilters
     public IList<string>? PrefixMatch { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecForProviderRule
 {
-    /// <summary>An actions block as documented below.</summary>
+    /// <summary>An actions block as defined below.</summary>
     [JsonPropertyName("actions")]
     public V1beta1ManagementPolicySpecForProviderRuleActions? Actions { get; set; }
 
@@ -216,7 +216,7 @@ public partial class V1beta1ManagementPolicySpecForProviderRule
     [JsonPropertyName("enabled")]
     public bool? Enabled { get; set; }
 
-    /// <summary>A filters block as documented below.</summary>
+    /// <summary>A filters block as defined below.</summary>
     [JsonPropertyName("filters")]
     public V1beta1ManagementPolicySpecForProviderRuleFilters? Filters { get; set; }
 
@@ -231,7 +231,7 @@ public partial class V1beta1ManagementPolicySpecForProviderRule
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ManagementPolicySpecForProviderStorageAccountIdRefPolicyResolutionEnum>))]
 public enum V1beta1ManagementPolicySpecForProviderStorageAccountIdRefPolicyResolutionEnum
 {
@@ -247,7 +247,7 @@ public enum V1beta1ManagementPolicySpecForProviderStorageAccountIdRefPolicyResol
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ManagementPolicySpecForProviderStorageAccountIdRefPolicyResolveEnum>))]
 public enum V1beta1ManagementPolicySpecForProviderStorageAccountIdRefPolicyResolveEnum
 {
@@ -258,7 +258,7 @@ public enum V1beta1ManagementPolicySpecForProviderStorageAccountIdRefPolicyResol
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecForProviderStorageAccountIdRefPolicy
 {
@@ -282,7 +282,7 @@ public partial class V1beta1ManagementPolicySpecForProviderStorageAccountIdRefPo
 }
 
 /// <summary>Reference to a Account in storage to populate storageAccountId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecForProviderStorageAccountIdRef
 {
@@ -305,7 +305,7 @@ public partial class V1beta1ManagementPolicySpecForProviderStorageAccountIdRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ManagementPolicySpecForProviderStorageAccountIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1ManagementPolicySpecForProviderStorageAccountIdSelectorPolicyResolutionEnum
 {
@@ -321,7 +321,7 @@ public enum V1beta1ManagementPolicySpecForProviderStorageAccountIdSelectorPolicy
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ManagementPolicySpecForProviderStorageAccountIdSelectorPolicyResolveEnum>))]
 public enum V1beta1ManagementPolicySpecForProviderStorageAccountIdSelectorPolicyResolveEnum
 {
@@ -332,7 +332,7 @@ public enum V1beta1ManagementPolicySpecForProviderStorageAccountIdSelectorPolicy
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecForProviderStorageAccountIdSelectorPolicy
 {
@@ -356,7 +356,7 @@ public partial class V1beta1ManagementPolicySpecForProviderStorageAccountIdSelec
 }
 
 /// <summary>Selector for a Account in storage to populate storageAccountId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecForProviderStorageAccountIdSelector
 {
@@ -380,11 +380,11 @@ public partial class V1beta1ManagementPolicySpecForProviderStorageAccountIdSelec
     public V1beta1ManagementPolicySpecForProviderStorageAccountIdSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecForProvider
 {
-    /// <summary>A rule block as documented below.</summary>
+    /// <summary>A rule block as defined below.</summary>
     [JsonPropertyName("rule")]
     public IList<V1beta1ManagementPolicySpecForProviderRule>? Rule { get; set; }
 
@@ -401,8 +401,8 @@ public partial class V1beta1ManagementPolicySpecForProvider
     public V1beta1ManagementPolicySpecForProviderStorageAccountIdSelector? StorageAccountIdSelector { get; set; }
 }
 
-/// <summary>A base_blob block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A base_blob block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecInitProviderRuleActionsBaseBlob
 {
@@ -463,8 +463,8 @@ public partial class V1beta1ManagementPolicySpecInitProviderRuleActionsBaseBlob
     public double? TierToCoolAfterDaysSinceModificationGreaterThan { get; set; }
 }
 
-/// <summary>A snapshot block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A snapshot block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecInitProviderRuleActionsSnapshot
 {
@@ -489,8 +489,8 @@ public partial class V1beta1ManagementPolicySpecInitProviderRuleActionsSnapshot
     public double? TierToColdAfterDaysSinceCreationGreaterThan { get; set; }
 }
 
-/// <summary>A version block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A version block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecInitProviderRuleActionsVersion
 {
@@ -515,25 +515,25 @@ public partial class V1beta1ManagementPolicySpecInitProviderRuleActionsVersion
     public double? TierToColdAfterDaysSinceCreationGreaterThan { get; set; }
 }
 
-/// <summary>An actions block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>An actions block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecInitProviderRuleActions
 {
-    /// <summary>A base_blob block as documented below.</summary>
+    /// <summary>A base_blob block as defined below.</summary>
     [JsonPropertyName("baseBlob")]
     public V1beta1ManagementPolicySpecInitProviderRuleActionsBaseBlob? BaseBlob { get; set; }
 
-    /// <summary>A snapshot block as documented below.</summary>
+    /// <summary>A snapshot block as defined below.</summary>
     [JsonPropertyName("snapshot")]
     public V1beta1ManagementPolicySpecInitProviderRuleActionsSnapshot? Snapshot { get; set; }
 
-    /// <summary>A version block as documented below.</summary>
+    /// <summary>A version block as defined below.</summary>
     [JsonPropertyName("version")]
     public V1beta1ManagementPolicySpecInitProviderRuleActionsVersion? Version { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecInitProviderRuleFiltersMatchBlobIndexTag
 {
@@ -550,8 +550,8 @@ public partial class V1beta1ManagementPolicySpecInitProviderRuleFiltersMatchBlob
     public string? Value { get; set; }
 }
 
-/// <summary>A filters block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A filters block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecInitProviderRuleFilters
 {
@@ -568,11 +568,11 @@ public partial class V1beta1ManagementPolicySpecInitProviderRuleFilters
     public IList<string>? PrefixMatch { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecInitProviderRule
 {
-    /// <summary>An actions block as documented below.</summary>
+    /// <summary>An actions block as defined below.</summary>
     [JsonPropertyName("actions")]
     public V1beta1ManagementPolicySpecInitProviderRuleActions? Actions { get; set; }
 
@@ -580,7 +580,7 @@ public partial class V1beta1ManagementPolicySpecInitProviderRule
     [JsonPropertyName("enabled")]
     public bool? Enabled { get; set; }
 
-    /// <summary>A filters block as documented below.</summary>
+    /// <summary>A filters block as defined below.</summary>
     [JsonPropertyName("filters")]
     public V1beta1ManagementPolicySpecInitProviderRuleFilters? Filters { get; set; }
 
@@ -595,7 +595,7 @@ public partial class V1beta1ManagementPolicySpecInitProviderRule
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ManagementPolicySpecInitProviderStorageAccountIdRefPolicyResolutionEnum>))]
 public enum V1beta1ManagementPolicySpecInitProviderStorageAccountIdRefPolicyResolutionEnum
 {
@@ -611,7 +611,7 @@ public enum V1beta1ManagementPolicySpecInitProviderStorageAccountIdRefPolicyReso
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ManagementPolicySpecInitProviderStorageAccountIdRefPolicyResolveEnum>))]
 public enum V1beta1ManagementPolicySpecInitProviderStorageAccountIdRefPolicyResolveEnum
 {
@@ -622,7 +622,7 @@ public enum V1beta1ManagementPolicySpecInitProviderStorageAccountIdRefPolicyReso
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecInitProviderStorageAccountIdRefPolicy
 {
@@ -646,7 +646,7 @@ public partial class V1beta1ManagementPolicySpecInitProviderStorageAccountIdRefP
 }
 
 /// <summary>Reference to a Account in storage to populate storageAccountId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecInitProviderStorageAccountIdRef
 {
@@ -669,7 +669,7 @@ public partial class V1beta1ManagementPolicySpecInitProviderStorageAccountIdRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ManagementPolicySpecInitProviderStorageAccountIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1ManagementPolicySpecInitProviderStorageAccountIdSelectorPolicyResolutionEnum
 {
@@ -685,7 +685,7 @@ public enum V1beta1ManagementPolicySpecInitProviderStorageAccountIdSelectorPolic
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ManagementPolicySpecInitProviderStorageAccountIdSelectorPolicyResolveEnum>))]
 public enum V1beta1ManagementPolicySpecInitProviderStorageAccountIdSelectorPolicyResolveEnum
 {
@@ -696,7 +696,7 @@ public enum V1beta1ManagementPolicySpecInitProviderStorageAccountIdSelectorPolic
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecInitProviderStorageAccountIdSelectorPolicy
 {
@@ -720,7 +720,7 @@ public partial class V1beta1ManagementPolicySpecInitProviderStorageAccountIdSele
 }
 
 /// <summary>Selector for a Account in storage to populate storageAccountId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecInitProviderStorageAccountIdSelector
 {
@@ -756,11 +756,11 @@ public partial class V1beta1ManagementPolicySpecInitProviderStorageAccountIdSele
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecInitProvider
 {
-    /// <summary>A rule block as documented below.</summary>
+    /// <summary>A rule block as defined below.</summary>
     [JsonPropertyName("rule")]
     public IList<V1beta1ManagementPolicySpecInitProviderRule>? Rule { get; set; }
 
@@ -781,7 +781,7 @@ public partial class V1beta1ManagementPolicySpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ManagementPolicySpecManagementPoliciesEnum>))]
 public enum V1beta1ManagementPolicySpecManagementPoliciesEnum
 {
@@ -804,7 +804,7 @@ public enum V1beta1ManagementPolicySpecManagementPoliciesEnum
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecProviderConfigRef
 {
@@ -823,7 +823,7 @@ public partial class V1beta1ManagementPolicySpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpecWriteConnectionSecretToRef
 {
@@ -833,7 +833,7 @@ public partial class V1beta1ManagementPolicySpecWriteConnectionSecretToRef
 }
 
 /// <summary>ManagementPolicySpec defines the desired state of ManagementPolicy</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicySpec
 {
@@ -884,8 +884,8 @@ public partial class V1beta1ManagementPolicySpec
     public V1beta1ManagementPolicySpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-/// <summary>A base_blob block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A base_blob block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicyStatusAtProviderRuleActionsBaseBlob
 {
@@ -946,8 +946,8 @@ public partial class V1beta1ManagementPolicyStatusAtProviderRuleActionsBaseBlob
     public double? TierToCoolAfterDaysSinceModificationGreaterThan { get; set; }
 }
 
-/// <summary>A snapshot block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A snapshot block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicyStatusAtProviderRuleActionsSnapshot
 {
@@ -972,8 +972,8 @@ public partial class V1beta1ManagementPolicyStatusAtProviderRuleActionsSnapshot
     public double? TierToColdAfterDaysSinceCreationGreaterThan { get; set; }
 }
 
-/// <summary>A version block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A version block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicyStatusAtProviderRuleActionsVersion
 {
@@ -998,25 +998,25 @@ public partial class V1beta1ManagementPolicyStatusAtProviderRuleActionsVersion
     public double? TierToColdAfterDaysSinceCreationGreaterThan { get; set; }
 }
 
-/// <summary>An actions block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>An actions block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicyStatusAtProviderRuleActions
 {
-    /// <summary>A base_blob block as documented below.</summary>
+    /// <summary>A base_blob block as defined below.</summary>
     [JsonPropertyName("baseBlob")]
     public V1beta1ManagementPolicyStatusAtProviderRuleActionsBaseBlob? BaseBlob { get; set; }
 
-    /// <summary>A snapshot block as documented below.</summary>
+    /// <summary>A snapshot block as defined below.</summary>
     [JsonPropertyName("snapshot")]
     public V1beta1ManagementPolicyStatusAtProviderRuleActionsSnapshot? Snapshot { get; set; }
 
-    /// <summary>A version block as documented below.</summary>
+    /// <summary>A version block as defined below.</summary>
     [JsonPropertyName("version")]
     public V1beta1ManagementPolicyStatusAtProviderRuleActionsVersion? Version { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicyStatusAtProviderRuleFiltersMatchBlobIndexTag
 {
@@ -1033,8 +1033,8 @@ public partial class V1beta1ManagementPolicyStatusAtProviderRuleFiltersMatchBlob
     public string? Value { get; set; }
 }
 
-/// <summary>A filters block as documented below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A filters block as defined below.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicyStatusAtProviderRuleFilters
 {
@@ -1051,11 +1051,11 @@ public partial class V1beta1ManagementPolicyStatusAtProviderRuleFilters
     public IList<string>? PrefixMatch { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicyStatusAtProviderRule
 {
-    /// <summary>An actions block as documented below.</summary>
+    /// <summary>An actions block as defined below.</summary>
     [JsonPropertyName("actions")]
     public V1beta1ManagementPolicyStatusAtProviderRuleActions? Actions { get; set; }
 
@@ -1063,7 +1063,7 @@ public partial class V1beta1ManagementPolicyStatusAtProviderRule
     [JsonPropertyName("enabled")]
     public bool? Enabled { get; set; }
 
-    /// <summary>A filters block as documented below.</summary>
+    /// <summary>A filters block as defined below.</summary>
     [JsonPropertyName("filters")]
     public V1beta1ManagementPolicyStatusAtProviderRuleFilters? Filters { get; set; }
 
@@ -1072,7 +1072,7 @@ public partial class V1beta1ManagementPolicyStatusAtProviderRule
     public string? Name { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicyStatusAtProvider
 {
@@ -1080,7 +1080,7 @@ public partial class V1beta1ManagementPolicyStatusAtProvider
     [JsonPropertyName("id")]
     public string? Id { get; set; }
 
-    /// <summary>A rule block as documented below.</summary>
+    /// <summary>A rule block as defined below.</summary>
     [JsonPropertyName("rule")]
     public IList<V1beta1ManagementPolicyStatusAtProviderRule>? Rule { get; set; }
 
@@ -1090,7 +1090,7 @@ public partial class V1beta1ManagementPolicyStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicyStatusConditions
 {
@@ -1133,7 +1133,7 @@ public partial class V1beta1ManagementPolicyStatusConditions
 }
 
 /// <summary>ManagementPolicyStatus defines the observed state of ManagementPolicy.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ManagementPolicyStatus
 {
@@ -1163,7 +1163,7 @@ public partial class V1beta1ManagementPolicyStatus
 }
 
 /// <summary>ManagementPolicy is the Schema for the ManagementPolicys API. Manages an Azure Storage Account Management Policy.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ManagementPolicy : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1ManagementPolicySpec>, IStatus<V1beta1ManagementPolicyStatus?>

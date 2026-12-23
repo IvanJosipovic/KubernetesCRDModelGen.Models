@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.dialogflowcx.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>DialogflowCXEntityType is the Schema for the DialogflowCXEntityType API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DialogflowCXEntityTypeList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1DialogflowCXEntityType>
@@ -36,27 +37,20 @@ public partial class V1alpha1DialogflowCXEntityTypeList : IKubernetesObject<V1Li
     public required IList<V1alpha1DialogflowCXEntityType> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXEntityTypeSpecEntities
 {
-    /// <summary>
-    /// A collection of value synonyms. For example, if the entity type is vegetable, and value is scallions, a synonym could be green onions.
-    /// For KIND_LIST entity types: This collection must contain exactly one synonym equal to value.
-    /// </summary>
+    /// <summary>A collection of value synonyms. For example, if the entity type is vegetable, and value is scallions, a synonym could be green onions. For KIND_LIST entity types: This collection must contain exactly one synonym equal to value.</summary>
     [JsonPropertyName("synonyms")]
     public IList<string>? Synonyms { get; set; }
 
-    /// <summary>
-    /// The primary value associated with this entity entry. For example, if the entity type is vegetable, the value could be scallions.
-    /// For KIND_MAP entity types: A canonical value to be used in place of synonyms.
-    /// For KIND_LIST entity types: A string that can contain references to other entity types (with or without aliases).
-    /// </summary>
+    /// <summary>The primary value associated with this entity entry. For example, if the entity type is vegetable, the value could be scallions. For KIND_MAP entity types: A canonical value to be used in place of synonyms. For KIND_LIST entity types: A string that can contain references to other entity types (with or without aliases).</summary>
     [JsonPropertyName("value")]
     public string? Value { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXEntityTypeSpecExcludedPhrases
 {
@@ -65,15 +59,11 @@ public partial class V1alpha1DialogflowCXEntityTypeSpecExcludedPhrases
     public string? Value { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXEntityTypeSpec
 {
-    /// <summary>
-    /// Represents kinds of entities.
-    /// * AUTO_EXPANSION_MODE_UNSPECIFIED: Auto expansion disabled for the entity.
-    /// * AUTO_EXPANSION_MODE_DEFAULT: Allows an agent to recognize values that have not been explicitly listed in the entity. Possible values: [&quot;AUTO_EXPANSION_MODE_DEFAULT&quot;, &quot;AUTO_EXPANSION_MODE_UNSPECIFIED&quot;].
-    /// </summary>
+    /// <summary>Represents kinds of entities. * AUTO_EXPANSION_MODE_UNSPECIFIED: Auto expansion disabled for the entity. * AUTO_EXPANSION_MODE_DEFAULT: Allows an agent to recognize values that have not been explicitly listed in the entity. Possible values: [&quot;AUTO_EXPANSION_MODE_DEFAULT&quot;, &quot;AUTO_EXPANSION_MODE_UNSPECIFIED&quot;].</summary>
     [JsonPropertyName("autoExpansionMode")]
     public string? AutoExpansionMode { get; set; }
 
@@ -89,36 +79,19 @@ public partial class V1alpha1DialogflowCXEntityTypeSpec
     [JsonPropertyName("entities")]
     public required IList<V1alpha1DialogflowCXEntityTypeSpecEntities> Entities { get; set; }
 
-    /// <summary>
-    /// Collection of exceptional words and phrases that shouldn&apos;t be matched. For example, if you have a size entity type with entry giant(an adjective), you might consider adding giants(a noun) as an exclusion.
-    /// If the kind of entity type is KIND_MAP, then the phrases specified by entities and excluded phrases should be mutually exclusive.
-    /// </summary>
+    /// <summary>Collection of exceptional words and phrases that shouldn&apos;t be matched. For example, if you have a size entity type with entry giant(an adjective), you might consider adding giants(a noun) as an exclusion. If the kind of entity type is KIND_MAP, then the phrases specified by entities and excluded phrases should be mutually exclusive.</summary>
     [JsonPropertyName("excludedPhrases")]
     public IList<V1alpha1DialogflowCXEntityTypeSpecExcludedPhrases>? ExcludedPhrases { get; set; }
 
-    /// <summary>
-    /// Indicates whether the entity type can be automatically expanded.
-    /// * KIND_MAP: Map entity types allow mapping of a group of synonyms to a canonical value.
-    /// * KIND_LIST: List entity types contain a set of entries that do not map to canonical values. However, list entity types can contain references to other entity types (with or without aliases).
-    /// * KIND_REGEXP: Regexp entity types allow to specify regular expressions in entries values. Possible values: [&quot;KIND_MAP&quot;, &quot;KIND_LIST&quot;, &quot;KIND_REGEXP&quot;].
-    /// </summary>
+    /// <summary>Indicates whether the entity type can be automatically expanded. * KIND_MAP: Map entity types allow mapping of a group of synonyms to a canonical value. * KIND_LIST: List entity types contain a set of entries that do not map to canonical values. However, list entity types can contain references to other entity types (with or without aliases). * KIND_REGEXP: Regexp entity types allow to specify regular expressions in entries values. Possible values: [&quot;KIND_MAP&quot;, &quot;KIND_LIST&quot;, &quot;KIND_REGEXP&quot;].</summary>
     [JsonPropertyName("kind")]
     public required string Kind { get; set; }
 
-    /// <summary>
-    /// Immutable. The language of the following fields in entityType:
-    /// EntityType.entities.value
-    /// EntityType.entities.synonyms
-    /// EntityType.excluded_phrases.value
-    /// If not specified, the agent&apos;s default language is used. Many languages are supported. Note: languages must be enabled in the agent before they can be used.
-    /// </summary>
+    /// <summary>Immutable. The language of the following fields in entityType: EntityType.entities.value EntityType.entities.synonyms EntityType.excluded_phrases.value If not specified, the agent&apos;s default language is used. Many languages are supported. Note: languages must be enabled in the agent before they can be used.</summary>
     [JsonPropertyName("languageCode")]
     public string? LanguageCode { get; set; }
 
-    /// <summary>
-    /// Immutable. The agent to create a entity type for.
-    /// Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;.
-    /// </summary>
+    /// <summary>Immutable. The agent to create a entity type for. Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;.</summary>
     [JsonPropertyName("parent")]
     public string? Parent { get; set; }
 
@@ -131,7 +104,7 @@ public partial class V1alpha1DialogflowCXEntityTypeSpec
     public string? ResourceID { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXEntityTypeStatusConditions
 {
@@ -156,27 +129,29 @@ public partial class V1alpha1DialogflowCXEntityTypeStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXEntityTypeStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the object&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1alpha1DialogflowCXEntityTypeStatusConditions>? Conditions { get; set; }
 
-    /// <summary>
-    /// The unique identifier of the entity type.
-    /// Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/entityTypes/&lt;Entity Type ID&gt;.
-    /// </summary>
+    /// <summary>A unique specifier for the DialogflowCXEntityType resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
+    /// <summary>The unique identifier of the entity type. Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/entityTypes/&lt;Entity Type ID&gt;.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>DialogflowCXEntityType is the Schema for the DialogflowCXEntityType API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DialogflowCXEntityType : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1DialogflowCXEntityTypeSpec>, IStatus<V1alpha1DialogflowCXEntityTypeStatus?>

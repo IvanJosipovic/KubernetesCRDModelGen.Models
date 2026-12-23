@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: endpoints.cdn.azure.m.upbound.io
 spec:
   group: cdn.azure.m.upbound.io
@@ -58,7 +58,7 @@ spec:
               forProvider:
                 properties:
                   contentTypesToCompress:
-                    description: An array of strings that indicates a content types on which compression will be applied. The value for the elements should be MIME types.
+                    description: An array of strings that indicates a content types on which compression will be applied. The value for the elements should be MIME types. Required if is_compression_enabled is true.
                     items:
                       type: string
                     type: array
@@ -71,7 +71,7 @@ spec:
                           description: A cache_expiration_action block as defined above.
                           properties:
                             behavior:
-                              description: The behavior of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
+                              description: The behaviour of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
                               type: string
                             duration:
                               description: 'Duration of the cache. Only allowed when behavior is set to Override or SetIfMissing. Format: [d.]hh:mm:ss'
@@ -81,7 +81,7 @@ spec:
                           description: A cache_key_query_string_action block as defined above.
                           properties:
                             behavior:
-                              description: The behavior of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
+                              description: The behaviour of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
                               type: string
                             parameters:
                               description: Comma separated list of parameter values.
@@ -461,7 +461,7 @@ spec:
                       type: object
                     type: array
                   geoFilter:
-                    description: A set of Geo Filters for this CDN Endpoint. Each geo_filter block supports fields documented below.
+                    description: A set of Geo Filters for this CDN Endpoint. Each geo_filter block supports fields defined below.
                     items:
                       properties:
                         action:
@@ -484,7 +484,7 @@ spec:
                         description: A cache_expiration_action block as defined above.
                         properties:
                           behavior:
-                            description: The behavior of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
+                            description: The behaviour of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
                             type: string
                           duration:
                             description: 'Duration of the cache. Only allowed when behavior is set to Override or SetIfMissing. Format: [d.]hh:mm:ss'
@@ -494,7 +494,7 @@ spec:
                         description: A cache_key_query_string_action block as defined above.
                         properties:
                           behavior:
-                            description: The behavior of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
+                            description: The behaviour of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
                             type: string
                           parameters:
                             description: Comma separated list of parameter values.
@@ -582,7 +582,7 @@ spec:
                     description: What types of optimization should this CDN Endpoint optimize for? Possible values include DynamicSiteAcceleration, GeneralMediaStreaming, GeneralWebDelivery, LargeFileDownload and VideoOnDemandMediaStreaming.
                     type: string
                   origin:
-                    description: The set of origins of the CDN endpoint. When multiple origins exist, the first origin will be used as primary and rest will be used as failover options. Each origin block supports fields documented below. Changing this forces a new resource to be created.
+                    description: The set of origins of the CDN endpoint. When multiple origins exist, the first origin will be used as primary and rest will be used as failover options. Each origin block supports fields defined below. Changing this forces a new resource to be created.
                     items:
                       properties:
                         hostName:
@@ -691,7 +691,7 @@ spec:
                         type: object
                     type: object
                   querystringCachingBehaviour:
-                    description: Sets query string caching behavior. Allowed values are IgnoreQueryString, BypassCaching and UseQueryString. NotSet value can be used for Premium Verizon CDN profile. Defaults to IgnoreQueryString.
+                    description: Sets query string caching behaviour. Allowed values are IgnoreQueryString, BypassCaching and UseQueryString. NotSet value can be used for Premium Verizon CDN profile. Defaults to IgnoreQueryString.
                     type: string
                   resourceGroupName:
                     description: The name of the resource group in which to create the CDN Endpoint. Changing this forces a new resource to be created.
@@ -796,7 +796,7 @@ spec:
                   autoscaler.
                 properties:
                   contentTypesToCompress:
-                    description: An array of strings that indicates a content types on which compression will be applied. The value for the elements should be MIME types.
+                    description: An array of strings that indicates a content types on which compression will be applied. The value for the elements should be MIME types. Required if is_compression_enabled is true.
                     items:
                       type: string
                     type: array
@@ -809,7 +809,7 @@ spec:
                           description: A cache_expiration_action block as defined above.
                           properties:
                             behavior:
-                              description: The behavior of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
+                              description: The behaviour of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
                               type: string
                             duration:
                               description: 'Duration of the cache. Only allowed when behavior is set to Override or SetIfMissing. Format: [d.]hh:mm:ss'
@@ -819,7 +819,7 @@ spec:
                           description: A cache_key_query_string_action block as defined above.
                           properties:
                             behavior:
-                              description: The behavior of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
+                              description: The behaviour of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
                               type: string
                             parameters:
                               description: Comma separated list of parameter values.
@@ -1199,7 +1199,7 @@ spec:
                       type: object
                     type: array
                   geoFilter:
-                    description: A set of Geo Filters for this CDN Endpoint. Each geo_filter block supports fields documented below.
+                    description: A set of Geo Filters for this CDN Endpoint. Each geo_filter block supports fields defined below.
                     items:
                       properties:
                         action:
@@ -1222,7 +1222,7 @@ spec:
                         description: A cache_expiration_action block as defined above.
                         properties:
                           behavior:
-                            description: The behavior of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
+                            description: The behaviour of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
                             type: string
                           duration:
                             description: 'Duration of the cache. Only allowed when behavior is set to Override or SetIfMissing. Format: [d.]hh:mm:ss'
@@ -1232,7 +1232,7 @@ spec:
                         description: A cache_key_query_string_action block as defined above.
                         properties:
                           behavior:
-                            description: The behavior of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
+                            description: The behaviour of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
                             type: string
                           parameters:
                             description: Comma separated list of parameter values.
@@ -1320,7 +1320,7 @@ spec:
                     description: What types of optimization should this CDN Endpoint optimize for? Possible values include DynamicSiteAcceleration, GeneralMediaStreaming, GeneralWebDelivery, LargeFileDownload and VideoOnDemandMediaStreaming.
                     type: string
                   origin:
-                    description: The set of origins of the CDN endpoint. When multiple origins exist, the first origin will be used as primary and rest will be used as failover options. Each origin block supports fields documented below. Changing this forces a new resource to be created.
+                    description: The set of origins of the CDN endpoint. When multiple origins exist, the first origin will be used as primary and rest will be used as failover options. Each origin block supports fields defined below. Changing this forces a new resource to be created.
                     items:
                       properties:
                         hostName:
@@ -1347,7 +1347,7 @@ spec:
                     description: the path to a file hosted on the origin which helps accelerate delivery of the dynamic content and calculate the most optimal routes for the CDN. This is relative to the origin_path.
                     type: string
                   querystringCachingBehaviour:
-                    description: Sets query string caching behavior. Allowed values are IgnoreQueryString, BypassCaching and UseQueryString. NotSet value can be used for Premium Verizon CDN profile. Defaults to IgnoreQueryString.
+                    description: Sets query string caching behaviour. Allowed values are IgnoreQueryString, BypassCaching and UseQueryString. NotSet value can be used for Premium Verizon CDN profile. Defaults to IgnoreQueryString.
                     type: string
                   tags:
                     additionalProperties:
@@ -1425,7 +1425,7 @@ spec:
               atProvider:
                 properties:
                   contentTypesToCompress:
-                    description: An array of strings that indicates a content types on which compression will be applied. The value for the elements should be MIME types.
+                    description: An array of strings that indicates a content types on which compression will be applied. The value for the elements should be MIME types. Required if is_compression_enabled is true.
                     items:
                       type: string
                     type: array
@@ -1438,7 +1438,7 @@ spec:
                           description: A cache_expiration_action block as defined above.
                           properties:
                             behavior:
-                              description: The behavior of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
+                              description: The behaviour of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
                               type: string
                             duration:
                               description: 'Duration of the cache. Only allowed when behavior is set to Override or SetIfMissing. Format: [d.]hh:mm:ss'
@@ -1448,7 +1448,7 @@ spec:
                           description: A cache_key_query_string_action block as defined above.
                           properties:
                             behavior:
-                              description: The behavior of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
+                              description: The behaviour of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
                               type: string
                             parameters:
                               description: Comma separated list of parameter values.
@@ -1831,7 +1831,7 @@ spec:
                     description: The Fully Qualified Domain Name of the CDN Endpoint.
                     type: string
                   geoFilter:
-                    description: A set of Geo Filters for this CDN Endpoint. Each geo_filter block supports fields documented below.
+                    description: A set of Geo Filters for this CDN Endpoint. Each geo_filter block supports fields defined below.
                     items:
                       properties:
                         action:
@@ -1854,7 +1854,7 @@ spec:
                         description: A cache_expiration_action block as defined above.
                         properties:
                           behavior:
-                            description: The behavior of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
+                            description: The behaviour of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
                             type: string
                           duration:
                             description: 'Duration of the cache. Only allowed when behavior is set to Override or SetIfMissing. Format: [d.]hh:mm:ss'
@@ -1864,7 +1864,7 @@ spec:
                         description: A cache_key_query_string_action block as defined above.
                         properties:
                           behavior:
-                            description: The behavior of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
+                            description: The behaviour of the cache key for query strings. Valid values are Exclude, ExcludeAll, Include and IncludeAll.
                             type: string
                           parameters:
                             description: Comma separated list of parameter values.
@@ -1955,7 +1955,7 @@ spec:
                     description: What types of optimization should this CDN Endpoint optimize for? Possible values include DynamicSiteAcceleration, GeneralMediaStreaming, GeneralWebDelivery, LargeFileDownload and VideoOnDemandMediaStreaming.
                     type: string
                   origin:
-                    description: The set of origins of the CDN endpoint. When multiple origins exist, the first origin will be used as primary and rest will be used as failover options. Each origin block supports fields documented below. Changing this forces a new resource to be created.
+                    description: The set of origins of the CDN endpoint. When multiple origins exist, the first origin will be used as primary and rest will be used as failover options. Each origin block supports fields defined below. Changing this forces a new resource to be created.
                     items:
                       properties:
                         hostName:
@@ -1985,7 +1985,7 @@ spec:
                     description: The CDN Profile to which to attach the CDN Endpoint. Changing this forces a new resource to be created.
                     type: string
                   querystringCachingBehaviour:
-                    description: Sets query string caching behavior. Allowed values are IgnoreQueryString, BypassCaching and UseQueryString. NotSet value can be used for Premium Verizon CDN profile. Defaults to IgnoreQueryString.
+                    description: Sets query string caching behaviour. Allowed values are IgnoreQueryString, BypassCaching and UseQueryString. NotSet value can be used for Premium Verizon CDN profile. Defaults to IgnoreQueryString.
                     type: string
                   resourceGroupName:
                     description: The name of the resource group in which to create the CDN Endpoint. Changing this forces a new resource to be created.

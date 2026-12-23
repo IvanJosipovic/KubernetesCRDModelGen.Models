@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.bedrockagent.aws.upbound.io;
 /// <summary>Flow is the Schema for the Flows API. Manages an AWS Bedrock Agents Flow.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1FlowList : IKubernetesObject<V1ListMeta>, IItems<V1beta1Flow>
@@ -46,7 +46,7 @@ public partial class V1beta1FlowList : IKubernetesObject<V1ListMeta>, IItems<V1b
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecDeletionPolicyEnum>))]
 public enum V1beta1FlowSpecDeletionPolicyEnum
 {
@@ -62,7 +62,7 @@ public enum V1beta1FlowSpecDeletionPolicyEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderCustomerEncryptionKeyArnRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderCustomerEncryptionKeyArnRefPolicyResolutionEnum
 {
@@ -78,7 +78,7 @@ public enum V1beta1FlowSpecForProviderCustomerEncryptionKeyArnRefPolicyResolutio
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderCustomerEncryptionKeyArnRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderCustomerEncryptionKeyArnRefPolicyResolveEnum
 {
@@ -89,7 +89,7 @@ public enum V1beta1FlowSpecForProviderCustomerEncryptionKeyArnRefPolicyResolveEn
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderCustomerEncryptionKeyArnRefPolicy
 {
@@ -113,7 +113,7 @@ public partial class V1beta1FlowSpecForProviderCustomerEncryptionKeyArnRefPolicy
 }
 
 /// <summary>Reference to a Key in kms to populate customerEncryptionKeyArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderCustomerEncryptionKeyArnRef
 {
@@ -132,7 +132,7 @@ public partial class V1beta1FlowSpecForProviderCustomerEncryptionKeyArnRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderCustomerEncryptionKeyArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderCustomerEncryptionKeyArnSelectorPolicyResolutionEnum
 {
@@ -148,7 +148,7 @@ public enum V1beta1FlowSpecForProviderCustomerEncryptionKeyArnSelectorPolicyReso
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderCustomerEncryptionKeyArnSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderCustomerEncryptionKeyArnSelectorPolicyResolveEnum
 {
@@ -159,7 +159,7 @@ public enum V1beta1FlowSpecForProviderCustomerEncryptionKeyArnSelectorPolicyReso
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderCustomerEncryptionKeyArnSelectorPolicy
 {
@@ -183,7 +183,7 @@ public partial class V1beta1FlowSpecForProviderCustomerEncryptionKeyArnSelectorP
 }
 
 /// <summary>Selector for a Key in kms to populate customerEncryptionKeyArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderCustomerEncryptionKeyArnSelector
 {
@@ -204,7 +204,7 @@ public partial class V1beta1FlowSpecForProviderCustomerEncryptionKeyArnSelector
 }
 
 /// <summary>Configuration of a connection originating from a Condition node. See definition.connection.configuration.conditional Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionConnectionConfigurationConditional
 {
@@ -214,7 +214,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionConnectionConfiguration
 }
 
 /// <summary>Configuration of a connection originating from a node that isn&apos;t a Condition node. See definition.connection.configuration.data Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionConnectionConfigurationData
 {
@@ -228,7 +228,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionConnectionConfiguration
 }
 
 /// <summary>Configuration of the connection. See definition.connection.configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionConnectionConfiguration
 {
@@ -241,7 +241,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionConnectionConfiguration
     public V1beta1FlowSpecForProviderDefinitionConnectionConfigurationData? Data { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionConnection
 {
@@ -267,7 +267,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionConnection
 }
 
 /// <summary>Configurations for an agent node in your flow. Invokes an alias of an agent and returns the response. See definition.node.configuration.agent Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationAgent
 {
@@ -277,13 +277,13 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationAgent
 }
 
 /// <summary>Configurations for a collector node in your flow. Collects an iteration of inputs and consolidates them into an array of outputs. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationCollector
 {
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationConditionCondition
 {
@@ -297,7 +297,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationCondit
 }
 
 /// <summary>Configurations for a Condition node in your flow. Sets conditions that lead to different branches of the flow. See definition.node.configuration.condition Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationCondition
 {
@@ -307,7 +307,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationCondit
 }
 
 /// <summary>Configurations for an inline code node in your flow. See definition.node.configuration.inline_code Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationInlineCode
 {
@@ -321,21 +321,21 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationInline
 }
 
 /// <summary>Configurations for an input flow node in your flow. The definition.node.input block can&apos;t be specified for this node. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationInput
 {
 }
 
 /// <summary>Configurations for an iterator node in your flow. Takes an input that is an array and iteratively sends each item of the array as an output to the following node. The size of the array is also returned in the output. The output flow node at the end of the flow iteration returns a response for each member of the array. To return only one response, you can include a collector node downstream from the iterator node. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationIterator
 {
 }
 
 /// <summary>Configuration of a guardrail for knowledge base query and response generation. See definition.node.configuration.knowledge_base.guardrail_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseGuardrailConfiguration
 {
@@ -349,7 +349,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowle
 }
 
 /// <summary>Inference configurations for a text prompt. See definition.node.configuration.knowledge_base.inference_configuration.text Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseInferenceConfigurationText
 {
@@ -371,7 +371,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowle
 }
 
 /// <summary>Configuration of model inference for knowledge base query and response generation. See definition.node.configuration.knowledge_base.inference_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseInferenceConfiguration
 {
@@ -386,7 +386,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowle
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdRefPolicyResolutionEnum
 {
@@ -402,7 +402,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKn
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdRefPolicyResolveEnum
 {
@@ -413,7 +413,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKn
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdRefPolicy
 {
@@ -437,7 +437,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowle
 }
 
 /// <summary>Reference to a KnowledgeBase in bedrockagent to populate knowledgeBaseId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdRef
 {
@@ -456,7 +456,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowle
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdSelectorPolicyResolutionEnum
 {
@@ -472,7 +472,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKn
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdSelectorPolicyResolveEnum
 {
@@ -483,7 +483,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKn
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdSelectorPolicy
 {
@@ -507,7 +507,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowle
 }
 
 /// <summary>Selector for a KnowledgeBase in bedrockagent to populate knowledgeBaseId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdSelector
 {
@@ -528,7 +528,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowle
 }
 
 /// <summary>Configurations for a knowledge base node in your flow. Queries a knowledge base and returns a response generated from the retrieved results. See definition.node.configuration.knowledge_base Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowledgeBase
 {
@@ -567,7 +567,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationKnowle
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnRefPolicyResolutionEnum
 {
@@ -583,7 +583,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionL
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnRefPolicyResolveEnum
 {
@@ -594,7 +594,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionL
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnRefPolicy
 {
@@ -618,7 +618,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambda
 }
 
 /// <summary>Reference to a Function in lambda to populate lambdaArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnRef
 {
@@ -637,7 +637,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambda
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnSelectorPolicyResolutionEnum
 {
@@ -653,7 +653,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionL
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnSelectorPolicyResolveEnum
 {
@@ -664,7 +664,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionL
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnSelectorPolicy
 {
@@ -688,7 +688,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambda
 }
 
 /// <summary>Selector for a Function in lambda to populate lambdaArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnSelector
 {
@@ -709,7 +709,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambda
 }
 
 /// <summary>Configurations for a Lambda function node in your flow. Invokes a Lambda function. See definition.node.configuration.lambda_function Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambdaFunction
 {
@@ -727,7 +727,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationLambda
 }
 
 /// <summary>Configurations for a Lex node in your flow. Invokes an Amazon Lex bot to identify the intent of the input and return the intent as the output. See definition.node.configuration.lex Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationLex
 {
@@ -741,14 +741,14 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationLex
 }
 
 /// <summary>Configurations for an output flow node in your flow. The definition.node.output block can&apos;t be specified for this node. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationOutput
 {
 }
 
 /// <summary>Configuration of a guardrail for prompt generation. See definition.node.configuration.prompt.guardrail_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptGuardrailConfiguration
 {
@@ -762,7 +762,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Inference configurations for a text prompt. See definition.node.configuration.prompt.source_configuration.inline.inference_configuration.text Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineInferenceConfigurationText
 {
@@ -784,7 +784,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Inference configurations for the prompt. See definition.node.configuration.prompt.source_configuration.inline.inference_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineInferenceConfiguration
 {
@@ -793,7 +793,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
     public V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineInferenceConfigurationText? Text { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatInputVariable
 {
@@ -803,7 +803,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Cache checkpoint within a message. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.message.content.cache_point Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatMessageContentCachePoint
 {
@@ -812,7 +812,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatMessageContent
 {
@@ -825,7 +825,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
     public string? Text { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatMessage
 {
@@ -839,7 +839,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Cache checkpoint within the system prompt. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.system.cache_point Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatSystemCachePoint
 {
@@ -848,7 +848,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatSystem
 {
@@ -862,7 +862,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Cache checkpoint within a tool designation. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool.cache_point Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolCachePoint
 {
@@ -872,7 +872,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Input schema of the tool. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool.tool_spec.input_schema Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolToolSpecInputSchema
 {
@@ -882,7 +882,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Specification for the tool. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool.tool_spec Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolToolSpec
 {
@@ -899,7 +899,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
     public string? Name { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationTool
 {
@@ -913,21 +913,21 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Tools, at least one of which must be requested by the model. No text is generated but the results of tool use are sent back to the model to help generate a response. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolChoiceAny
 {
 }
 
 /// <summary>Tools. The model automatically decides whether to call a tool or to generate text instead. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolChoiceAuto
 {
 }
 
 /// <summary>Specific tool that the model must request. No text is generated but the results of tool use are sent back to the model to help generate a response. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool_choice.tool Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolChoiceTool
 {
@@ -937,7 +937,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Which tools the model should request when invoked. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool_choice Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolChoice
 {
@@ -955,7 +955,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Configuration information for the tools that the model can use when generating a response. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfiguration
 {
@@ -969,7 +969,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Configurations to use the prompt in a conversational format. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChat
 {
@@ -991,7 +991,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Cache checkpoint within a template configuration. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.text.cache_point Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationTextCachePoint
 {
@@ -1000,7 +1000,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationTextInputVariable
 {
@@ -1010,7 +1010,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Configurations for the text in a message for a prompt. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.text Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationText
 {
@@ -1028,7 +1028,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Prompt and variables in the prompt that can be replaced with values at runtime. See definition.node.configuration.prompt.source_configuration.inline.template_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfiguration
 {
@@ -1042,7 +1042,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Configurations for a prompt that is defined inline. See definition.node.configuration.prompt.source_configuration.inline Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationInline
 {
@@ -1073,7 +1073,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnRefPolicyResolutionEnum
 {
@@ -1089,7 +1089,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceCon
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnRefPolicyResolveEnum
 {
@@ -1100,7 +1100,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceCon
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnRefPolicy
 {
@@ -1124,7 +1124,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Reference to a Prompt in bedrockagent to populate promptArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnRef
 {
@@ -1143,7 +1143,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnSelectorPolicyResolutionEnum
 {
@@ -1159,7 +1159,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceCon
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnSelectorPolicyResolveEnum
 {
@@ -1170,7 +1170,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceCon
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnSelectorPolicy
 {
@@ -1194,7 +1194,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Selector for a Prompt in bedrockagent to populate promptArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnSelector
 {
@@ -1215,7 +1215,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Configurations for a prompt from Prompt management. See definition.node.configuration.prompt.source_configuration.resource Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfigurationResource
 {
@@ -1233,7 +1233,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Configuration of the prompt source, either inline or from Prompt management. See definition.node.configuration.prompt.source_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPromptSourceConfiguration
 {
@@ -1247,7 +1247,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 }
 
 /// <summary>Configurations for a prompt node in your flow. Runs a prompt and generates the model response as the output. You can use a prompt from Prompt management or you can configure one in this node. See definition.node.configuration.prompt Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 {
@@ -1266,7 +1266,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationPrompt
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameRefPolicyResolutionEnum
 {
@@ -1282,7 +1282,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServic
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameRefPolicyResolveEnum
 {
@@ -1293,7 +1293,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServic
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameRefPolicy
 {
@@ -1317,7 +1317,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrie
 }
 
 /// <summary>Reference to a Bucket in s3 to populate bucketName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameRef
 {
@@ -1336,7 +1336,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrie
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameSelectorPolicyResolutionEnum
 {
@@ -1352,7 +1352,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServic
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameSelectorPolicyResolveEnum
 {
@@ -1363,7 +1363,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServic
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameSelectorPolicy
 {
@@ -1387,7 +1387,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrie
 }
 
 /// <summary>Selector for a Bucket in s3 to populate bucketName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameSelector
 {
@@ -1408,7 +1408,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrie
 }
 
 /// <summary>Configurations for the Amazon S3 location from which to retrieve data to return as the output from the node. See definition.node.configuration.retrieval.service_configuration.s3 Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3
 {
@@ -1426,7 +1426,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrie
 }
 
 /// <summary>Configurations for the service to use for retrieving data to return as the output from the node. See definition.node.configuration.retrieval.service_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrievalServiceConfiguration
 {
@@ -1436,7 +1436,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrie
 }
 
 /// <summary>Configurations for a Retrieval node in your flow. Retrieves data from an Amazon S3 location and returns it as the output. See definition.node.configuration.retrieval Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrieval
 {
@@ -1451,7 +1451,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationRetrie
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameRefPolicyResolutionEnum
 {
@@ -1467,7 +1467,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceC
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameRefPolicyResolveEnum
 {
@@ -1478,7 +1478,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceC
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameRefPolicy
 {
@@ -1502,7 +1502,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorag
 }
 
 /// <summary>Reference to a Bucket in s3 to populate bucketName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameRef
 {
@@ -1521,7 +1521,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorag
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameSelectorPolicyResolutionEnum
 {
@@ -1537,7 +1537,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceC
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameSelectorPolicyResolveEnum
 {
@@ -1548,7 +1548,7 @@ public enum V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceC
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameSelectorPolicy
 {
@@ -1572,7 +1572,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorag
 }
 
 /// <summary>Selector for a Bucket in s3 to populate bucketName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameSelector
 {
@@ -1593,7 +1593,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorag
 }
 
 /// <summary>Configurations for the Amazon S3 location in which to store the input into the node. See definition.node.configuration.storage.service_configuration.s3 Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfigurationS3
 {
@@ -1611,7 +1611,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorag
 }
 
 /// <summary>Configurations for the service to use for storing the input into the node. See definition.node.configuration.storage.service_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorageServiceConfiguration
 {
@@ -1621,7 +1621,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorag
 }
 
 /// <summary>Configurations for a Storage node in your flow. Stores an input in an Amazon S3 location. See definition.node.configuration.storage Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorage
 {
@@ -1631,7 +1631,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorag
 }
 
 /// <summary>Configurations for the node. See definition.node.configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeConfiguration
 {
@@ -1688,7 +1688,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeConfiguration
     public V1beta1FlowSpecForProviderDefinitionNodeConfigurationStorage? Storage { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeInput
 {
@@ -1709,7 +1709,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeInput
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNodeOutput
 {
@@ -1722,7 +1722,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNodeOutput
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinitionNode
 {
@@ -1748,7 +1748,7 @@ public partial class V1beta1FlowSpecForProviderDefinitionNode
 }
 
 /// <summary>Nodes and connections between nodes in the flow. See definition Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderDefinition
 {
@@ -1767,7 +1767,7 @@ public partial class V1beta1FlowSpecForProviderDefinition
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderExecutionRoleArnRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderExecutionRoleArnRefPolicyResolutionEnum
 {
@@ -1783,7 +1783,7 @@ public enum V1beta1FlowSpecForProviderExecutionRoleArnRefPolicyResolutionEnum
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderExecutionRoleArnRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderExecutionRoleArnRefPolicyResolveEnum
 {
@@ -1794,7 +1794,7 @@ public enum V1beta1FlowSpecForProviderExecutionRoleArnRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderExecutionRoleArnRefPolicy
 {
@@ -1818,7 +1818,7 @@ public partial class V1beta1FlowSpecForProviderExecutionRoleArnRefPolicy
 }
 
 /// <summary>Reference to a Role in iam to populate executionRoleArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderExecutionRoleArnRef
 {
@@ -1837,7 +1837,7 @@ public partial class V1beta1FlowSpecForProviderExecutionRoleArnRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderExecutionRoleArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecForProviderExecutionRoleArnSelectorPolicyResolutionEnum
 {
@@ -1853,7 +1853,7 @@ public enum V1beta1FlowSpecForProviderExecutionRoleArnSelectorPolicyResolutionEn
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecForProviderExecutionRoleArnSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecForProviderExecutionRoleArnSelectorPolicyResolveEnum
 {
@@ -1864,7 +1864,7 @@ public enum V1beta1FlowSpecForProviderExecutionRoleArnSelectorPolicyResolveEnum
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderExecutionRoleArnSelectorPolicy
 {
@@ -1888,7 +1888,7 @@ public partial class V1beta1FlowSpecForProviderExecutionRoleArnSelectorPolicy
 }
 
 /// <summary>Selector for a Role in iam to populate executionRoleArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProviderExecutionRoleArnSelector
 {
@@ -1908,7 +1908,7 @@ public partial class V1beta1FlowSpecForProviderExecutionRoleArnSelector
     public V1beta1FlowSpecForProviderExecutionRoleArnSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecForProvider
 {
@@ -1966,7 +1966,7 @@ public partial class V1beta1FlowSpecForProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnRefPolicyResolutionEnum
 {
@@ -1982,7 +1982,7 @@ public enum V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnRefPolicyResoluti
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnRefPolicyResolveEnum
 {
@@ -1993,7 +1993,7 @@ public enum V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnRefPolicyResolveE
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnRefPolicy
 {
@@ -2017,7 +2017,7 @@ public partial class V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnRefPolic
 }
 
 /// <summary>Reference to a Key in kms to populate customerEncryptionKeyArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnRef
 {
@@ -2036,7 +2036,7 @@ public partial class V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnSelectorPolicyResolutionEnum
 {
@@ -2052,7 +2052,7 @@ public enum V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnSelectorPolicyRes
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnSelectorPolicyResolveEnum
 {
@@ -2063,7 +2063,7 @@ public enum V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnSelectorPolicyRes
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnSelectorPolicy
 {
@@ -2087,7 +2087,7 @@ public partial class V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnSelector
 }
 
 /// <summary>Selector for a Key in kms to populate customerEncryptionKeyArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnSelector
 {
@@ -2108,7 +2108,7 @@ public partial class V1beta1FlowSpecInitProviderCustomerEncryptionKeyArnSelector
 }
 
 /// <summary>Configuration of a connection originating from a Condition node. See definition.connection.configuration.conditional Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionConnectionConfigurationConditional
 {
@@ -2118,7 +2118,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionConnectionConfiguratio
 }
 
 /// <summary>Configuration of a connection originating from a node that isn&apos;t a Condition node. See definition.connection.configuration.data Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionConnectionConfigurationData
 {
@@ -2132,7 +2132,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionConnectionConfiguratio
 }
 
 /// <summary>Configuration of the connection. See definition.connection.configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionConnectionConfiguration
 {
@@ -2145,7 +2145,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionConnectionConfiguratio
     public V1beta1FlowSpecInitProviderDefinitionConnectionConfigurationData? Data { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionConnection
 {
@@ -2171,7 +2171,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionConnection
 }
 
 /// <summary>Configurations for an agent node in your flow. Invokes an alias of an agent and returns the response. See definition.node.configuration.agent Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationAgent
 {
@@ -2181,13 +2181,13 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationAgent
 }
 
 /// <summary>Configurations for a collector node in your flow. Collects an iteration of inputs and consolidates them into an array of outputs. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationCollector
 {
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationConditionCondition
 {
@@ -2201,7 +2201,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationCondi
 }
 
 /// <summary>Configurations for a Condition node in your flow. Sets conditions that lead to different branches of the flow. See definition.node.configuration.condition Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationCondition
 {
@@ -2211,7 +2211,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationCondi
 }
 
 /// <summary>Configurations for an inline code node in your flow. See definition.node.configuration.inline_code Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationInlineCode
 {
@@ -2225,21 +2225,21 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationInlin
 }
 
 /// <summary>Configurations for an input flow node in your flow. The definition.node.input block can&apos;t be specified for this node. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationInput
 {
 }
 
 /// <summary>Configurations for an iterator node in your flow. Takes an input that is an array and iteratively sends each item of the array as an output to the following node. The size of the array is also returned in the output. The output flow node at the end of the flow iteration returns a response for each member of the array. To return only one response, you can include a collector node downstream from the iterator node. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationIterator
 {
 }
 
 /// <summary>Configuration of a guardrail for knowledge base query and response generation. See definition.node.configuration.knowledge_base.guardrail_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseGuardrailConfiguration
 {
@@ -2253,7 +2253,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowl
 }
 
 /// <summary>Inference configurations for a text prompt. See definition.node.configuration.knowledge_base.inference_configuration.text Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseInferenceConfigurationText
 {
@@ -2275,7 +2275,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowl
 }
 
 /// <summary>Configuration of model inference for knowledge base query and response generation. See definition.node.configuration.knowledge_base.inference_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseInferenceConfiguration
 {
@@ -2290,7 +2290,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowl
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdRefPolicyResolutionEnum
 {
@@ -2306,7 +2306,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseK
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdRefPolicyResolveEnum
 {
@@ -2317,7 +2317,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseK
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdRefPolicy
 {
@@ -2341,7 +2341,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowl
 }
 
 /// <summary>Reference to a KnowledgeBase in bedrockagent to populate knowledgeBaseId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdRef
 {
@@ -2360,7 +2360,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowl
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdSelectorPolicyResolutionEnum
 {
@@ -2376,7 +2376,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseK
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdSelectorPolicyResolveEnum
 {
@@ -2387,7 +2387,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseK
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdSelectorPolicy
 {
@@ -2411,7 +2411,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowl
 }
 
 /// <summary>Selector for a KnowledgeBase in bedrockagent to populate knowledgeBaseId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBaseKnowledgeBaseIdSelector
 {
@@ -2432,7 +2432,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowl
 }
 
 /// <summary>Configurations for a knowledge base node in your flow. Queries a knowledge base and returns a response generated from the retrieved results. See definition.node.configuration.knowledge_base Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowledgeBase
 {
@@ -2471,7 +2471,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationKnowl
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnRefPolicyResolutionEnum
 {
@@ -2487,7 +2487,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunction
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnRefPolicyResolveEnum
 {
@@ -2498,7 +2498,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunction
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnRefPolicy
 {
@@ -2522,7 +2522,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambd
 }
 
 /// <summary>Reference to a Function in lambda to populate lambdaArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnRef
 {
@@ -2541,7 +2541,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambd
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnSelectorPolicyResolutionEnum
 {
@@ -2557,7 +2557,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunction
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnSelectorPolicyResolveEnum
 {
@@ -2568,7 +2568,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunction
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnSelectorPolicy
 {
@@ -2592,7 +2592,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambd
 }
 
 /// <summary>Selector for a Function in lambda to populate lambdaArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunctionLambdaArnSelector
 {
@@ -2613,7 +2613,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambd
 }
 
 /// <summary>Configurations for a Lambda function node in your flow. Invokes a Lambda function. See definition.node.configuration.lambda_function Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambdaFunction
 {
@@ -2631,7 +2631,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLambd
 }
 
 /// <summary>Configurations for a Lex node in your flow. Invokes an Amazon Lex bot to identify the intent of the input and return the intent as the output. See definition.node.configuration.lex Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLex
 {
@@ -2645,14 +2645,14 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationLex
 }
 
 /// <summary>Configurations for an output flow node in your flow. The definition.node.output block can&apos;t be specified for this node. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationOutput
 {
 }
 
 /// <summary>Configuration of a guardrail for prompt generation. See definition.node.configuration.prompt.guardrail_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptGuardrailConfiguration
 {
@@ -2666,7 +2666,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Inference configurations for a text prompt. See definition.node.configuration.prompt.source_configuration.inline.inference_configuration.text Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineInferenceConfigurationText
 {
@@ -2688,7 +2688,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Inference configurations for the prompt. See definition.node.configuration.prompt.source_configuration.inline.inference_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineInferenceConfiguration
 {
@@ -2697,7 +2697,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
     public V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineInferenceConfigurationText? Text { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatInputVariable
 {
@@ -2707,7 +2707,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Cache checkpoint within a message. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.message.content.cache_point Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatMessageContentCachePoint
 {
@@ -2716,7 +2716,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatMessageContent
 {
@@ -2729,7 +2729,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
     public string? Text { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatMessage
 {
@@ -2743,7 +2743,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Cache checkpoint within the system prompt. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.system.cache_point Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatSystemCachePoint
 {
@@ -2752,7 +2752,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatSystem
 {
@@ -2766,7 +2766,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Cache checkpoint within a tool designation. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool.cache_point Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolCachePoint
 {
@@ -2776,7 +2776,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Input schema of the tool. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool.tool_spec.input_schema Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolToolSpecInputSchema
 {
@@ -2786,7 +2786,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Specification for the tool. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool.tool_spec Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolToolSpec
 {
@@ -2803,7 +2803,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
     public string? Name { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationTool
 {
@@ -2817,21 +2817,21 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Tools, at least one of which must be requested by the model. No text is generated but the results of tool use are sent back to the model to help generate a response. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolChoiceAny
 {
 }
 
 /// <summary>Tools. The model automatically decides whether to call a tool or to generate text instead. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolChoiceAuto
 {
 }
 
 /// <summary>Specific tool that the model must request. No text is generated but the results of tool use are sent back to the model to help generate a response. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool_choice.tool Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolChoiceTool
 {
@@ -2841,7 +2841,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Which tools the model should request when invoked. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool_choice Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolChoice
 {
@@ -2859,7 +2859,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configuration information for the tools that the model can use when generating a response. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfiguration
 {
@@ -2873,7 +2873,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configurations to use the prompt in a conversational format. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChat
 {
@@ -2895,7 +2895,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Cache checkpoint within a template configuration. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.text.cache_point Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationTextCachePoint
 {
@@ -2904,7 +2904,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationTextInputVariable
 {
@@ -2914,7 +2914,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configurations for the text in a message for a prompt. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.text Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationText
 {
@@ -2932,7 +2932,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Prompt and variables in the prompt that can be replaced with values at runtime. See definition.node.configuration.prompt.source_configuration.inline.template_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfiguration
 {
@@ -2946,7 +2946,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configurations for a prompt that is defined inline. See definition.node.configuration.prompt.source_configuration.inline Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationInline
 {
@@ -2977,7 +2977,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnRefPolicyResolutionEnum
 {
@@ -2993,7 +2993,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceCo
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnRefPolicyResolveEnum
 {
@@ -3004,7 +3004,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceCo
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnRefPolicy
 {
@@ -3028,7 +3028,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Reference to a Prompt in bedrockagent to populate promptArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnRef
 {
@@ -3047,7 +3047,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnSelectorPolicyResolutionEnum
 {
@@ -3063,7 +3063,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceCo
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnSelectorPolicyResolveEnum
 {
@@ -3074,7 +3074,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceCo
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnSelectorPolicy
 {
@@ -3098,7 +3098,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Selector for a Prompt in bedrockagent to populate promptArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResourcePromptArnSelector
 {
@@ -3119,7 +3119,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configurations for a prompt from Prompt management. See definition.node.configuration.prompt.source_configuration.resource Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfigurationResource
 {
@@ -3137,7 +3137,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configuration of the prompt source, either inline or from Prompt management. See definition.node.configuration.prompt.source_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromptSourceConfiguration
 {
@@ -3151,7 +3151,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configurations for a prompt node in your flow. Runs a prompt and generates the model response as the output. You can use a prompt from Prompt management or you can configure one in this node. See definition.node.configuration.prompt Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPrompt
 {
@@ -3170,7 +3170,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationPromp
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameRefPolicyResolutionEnum
 {
@@ -3186,7 +3186,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServi
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameRefPolicyResolveEnum
 {
@@ -3197,7 +3197,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServi
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameRefPolicy
 {
@@ -3221,7 +3221,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetri
 }
 
 /// <summary>Reference to a Bucket in s3 to populate bucketName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameRef
 {
@@ -3240,7 +3240,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetri
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameSelectorPolicyResolutionEnum
 {
@@ -3256,7 +3256,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServi
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameSelectorPolicyResolveEnum
 {
@@ -3267,7 +3267,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServi
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameSelectorPolicy
 {
@@ -3291,7 +3291,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetri
 }
 
 /// <summary>Selector for a Bucket in s3 to populate bucketName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3BucketNameSelector
 {
@@ -3312,7 +3312,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetri
 }
 
 /// <summary>Configurations for the Amazon S3 location from which to retrieve data to return as the output from the node. See definition.node.configuration.retrieval.service_configuration.s3 Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3
 {
@@ -3330,7 +3330,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetri
 }
 
 /// <summary>Configurations for the service to use for retrieving data to return as the output from the node. See definition.node.configuration.retrieval.service_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrievalServiceConfiguration
 {
@@ -3340,7 +3340,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetri
 }
 
 /// <summary>Configurations for a Retrieval node in your flow. Retrieves data from an Amazon S3 location and returns it as the output. See definition.node.configuration.retrieval Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetrieval
 {
@@ -3355,7 +3355,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationRetri
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameRefPolicyResolutionEnum
 {
@@ -3371,7 +3371,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageService
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameRefPolicyResolveEnum
 {
@@ -3382,7 +3382,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageService
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameRefPolicy
 {
@@ -3406,7 +3406,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStora
 }
 
 /// <summary>Reference to a Bucket in s3 to populate bucketName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameRef
 {
@@ -3425,7 +3425,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStora
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameSelectorPolicyResolutionEnum
 {
@@ -3441,7 +3441,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageService
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameSelectorPolicyResolveEnum
 {
@@ -3452,7 +3452,7 @@ public enum V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageService
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameSelectorPolicy
 {
@@ -3476,7 +3476,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStora
 }
 
 /// <summary>Selector for a Bucket in s3 to populate bucketName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3BucketNameSelector
 {
@@ -3497,7 +3497,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStora
 }
 
 /// <summary>Configurations for the Amazon S3 location in which to store the input into the node. See definition.node.configuration.storage.service_configuration.s3 Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfigurationS3
 {
@@ -3515,7 +3515,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStora
 }
 
 /// <summary>Configurations for the service to use for storing the input into the node. See definition.node.configuration.storage.service_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorageServiceConfiguration
 {
@@ -3525,7 +3525,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStora
 }
 
 /// <summary>Configurations for a Storage node in your flow. Stores an input in an Amazon S3 location. See definition.node.configuration.storage Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorage
 {
@@ -3535,7 +3535,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStora
 }
 
 /// <summary>Configurations for the node. See definition.node.configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfiguration
 {
@@ -3592,7 +3592,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeConfiguration
     public V1beta1FlowSpecInitProviderDefinitionNodeConfigurationStorage? Storage { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeInput
 {
@@ -3613,7 +3613,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeInput
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNodeOutput
 {
@@ -3626,7 +3626,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNodeOutput
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinitionNode
 {
@@ -3652,7 +3652,7 @@ public partial class V1beta1FlowSpecInitProviderDefinitionNode
 }
 
 /// <summary>Nodes and connections between nodes in the flow. See definition Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderDefinition
 {
@@ -3671,7 +3671,7 @@ public partial class V1beta1FlowSpecInitProviderDefinition
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderExecutionRoleArnRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderExecutionRoleArnRefPolicyResolutionEnum
 {
@@ -3687,7 +3687,7 @@ public enum V1beta1FlowSpecInitProviderExecutionRoleArnRefPolicyResolutionEnum
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderExecutionRoleArnRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderExecutionRoleArnRefPolicyResolveEnum
 {
@@ -3698,7 +3698,7 @@ public enum V1beta1FlowSpecInitProviderExecutionRoleArnRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderExecutionRoleArnRefPolicy
 {
@@ -3722,7 +3722,7 @@ public partial class V1beta1FlowSpecInitProviderExecutionRoleArnRefPolicy
 }
 
 /// <summary>Reference to a Role in iam to populate executionRoleArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderExecutionRoleArnRef
 {
@@ -3741,7 +3741,7 @@ public partial class V1beta1FlowSpecInitProviderExecutionRoleArnRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderExecutionRoleArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecInitProviderExecutionRoleArnSelectorPolicyResolutionEnum
 {
@@ -3757,7 +3757,7 @@ public enum V1beta1FlowSpecInitProviderExecutionRoleArnSelectorPolicyResolutionE
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecInitProviderExecutionRoleArnSelectorPolicyResolveEnum>))]
 public enum V1beta1FlowSpecInitProviderExecutionRoleArnSelectorPolicyResolveEnum
 {
@@ -3768,7 +3768,7 @@ public enum V1beta1FlowSpecInitProviderExecutionRoleArnSelectorPolicyResolveEnum
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderExecutionRoleArnSelectorPolicy
 {
@@ -3792,7 +3792,7 @@ public partial class V1beta1FlowSpecInitProviderExecutionRoleArnSelectorPolicy
 }
 
 /// <summary>Selector for a Role in iam to populate executionRoleArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProviderExecutionRoleArnSelector
 {
@@ -3824,7 +3824,7 @@ public partial class V1beta1FlowSpecInitProviderExecutionRoleArnSelector
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecInitProvider
 {
@@ -3873,7 +3873,7 @@ public partial class V1beta1FlowSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecManagementPoliciesEnum>))]
 public enum V1beta1FlowSpecManagementPoliciesEnum
 {
@@ -3897,7 +3897,7 @@ public enum V1beta1FlowSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1beta1FlowSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -3913,7 +3913,7 @@ public enum V1beta1FlowSpecProviderConfigRefPolicyResolutionEnum
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FlowSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1beta1FlowSpecProviderConfigRefPolicyResolveEnum
 {
@@ -3924,7 +3924,7 @@ public enum V1beta1FlowSpecProviderConfigRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecProviderConfigRefPolicy
 {
@@ -3952,7 +3952,7 @@ public partial class V1beta1FlowSpecProviderConfigRefPolicy
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecProviderConfigRef
 {
@@ -3971,7 +3971,7 @@ public partial class V1beta1FlowSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpecWriteConnectionSecretToRef
 {
@@ -3985,7 +3985,7 @@ public partial class V1beta1FlowSpecWriteConnectionSecretToRef
 }
 
 /// <summary>FlowSpec defines the desired state of Flow</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowSpec
 {
@@ -4053,7 +4053,7 @@ public partial class V1beta1FlowSpec
 }
 
 /// <summary>Configuration of a connection originating from a Condition node. See definition.connection.configuration.conditional Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionConnectionConfigurationConditional
 {
@@ -4063,7 +4063,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionConnectionConfiguratio
 }
 
 /// <summary>Configuration of a connection originating from a node that isn&apos;t a Condition node. See definition.connection.configuration.data Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionConnectionConfigurationData
 {
@@ -4077,7 +4077,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionConnectionConfiguratio
 }
 
 /// <summary>Configuration of the connection. See definition.connection.configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionConnectionConfiguration
 {
@@ -4090,7 +4090,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionConnectionConfiguratio
     public V1beta1FlowStatusAtProviderDefinitionConnectionConfigurationData? Data { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionConnection
 {
@@ -4116,7 +4116,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionConnection
 }
 
 /// <summary>Configurations for an agent node in your flow. Invokes an alias of an agent and returns the response. See definition.node.configuration.agent Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationAgent
 {
@@ -4126,13 +4126,13 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationAgent
 }
 
 /// <summary>Configurations for a collector node in your flow. Collects an iteration of inputs and consolidates them into an array of outputs. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationCollector
 {
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationConditionCondition
 {
@@ -4146,7 +4146,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationCondi
 }
 
 /// <summary>Configurations for a Condition node in your flow. Sets conditions that lead to different branches of the flow. See definition.node.configuration.condition Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationCondition
 {
@@ -4156,7 +4156,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationCondi
 }
 
 /// <summary>Configurations for an inline code node in your flow. See definition.node.configuration.inline_code Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationInlineCode
 {
@@ -4170,21 +4170,21 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationInlin
 }
 
 /// <summary>Configurations for an input flow node in your flow. The definition.node.input block can&apos;t be specified for this node. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationInput
 {
 }
 
 /// <summary>Configurations for an iterator node in your flow. Takes an input that is an array and iteratively sends each item of the array as an output to the following node. The size of the array is also returned in the output. The output flow node at the end of the flow iteration returns a response for each member of the array. To return only one response, you can include a collector node downstream from the iterator node. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationIterator
 {
 }
 
 /// <summary>Configuration of a guardrail for knowledge base query and response generation. See definition.node.configuration.knowledge_base.guardrail_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationKnowledgeBaseGuardrailConfiguration
 {
@@ -4198,7 +4198,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationKnowl
 }
 
 /// <summary>Inference configurations for a text prompt. See definition.node.configuration.knowledge_base.inference_configuration.text Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationKnowledgeBaseInferenceConfigurationText
 {
@@ -4220,7 +4220,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationKnowl
 }
 
 /// <summary>Configuration of model inference for knowledge base query and response generation. See definition.node.configuration.knowledge_base.inference_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationKnowledgeBaseInferenceConfiguration
 {
@@ -4230,7 +4230,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationKnowl
 }
 
 /// <summary>Configurations for a knowledge base node in your flow. Queries a knowledge base and returns a response generated from the retrieved results. See definition.node.configuration.knowledge_base Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationKnowledgeBase
 {
@@ -4256,7 +4256,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationKnowl
 }
 
 /// <summary>Configurations for a Lambda function node in your flow. Invokes a Lambda function. See definition.node.configuration.lambda_function Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationLambdaFunction
 {
@@ -4266,7 +4266,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationLambd
 }
 
 /// <summary>Configurations for a Lex node in your flow. Invokes an Amazon Lex bot to identify the intent of the input and return the intent as the output. See definition.node.configuration.lex Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationLex
 {
@@ -4280,14 +4280,14 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationLex
 }
 
 /// <summary>Configurations for an output flow node in your flow. The definition.node.output block can&apos;t be specified for this node. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationOutput
 {
 }
 
 /// <summary>Configuration of a guardrail for prompt generation. See definition.node.configuration.prompt.guardrail_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptGuardrailConfiguration
 {
@@ -4301,7 +4301,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Inference configurations for a text prompt. See definition.node.configuration.prompt.source_configuration.inline.inference_configuration.text Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineInferenceConfigurationText
 {
@@ -4323,7 +4323,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Inference configurations for the prompt. See definition.node.configuration.prompt.source_configuration.inline.inference_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineInferenceConfiguration
 {
@@ -4332,7 +4332,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
     public V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineInferenceConfigurationText? Text { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatInputVariable
 {
@@ -4342,7 +4342,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Cache checkpoint within a message. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.message.content.cache_point Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatMessageContentCachePoint
 {
@@ -4351,7 +4351,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatMessageContent
 {
@@ -4364,7 +4364,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
     public string? Text { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatMessage
 {
@@ -4378,7 +4378,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Cache checkpoint within the system prompt. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.system.cache_point Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatSystemCachePoint
 {
@@ -4387,7 +4387,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatSystem
 {
@@ -4401,7 +4401,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Cache checkpoint within a tool designation. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool.cache_point Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolCachePoint
 {
@@ -4411,7 +4411,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Input schema of the tool. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool.tool_spec.input_schema Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolToolSpecInputSchema
 {
@@ -4421,7 +4421,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Specification for the tool. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool.tool_spec Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolToolSpec
 {
@@ -4438,7 +4438,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
     public string? Name { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationTool
 {
@@ -4452,21 +4452,21 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Tools, at least one of which must be requested by the model. No text is generated but the results of tool use are sent back to the model to help generate a response. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolChoiceAny
 {
 }
 
 /// <summary>Tools. The model automatically decides whether to call a tool or to generate text instead. This block has no arguments.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolChoiceAuto
 {
 }
 
 /// <summary>Specific tool that the model must request. No text is generated but the results of tool use are sent back to the model to help generate a response. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool_choice.tool Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolChoiceTool
 {
@@ -4476,7 +4476,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Which tools the model should request when invoked. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration.tool_choice Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfigurationToolChoice
 {
@@ -4494,7 +4494,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configuration information for the tools that the model can use when generating a response. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat.tool_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChatToolConfiguration
 {
@@ -4508,7 +4508,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configurations to use the prompt in a conversational format. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.chat Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationChat
 {
@@ -4530,7 +4530,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Cache checkpoint within a template configuration. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.text.cache_point Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationTextCachePoint
 {
@@ -4539,7 +4539,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationTextInputVariable
 {
@@ -4549,7 +4549,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configurations for the text in a message for a prompt. See definition.node.configuration.prompt.source_configuration.inline.template_configuration.text Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfigurationText
 {
@@ -4567,7 +4567,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Prompt and variables in the prompt that can be replaced with values at runtime. See definition.node.configuration.prompt.source_configuration.inline.template_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInlineTemplateConfiguration
 {
@@ -4581,7 +4581,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configurations for a prompt that is defined inline. See definition.node.configuration.prompt.source_configuration.inline Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationInline
 {
@@ -4607,7 +4607,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configurations for a prompt from Prompt management. See definition.node.configuration.prompt.source_configuration.resource Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfigurationResource
 {
@@ -4617,7 +4617,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configuration of the prompt source, either inline or from Prompt management. See definition.node.configuration.prompt.source_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromptSourceConfiguration
 {
@@ -4631,7 +4631,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configurations for a prompt node in your flow. Runs a prompt and generates the model response as the output. You can use a prompt from Prompt management or you can configure one in this node. See definition.node.configuration.prompt Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPrompt
 {
@@ -4645,7 +4645,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationPromp
 }
 
 /// <summary>Configurations for the Amazon S3 location from which to retrieve data to return as the output from the node. See definition.node.configuration.retrieval.service_configuration.s3 Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationRetrievalServiceConfigurationS3
 {
@@ -4655,7 +4655,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationRetri
 }
 
 /// <summary>Configurations for the service to use for retrieving data to return as the output from the node. See definition.node.configuration.retrieval.service_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationRetrievalServiceConfiguration
 {
@@ -4665,7 +4665,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationRetri
 }
 
 /// <summary>Configurations for a Retrieval node in your flow. Retrieves data from an Amazon S3 location and returns it as the output. See definition.node.configuration.retrieval Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationRetrieval
 {
@@ -4675,7 +4675,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationRetri
 }
 
 /// <summary>Configurations for the Amazon S3 location in which to store the input into the node. See definition.node.configuration.storage.service_configuration.s3 Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationStorageServiceConfigurationS3
 {
@@ -4685,7 +4685,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationStora
 }
 
 /// <summary>Configurations for the service to use for storing the input into the node. See definition.node.configuration.storage.service_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationStorageServiceConfiguration
 {
@@ -4695,7 +4695,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationStora
 }
 
 /// <summary>Configurations for a Storage node in your flow. Stores an input in an Amazon S3 location. See definition.node.configuration.storage Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationStorage
 {
@@ -4705,7 +4705,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfigurationStora
 }
 
 /// <summary>Configurations for the node. See definition.node.configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfiguration
 {
@@ -4762,7 +4762,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeConfiguration
     public V1beta1FlowStatusAtProviderDefinitionNodeConfigurationStorage? Storage { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeInput
 {
@@ -4783,7 +4783,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeInput
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNodeOutput
 {
@@ -4796,7 +4796,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNodeOutput
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinitionNode
 {
@@ -4822,7 +4822,7 @@ public partial class V1beta1FlowStatusAtProviderDefinitionNode
 }
 
 /// <summary>Nodes and connections between nodes in the flow. See definition Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProviderDefinition
 {
@@ -4835,7 +4835,7 @@ public partial class V1beta1FlowStatusAtProviderDefinition
     public IList<V1beta1FlowStatusAtProviderDefinitionNode>? Node { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusAtProvider
 {
@@ -4900,7 +4900,7 @@ public partial class V1beta1FlowStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatusConditions
 {
@@ -4943,7 +4943,7 @@ public partial class V1beta1FlowStatusConditions
 }
 
 /// <summary>FlowStatus defines the observed state of Flow.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FlowStatus
 {
@@ -4973,7 +4973,7 @@ public partial class V1beta1FlowStatus
 }
 
 /// <summary>Flow is the Schema for the Flows API. Manages an AWS Bedrock Agents Flow.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1Flow : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1FlowSpec>, IStatus<V1beta1FlowStatus?>

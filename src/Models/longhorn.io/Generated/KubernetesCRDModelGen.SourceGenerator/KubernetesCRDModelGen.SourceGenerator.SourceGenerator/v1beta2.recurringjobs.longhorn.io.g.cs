@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.longhorn.io;
 /// <summary>RecurringJob is where Longhorn stores recurring job object.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta2RecurringJobList : IKubernetesObject<V1ListMeta>, IItems<V1beta2RecurringJob>
@@ -45,7 +45,7 @@ public partial class V1beta2RecurringJobList : IKubernetesObject<V1ListMeta>, II
 /// RetainAge, while &quot;age-based&quot; retains snapshots/backups no older than RetainAge
 /// and ignores Retain.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2RecurringJobSpecRetentionPolicyEnum>))]
 public enum V1beta2RecurringJobSpecRetentionPolicyEnum
 {
@@ -59,7 +59,7 @@ public enum V1beta2RecurringJobSpecRetentionPolicyEnum
 /// The recurring job task.
 /// Can be &quot;snapshot&quot;, &quot;snapshot-force-create&quot;, &quot;snapshot-cleanup&quot;, &quot;snapshot-delete&quot;, &quot;backup&quot;, &quot;backup-force-create&quot;, &quot;filesystem-trim&quot; or &quot;system-backup&quot;.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta2RecurringJobSpecTaskEnum>))]
 public enum V1beta2RecurringJobSpecTaskEnum
 {
@@ -82,7 +82,7 @@ public enum V1beta2RecurringJobSpecTaskEnum
 }
 
 /// <summary>RecurringJobSpec defines the desired state of the Longhorn recurring job</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2RecurringJobSpec
 {
@@ -149,11 +149,47 @@ public partial class V1beta2RecurringJobSpec
     public V1beta2RecurringJobSpecTaskEnum? Task { get; set; }
 }
 
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta2RecurringJobStatusConditions
+{
+    /// <summary>Last time we probed the condition.</summary>
+    [JsonPropertyName("lastProbeTime")]
+    public string? LastProbeTime { get; set; }
+
+    /// <summary>Last time the condition transitioned from one status to another.</summary>
+    [JsonPropertyName("lastTransitionTime")]
+    public string? LastTransitionTime { get; set; }
+
+    /// <summary>Human-readable message indicating details about last transition.</summary>
+    [JsonPropertyName("message")]
+    public string? Message { get; set; }
+
+    /// <summary>Unique, one-word, CamelCase reason for the condition&apos;s last transition.</summary>
+    [JsonPropertyName("reason")]
+    public string? Reason { get; set; }
+
+    /// <summary>
+    /// Status is the status of the condition.
+    /// Can be True, False, Unknown.
+    /// </summary>
+    [JsonPropertyName("status")]
+    public string? Status { get; set; }
+
+    /// <summary>Type is the type of the condition.</summary>
+    [JsonPropertyName("type")]
+    public string? Type { get; set; }
+}
+
 /// <summary>RecurringJobStatus defines the observed state of the Longhorn recurring job</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta2RecurringJobStatus
 {
+    /// <summary>Records the outcome of the latest run of the recurring job.</summary>
+    [JsonPropertyName("conditions")]
+    public IList<V1beta2RecurringJobStatusConditions>? Conditions { get; set; }
+
     /// <summary>The number of jobs that have been triggered.</summary>
     [JsonPropertyName("executionCount")]
     public int? ExecutionCount { get; set; }
@@ -164,7 +200,7 @@ public partial class V1beta2RecurringJobStatus
 }
 
 /// <summary>RecurringJob is where Longhorn stores recurring job object.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta2RecurringJob : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta2RecurringJobSpec?>, IStatus<V1beta2RecurringJobStatus?>

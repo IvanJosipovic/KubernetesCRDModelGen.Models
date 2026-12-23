@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.apphub.cnrm.cloud.google.com;
 /// <summary>AppHubApplication is the Schema for the AppHubApplication API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1AppHubApplicationList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1AppHubApplication>
@@ -37,7 +37,7 @@ public partial class V1alpha1AppHubApplicationList : IKubernetesObject<V1ListMet
     public required IList<V1alpha1AppHubApplication> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppHubApplicationSpecAttributesBusinessOwners
 {
@@ -51,7 +51,7 @@ public partial class V1alpha1AppHubApplicationSpecAttributesBusinessOwners
 }
 
 /// <summary>Optional. User-defined criticality information.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppHubApplicationSpecAttributesCriticality
 {
@@ -60,7 +60,7 @@ public partial class V1alpha1AppHubApplicationSpecAttributesCriticality
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppHubApplicationSpecAttributesDeveloperOwners
 {
@@ -74,7 +74,7 @@ public partial class V1alpha1AppHubApplicationSpecAttributesDeveloperOwners
 }
 
 /// <summary>Optional. User-defined environment information.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppHubApplicationSpecAttributesEnvironment
 {
@@ -83,7 +83,7 @@ public partial class V1alpha1AppHubApplicationSpecAttributesEnvironment
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppHubApplicationSpecAttributesOperatorOwners
 {
@@ -97,7 +97,7 @@ public partial class V1alpha1AppHubApplicationSpecAttributesOperatorOwners
 }
 
 /// <summary>Optional. Consumer provided attributes.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppHubApplicationSpecAttributes
 {
@@ -122,8 +122,8 @@ public partial class V1alpha1AppHubApplicationSpecAttributes
     public IList<V1alpha1AppHubApplicationSpecAttributesOperatorOwners>? OperatorOwners { get; set; }
 }
 
-/// <summary>Required. The host project of the application.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Required. The host project of the resource.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppHubApplicationSpecProjectRef
 {
@@ -145,7 +145,7 @@ public partial class V1alpha1AppHubApplicationSpecProjectRef
 }
 
 /// <summary>Required. Immutable. Defines what data can be included into this Application. Limits which Services and Workloads can be registered.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppHubApplicationSpecScope
 {
@@ -155,7 +155,7 @@ public partial class V1alpha1AppHubApplicationSpecScope
 }
 
 /// <summary>AppHubApplicationSpec defines the desired state of AppHubApplication</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppHubApplicationSpec
 {
@@ -171,11 +171,11 @@ public partial class V1alpha1AppHubApplicationSpec
     [JsonPropertyName("displayName")]
     public string? DisplayName { get; set; }
 
-    /// <summary>Required. The location of the application.</summary>
+    /// <summary>Required. Defines the parent path of the resource.</summary>
     [JsonPropertyName("location")]
     public string? Location { get; set; }
 
-    /// <summary>Required. The host project of the application.</summary>
+    /// <summary>Required. The host project of the resource.</summary>
     [JsonPropertyName("projectRef")]
     public V1alpha1AppHubApplicationSpecProjectRef? ProjectRef { get; set; }
 
@@ -188,7 +188,7 @@ public partial class V1alpha1AppHubApplicationSpec
     public V1alpha1AppHubApplicationSpecScope? Scope { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppHubApplicationStatusConditions
 {
@@ -214,7 +214,7 @@ public partial class V1alpha1AppHubApplicationStatusConditions
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in {{gcp_name_short}}.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppHubApplicationStatusObservedState
 {
@@ -236,7 +236,7 @@ public partial class V1alpha1AppHubApplicationStatusObservedState
 }
 
 /// <summary>AppHubApplicationStatus defines the config connector machine state of AppHubApplication</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppHubApplicationStatus
 {
@@ -244,7 +244,7 @@ public partial class V1alpha1AppHubApplicationStatus
     [JsonPropertyName("conditions")]
     public IList<V1alpha1AppHubApplicationStatusConditions>? Conditions { get; set; }
 
-    /// <summary>A unique specifier for the AppHubApplication resource in Google Cloud.</summary>
+    /// <summary>A unique specifier for the AppHubApplication resource in Google Cloud .</summary>
     [JsonPropertyName("externalRef")]
     public string? ExternalRef { get; set; }
 
@@ -258,7 +258,7 @@ public partial class V1alpha1AppHubApplicationStatus
 }
 
 /// <summary>AppHubApplication is the Schema for the AppHubApplication API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1AppHubApplication : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1AppHubApplicationSpec>, IStatus<V1alpha1AppHubApplicationStatus?>

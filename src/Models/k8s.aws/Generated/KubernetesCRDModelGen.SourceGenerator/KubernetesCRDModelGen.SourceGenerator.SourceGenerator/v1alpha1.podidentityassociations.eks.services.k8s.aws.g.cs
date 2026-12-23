@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.eks.services.k8s.aws;
 /// <summary>PodIdentityAssociation is the Schema for the PodIdentityAssociations API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1PodIdentityAssociationList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1PodIdentityAssociation>
@@ -41,7 +41,7 @@ public partial class V1alpha1PodIdentityAssociationList : IKubernetesObject<V1Li
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1PodIdentityAssociationSpecClusterRefFrom
 {
@@ -61,7 +61,7 @@ public partial class V1alpha1PodIdentityAssociationSpecClusterRefFrom
 /// 	from:
 /// 	  name: my-api
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1PodIdentityAssociationSpecClusterRef
 {
@@ -77,7 +77,7 @@ public partial class V1alpha1PodIdentityAssociationSpecClusterRef
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1PodIdentityAssociationSpecRoleRefFrom
 {
@@ -97,7 +97,7 @@ public partial class V1alpha1PodIdentityAssociationSpecRoleRefFrom
 /// 	from:
 /// 	  name: my-api
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1PodIdentityAssociationSpecRoleRef
 {
@@ -113,7 +113,7 @@ public partial class V1alpha1PodIdentityAssociationSpecRoleRef
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1PodIdentityAssociationSpecTargetRoleRefFrom
 {
@@ -133,7 +133,7 @@ public partial class V1alpha1PodIdentityAssociationSpecTargetRoleRefFrom
 /// 	from:
 /// 	  name: my-api
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1PodIdentityAssociationSpecTargetRoleRef
 {
@@ -146,13 +146,110 @@ public partial class V1alpha1PodIdentityAssociationSpecTargetRoleRef
 }
 
 /// <summary>
+/// AWSResourceReference provides all the values necessary to reference another
+/// k8s resource for finding the identifier(Id/ARN/Name)
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1PodIdentityAssociationSpecWorkloadIdentityConfigProviderRefFrom
+{
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Reference field for ProviderARN</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1PodIdentityAssociationSpecWorkloadIdentityConfigProviderRef
+{
+    /// <summary>
+    /// AWSResourceReference provides all the values necessary to reference another
+    /// k8s resource for finding the identifier(Id/ARN/Name)
+    /// </summary>
+    [JsonPropertyName("from")]
+    public V1alpha1PodIdentityAssociationSpecWorkloadIdentityConfigProviderRefFrom? From { get; set; }
+}
+
+/// <summary>
+/// AWSResourceReference provides all the values necessary to reference another
+/// k8s resource for finding the identifier(Id/ARN/Name)
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1PodIdentityAssociationSpecWorkloadIdentityConfigTemplateRefFrom
+{
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Reference field for TemplateARN</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1PodIdentityAssociationSpecWorkloadIdentityConfigTemplateRef
+{
+    /// <summary>
+    /// AWSResourceReference provides all the values necessary to reference another
+    /// k8s resource for finding the identifier(Id/ARN/Name)
+    /// </summary>
+    [JsonPropertyName("from")]
+    public V1alpha1PodIdentityAssociationSpecWorkloadIdentityConfigTemplateRefFrom? From { get; set; }
+}
+
+/// <summary>
+/// The workload identity configuration for the association. Workload identity
+/// gives each workload a SPIFFE ID in addition to the permissions that the IAM
+/// role grants. By default, the SPIFFE ID is carried in the workload&apos;s Amazon
+/// Web Services credentials, with no additional configuration. It can also be
+/// delivered as an X.509 certificate or a JWT. Workload identity applies only
+/// to Pods that are created after it&apos;s enabled.
+/// 
+/// To enable workload identity, set enabled to true and provide templateArn
+/// and providerArn. You can&apos;t enable workload identity on an association that
+/// also sets targetRoleArn.
+/// 
+/// You create the workload identity template, its policy, and the IAM Workload
+/// Identity Provider before you create the association. EKS Pod Identity doesn&apos;t
+/// create them for you. The trust policy of the IAM role in roleArn must also
+/// allow the sts:SetContext action in addition to sts:AssumeRole. EKS Pod Identity
+/// can&apos;t add this permission. If it&apos;s missing, credential requests from workloads
+/// that use this association fail.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1PodIdentityAssociationSpecWorkloadIdentityConfig
+{
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+
+    [JsonPropertyName("providerARN")]
+    public string? ProviderARN { get; set; }
+
+    /// <summary>Reference field for ProviderARN</summary>
+    [JsonPropertyName("providerRef")]
+    public V1alpha1PodIdentityAssociationSpecWorkloadIdentityConfigProviderRef? ProviderRef { get; set; }
+
+    [JsonPropertyName("templateARN")]
+    public string? TemplateARN { get; set; }
+
+    /// <summary>Reference field for TemplateARN</summary>
+    [JsonPropertyName("templateRef")]
+    public V1alpha1PodIdentityAssociationSpecWorkloadIdentityConfigTemplateRef? TemplateRef { get; set; }
+}
+
+/// <summary>
 /// PodIdentityAssociationSpec defines the desired state of PodIdentityAssociation.
 /// 
 /// Amazon EKS Pod Identity associations provide the ability to manage credentials
 /// for your applications, similar to the way that Amazon EC2 instance profiles
 /// provide credentials to Amazon EC2 instances.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1PodIdentityAssociationSpec
 {
@@ -317,6 +414,28 @@ public partial class V1alpha1PodIdentityAssociationSpec
     /// </summary>
     [JsonPropertyName("targetRoleRef")]
     public V1alpha1PodIdentityAssociationSpecTargetRoleRef? TargetRoleRef { get; set; }
+
+    /// <summary>
+    /// The workload identity configuration for the association. Workload identity
+    /// gives each workload a SPIFFE ID in addition to the permissions that the IAM
+    /// role grants. By default, the SPIFFE ID is carried in the workload&apos;s Amazon
+    /// Web Services credentials, with no additional configuration. It can also be
+    /// delivered as an X.509 certificate or a JWT. Workload identity applies only
+    /// to Pods that are created after it&apos;s enabled.
+    /// 
+    /// To enable workload identity, set enabled to true and provide templateArn
+    /// and providerArn. You can&apos;t enable workload identity on an association that
+    /// also sets targetRoleArn.
+    /// 
+    /// You create the workload identity template, its policy, and the IAM Workload
+    /// Identity Provider before you create the association. EKS Pod Identity doesn&apos;t
+    /// create them for you. The trust policy of the IAM role in roleArn must also
+    /// allow the sts:SetContext action in addition to sts:AssumeRole. EKS Pod Identity
+    /// can&apos;t add this permission. If it&apos;s missing, credential requests from workloads
+    /// that use this association fail.
+    /// </summary>
+    [JsonPropertyName("workloadIdentityConfig")]
+    public V1alpha1PodIdentityAssociationSpecWorkloadIdentityConfig? WorkloadIdentityConfig { get; set; }
 }
 
 /// <summary>
@@ -324,7 +443,7 @@ public partial class V1alpha1PodIdentityAssociationSpec
 /// that is used to contain resource sync state, account ownership,
 /// constructed ARN for the resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1PodIdentityAssociationStatusAckResourceMetadata
 {
@@ -361,7 +480,7 @@ public partial class V1alpha1PodIdentityAssociationStatusAckResourceMetadata
 /// controllers to indicate terminal states  of the CR and its backend AWS
 /// service API resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1PodIdentityAssociationStatusConditions
 {
@@ -395,7 +514,7 @@ public partial class V1alpha1PodIdentityAssociationStatusConditions
 }
 
 /// <summary>PodIdentityAssociationStatus defines the observed state of PodIdentityAssociation</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1PodIdentityAssociationStatus
 {
@@ -454,7 +573,7 @@ public partial class V1alpha1PodIdentityAssociationStatus
 }
 
 /// <summary>PodIdentityAssociation is the Schema for the PodIdentityAssociations API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1PodIdentityAssociation : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1PodIdentityAssociationSpec?>, IStatus<V1alpha1PodIdentityAssociationStatus?>

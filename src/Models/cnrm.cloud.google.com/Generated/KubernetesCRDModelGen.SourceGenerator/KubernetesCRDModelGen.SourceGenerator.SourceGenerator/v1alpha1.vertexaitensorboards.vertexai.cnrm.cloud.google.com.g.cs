@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.vertexai.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>VertexAITensorboard is the Schema for the VertexAITensorboard API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1VertexAITensorboardList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1VertexAITensorboard>
@@ -36,38 +37,58 @@ public partial class V1alpha1VertexAITensorboardList : IKubernetesObject<V1ListM
     public required IList<V1alpha1VertexAITensorboard> Items { get; set; }
 }
 
-/// <summary>Immutable. Customer-managed encryption key spec for a Tensorboard. If set, this Tensorboard and all sub-resources of this Tensorboard will be secured by this key.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Required. The Cloud KMS resource identifier of the customer managed encryption key used to protect a resource. The key needs to be in the same region as where the compute resource is created.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1VertexAITensorboardSpecEncryptionSpec
+public partial class V1alpha1VertexAITensorboardSpecEncryptionSpecKmsKeyRef
 {
-    /// <summary>
-    /// Immutable. The Cloud KMS resource identifier of the customer managed encryption key used to protect a resource.
-    /// Has the form: projects/my-project/locations/my-region/keyRings/my-kr/cryptoKeys/my-key. The key needs to be in the same region as where the resource is created.
-    /// </summary>
-    [JsonPropertyName("kmsKeyName")]
-    public required string KmsKeyName { get; set; }
-}
-
-/// <summary>The project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1VertexAITensorboardSpecProjectRef
-{
-    /// <summary>Allowed value: The `name` field of a `Project` resource.</summary>
+    /// <summary>A reference to an externally managed KMSCryptoKey resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Customer-managed encryption key spec for a Tensorboard. If set, this Tensorboard and all sub-resources of this Tensorboard will be secured by this key.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1VertexAITensorboardSpecEncryptionSpec
+{
+    /// <summary>Required. The Cloud KMS resource identifier of the customer managed encryption key used to protect a resource. The key needs to be in the same region as where the compute resource is created.</summary>
+    [JsonPropertyName("kmsKeyRef")]
+    public required V1alpha1VertexAITensorboardSpecEncryptionSpecKmsKeyRef KmsKeyRef { get; set; }
+}
+
+/// <summary>The project that this resource belongs to.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1VertexAITensorboardSpecProjectRef
+{
+    /// <summary>The `projectID` field of a project, when not managed by Config Connector.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The kind of the Project resource; optional but must be `Project` if provided.</summary>
+    [JsonPropertyName("kind")]
+    public string? Kind { get; set; }
+
+    /// <summary>The `name` field of a `Project` resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The `namespace` field of a `Project` resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>VertexAITensorboardSpec defines the desired state of VertexAITensorboard</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1VertexAITensorboardSpec
 {
@@ -75,28 +96,32 @@ public partial class V1alpha1VertexAITensorboardSpec
     [JsonPropertyName("description")]
     public string? Description { get; set; }
 
-    /// <summary>User provided name of this Tensorboard.</summary>
+    /// <summary>Required. User provided name of this Tensorboard.</summary>
     [JsonPropertyName("displayName")]
     public required string DisplayName { get; set; }
 
-    /// <summary>Immutable. Customer-managed encryption key spec for a Tensorboard. If set, this Tensorboard and all sub-resources of this Tensorboard will be secured by this key.</summary>
+    /// <summary>Customer-managed encryption key spec for a Tensorboard. If set, this Tensorboard and all sub-resources of this Tensorboard will be secured by this key.</summary>
     [JsonPropertyName("encryptionSpec")]
     public V1alpha1VertexAITensorboardSpecEncryptionSpec? EncryptionSpec { get; set; }
+
+    /// <summary>Used to indicate if the TensorBoard instance is the default one. Each project &amp; region can have at most one default TensorBoard instance. Creation of a default TensorBoard instance and updating an existing TensorBoard instance to be default will mark all other TensorBoard instances (if any) as non default.</summary>
+    [JsonPropertyName("isDefault")]
+    public bool? IsDefault { get; set; }
 
     /// <summary>The project that this resource belongs to.</summary>
     [JsonPropertyName("projectRef")]
     public required V1alpha1VertexAITensorboardSpecProjectRef ProjectRef { get; set; }
 
-    /// <summary>Immutable. The region of the tensorboard. eg us-central1.</summary>
+    /// <summary>The region of this resource.</summary>
     [JsonPropertyName("region")]
     public required string Region { get; set; }
 
-    /// <summary>Immutable. Optional. The service-generated name of the resource. Used for acquisition only. Leave unset to create a new resource.</summary>
+    /// <summary>The VertexAITensorboard ID (which is server-generated). If not given, Config Connector will create a new Tensorboard. If given, Config Connector will acquire the existing Tensorboard with this ID.</summary>
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1VertexAITensorboardStatusConditions
 {
@@ -121,40 +146,64 @@ public partial class V1alpha1VertexAITensorboardStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1VertexAITensorboardStatus
+public partial class V1alpha1VertexAITensorboardStatusObservedState
 {
-    /// <summary>Consumer project Cloud Storage path prefix used to store blob data, which can either be a bucket or directory. Does not end with a &apos;/&apos;.</summary>
+    /// <summary>Output only. Consumer project Cloud Storage path prefix used to store blob data, which can either be a bucket or directory. Does not end with a &apos;/&apos;.</summary>
     [JsonPropertyName("blobStoragePathPrefix")]
     public string? BlobStoragePathPrefix { get; set; }
 
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
-    [JsonPropertyName("conditions")]
-    public IList<V1alpha1VertexAITensorboardStatusConditions>? Conditions { get; set; }
-
-    /// <summary>The timestamp of when the Tensorboard was created in RFC3339 UTC &quot;Zulu&quot; format, with nanosecond resolution and up to nine fractional digits.</summary>
+    /// <summary>Output only. Timestamp when this Tensorboard was created.</summary>
     [JsonPropertyName("createTime")]
     public string? CreateTime { get; set; }
 
-    /// <summary>Name of the Tensorboard.</summary>
+    /// <summary>Output only. Name of the Tensorboard. Format: `projects/{project}/locations/{location}/tensorboards/{tensorboard}`</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
-    [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
-
-    /// <summary>The number of Runs stored in this Tensorboard.</summary>
+    /// <summary>Output only. The number of Runs stored in this Tensorboard.</summary>
     [JsonPropertyName("runCount")]
-    public string? RunCount { get; set; }
+    public int? RunCount { get; set; }
 
-    /// <summary>The timestamp of when the Tensorboard was last updated in RFC3339 UTC &quot;Zulu&quot; format, with nanosecond resolution and up to nine fractional digits.</summary>
+    /// <summary>Output only. Reserved for future use.</summary>
+    [JsonPropertyName("satisfiesPzi")]
+    public bool? SatisfiesPzi { get; set; }
+
+    /// <summary>Output only. Reserved for future use.</summary>
+    [JsonPropertyName("satisfiesPzs")]
+    public bool? SatisfiesPzs { get; set; }
+
+    /// <summary>Output only. Timestamp when this Tensorboard was last updated.</summary>
     [JsonPropertyName("updateTime")]
     public string? UpdateTime { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>VertexAITensorboardStatus defines the config connector machine state of VertexAITensorboard</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1VertexAITensorboardStatus
+{
+    /// <summary>Conditions represent the latest available observations of the object&apos;s current state.</summary>
+    [JsonPropertyName("conditions")]
+    public IList<V1alpha1VertexAITensorboardStatusConditions>? Conditions { get; set; }
+
+    /// <summary>A unique specifier for the VertexAITensorboard resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
+    /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
+    [JsonPropertyName("observedGeneration")]
+    public long? ObservedGeneration { get; set; }
+
+    /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
+    [JsonPropertyName("observedState")]
+    public V1alpha1VertexAITensorboardStatusObservedState? ObservedState { get; set; }
+}
+
+/// <summary>VertexAITensorboard is the Schema for the VertexAITensorboard API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1VertexAITensorboard : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1VertexAITensorboardSpec>, IStatus<V1alpha1VertexAITensorboardStatus?>
@@ -175,9 +224,11 @@ public partial class V1alpha1VertexAITensorboard : IKubernetesObject<V1ObjectMet
     [JsonPropertyName("metadata")]
     public V1ObjectMeta Metadata { get; set; }
 
+    /// <summary>VertexAITensorboardSpec defines the desired state of VertexAITensorboard</summary>
     [JsonPropertyName("spec")]
     public required V1alpha1VertexAITensorboardSpec Spec { get; set; }
 
+    /// <summary>VertexAITensorboardStatus defines the config connector machine state of VertexAITensorboard</summary>
     [JsonPropertyName("status")]
     public V1alpha1VertexAITensorboardStatus? Status { get; set; }
 }

@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.certificatemanager.cnrm.cloud.google.com;
 /// <summary>CertificateManagerDNSAuthorization is the Schema for the CertificateManagerDNSAuthorization API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1CertificateManagerDNSAuthorizationList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1CertificateManagerDNSAuthorization>
@@ -38,7 +38,7 @@ public partial class V1alpha1CertificateManagerDNSAuthorizationList : IKubernete
 }
 
 /// <summary>The project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateManagerDNSAuthorizationSpecProjectRef
 {
@@ -60,7 +60,7 @@ public partial class V1alpha1CertificateManagerDNSAuthorizationSpecProjectRef
 }
 
 /// <summary>CertificateManagerDNSAuthorizationSpec defines the desired state of CertificateManagerDNSAuthorization</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateManagerDNSAuthorizationSpec
 {
@@ -72,6 +72,10 @@ public partial class V1alpha1CertificateManagerDNSAuthorizationSpec
     [JsonPropertyName("domain")]
     public required string Domain { get; set; }
 
+    /// <summary>Immutable. Optional. Location represents the geographical location of the DnsAuthorization. If not specified, &quot;global&quot; is used.</summary>
+    [JsonPropertyName("location")]
+    public string? Location { get; set; }
+
     /// <summary>The project that this resource belongs to.</summary>
     [JsonPropertyName("projectRef")]
     public required V1alpha1CertificateManagerDNSAuthorizationSpecProjectRef ProjectRef { get; set; }
@@ -79,9 +83,13 @@ public partial class V1alpha1CertificateManagerDNSAuthorizationSpec
     /// <summary>Optional. The name of the resource. Used for creation and acquisition. When unset, the value of `metadata.name` is used as the default.</summary>
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
+
+    /// <summary>Immutable. Optional. The type of DNS Authorization. If not specified, &quot;FIXED_RECORD&quot; is used. Possible values: FIXED_RECORD, PER_PROJECT_RECORD.</summary>
+    [JsonPropertyName("type")]
+    public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateManagerDNSAuthorizationStatusConditions
 {
@@ -106,25 +114,25 @@ public partial class V1alpha1CertificateManagerDNSAuthorizationStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateManagerDNSAuthorizationStatusDnsResourceRecord
 {
-    /// <summary>Data of the DNS Resource Record.</summary>
+    /// <summary>Output only. Data of the DNS Resource Record.</summary>
     [JsonPropertyName("data")]
     public string? Data { get; set; }
 
-    /// <summary>Fully qualified name of the DNS Resource Record. E.g. &apos;_acme-challenge.example.com&apos;.</summary>
+    /// <summary>Output only. Fully qualified name of the DNS Resource Record. e.g. `_acme-challenge.example.com`</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Type of the DNS Resource Record.</summary>
+    /// <summary>Output only. Type of the DNS Resource Record. Currently always set to &quot;CNAME&quot;.</summary>
     [JsonPropertyName("type")]
     public string? Type { get; set; }
 }
 
 /// <summary>CertificateManagerDNSAuthorizationStatus defines the config connector machine state of CertificateManagerDNSAuthorization</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateManagerDNSAuthorizationStatus
 {
@@ -136,13 +144,17 @@ public partial class V1alpha1CertificateManagerDNSAuthorizationStatus
     [JsonPropertyName("dnsResourceRecord")]
     public IList<V1alpha1CertificateManagerDNSAuthorizationStatusDnsResourceRecord>? DnsResourceRecord { get; set; }
 
+    /// <summary>A unique specifier for the CertificateManagerDNSAuthorization resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
     public long? ObservedGeneration { get; set; }
 }
 
 /// <summary>CertificateManagerDNSAuthorization is the Schema for the CertificateManagerDNSAuthorization API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1CertificateManagerDNSAuthorization : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1CertificateManagerDNSAuthorizationSpec>, IStatus<V1alpha1CertificateManagerDNSAuthorizationStatus?>

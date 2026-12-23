@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.hub.traefik.io;
 /// <summary>APIPortal defines a developer portal for accessing the documentation of APIs.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1APIPortalList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1APIPortal>
@@ -37,8 +37,132 @@ public partial class V1alpha1APIPortalList : IKubernetesObject<V1ListMeta>, IIte
     public required IList<V1alpha1APIPortal> Items { get; set; }
 }
 
+/// <summary>
+/// From indicates where this APIPortal selects APICatalogItems. Possible values are:
+/// 
+/// * All: APICatalogItems in all namespaces can attach to this APIPortal.
+/// * Selector: APICatalogItems in the namespaces that Selector matches, or that Names lists,
+///   can attach to this APIPortal.
+/// * Same: only APICatalogItems in the namespace of this APIPortal can attach to it.
+/// 
+/// An empty From means &quot;Same&quot;.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1alpha1APIPortalSpecAllowedApiCatalogItemsNamespacesFromEnum>))]
+public enum V1alpha1APIPortalSpecAllowedApiCatalogItemsNamespacesFromEnum
+{
+    [EnumMember(Value = "All"), JsonStringEnumMemberName("All")]
+    All,
+    [EnumMember(Value = "Selector"), JsonStringEnumMemberName("Selector")]
+    Selector,
+    [EnumMember(Value = "Same"), JsonStringEnumMemberName("Same")]
+    Same
+}
+
+/// <summary>
+/// A label selector requirement is a selector that contains values, a key, and an operator that
+/// relates the key and values.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1APIPortalSpecAllowedApiCatalogItemsNamespacesSelectorMatchExpressions
+{
+    /// <summary>key is the label key that the selector applies to.</summary>
+    [JsonPropertyName("key")]
+    public required string Key { get; set; }
+
+    /// <summary>
+    /// operator represents a key&apos;s relationship to a set of values.
+    /// Valid operators are In, NotIn, Exists and DoesNotExist.
+    /// </summary>
+    [JsonPropertyName("operator")]
+    public required string Operator { get; set; }
+
+    /// <summary>
+    /// values is an array of string values. If the operator is In or NotIn,
+    /// the values array must be non-empty. If the operator is Exists or DoesNotExist,
+    /// the values array must be empty. This array is replaced during a strategic
+    /// merge patch.
+    /// </summary>
+    [JsonPropertyName("values")]
+    public IList<string>? Values { get; set; }
+}
+
+/// <summary>
+/// Selector matches the namespaces from which APICatalogItems can attach to this APIPortal.
+/// Setting this field requires From to be &quot;Selector&quot;.
+/// An empty Selector matches all the namespaces.
+/// An unset Selector matches no namespace, so Names must then list at least one.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1APIPortalSpecAllowedApiCatalogItemsNamespacesSelector
+{
+    /// <summary>matchExpressions is a list of label selector requirements. The requirements are ANDed.</summary>
+    [JsonPropertyName("matchExpressions")]
+    public IList<V1alpha1APIPortalSpecAllowedApiCatalogItemsNamespacesSelectorMatchExpressions>? MatchExpressions { get; set; }
+
+    /// <summary>
+    /// matchLabels is a map of {key,value} pairs. A single {key,value} in the matchLabels
+    /// map is equivalent to an element of matchExpressions, whose key field is &quot;key&quot;, the
+    /// operator is &quot;In&quot;, and the values array contains only &quot;value&quot;. The requirements are ANDed.
+    /// </summary>
+    [JsonPropertyName("matchLabels")]
+    public IDictionary<string, string>? MatchLabels { get; set; }
+}
+
+/// <summary>Namespaces indicates the namespaces from which APICatalogItems can attach to this APIPortal.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1APIPortalSpecAllowedApiCatalogItemsNamespaces
+{
+    /// <summary>
+    /// From indicates where this APIPortal selects APICatalogItems. Possible values are:
+    /// 
+    /// * All: APICatalogItems in all namespaces can attach to this APIPortal.
+    /// * Selector: APICatalogItems in the namespaces that Selector matches, or that Names lists,
+    ///   can attach to this APIPortal.
+    /// * Same: only APICatalogItems in the namespace of this APIPortal can attach to it.
+    /// 
+    /// An empty From means &quot;Same&quot;.
+    /// </summary>
+    [JsonPropertyName("from")]
+    public V1alpha1APIPortalSpecAllowedApiCatalogItemsNamespacesFromEnum? From { get; set; }
+
+    /// <summary>
+    /// Names lists the namespaces from which APICatalogItems can attach to this APIPortal.
+    /// Setting this field requires From to be &quot;Selector&quot;.
+    /// These namespaces come in addition to the namespaces that Selector matches.
+    /// Each name must be unique.
+    /// </summary>
+    [JsonPropertyName("names")]
+    public IList<string>? Names { get; set; }
+
+    /// <summary>
+    /// Selector matches the namespaces from which APICatalogItems can attach to this APIPortal.
+    /// Setting this field requires From to be &quot;Selector&quot;.
+    /// An empty Selector matches all the namespaces.
+    /// An unset Selector matches no namespace, so Names must then list at least one.
+    /// </summary>
+    [JsonPropertyName("selector")]
+    public V1alpha1APIPortalSpecAllowedApiCatalogItemsNamespacesSelector? Selector { get; set; }
+}
+
+/// <summary>
+/// AllowedAPICatalogItems limits the APICatalogItems that can attach to this APIPortal.
+/// If not set, only the APICatalogItems of the namespace of this APIPortal can attach to it.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1APIPortalSpecAllowedApiCatalogItems
+{
+    /// <summary>Namespaces indicates the namespaces from which APICatalogItems can attach to this APIPortal.</summary>
+    [JsonPropertyName("namespaces")]
+    public required V1alpha1APIPortalSpecAllowedApiCatalogItemsNamespaces Namespaces { get; set; }
+}
+
 /// <summary>Auth references the APIPortalAuth resource for authentication configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APIPortalSpecAuth
 {
@@ -48,7 +172,7 @@ public partial class V1alpha1APIPortalSpecAuth
 }
 
 /// <summary>UI holds the UI customization options.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APIPortalSpecUi
 {
@@ -58,10 +182,17 @@ public partial class V1alpha1APIPortalSpecUi
 }
 
 /// <summary>The desired behavior of this APIPortal.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APIPortalSpec
 {
+    /// <summary>
+    /// AllowedAPICatalogItems limits the APICatalogItems that can attach to this APIPortal.
+    /// If not set, only the APICatalogItems of the namespace of this APIPortal can attach to it.
+    /// </summary>
+    [JsonPropertyName("allowedApiCatalogItems")]
+    public V1alpha1APIPortalSpecAllowedApiCatalogItems? AllowedApiCatalogItems { get; set; }
+
     /// <summary>Auth references the APIPortalAuth resource for authentication configuration.</summary>
     [JsonPropertyName("auth")]
     public V1alpha1APIPortalSpecAuth? Auth { get; set; }
@@ -84,7 +215,7 @@ public partial class V1alpha1APIPortalSpec
 }
 
 /// <summary>status of the condition, one of True, False, Unknown.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1APIPortalStatusConditionsStatusEnum>))]
 public enum V1alpha1APIPortalStatusConditionsStatusEnum
 {
@@ -97,7 +228,7 @@ public enum V1alpha1APIPortalStatusConditionsStatusEnum
 }
 
 /// <summary>Condition contains details for one aspect of the current state of this API Resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APIPortalStatusConditions
 {
@@ -143,7 +274,7 @@ public partial class V1alpha1APIPortalStatusConditions
 }
 
 /// <summary>OIDC is the OIDC configuration for accessing the exposed APIPortal WebUI.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APIPortalStatusOidc
 {
@@ -196,8 +327,22 @@ public partial class V1alpha1APIPortalStatusOidc
     public string? UserIdClaim { get; set; }
 }
 
+/// <summary>ResolvedAPICatalogItemReference references a resolved APICatalogItem.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1APIPortalStatusResolvedApiCatalogItems
+{
+    /// <summary>Name of the APICatalogItem.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Namespace of the APICatalogItem.</summary>
+    [JsonPropertyName("namespace")]
+    public required string Namespace { get; set; }
+}
+
 /// <summary>The current status of this APIPortal.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1APIPortalStatus
 {
@@ -212,6 +357,10 @@ public partial class V1alpha1APIPortalStatus
     [JsonPropertyName("oidc")]
     public V1alpha1APIPortalStatusOidc? Oidc { get; set; }
 
+    /// <summary>ResolvedAPICatalogItems is the list of APICatalogItems that are attached to this APIPortal.</summary>
+    [JsonPropertyName("resolvedApiCatalogItems")]
+    public IList<V1alpha1APIPortalStatusResolvedApiCatalogItems>? ResolvedApiCatalogItems { get; set; }
+
     [JsonPropertyName("syncedAt")]
     public DateTime? SyncedAt { get; set; }
 
@@ -220,7 +369,7 @@ public partial class V1alpha1APIPortalStatus
 }
 
 /// <summary>APIPortal defines a developer portal for accessing the documentation of APIs.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1APIPortal : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1APIPortalSpec?>, IStatus<V1alpha1APIPortalStatus?>

@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.firebase.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>FirebaseAndroidApp is the Schema for the firebase API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1FirebaseAndroidAppList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1FirebaseAndroidApp>
@@ -37,32 +38,28 @@ public partial class V1alpha1FirebaseAndroidAppList : IKubernetesObject<V1ListMe
 }
 
 /// <summary>The project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseAndroidAppSpecProjectRef
 {
-    /// <summary>Allowed value: The `name` field of a `Project` resource.</summary>
+    /// <summary>The `projectID` field of a project, when not managed by Config Connector.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The `name` field of a `Project` resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The `namespace` field of a `Project` resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseAndroidAppSpec
 {
-    /// <summary>
-    /// The globally unique, Google-assigned identifier (UID) for the Firebase API key associated with the AndroidApp.
-    /// If apiKeyId is not set during creation, then Firebase automatically associates an apiKeyId with the AndroidApp.
-    /// This auto-associated key may be an existing valid key or, if no valid key exists, a new one will be provisioned.
-    /// </summary>
+    /// <summary>The globally unique, Google-assigned identifier (UID) for the Firebase API key associated with the AndroidApp. If apiKeyId is not set during creation, then Firebase automatically associates an apiKeyId with the AndroidApp. This auto-associated key may be an existing valid key or, if no valid key exists, a new one will be provisioned.</summary>
     [JsonPropertyName("apiKeyId")]
     public string? ApiKeyId { get; set; }
 
@@ -73,10 +70,7 @@ public partial class V1alpha1FirebaseAndroidAppSpec
     [JsonPropertyName("displayName")]
     public required string DisplayName { get; set; }
 
-    /// <summary>
-    /// Immutable. The canonical package name of the Android app as would appear in the Google Play
-    /// Developer Console.
-    /// </summary>
+    /// <summary>Immutable. The canonical package name of the Android app as would appear in the Google Play Developer Console.</summary>
     [JsonPropertyName("packageName")]
     public string? PackageName { get; set; }
 
@@ -97,7 +91,7 @@ public partial class V1alpha1FirebaseAndroidAppSpec
     public IList<string>? Sha256Hashes { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseAndroidAppStatusConditions
 {
@@ -122,14 +116,11 @@ public partial class V1alpha1FirebaseAndroidAppStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseAndroidAppStatus
 {
-    /// <summary>
-    /// The globally unique, Firebase-assigned identifier of the AndroidApp.
-    /// This identifier should be treated as an opaque token, as the data format is not specified.
-    /// </summary>
+    /// <summary>The globally unique, Firebase-assigned identifier of the AndroidApp. This identifier should be treated as an opaque token, as the data format is not specified.</summary>
     [JsonPropertyName("appId")]
     public string? AppId { get; set; }
 
@@ -137,26 +128,25 @@ public partial class V1alpha1FirebaseAndroidAppStatus
     [JsonPropertyName("conditions")]
     public IList<V1alpha1FirebaseAndroidAppStatusConditions>? Conditions { get; set; }
 
-    /// <summary>
-    /// This checksum is computed by the server based on the value of other fields, and it may be sent
-    /// with update requests to ensure the client has an up-to-date value before proceeding.
-    /// </summary>
+    /// <summary>This checksum is computed by the server based on the value of other fields, and it may be sent with update requests to ensure the client has an up-to-date value before proceeding.</summary>
     [JsonPropertyName("etag")]
     public string? Etag { get; set; }
 
-    /// <summary>
-    /// The fully qualified resource name of the AndroidApp, for example:
-    /// projects/projectId/androidApps/appId.
-    /// </summary>
+    /// <summary>A unique specifier for the FirebaseAndroidApp resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
+    /// <summary>The fully qualified resource name of the AndroidApp, for example: projects/projectId/androidApps/appId.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
+    /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>FirebaseAndroidApp is the Schema for the firebase API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1FirebaseAndroidApp : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1FirebaseAndroidAppSpec>, IStatus<V1alpha1FirebaseAndroidAppStatus?>

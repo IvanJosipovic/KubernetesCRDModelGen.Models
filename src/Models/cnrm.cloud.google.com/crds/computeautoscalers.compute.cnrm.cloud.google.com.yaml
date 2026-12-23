@@ -4,6 +4,7 @@ metadata:
   annotations:
     cnrm.cloud.google.com/version: 0.0.0-dev
   labels:
+    cnrm.cloud.google.com/default-controller: direct
     cnrm.cloud.google.com/managed-by-kcc: "true"
     cnrm.cloud.google.com/stability-level: alpha
     cnrm.cloud.google.com/system: "true"
@@ -15,6 +16,7 @@ spec:
     kind: ComputeAutoscaler
     categories:
     - gcp
+    listKind: ComputeAutoscalerList
     plural: computeautoscalers
     shortNames:
     - gcpcomputeautoscaler
@@ -42,16 +44,18 @@ spec:
     name: v1alpha1
     schema:
       openAPIV3Schema:
+        description: ComputeAutoscaler is the Schema for the ComputeAutoscaler API
         properties:
           apiVersion:
-            description: 'apiVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#resources'
+            description: 'APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources'
             type: string
           kind:
-            description: 'kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#types-kinds'
+            description: 'Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds'
             type: string
           metadata:
             type: object
           spec:
+            description: ComputeAutoscalerSpec defines the desired state of ComputeAutoscaler
             properties:
               autoscalingPolicy:
                 description: |-
@@ -74,12 +78,10 @@ spec:
                       numerous factors. We recommend that you test how long an
                       instance may take to initialize. To do this, create an instance
                       and time the startup process.
+                    format: int64
                     type: integer
                   cpuUtilization:
-                    description: |-
-                      Defines the CPU utilization policy that allows the autoscaler to
-                      scale based on the average CPU utilization of a managed instance
-                      group.
+                    description: Defines the CPU utilization policy that allows the autoscaler to scale based on the average CPU utilization of a managed instance group.
                     properties:
                       predictiveMethod:
                         description: |-
@@ -112,20 +114,14 @@ spec:
                     description: Configuration parameters of autoscaling based on a load balancer.
                     properties:
                       target:
-                        description: |-
-                          Fraction of backend capacity utilization (set in HTTP(s) load
-                          balancing configuration) that autoscaler should maintain. Must
-                          be a positive float value. If not defined, the default is 0.8.
+                        description: Fraction of backend capacity utilization (set in HTTP(s) load balancing configuration) that autoscaler should maintain. Must be a positive float value. If not defined, the default is 0.8.
                         type: number
                     required:
                     - target
                     type: object
                   maxReplicas:
-                    description: |-
-                      The maximum number of instances that the autoscaler can scale up
-                      to. This is required when creating or updating an autoscaler. The
-                      maximum number of replicas should not be lower than minimal number
-                      of replicas.
+                    description: The maximum number of instances that the autoscaler can scale up to. This is required when creating or updating an autoscaler. The maximum number of replicas should not be lower than minimal number of replicas.
+                    format: int64
                     type: integer
                   metric:
                     description: Configuration parameters of autoscaling based on a custom metric.
@@ -205,72 +201,57 @@ spec:
                             of the instances.
                           type: number
                         type:
-                          description: |-
-                            Defines how target utilization value is expressed for a
-                            Stackdriver Monitoring metric. Possible values: ["GAUGE", "DELTA_PER_SECOND", "DELTA_PER_MINUTE"].
+                          description: 'Defines how target utilization value is expressed for a Stackdriver Monitoring metric. Possible values: ["GAUGE", "DELTA_PER_SECOND", "DELTA_PER_MINUTE"].'
                           type: string
                       required:
                       - name
                       type: object
                     type: array
                   minReplicas:
-                    description: |-
-                      The minimum number of replicas that the autoscaler can scale down
-                      to. This cannot be less than 0. If not provided, autoscaler will
-                      choose a default value depending on maximum number of instances
-                      allowed.
+                    description: The minimum number of replicas that the autoscaler can scale down to. This cannot be less than 0. If not provided, autoscaler will choose a default value depending on maximum number of instances allowed.
+                    format: int64
                     type: integer
                   mode:
                     description: Defines operating mode for this policy.
                     type: string
                   scaleDownControl:
-                    description: |-
-                      Defines scale down controls to reduce the risk of response latency
-                      and outages due to abrupt scale-in events.
+                    description: Defines scale down controls to reduce the risk of response latency and outages due to abrupt scale-in events.
                     properties:
                       maxScaledDownReplicas:
                         description: A nested object resource.
                         properties:
                           fixed:
-                            description: |-
-                              Specifies a fixed number of VM instances. This must be a positive
-                              integer.
+                            description: Specifies a fixed number of VM instances. This must be a positive integer.
+                            format: int64
                             type: integer
                           percent:
-                            description: |-
-                              Specifies a percentage of instances between 0 to 100%, inclusive.
-                              For example, specify 80 for 80%.
+                            description: Specifies a percentage of instances between 0 to 100%, inclusive. For example, specify 80 for 80%.
+                            format: int64
                             type: integer
                         type: object
                       timeWindowSec:
-                        description: |-
-                          How long back autoscaling should look when computing recommendations
-                          to include directives regarding slower scale down, as described above.
+                        description: How long back autoscaling should look when computing recommendations to include directives regarding slower scale down, as described above.
+                        format: int64
                         type: integer
                     type: object
                   scaleInControl:
-                    description: |-
-                      Defines scale in controls to reduce the risk of response latency
-                      and outages due to abrupt scale-in events.
+                    description: Defines scale in controls to reduce the risk of response latency and outages due to abrupt scale-in events.
                     properties:
                       maxScaledInReplicas:
                         description: A nested object resource.
                         properties:
                           fixed:
-                            description: |-
-                              Specifies a fixed number of VM instances. This must be a positive
-                              integer.
+                            description: Specifies a fixed number of VM instances. This must be a positive integer.
+                            format: int64
                             type: integer
                           percent:
-                            description: |-
-                              Specifies a percentage of instances between 0 to 100%, inclusive.
-                              For example, specify 80 for 80%.
+                            description: Specifies a percentage of instances between 0 to 100%, inclusive. For example, specify 80 for 80%.
+                            format: int64
                             type: integer
                         type: object
                       timeWindowSec:
-                        description: |-
-                          How long back autoscaling should look when computing recommendations
-                          to include directives regarding slower scale down, as described above.
+                        description: How long back autoscaling should look when computing recommendations to include directives regarding slower scale down, as described above.
+                        format: int64
                         type: integer
                     type: object
                   scalingSchedules:
@@ -285,9 +266,11 @@ spec:
                           type: boolean
                         durationSec:
                           description: The duration of time intervals (in seconds) for which this scaling schedule will be running. The minimum allowed value is 300.
+                          format: int64
                           type: integer
                         minRequiredReplicas:
                           description: Minimum number of VM instances that autoscaler will recommend in time intervals starting according to schedule.
+                          format: int64
                           type: integer
                         name:
                           type: string
@@ -329,13 +312,13 @@ spec:
                   - external
                 properties:
                   external:
-                    description: 'Allowed value: The `name` field of a `Project` resource.'
+                    description: The `projectID` field of a project, when not managed by Config Connector.
                     type: string
                   name:
-                    description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                    description: The `name` field of a `Project` resource.
                     type: string
                   namespace:
-                    description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                    description: The `namespace` field of a `Project` resource.
                     type: string
                 type: object
               resourceID:
@@ -377,9 +360,10 @@ spec:
             - zone
             type: object
           status:
+            description: ComputeAutoscalerStatus defines the config connector machine state of ComputeAutoscaler
             properties:
               conditions:
-                description: Conditions represent the latest available observation of the resource's current state.
+                description: Conditions represent the latest available observations of the object's current state.
                 items:
                   properties:
                     lastTransitionTime:
@@ -404,6 +388,7 @@ spec:
                 type: string
               observedGeneration:
                 description: ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.
+                format: int64
                 type: integer
               selfLink:
                 type: string
@@ -415,9 +400,3 @@ spec:
     storage: true
     subresources:
       status: {}
-status:
-  acceptedNames:
-    kind: ""
-    plural: ""
-  conditions: []
-  storedVersions: []

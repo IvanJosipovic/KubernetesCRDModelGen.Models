@@ -17,7 +17,7 @@ namespace KubernetesCRDModelGen.Models.pkg.crossplane.io;
 /// Read the Crossplane documentation for
 /// [more information about Functions](https://docs.crossplane.io/latest/packages/functions/).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1FunctionList : IKubernetesObject<V1ListMeta>, IItems<V1beta1Function>
@@ -47,7 +47,7 @@ public partial class V1beta1FunctionList : IKubernetesObject<V1ListMeta>, IItems
 /// LocalObjectReference contains enough information to let you locate the
 /// referenced object inside the same namespace.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FunctionSpecPackagePullSecrets
 {
@@ -66,7 +66,7 @@ public partial class V1beta1FunctionSpecPackagePullSecrets
 /// RuntimeConfigRef references a RuntimeConfig resource that will be used
 /// to configure the package runtime.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FunctionSpecRuntimeConfigRef
 {
@@ -84,7 +84,7 @@ public partial class V1beta1FunctionSpecRuntimeConfigRef
 }
 
 /// <summary>FunctionSpec specifies the configuration of a Function.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FunctionSpec
 {
@@ -113,12 +113,15 @@ public partial class V1beta1FunctionSpec
     public bool? IgnoreCrossplaneConstraints { get; set; }
 
     /// <summary>
-    /// Package is the name of the package that is being requested.
-    /// must be a fully qualified image name, including the registry,
-    /// repository, and tag. for example, &quot;registry.example.com/repo/package:tag&quot;.
+    /// Package is the name of the package that is being requested. Must be a
+    /// fully qualified OCI reference, including the registry, repository, and
+    /// tag. For example, &quot;registry.example.com/repo/package:tag&quot;. May be empty
+    /// when revisions are managed externally, in which case the package manager
+    /// will not manage revisions for the package, but will propagate the status
+    /// of any externally-managed revisions.
     /// </summary>
     [JsonPropertyName("package")]
-    public required string Package { get; set; }
+    public string? Package { get; set; }
 
     /// <summary>
     /// PackagePullPolicy defines the pull policy for the package.
@@ -171,7 +174,7 @@ public partial class V1beta1FunctionSpec
 /// ImageConfigRef is a reference to an image config that indicates how the
 /// referenced image config was used by the package manager.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FunctionStatusAppliedImageConfigRefs
 {
@@ -185,7 +188,7 @@ public partial class V1beta1FunctionStatusAppliedImageConfigRefs
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FunctionStatusConditions
 {
@@ -227,8 +230,27 @@ public partial class V1beta1FunctionStatusConditions
     public required string Type { get; set; }
 }
 
+/// <summary>
+/// LocalObjectReference contains enough information to let you locate the
+/// referenced object inside the same namespace.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1FunctionStatusExternalRevisionRefs
+{
+    /// <summary>
+    /// Name of the referent.
+    /// This field is effectively required, but due to backwards compatibility is
+    /// allowed to be empty. Instances of this type with an empty value here are
+    /// almost certainly wrong.
+    /// More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names
+    /// </summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+}
+
 /// <summary>FunctionStatus represents the observed state of a Function.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FunctionStatus
 {
@@ -263,6 +285,17 @@ public partial class V1beta1FunctionStatus
     public string? CurrentRevision { get; set; }
 
     /// <summary>
+    /// ExternalRevisionRefs are references to the FunctionRevisions of this
+    /// Function that are managed externally, rather than by the package
+    /// manager. For example, Crossplane creates external revisions for
+    /// composition and operation pipeline steps that reference a function by
+    /// OCI reference. When spec.package is empty, the Function&apos;s status
+    /// reflects the status of its external revisions.
+    /// </summary>
+    [JsonPropertyName("externalRevisionRefs")]
+    public IList<V1beta1FunctionStatusExternalRevisionRefs>? ExternalRevisionRefs { get; set; }
+
+    /// <summary>
     /// ResolvedPackage is the name of the package that was used for version
     /// resolution. It may be different from spec.package if the package path was
     /// rewritten using an image config.
@@ -278,7 +311,7 @@ public partial class V1beta1FunctionStatus
 /// Read the Crossplane documentation for
 /// [more information about Functions](https://docs.crossplane.io/latest/packages/functions/).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1Function : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1FunctionSpec?>, IStatus<V1beta1FunctionStatus?>

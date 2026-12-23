@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.dbforpostgresql.azure.com;
 /// <summary>User is a postgresql user.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1UserList : IKubernetesObject<V1ListMeta>, IItems<V1User>
@@ -37,8 +37,79 @@ public partial class V1UserList : IKubernetesObject<V1ListMeta>, IItems<V1User>
     public required IList<V1User> Items { get; set; }
 }
 
+/// <summary>
+/// PrincipalType is the kind of principal ObjectId names: user, group or service (a managed identity or service
+/// principal). Required when ObjectId is set.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1UserSpecAadUserPrincipalTypeEnum>))]
+public enum V1UserSpecAadUserPrincipalTypeEnum
+{
+    [EnumMember(Value = "user"), JsonStringEnumMemberName("user")]
+    User,
+    [EnumMember(Value = "group"), JsonStringEnumMemberName("group")]
+    Group,
+    [EnumMember(Value = "service"), JsonStringEnumMemberName("service")]
+    Service
+}
+
+/// <summary>
+/// AADUser contains details for creating a Microsoft Entra ID (AAD) user: a role bound to an Entra principal (a managed
+/// identity, a service principal, a user or a group), which signs in with an Entra token instead of a password. The
+/// operator signs in as the server&apos;s Entra administrator using its own credential.
+/// Exactly one of LocalUser and AADUser must be set.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1UserSpecAadUser
+{
+    /// <summary>
+    /// ObjectId is the Microsoft Entra object ID of the principal. When set, the role is created with
+    /// pgaadauth_create_principal_with_oid, so the AzureName may differ from the principal&apos;s display name, and
+    /// PrincipalType must be set too. When omitted, the role is created with pgaadauth_create_principal, which binds it to
+    /// the principal whose display name is the AzureName.
+    /// </summary>
+    [JsonPropertyName("objectId")]
+    public string? ObjectId { get; set; }
+
+    /// <summary>
+    /// PrincipalType is the kind of principal ObjectId names: user, group or service (a managed identity or service
+    /// principal). Required when ObjectId is set.
+    /// </summary>
+    [JsonPropertyName("principalType")]
+    public V1UserSpecAadUserPrincipalTypeEnum? PrincipalType { get; set; }
+
+    /// <summary>
+    /// ServerAdminUsername is the name of the server&apos;s Microsoft Entra administrator that the operator&apos;s identity signs in
+    /// as. If the administrator was configured with Azure Service Operator, this should match the Administrator&apos;s
+    /// $.spec.principalName field. If the administrator is a group, this is the group name, not the name of the identity
+    /// that is a member of the group.
+    /// </summary>
+    [JsonPropertyName("serverAdminUsername")]
+    public required string ServerAdminUsername { get; set; }
+}
+
+/// <summary>DatabasePrivilege is a privilege that can be granted on a PostgreSQL database.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1UserSpecDatabasePrivilegesEnum>))]
+public enum V1UserSpecDatabasePrivilegesEnum
+{
+    [EnumMember(Value = "CONNECT"), JsonStringEnumMemberName("CONNECT")]
+    CONNECT,
+    [EnumMember(Value = "CREATE"), JsonStringEnumMemberName("CREATE")]
+    CREATE,
+    [EnumMember(Value = "TEMPORARY"), JsonStringEnumMemberName("TEMPORARY")]
+    TEMPORARY,
+    [EnumMember(Value = "TEMP"), JsonStringEnumMemberName("TEMP")]
+    TEMP,
+    [EnumMember(Value = "ALL"), JsonStringEnumMemberName("ALL")]
+    ALL,
+    [EnumMember(Value = "ALL PRIVILEGES"), JsonStringEnumMemberName("ALL PRIVILEGES")]
+    ALLPRIVILEGES
+}
+
 /// <summary>Password is the password to use for the user</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1UserSpecLocalUserPassword
 {
@@ -55,7 +126,7 @@ public partial class V1UserSpecLocalUserPassword
 }
 
 /// <summary>ServerAdminPassword is a reference to a secret containing the servers administrator password</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1UserSpecLocalUserServerAdminPassword
 {
@@ -71,8 +142,11 @@ public partial class V1UserSpecLocalUserServerAdminPassword
     public required string Name { get; set; }
 }
 
-/// <summary>LocalUser contains details for creating a standard (non-aad) postgresql User.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>
+/// LocalUser contains details for creating a standard (non-aad) postgresql User.
+/// Exactly one of LocalUser and AADUser must be set.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1UserSpecLocalUser
 {
@@ -94,7 +168,7 @@ public partial class V1UserSpecLocalUser
 /// controls the resources lifecycle. When the owner is deleted the resource will also be deleted. Owner is expected to be a
 /// reference to a dbforpostgresql.azure.com/FlexibleServer resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1UserSpecOwner
 {
@@ -107,7 +181,7 @@ public partial class V1UserSpecOwner
 /// RoleOptions defines additional attributes of the user role. You can read more about these attributes
 /// at https://www.postgresql.org/docs/current/role-attributes.html.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1UserSpecRoleOptions
 {
@@ -128,10 +202,19 @@ public partial class V1UserSpecRoleOptions
     public bool? Replication { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1UserSpec
 {
+    /// <summary>
+    /// AADUser contains details for creating a Microsoft Entra ID (AAD) user: a role bound to an Entra principal (a managed
+    /// identity, a service principal, a user or a group), which signs in with an Entra token instead of a password. The
+    /// operator signs in as the server&apos;s Entra administrator using its own credential.
+    /// Exactly one of LocalUser and AADUser must be set.
+    /// </summary>
+    [JsonPropertyName("aadUser")]
+    public V1UserSpecAadUser? AadUser { get; set; }
+
     /// <summary>
     /// AzureName: The name of the resource in Azure. This is often the same as the name of the resource in Kubernetes but it
     /// doesn&apos;t have to be.
@@ -139,9 +222,26 @@ public partial class V1UserSpec
     [JsonPropertyName("azureName")]
     public string? AzureName { get; set; }
 
-    /// <summary>LocalUser contains details for creating a standard (non-aad) postgresql User.</summary>
+    /// <summary>
+    /// DatabasePrivileges are the database-level privileges granted to the user, keyed by database name.
+    /// Privileges include the following: CONNECT, CREATE, TEMPORARY (or TEMP) and ALL (or ALL PRIVILEGES), which
+    /// is expanded to CONNECT, CREATE and TEMPORARY. Privileges must be upper case.
+    /// When set, the user ends up with exactly these privileges on each listed database, and privileges
+    /// granted directly to the user on any database not listed are revoked. When omitted, database
+    /// privileges are not managed. Databases owned by the user are never managed (an owner holds every
+    /// privilege on its database).
+    /// An empty map is kept (not dropped as omitted) and revokes every privilege granted directly to the user.
+    /// You can read more about these privileges at https://www.postgresql.org/docs/current/ddl-priv.html.
+    /// </summary>
+    [JsonPropertyName("databasePrivileges")]
+    public IDictionary<string, IList<V1UserSpecDatabasePrivilegesEnum>>? DatabasePrivileges { get; set; }
+
+    /// <summary>
+    /// LocalUser contains details for creating a standard (non-aad) postgresql User.
+    /// Exactly one of LocalUser and AADUser must be set.
+    /// </summary>
     [JsonPropertyName("localUser")]
-    public required V1UserSpecLocalUser LocalUser { get; set; }
+    public V1UserSpecLocalUser? LocalUser { get; set; }
 
     /// <summary>
     /// Owner: The owner of the resource. The owner controls where the resource goes when it is deployed. The owner also
@@ -168,7 +268,7 @@ public partial class V1UserSpec
 }
 
 /// <summary>Condition defines an extension to status (an observation) of a resource</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1UserStatusConditions
 {
@@ -213,7 +313,7 @@ public partial class V1UserStatusConditions
     public required string Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1UserStatus
 {
@@ -223,10 +323,10 @@ public partial class V1UserStatus
 }
 
 /// <summary>User is a postgresql user.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
-public partial class V1User : IKubernetesObject<V1ObjectMeta>, ISpec<V1UserSpec?>, IStatus<V1UserStatus?>
+public partial class V1User : IKubernetesObject<V1ObjectMeta>, ISpec<V1UserSpec>, IStatus<V1UserStatus?>
 {
     public const string KubeApiVersion = "v1";
     public const string KubeKind = "User";
@@ -245,7 +345,7 @@ public partial class V1User : IKubernetesObject<V1ObjectMeta>, ISpec<V1UserSpec?
     public V1ObjectMeta Metadata { get; set; }
 
     [JsonPropertyName("spec")]
-    public V1UserSpec? Spec { get; set; }
+    public required V1UserSpec Spec { get; set; }
 
     [JsonPropertyName("status")]
     public V1UserStatus? Status { get; set; }

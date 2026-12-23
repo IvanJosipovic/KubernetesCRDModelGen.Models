@@ -10,7 +10,7 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.networking.istio.io;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha3DestinationRuleList : IKubernetesObject<V1ListMeta>, IItems<V1alpha3DestinationRule>
@@ -41,7 +41,7 @@ public partial class V1alpha3DestinationRuleList : IKubernetesObject<V1ListMeta>
 /// 
 /// Valid Options: DEFAULT, DO_NOT_UPGRADE, UPGRADE
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPoolHttpH2UpgradePolicyEnum>))]
 public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPoolHttpH2UpgradePolicyEnum
 {
@@ -53,8 +53,22 @@ public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPoolHttpH2U
     UPGRADE
 }
 
+/// <summary>Configure HTTP/2 PING frames for upstream connections.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPoolHttpHttp2KeepAlive
+{
+    /// <summary>Send HTTP/2 PING frames at this interval.</summary>
+    [JsonPropertyName("interval")]
+    public string? Interval { get; set; }
+
+    /// <summary>How long to wait for a response to an HTTP/2 PING frame before closing the connection.</summary>
+    [JsonPropertyName("timeout")]
+    public string? Timeout { get; set; }
+}
+
 /// <summary>HTTP connection pool settings.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPoolHttp
 {
@@ -69,6 +83,10 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPo
     /// <summary>Maximum number of requests that will be queued while waiting for a ready connection pool connection.</summary>
     [JsonPropertyName("http1MaxPendingRequests")]
     public int? Http1MaxPendingRequests { get; set; }
+
+    /// <summary>Configure HTTP/2 PING frames for upstream connections.</summary>
+    [JsonPropertyName("http2KeepAlive")]
+    public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPoolHttpHttp2KeepAlive? Http2KeepAlive { get; set; }
 
     /// <summary>Maximum number of active requests to a destination.</summary>
     [JsonPropertyName("http2MaxRequests")]
@@ -96,7 +114,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPo
 }
 
 /// <summary>If set then set SO_KEEPALIVE on the socket to enable TCP Keepalives.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPoolTcpTcpKeepalive
 {
@@ -114,7 +132,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPo
 }
 
 /// <summary>Settings common to both HTTP and TCP upstream connections.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPoolTcp
 {
@@ -139,7 +157,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPo
     public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPoolTcpTcpKeepalive? TcpKeepalive { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPool
 {
@@ -152,7 +170,33 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPo
     public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyConnectionPoolTcp? Tcp { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Utilization-based load balancing that uses backend-reported ORCA metrics to weight endpoints by their current load.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerBackendUtilization
+{
+    /// <summary>Additional penalty applied to endpoints that return errors, expressed as a percentage of the utilization.</summary>
+    [JsonPropertyName("errorUtilizationPenaltyPercent")]
+    public int? ErrorUtilizationPenaltyPercent { get; set; }
+
+    /// <summary>Custom ORCA metric names used to compute utilization.</summary>
+    [JsonPropertyName("metricNamesForComputingUtilization")]
+    public IList<string>? MetricNamesForComputingUtilization { get; set; }
+
+    /// <summary>If an endpoint stops reporting utilization metrics for this long, its reported weight is discarded and it reverts to the default (equal) weight.</summary>
+    [JsonPropertyName("weightExpirationPeriod")]
+    public string? WeightExpirationPeriod { get; set; }
+
+    /// <summary>Duration after an endpoint first reports metrics before its weight is trusted.</summary>
+    [JsonPropertyName("weightStabilizationPeriod")]
+    public string? WeightStabilizationPeriod { get; set; }
+
+    /// <summary>How often the load balancer recomputes endpoint weights from the latest reported utilization data.</summary>
+    [JsonPropertyName("weightUpdatePeriod")]
+    public string? WeightUpdatePeriod { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerConsistentHashHttpCookieAttributes
 {
@@ -166,7 +210,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancer
 }
 
 /// <summary>Hash based on HTTP cookie.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerConsistentHashHttpCookie
 {
@@ -188,7 +232,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancer
 }
 
 /// <summary>The Maglev load balancer implements consistent hashing to backend hosts.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerConsistentHashMaglev
 {
@@ -198,7 +242,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancer
 }
 
 /// <summary>The ring/modulo hash load balancer implements consistent hashing to backend hosts.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerConsistentHashRingHash
 {
@@ -207,7 +251,8 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancer
     public int? MinimumRingSize { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Consistent Hash-based load balancing can be used to provide soft session affinity based on HTTP headers, cookies or other properties.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerConsistentHash
 {
@@ -240,7 +285,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancer
     public bool? UseSourceIp { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerLocalityLbSettingDistribute
 {
@@ -253,7 +298,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancer
     public IDictionary<string, int>? To { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerLocalityLbSettingFailover
 {
@@ -266,7 +311,8 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancer
     public string? To { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Locality load balancer settings.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerLocalityLbSetting
 {
@@ -288,11 +334,11 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancer
 }
 
 /// <summary>
-/// 
+/// Standard load balancing algorithms that require no tuning.
 /// 
 /// Valid Options: LEAST_CONN, RANDOM, PASSTHROUGH, ROUND_ROBIN, LEAST_REQUEST
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerSimpleEnum>))]
 public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerSimpleEnum
 {
@@ -311,7 +357,7 @@ public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerSimpleEnu
 }
 
 /// <summary>Represents the warmup configuration of Service.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerWarmup
 {
@@ -326,19 +372,60 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancer
     public double? MinimumPercent { get; set; }
 }
 
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerZoneAwareLbSettingFailover
+{
+    /// <summary>Originating region.</summary>
+    [JsonPropertyName("from")]
+    public string? From { get; set; }
+
+    /// <summary>Destination region the traffic will fail over to when endpoints in the &apos;from&apos; region becomes unhealthy.</summary>
+    [JsonPropertyName("to")]
+    public string? To { get; set; }
+}
+
+/// <summary>Zone Aware load balancer settings.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerZoneAwareLbSetting
+{
+    /// <summary>Enable zone aware load balancing.</summary>
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+
+    /// <summary>Optional.</summary>
+    [JsonPropertyName("failover")]
+    public IList<V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerZoneAwareLbSettingFailover>? Failover { get; set; }
+
+    /// <summary>failoverPriority is an ordered list of labels used to sort endpoints for priority-based load balancing.</summary>
+    [JsonPropertyName("failoverPriority")]
+    public IList<string>? FailoverPriority { get; set; }
+
+    /// <summary>Minimum number of hosts in the upstream cluster&apos;s local region required for zone-aware load balancing to be enabled.</summary>
+    [JsonPropertyName("minClusterSize")]
+    public int? MinClusterSize { get; set; }
+}
+
 /// <summary>Settings controlling the load balancer algorithms.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancer
 {
+    /// <summary>Utilization-based load balancing that uses backend-reported ORCA metrics to weight endpoints by their current load.</summary>
+    [JsonPropertyName("backendUtilization")]
+    public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerBackendUtilization? BackendUtilization { get; set; }
+
+    /// <summary>Consistent Hash-based load balancing can be used to provide soft session affinity based on HTTP headers, cookies or other properties.</summary>
     [JsonPropertyName("consistentHash")]
     public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerConsistentHash? ConsistentHash { get; set; }
 
+    /// <summary>Locality load balancer settings.</summary>
     [JsonPropertyName("localityLbSetting")]
     public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerLocalityLbSetting? LocalityLbSetting { get; set; }
 
     /// <summary>
-    /// 
+    /// Standard load balancing algorithms that require no tuning.
     /// 
     /// Valid Options: LEAST_CONN, RANDOM, PASSTHROUGH, ROUND_ROBIN, LEAST_REQUEST
     /// </summary>
@@ -352,9 +439,13 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancer
     /// <summary>Deprecated: use `warmup` instead.</summary>
     [JsonPropertyName("warmupDurationSecs")]
     public string? WarmupDurationSecs { get; set; }
+
+    /// <summary>Zone Aware load balancer settings.</summary>
+    [JsonPropertyName("zoneAwareLbSetting")]
+    public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyLoadBalancerZoneAwareLbSetting? ZoneAwareLbSetting { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyOutlierDetection
 {
@@ -377,6 +468,10 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyOutlierDetec
     [JsonPropertyName("consecutiveLocalOriginFailures")]
     public int? ConsecutiveLocalOriginFailures { get; set; }
 
+    /// <summary>The failure percentage to use when determining failure percentage-based outlier detection.</summary>
+    [JsonPropertyName("failurePercentageThreshold")]
+    public int? FailurePercentageThreshold { get; set; }
+
     /// <summary>Time interval between ejection sweep analysis.</summary>
     [JsonPropertyName("interval")]
     public string? Interval { get; set; }
@@ -389,6 +484,10 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyOutlierDetec
     [JsonPropertyName("minHealthPercent")]
     public int? MinHealthPercent { get; set; }
 
+    /// <summary>Specifies the HTTP response status codes that are treated as outlier detection errors.</summary>
+    [JsonPropertyName("outlierDetectionHttpErrorCodes")]
+    public IList<int>? OutlierDetectionHttpErrorCodes { get; set; }
+
     /// <summary>Determines whether to distinguish local origin failures from external errors.</summary>
     [JsonPropertyName("splitExternalLocalOriginErrors")]
     public bool? SplitExternalLocalOriginErrors { get; set; }
@@ -399,7 +498,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyOutlierDetec
 /// 
 /// Valid Options: DEFAULT, DO_NOT_UPGRADE, UPGRADE
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsConnectionPoolHttpH2UpgradePolicyEnum>))]
 public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsConnectionPoolHttpH2UpgradePolicyEnum
 {
@@ -411,8 +510,22 @@ public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsConn
     UPGRADE
 }
 
+/// <summary>Configure HTTP/2 PING frames for upstream connections.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsConnectionPoolHttpHttp2KeepAlive
+{
+    /// <summary>Send HTTP/2 PING frames at this interval.</summary>
+    [JsonPropertyName("interval")]
+    public string? Interval { get; set; }
+
+    /// <summary>How long to wait for a response to an HTTP/2 PING frame before closing the connection.</summary>
+    [JsonPropertyName("timeout")]
+    public string? Timeout { get; set; }
+}
+
 /// <summary>HTTP connection pool settings.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsConnectionPoolHttp
 {
@@ -427,6 +540,10 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
     /// <summary>Maximum number of requests that will be queued while waiting for a ready connection pool connection.</summary>
     [JsonPropertyName("http1MaxPendingRequests")]
     public int? Http1MaxPendingRequests { get; set; }
+
+    /// <summary>Configure HTTP/2 PING frames for upstream connections.</summary>
+    [JsonPropertyName("http2KeepAlive")]
+    public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsConnectionPoolHttpHttp2KeepAlive? Http2KeepAlive { get; set; }
 
     /// <summary>Maximum number of active requests to a destination.</summary>
     [JsonPropertyName("http2MaxRequests")]
@@ -454,7 +571,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
 }
 
 /// <summary>If set then set SO_KEEPALIVE on the socket to enable TCP Keepalives.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsConnectionPoolTcpTcpKeepalive
 {
@@ -472,7 +589,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
 }
 
 /// <summary>Settings common to both HTTP and TCP upstream connections.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsConnectionPoolTcp
 {
@@ -497,7 +614,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
     public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsConnectionPoolTcpTcpKeepalive? TcpKeepalive { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsConnectionPool
 {
@@ -510,7 +627,33 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
     public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsConnectionPoolTcp? Tcp { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Utilization-based load balancing that uses backend-reported ORCA metrics to weight endpoints by their current load.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerBackendUtilization
+{
+    /// <summary>Additional penalty applied to endpoints that return errors, expressed as a percentage of the utilization.</summary>
+    [JsonPropertyName("errorUtilizationPenaltyPercent")]
+    public int? ErrorUtilizationPenaltyPercent { get; set; }
+
+    /// <summary>Custom ORCA metric names used to compute utilization.</summary>
+    [JsonPropertyName("metricNamesForComputingUtilization")]
+    public IList<string>? MetricNamesForComputingUtilization { get; set; }
+
+    /// <summary>If an endpoint stops reporting utilization metrics for this long, its reported weight is discarded and it reverts to the default (equal) weight.</summary>
+    [JsonPropertyName("weightExpirationPeriod")]
+    public string? WeightExpirationPeriod { get; set; }
+
+    /// <summary>Duration after an endpoint first reports metrics before its weight is trusted.</summary>
+    [JsonPropertyName("weightStabilizationPeriod")]
+    public string? WeightStabilizationPeriod { get; set; }
+
+    /// <summary>How often the load balancer recomputes endpoint weights from the latest reported utilization data.</summary>
+    [JsonPropertyName("weightUpdatePeriod")]
+    public string? WeightUpdatePeriod { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerConsistentHashHttpCookieAttributes
 {
@@ -524,7 +667,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
 }
 
 /// <summary>Hash based on HTTP cookie.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerConsistentHashHttpCookie
 {
@@ -546,7 +689,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
 }
 
 /// <summary>The Maglev load balancer implements consistent hashing to backend hosts.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerConsistentHashMaglev
 {
@@ -556,7 +699,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
 }
 
 /// <summary>The ring/modulo hash load balancer implements consistent hashing to backend hosts.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerConsistentHashRingHash
 {
@@ -565,7 +708,8 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
     public int? MinimumRingSize { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Consistent Hash-based load balancing can be used to provide soft session affinity based on HTTP headers, cookies or other properties.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerConsistentHash
 {
@@ -598,7 +742,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
     public bool? UseSourceIp { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerLocalityLbSettingDistribute
 {
@@ -611,7 +755,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
     public IDictionary<string, int>? To { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerLocalityLbSettingFailover
 {
@@ -624,7 +768,8 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
     public string? To { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Locality load balancer settings.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerLocalityLbSetting
 {
@@ -646,11 +791,11 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
 }
 
 /// <summary>
-/// 
+/// Standard load balancing algorithms that require no tuning.
 /// 
 /// Valid Options: LEAST_CONN, RANDOM, PASSTHROUGH, ROUND_ROBIN, LEAST_REQUEST
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerSimpleEnum>))]
 public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerSimpleEnum
 {
@@ -669,7 +814,7 @@ public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoad
 }
 
 /// <summary>Represents the warmup configuration of Service.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerWarmup
 {
@@ -684,19 +829,60 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
     public double? MinimumPercent { get; set; }
 }
 
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerZoneAwareLbSettingFailover
+{
+    /// <summary>Originating region.</summary>
+    [JsonPropertyName("from")]
+    public string? From { get; set; }
+
+    /// <summary>Destination region the traffic will fail over to when endpoints in the &apos;from&apos; region becomes unhealthy.</summary>
+    [JsonPropertyName("to")]
+    public string? To { get; set; }
+}
+
+/// <summary>Zone Aware load balancer settings.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerZoneAwareLbSetting
+{
+    /// <summary>Enable zone aware load balancing.</summary>
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+
+    /// <summary>Optional.</summary>
+    [JsonPropertyName("failover")]
+    public IList<V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerZoneAwareLbSettingFailover>? Failover { get; set; }
+
+    /// <summary>failoverPriority is an ordered list of labels used to sort endpoints for priority-based load balancing.</summary>
+    [JsonPropertyName("failoverPriority")]
+    public IList<string>? FailoverPriority { get; set; }
+
+    /// <summary>Minimum number of hosts in the upstream cluster&apos;s local region required for zone-aware load balancing to be enabled.</summary>
+    [JsonPropertyName("minClusterSize")]
+    public int? MinClusterSize { get; set; }
+}
+
 /// <summary>Settings controlling the load balancer algorithms.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancer
 {
+    /// <summary>Utilization-based load balancing that uses backend-reported ORCA metrics to weight endpoints by their current load.</summary>
+    [JsonPropertyName("backendUtilization")]
+    public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerBackendUtilization? BackendUtilization { get; set; }
+
+    /// <summary>Consistent Hash-based load balancing can be used to provide soft session affinity based on HTTP headers, cookies or other properties.</summary>
     [JsonPropertyName("consistentHash")]
     public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerConsistentHash? ConsistentHash { get; set; }
 
+    /// <summary>Locality load balancer settings.</summary>
     [JsonPropertyName("localityLbSetting")]
     public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerLocalityLbSetting? LocalityLbSetting { get; set; }
 
     /// <summary>
-    /// 
+    /// Standard load balancing algorithms that require no tuning.
     /// 
     /// Valid Options: LEAST_CONN, RANDOM, PASSTHROUGH, ROUND_ROBIN, LEAST_REQUEST
     /// </summary>
@@ -710,9 +896,13 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
     /// <summary>Deprecated: use `warmup` instead.</summary>
     [JsonPropertyName("warmupDurationSecs")]
     public string? WarmupDurationSecs { get; set; }
+
+    /// <summary>Zone Aware load balancer settings.</summary>
+    [JsonPropertyName("zoneAwareLbSetting")]
+    public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsLoadBalancerZoneAwareLbSetting? ZoneAwareLbSetting { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsOutlierDetection
 {
@@ -735,6 +925,10 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
     [JsonPropertyName("consecutiveLocalOriginFailures")]
     public int? ConsecutiveLocalOriginFailures { get; set; }
 
+    /// <summary>The failure percentage to use when determining failure percentage-based outlier detection.</summary>
+    [JsonPropertyName("failurePercentageThreshold")]
+    public int? FailurePercentageThreshold { get; set; }
+
     /// <summary>Time interval between ejection sweep analysis.</summary>
     [JsonPropertyName("interval")]
     public string? Interval { get; set; }
@@ -747,13 +941,17 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
     [JsonPropertyName("minHealthPercent")]
     public int? MinHealthPercent { get; set; }
 
+    /// <summary>Specifies the HTTP response status codes that are treated as outlier detection errors.</summary>
+    [JsonPropertyName("outlierDetectionHttpErrorCodes")]
+    public IList<int>? OutlierDetectionHttpErrorCodes { get; set; }
+
     /// <summary>Determines whether to distinguish local origin failures from external errors.</summary>
     [JsonPropertyName("splitExternalLocalOriginErrors")]
     public bool? SplitExternalLocalOriginErrors { get; set; }
 }
 
 /// <summary>Specifies the number of a port on the destination service on which this policy is being applied.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsPort
 {
@@ -766,7 +964,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
 /// 
 /// Valid Options: DISABLE, SIMPLE, MUTUAL, ISTIO_MUTUAL
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsTlsModeEnum>))]
 public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsTlsModeEnum
 {
@@ -781,10 +979,14 @@ public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsTlsM
 }
 
 /// <summary>TLS related settings for connections to the upstream service.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettingsTls
 {
+    /// <summary>The name of the secret or the configmap that holds CA certificates used to verify the server&apos;s certificate.</summary>
+    [JsonPropertyName("caCertCredentialName")]
+    public string? CaCertCredentialName { get; set; }
+
     /// <summary>OPTIONAL: The path to the file containing certificate authority certificates to use in verifying a presented server certificate.</summary>
     [JsonPropertyName("caCertificates")]
     public string? CaCertificates { get; set; }
@@ -826,7 +1028,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
     public IList<string>? SubjectAltNames { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSettings
 {
@@ -854,7 +1056,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyPortLevelSet
 /// 
 /// Valid Options: V1, V2
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecSubsetsTrafficPolicyProxyProtocolVersionEnum>))]
 public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyProxyProtocolVersionEnum
 {
@@ -865,7 +1067,7 @@ public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyProxyProtocolVersionE
 }
 
 /// <summary>The upstream PROXY protocol settings.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyProxyProtocol
 {
@@ -879,10 +1081,14 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyProxyProtoco
 }
 
 /// <summary>Specifies a limit on concurrent retries in relation to the number of active requests.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyRetryBudget
 {
+    /// <summary>Specifies the duration in which requests will be considered when calculating the budget for retries.</summary>
+    [JsonPropertyName("budgetInterval")]
+    public string? BudgetInterval { get; set; }
+
     /// <summary>Specifies the minimum retry concurrency allowed for the retry budget.</summary>
     [JsonPropertyName("minRetryConcurrency")]
     public int? MinRetryConcurrency { get; set; }
@@ -897,7 +1103,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyRetryBudget
 /// 
 /// Valid Options: DISABLE, SIMPLE, MUTUAL, ISTIO_MUTUAL
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecSubsetsTrafficPolicyTlsModeEnum>))]
 public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyTlsModeEnum
 {
@@ -912,10 +1118,14 @@ public enum V1alpha3DestinationRuleSpecSubsetsTrafficPolicyTlsModeEnum
 }
 
 /// <summary>TLS related settings for connections to the upstream service.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyTls
 {
+    /// <summary>The name of the secret or the configmap that holds CA certificates used to verify the server&apos;s certificate.</summary>
+    [JsonPropertyName("caCertCredentialName")]
+    public string? CaCertCredentialName { get; set; }
+
     /// <summary>OPTIONAL: The path to the file containing certificate authority certificates to use in verifying a presented server certificate.</summary>
     [JsonPropertyName("caCertificates")]
     public string? CaCertificates { get; set; }
@@ -958,7 +1168,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyTls
 }
 
 /// <summary>Configuration of tunneling TCP over other transport or application layers for the host configured in the DestinationRule.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyTunnel
 {
@@ -976,7 +1186,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicyTunnel
 }
 
 /// <summary>Traffic policies that apply to this subset.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicy
 {
@@ -1011,7 +1221,7 @@ public partial class V1alpha3DestinationRuleSpecSubsetsTrafficPolicy
     public V1alpha3DestinationRuleSpecSubsetsTrafficPolicyTunnel? Tunnel { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecSubsets
 {
@@ -1033,7 +1243,7 @@ public partial class V1alpha3DestinationRuleSpecSubsets
 /// 
 /// Valid Options: DEFAULT, DO_NOT_UPGRADE, UPGRADE
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolHttpH2UpgradePolicyEnum>))]
 public enum V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolHttpH2UpgradePolicyEnum
 {
@@ -1045,8 +1255,22 @@ public enum V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolHttpH2UpgradeP
     UPGRADE
 }
 
+/// <summary>Configure HTTP/2 PING frames for upstream connections.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolHttpHttp2KeepAlive
+{
+    /// <summary>Send HTTP/2 PING frames at this interval.</summary>
+    [JsonPropertyName("interval")]
+    public string? Interval { get; set; }
+
+    /// <summary>How long to wait for a response to an HTTP/2 PING frame before closing the connection.</summary>
+    [JsonPropertyName("timeout")]
+    public string? Timeout { get; set; }
+}
+
 /// <summary>HTTP connection pool settings.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolHttp
 {
@@ -1061,6 +1285,10 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolHttp
     /// <summary>Maximum number of requests that will be queued while waiting for a ready connection pool connection.</summary>
     [JsonPropertyName("http1MaxPendingRequests")]
     public int? Http1MaxPendingRequests { get; set; }
+
+    /// <summary>Configure HTTP/2 PING frames for upstream connections.</summary>
+    [JsonPropertyName("http2KeepAlive")]
+    public V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolHttpHttp2KeepAlive? Http2KeepAlive { get; set; }
 
     /// <summary>Maximum number of active requests to a destination.</summary>
     [JsonPropertyName("http2MaxRequests")]
@@ -1088,7 +1316,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolHttp
 }
 
 /// <summary>If set then set SO_KEEPALIVE on the socket to enable TCP Keepalives.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolTcpTcpKeepalive
 {
@@ -1106,7 +1334,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolTcpTc
 }
 
 /// <summary>Settings common to both HTTP and TCP upstream connections.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolTcp
 {
@@ -1131,7 +1359,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolTcp
     public V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolTcpTcpKeepalive? TcpKeepalive { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyConnectionPool
 {
@@ -1144,7 +1372,33 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyConnectionPool
     public V1alpha3DestinationRuleSpecTrafficPolicyConnectionPoolTcp? Tcp { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Utilization-based load balancing that uses backend-reported ORCA metrics to weight endpoints by their current load.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerBackendUtilization
+{
+    /// <summary>Additional penalty applied to endpoints that return errors, expressed as a percentage of the utilization.</summary>
+    [JsonPropertyName("errorUtilizationPenaltyPercent")]
+    public int? ErrorUtilizationPenaltyPercent { get; set; }
+
+    /// <summary>Custom ORCA metric names used to compute utilization.</summary>
+    [JsonPropertyName("metricNamesForComputingUtilization")]
+    public IList<string>? MetricNamesForComputingUtilization { get; set; }
+
+    /// <summary>If an endpoint stops reporting utilization metrics for this long, its reported weight is discarded and it reverts to the default (equal) weight.</summary>
+    [JsonPropertyName("weightExpirationPeriod")]
+    public string? WeightExpirationPeriod { get; set; }
+
+    /// <summary>Duration after an endpoint first reports metrics before its weight is trusted.</summary>
+    [JsonPropertyName("weightStabilizationPeriod")]
+    public string? WeightStabilizationPeriod { get; set; }
+
+    /// <summary>How often the load balancer recomputes endpoint weights from the latest reported utilization data.</summary>
+    [JsonPropertyName("weightUpdatePeriod")]
+    public string? WeightUpdatePeriod { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerConsistentHashHttpCookieAttributes
 {
@@ -1158,7 +1412,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerConsist
 }
 
 /// <summary>Hash based on HTTP cookie.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerConsistentHashHttpCookie
 {
@@ -1180,7 +1434,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerConsist
 }
 
 /// <summary>The Maglev load balancer implements consistent hashing to backend hosts.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerConsistentHashMaglev
 {
@@ -1190,7 +1444,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerConsist
 }
 
 /// <summary>The ring/modulo hash load balancer implements consistent hashing to backend hosts.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerConsistentHashRingHash
 {
@@ -1199,7 +1453,8 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerConsist
     public int? MinimumRingSize { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Consistent Hash-based load balancing can be used to provide soft session affinity based on HTTP headers, cookies or other properties.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerConsistentHash
 {
@@ -1232,7 +1487,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerConsist
     public bool? UseSourceIp { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerLocalityLbSettingDistribute
 {
@@ -1245,7 +1500,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerLocalit
     public IDictionary<string, int>? To { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerLocalityLbSettingFailover
 {
@@ -1258,7 +1513,8 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerLocalit
     public string? To { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Locality load balancer settings.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerLocalityLbSetting
 {
@@ -1280,11 +1536,11 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerLocalit
 }
 
 /// <summary>
-/// 
+/// Standard load balancing algorithms that require no tuning.
 /// 
 /// Valid Options: LEAST_CONN, RANDOM, PASSTHROUGH, ROUND_ROBIN, LEAST_REQUEST
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerSimpleEnum>))]
 public enum V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerSimpleEnum
 {
@@ -1303,7 +1559,7 @@ public enum V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerSimpleEnum
 }
 
 /// <summary>Represents the warmup configuration of Service.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerWarmup
 {
@@ -1318,19 +1574,60 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerWarmup
     public double? MinimumPercent { get; set; }
 }
 
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerZoneAwareLbSettingFailover
+{
+    /// <summary>Originating region.</summary>
+    [JsonPropertyName("from")]
+    public string? From { get; set; }
+
+    /// <summary>Destination region the traffic will fail over to when endpoints in the &apos;from&apos; region becomes unhealthy.</summary>
+    [JsonPropertyName("to")]
+    public string? To { get; set; }
+}
+
+/// <summary>Zone Aware load balancer settings.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerZoneAwareLbSetting
+{
+    /// <summary>Enable zone aware load balancing.</summary>
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+
+    /// <summary>Optional.</summary>
+    [JsonPropertyName("failover")]
+    public IList<V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerZoneAwareLbSettingFailover>? Failover { get; set; }
+
+    /// <summary>failoverPriority is an ordered list of labels used to sort endpoints for priority-based load balancing.</summary>
+    [JsonPropertyName("failoverPriority")]
+    public IList<string>? FailoverPriority { get; set; }
+
+    /// <summary>Minimum number of hosts in the upstream cluster&apos;s local region required for zone-aware load balancing to be enabled.</summary>
+    [JsonPropertyName("minClusterSize")]
+    public int? MinClusterSize { get; set; }
+}
+
 /// <summary>Settings controlling the load balancer algorithms.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancer
 {
+    /// <summary>Utilization-based load balancing that uses backend-reported ORCA metrics to weight endpoints by their current load.</summary>
+    [JsonPropertyName("backendUtilization")]
+    public V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerBackendUtilization? BackendUtilization { get; set; }
+
+    /// <summary>Consistent Hash-based load balancing can be used to provide soft session affinity based on HTTP headers, cookies or other properties.</summary>
     [JsonPropertyName("consistentHash")]
     public V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerConsistentHash? ConsistentHash { get; set; }
 
+    /// <summary>Locality load balancer settings.</summary>
     [JsonPropertyName("localityLbSetting")]
     public V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerLocalityLbSetting? LocalityLbSetting { get; set; }
 
     /// <summary>
-    /// 
+    /// Standard load balancing algorithms that require no tuning.
     /// 
     /// Valid Options: LEAST_CONN, RANDOM, PASSTHROUGH, ROUND_ROBIN, LEAST_REQUEST
     /// </summary>
@@ -1344,9 +1641,13 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancer
     /// <summary>Deprecated: use `warmup` instead.</summary>
     [JsonPropertyName("warmupDurationSecs")]
     public string? WarmupDurationSecs { get; set; }
+
+    /// <summary>Zone Aware load balancer settings.</summary>
+    [JsonPropertyName("zoneAwareLbSetting")]
+    public V1alpha3DestinationRuleSpecTrafficPolicyLoadBalancerZoneAwareLbSetting? ZoneAwareLbSetting { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyOutlierDetection
 {
@@ -1369,6 +1670,10 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyOutlierDetection
     [JsonPropertyName("consecutiveLocalOriginFailures")]
     public int? ConsecutiveLocalOriginFailures { get; set; }
 
+    /// <summary>The failure percentage to use when determining failure percentage-based outlier detection.</summary>
+    [JsonPropertyName("failurePercentageThreshold")]
+    public int? FailurePercentageThreshold { get; set; }
+
     /// <summary>Time interval between ejection sweep analysis.</summary>
     [JsonPropertyName("interval")]
     public string? Interval { get; set; }
@@ -1381,6 +1686,10 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyOutlierDetection
     [JsonPropertyName("minHealthPercent")]
     public int? MinHealthPercent { get; set; }
 
+    /// <summary>Specifies the HTTP response status codes that are treated as outlier detection errors.</summary>
+    [JsonPropertyName("outlierDetectionHttpErrorCodes")]
+    public IList<int>? OutlierDetectionHttpErrorCodes { get; set; }
+
     /// <summary>Determines whether to distinguish local origin failures from external errors.</summary>
     [JsonPropertyName("splitExternalLocalOriginErrors")]
     public bool? SplitExternalLocalOriginErrors { get; set; }
@@ -1391,7 +1700,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyOutlierDetection
 /// 
 /// Valid Options: DEFAULT, DO_NOT_UPGRADE, UPGRADE
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsConnectionPoolHttpH2UpgradePolicyEnum>))]
 public enum V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsConnectionPoolHttpH2UpgradePolicyEnum
 {
@@ -1403,8 +1712,22 @@ public enum V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsConnectionP
     UPGRADE
 }
 
+/// <summary>Configure HTTP/2 PING frames for upstream connections.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsConnectionPoolHttpHttp2KeepAlive
+{
+    /// <summary>Send HTTP/2 PING frames at this interval.</summary>
+    [JsonPropertyName("interval")]
+    public string? Interval { get; set; }
+
+    /// <summary>How long to wait for a response to an HTTP/2 PING frame before closing the connection.</summary>
+    [JsonPropertyName("timeout")]
+    public string? Timeout { get; set; }
+}
+
 /// <summary>HTTP connection pool settings.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsConnectionPoolHttp
 {
@@ -1419,6 +1742,10 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsCo
     /// <summary>Maximum number of requests that will be queued while waiting for a ready connection pool connection.</summary>
     [JsonPropertyName("http1MaxPendingRequests")]
     public int? Http1MaxPendingRequests { get; set; }
+
+    /// <summary>Configure HTTP/2 PING frames for upstream connections.</summary>
+    [JsonPropertyName("http2KeepAlive")]
+    public V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsConnectionPoolHttpHttp2KeepAlive? Http2KeepAlive { get; set; }
 
     /// <summary>Maximum number of active requests to a destination.</summary>
     [JsonPropertyName("http2MaxRequests")]
@@ -1446,7 +1773,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsCo
 }
 
 /// <summary>If set then set SO_KEEPALIVE on the socket to enable TCP Keepalives.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsConnectionPoolTcpTcpKeepalive
 {
@@ -1464,7 +1791,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsCo
 }
 
 /// <summary>Settings common to both HTTP and TCP upstream connections.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsConnectionPoolTcp
 {
@@ -1489,7 +1816,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsCo
     public V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsConnectionPoolTcpTcpKeepalive? TcpKeepalive { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsConnectionPool
 {
@@ -1502,7 +1829,33 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsCo
     public V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsConnectionPoolTcp? Tcp { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Utilization-based load balancing that uses backend-reported ORCA metrics to weight endpoints by their current load.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerBackendUtilization
+{
+    /// <summary>Additional penalty applied to endpoints that return errors, expressed as a percentage of the utilization.</summary>
+    [JsonPropertyName("errorUtilizationPenaltyPercent")]
+    public int? ErrorUtilizationPenaltyPercent { get; set; }
+
+    /// <summary>Custom ORCA metric names used to compute utilization.</summary>
+    [JsonPropertyName("metricNamesForComputingUtilization")]
+    public IList<string>? MetricNamesForComputingUtilization { get; set; }
+
+    /// <summary>If an endpoint stops reporting utilization metrics for this long, its reported weight is discarded and it reverts to the default (equal) weight.</summary>
+    [JsonPropertyName("weightExpirationPeriod")]
+    public string? WeightExpirationPeriod { get; set; }
+
+    /// <summary>Duration after an endpoint first reports metrics before its weight is trusted.</summary>
+    [JsonPropertyName("weightStabilizationPeriod")]
+    public string? WeightStabilizationPeriod { get; set; }
+
+    /// <summary>How often the load balancer recomputes endpoint weights from the latest reported utilization data.</summary>
+    [JsonPropertyName("weightUpdatePeriod")]
+    public string? WeightUpdatePeriod { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerConsistentHashHttpCookieAttributes
 {
@@ -1516,7 +1869,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLo
 }
 
 /// <summary>Hash based on HTTP cookie.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerConsistentHashHttpCookie
 {
@@ -1538,7 +1891,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLo
 }
 
 /// <summary>The Maglev load balancer implements consistent hashing to backend hosts.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerConsistentHashMaglev
 {
@@ -1548,7 +1901,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLo
 }
 
 /// <summary>The ring/modulo hash load balancer implements consistent hashing to backend hosts.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerConsistentHashRingHash
 {
@@ -1557,7 +1910,8 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLo
     public int? MinimumRingSize { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Consistent Hash-based load balancing can be used to provide soft session affinity based on HTTP headers, cookies or other properties.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerConsistentHash
 {
@@ -1590,7 +1944,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLo
     public bool? UseSourceIp { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerLocalityLbSettingDistribute
 {
@@ -1603,7 +1957,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLo
     public IDictionary<string, int>? To { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerLocalityLbSettingFailover
 {
@@ -1616,7 +1970,8 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLo
     public string? To { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Locality load balancer settings.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerLocalityLbSetting
 {
@@ -1638,11 +1993,11 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLo
 }
 
 /// <summary>
-/// 
+/// Standard load balancing algorithms that require no tuning.
 /// 
 /// Valid Options: LEAST_CONN, RANDOM, PASSTHROUGH, ROUND_ROBIN, LEAST_REQUEST
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerSimpleEnum>))]
 public enum V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerSimpleEnum
 {
@@ -1661,7 +2016,7 @@ public enum V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalance
 }
 
 /// <summary>Represents the warmup configuration of Service.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerWarmup
 {
@@ -1676,19 +2031,60 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLo
     public double? MinimumPercent { get; set; }
 }
 
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerZoneAwareLbSettingFailover
+{
+    /// <summary>Originating region.</summary>
+    [JsonPropertyName("from")]
+    public string? From { get; set; }
+
+    /// <summary>Destination region the traffic will fail over to when endpoints in the &apos;from&apos; region becomes unhealthy.</summary>
+    [JsonPropertyName("to")]
+    public string? To { get; set; }
+}
+
+/// <summary>Zone Aware load balancer settings.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerZoneAwareLbSetting
+{
+    /// <summary>Enable zone aware load balancing.</summary>
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+
+    /// <summary>Optional.</summary>
+    [JsonPropertyName("failover")]
+    public IList<V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerZoneAwareLbSettingFailover>? Failover { get; set; }
+
+    /// <summary>failoverPriority is an ordered list of labels used to sort endpoints for priority-based load balancing.</summary>
+    [JsonPropertyName("failoverPriority")]
+    public IList<string>? FailoverPriority { get; set; }
+
+    /// <summary>Minimum number of hosts in the upstream cluster&apos;s local region required for zone-aware load balancing to be enabled.</summary>
+    [JsonPropertyName("minClusterSize")]
+    public int? MinClusterSize { get; set; }
+}
+
 /// <summary>Settings controlling the load balancer algorithms.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancer
 {
+    /// <summary>Utilization-based load balancing that uses backend-reported ORCA metrics to weight endpoints by their current load.</summary>
+    [JsonPropertyName("backendUtilization")]
+    public V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerBackendUtilization? BackendUtilization { get; set; }
+
+    /// <summary>Consistent Hash-based load balancing can be used to provide soft session affinity based on HTTP headers, cookies or other properties.</summary>
     [JsonPropertyName("consistentHash")]
     public V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerConsistentHash? ConsistentHash { get; set; }
 
+    /// <summary>Locality load balancer settings.</summary>
     [JsonPropertyName("localityLbSetting")]
     public V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerLocalityLbSetting? LocalityLbSetting { get; set; }
 
     /// <summary>
-    /// 
+    /// Standard load balancing algorithms that require no tuning.
     /// 
     /// Valid Options: LEAST_CONN, RANDOM, PASSTHROUGH, ROUND_ROBIN, LEAST_REQUEST
     /// </summary>
@@ -1702,9 +2098,13 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLo
     /// <summary>Deprecated: use `warmup` instead.</summary>
     [JsonPropertyName("warmupDurationSecs")]
     public string? WarmupDurationSecs { get; set; }
+
+    /// <summary>Zone Aware load balancer settings.</summary>
+    [JsonPropertyName("zoneAwareLbSetting")]
+    public V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsLoadBalancerZoneAwareLbSetting? ZoneAwareLbSetting { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsOutlierDetection
 {
@@ -1727,6 +2127,10 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsOu
     [JsonPropertyName("consecutiveLocalOriginFailures")]
     public int? ConsecutiveLocalOriginFailures { get; set; }
 
+    /// <summary>The failure percentage to use when determining failure percentage-based outlier detection.</summary>
+    [JsonPropertyName("failurePercentageThreshold")]
+    public int? FailurePercentageThreshold { get; set; }
+
     /// <summary>Time interval between ejection sweep analysis.</summary>
     [JsonPropertyName("interval")]
     public string? Interval { get; set; }
@@ -1739,13 +2143,17 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsOu
     [JsonPropertyName("minHealthPercent")]
     public int? MinHealthPercent { get; set; }
 
+    /// <summary>Specifies the HTTP response status codes that are treated as outlier detection errors.</summary>
+    [JsonPropertyName("outlierDetectionHttpErrorCodes")]
+    public IList<int>? OutlierDetectionHttpErrorCodes { get; set; }
+
     /// <summary>Determines whether to distinguish local origin failures from external errors.</summary>
     [JsonPropertyName("splitExternalLocalOriginErrors")]
     public bool? SplitExternalLocalOriginErrors { get; set; }
 }
 
 /// <summary>Specifies the number of a port on the destination service on which this policy is being applied.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsPort
 {
@@ -1758,7 +2166,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsPo
 /// 
 /// Valid Options: DISABLE, SIMPLE, MUTUAL, ISTIO_MUTUAL
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsTlsModeEnum>))]
 public enum V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsTlsModeEnum
 {
@@ -1773,10 +2181,14 @@ public enum V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsTlsModeEnum
 }
 
 /// <summary>TLS related settings for connections to the upstream service.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsTls
 {
+    /// <summary>The name of the secret or the configmap that holds CA certificates used to verify the server&apos;s certificate.</summary>
+    [JsonPropertyName("caCertCredentialName")]
+    public string? CaCertCredentialName { get; set; }
+
     /// <summary>OPTIONAL: The path to the file containing certificate authority certificates to use in verifying a presented server certificate.</summary>
     [JsonPropertyName("caCertificates")]
     public string? CaCertificates { get; set; }
@@ -1818,7 +2230,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettingsTl
     public IList<string>? SubjectAltNames { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettings
 {
@@ -1846,7 +2258,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyPortLevelSettings
 /// 
 /// Valid Options: V1, V2
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecTrafficPolicyProxyProtocolVersionEnum>))]
 public enum V1alpha3DestinationRuleSpecTrafficPolicyProxyProtocolVersionEnum
 {
@@ -1857,7 +2269,7 @@ public enum V1alpha3DestinationRuleSpecTrafficPolicyProxyProtocolVersionEnum
 }
 
 /// <summary>The upstream PROXY protocol settings.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyProxyProtocol
 {
@@ -1871,10 +2283,14 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyProxyProtocol
 }
 
 /// <summary>Specifies a limit on concurrent retries in relation to the number of active requests.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyRetryBudget
 {
+    /// <summary>Specifies the duration in which requests will be considered when calculating the budget for retries.</summary>
+    [JsonPropertyName("budgetInterval")]
+    public string? BudgetInterval { get; set; }
+
     /// <summary>Specifies the minimum retry concurrency allowed for the retry budget.</summary>
     [JsonPropertyName("minRetryConcurrency")]
     public int? MinRetryConcurrency { get; set; }
@@ -1889,7 +2305,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyRetryBudget
 /// 
 /// Valid Options: DISABLE, SIMPLE, MUTUAL, ISTIO_MUTUAL
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha3DestinationRuleSpecTrafficPolicyTlsModeEnum>))]
 public enum V1alpha3DestinationRuleSpecTrafficPolicyTlsModeEnum
 {
@@ -1904,10 +2320,14 @@ public enum V1alpha3DestinationRuleSpecTrafficPolicyTlsModeEnum
 }
 
 /// <summary>TLS related settings for connections to the upstream service.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyTls
 {
+    /// <summary>The name of the secret or the configmap that holds CA certificates used to verify the server&apos;s certificate.</summary>
+    [JsonPropertyName("caCertCredentialName")]
+    public string? CaCertCredentialName { get; set; }
+
     /// <summary>OPTIONAL: The path to the file containing certificate authority certificates to use in verifying a presented server certificate.</summary>
     [JsonPropertyName("caCertificates")]
     public string? CaCertificates { get; set; }
@@ -1950,7 +2370,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyTls
 }
 
 /// <summary>Configuration of tunneling TCP over other transport or application layers for the host configured in the DestinationRule.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicyTunnel
 {
@@ -1968,7 +2388,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicyTunnel
 }
 
 /// <summary>Traffic policies to apply (load balancing policy, connection pool sizes, outlier detection).</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecTrafficPolicy
 {
@@ -2004,7 +2424,7 @@ public partial class V1alpha3DestinationRuleSpecTrafficPolicy
 }
 
 /// <summary>Criteria used to select the specific set of pods/VMs on which this `DestinationRule` configuration should be applied.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpecWorkloadSelector
 {
@@ -2014,7 +2434,7 @@ public partial class V1alpha3DestinationRuleSpecWorkloadSelector
 }
 
 /// <summary>Configuration affecting load balancing, outlier detection, etc. See more details at: https://istio.io/docs/reference/config/networking/destination-rule.html</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha3DestinationRuleSpec
 {
@@ -2039,7 +2459,7 @@ public partial class V1alpha3DestinationRuleSpec
     public V1alpha3DestinationRuleSpecWorkloadSelector? WorkloadSelector { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha3DestinationRule : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha3DestinationRuleSpec?>, IStatus<JsonNode?>

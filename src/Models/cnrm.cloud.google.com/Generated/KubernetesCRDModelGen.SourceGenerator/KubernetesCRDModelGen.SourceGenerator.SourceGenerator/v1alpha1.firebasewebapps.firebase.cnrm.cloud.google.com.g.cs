@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.firebase.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>FirebaseWebApp is the Schema for the firebase API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1FirebaseWebAppList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1FirebaseWebApp>
@@ -36,15 +37,11 @@ public partial class V1alpha1FirebaseWebAppList : IKubernetesObject<V1ListMeta>,
     public required IList<V1alpha1FirebaseWebApp> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseWebAppSpec
 {
-    /// <summary>
-    /// The globally unique, Google-assigned identifier (UID) for the Firebase API key associated with the WebApp.
-    /// If apiKeyId is not set during creation, then Firebase automatically associates an apiKeyId with the WebApp.
-    /// This auto-associated key may be an existing valid key or, if no valid key exists, a new one will be provisioned.
-    /// </summary>
+    /// <summary>The globally unique, Google-assigned identifier (UID) for the Firebase API key associated with the WebApp. If apiKeyId is not set during creation, then Firebase automatically associates an apiKeyId with the WebApp. This auto-associated key may be an existing valid key or, if no valid key exists, a new one will be provisioned.</summary>
     [JsonPropertyName("apiKeyId")]
     public string? ApiKeyId { get; set; }
 
@@ -64,7 +61,7 @@ public partial class V1alpha1FirebaseWebAppSpec
     public string? ResourceID { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseWebAppStatusConditions
 {
@@ -89,14 +86,11 @@ public partial class V1alpha1FirebaseWebAppStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseWebAppStatus
 {
-    /// <summary>
-    /// The globally unique, Firebase-assigned identifier of the App.
-    /// This identifier should be treated as an opaque token, as the data format is not specified.
-    /// </summary>
+    /// <summary>The globally unique, Firebase-assigned identifier of the App. This identifier should be treated as an opaque token, as the data format is not specified.</summary>
     [JsonPropertyName("appId")]
     public string? AppId { get; set; }
 
@@ -108,19 +102,21 @@ public partial class V1alpha1FirebaseWebAppStatus
     [JsonPropertyName("conditions")]
     public IList<V1alpha1FirebaseWebAppStatusConditions>? Conditions { get; set; }
 
-    /// <summary>
-    /// The fully qualified resource name of the App, for example:
-    /// projects/projectId/webApps/appId.
-    /// </summary>
+    /// <summary>A unique specifier for the FirebaseWebApp resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
+    /// <summary>The fully qualified resource name of the App, for example: projects/projectId/webApps/appId.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
+    /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>FirebaseWebApp is the Schema for the firebase API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1FirebaseWebApp : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1FirebaseWebAppSpec>, IStatus<V1alpha1FirebaseWebAppStatus?>

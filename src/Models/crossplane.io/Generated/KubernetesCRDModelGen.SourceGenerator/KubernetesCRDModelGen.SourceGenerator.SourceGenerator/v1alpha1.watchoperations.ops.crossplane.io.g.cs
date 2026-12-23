@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.ops.crossplane.io;
 /// <summary>A WatchOperation creates Operations when watched resources change.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1WatchOperationList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1WatchOperation>
@@ -41,7 +41,7 @@ public partial class V1alpha1WatchOperationList : IKubernetesObject<V1ListMeta>,
 /// ConcurrencyPolicy specifies how to treat concurrent executions of an
 /// operation.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1WatchOperationSpecConcurrencyPolicyEnum>))]
 public enum V1alpha1WatchOperationSpecConcurrencyPolicyEnum
 {
@@ -54,7 +54,7 @@ public enum V1alpha1WatchOperationSpecConcurrencyPolicyEnum
 }
 
 /// <summary>Standard object metadata.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationSpecOperationTemplateMetadata
 {
@@ -66,7 +66,7 @@ public partial class V1alpha1WatchOperationSpecOperationTemplateMetadata
 /// &quot;Pipeline&quot; indicates that an Operation specifies a pipeline of
 /// functions, each of which is responsible for implementing its logic.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1WatchOperationSpecOperationTemplateSpecModeEnum>))]
 public enum V1alpha1WatchOperationSpecOperationTemplateSpecModeEnum
 {
@@ -78,7 +78,7 @@ public enum V1alpha1WatchOperationSpecOperationTemplateSpecModeEnum
 /// A SecretRef is a reference to a secret containing credentials that should
 /// be supplied to the function.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipelineCredentialsSecretRef
 {
@@ -92,7 +92,7 @@ public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipelineCred
 }
 
 /// <summary>Source of the function credentials.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1WatchOperationSpecOperationTemplateSpecPipelineCredentialsSourceEnum>))]
 public enum V1alpha1WatchOperationSpecOperationTemplateSpecPipelineCredentialsSourceEnum
 {
@@ -106,7 +106,7 @@ public enum V1alpha1WatchOperationSpecOperationTemplateSpecPipelineCredentialsSo
 /// FunctionCredentials are optional credentials that a function
 /// needs to run.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipelineCredentials
 {
@@ -130,7 +130,7 @@ public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipelineCred
 /// FunctionRef is a reference to the function this step should
 /// execute.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipelineFunctionRef
 {
@@ -143,7 +143,7 @@ public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipelineFunc
 /// RequiredResourceSelector selects resources that should be fetched before
 /// a pipeline step runs.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipelineRequirementsRequiredResources
 {
@@ -185,7 +185,7 @@ public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipelineRequ
 /// RequiredSchemaSelector selects an OpenAPI schema that should be fetched
 /// before a pipeline step runs.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipelineRequirementsRequiredSchemas
 {
@@ -211,7 +211,7 @@ public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipelineRequ
 /// pre-populating required resources without requiring a function to
 /// request them first.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipelineRequirements
 {
@@ -231,7 +231,7 @@ public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipelineRequ
 }
 
 /// <summary>A PipelineStep in an operation function pipeline.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipeline
 {
@@ -240,11 +240,18 @@ public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipeline
     public IList<V1alpha1WatchOperationSpecOperationTemplateSpecPipelineCredentials>? Credentials { get; set; }
 
     /// <summary>
+    /// Function is a fully-qualified OCI reference to the function package this
+    /// step should execute. The package must be specified by digest.
+    /// </summary>
+    [JsonPropertyName("function")]
+    public string? Function { get; set; }
+
+    /// <summary>
     /// FunctionRef is a reference to the function this step should
     /// execute.
     /// </summary>
     [JsonPropertyName("functionRef")]
-    public required V1alpha1WatchOperationSpecOperationTemplateSpecPipelineFunctionRef FunctionRef { get; set; }
+    public V1alpha1WatchOperationSpecOperationTemplateSpecPipelineFunctionRef? FunctionRef { get; set; }
 
     /// <summary>
     /// Input is an optional, arbitrary Kubernetes resource (i.e. a resource
@@ -269,7 +276,7 @@ public partial class V1alpha1WatchOperationSpecOperationTemplateSpecPipeline
 }
 
 /// <summary>Spec is the specification of the Operation to be created.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationSpecOperationTemplateSpec
 {
@@ -298,7 +305,7 @@ public partial class V1alpha1WatchOperationSpecOperationTemplateSpec
 }
 
 /// <summary>OperationTemplate is the template for the Operation to be created.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationSpecOperationTemplate
 {
@@ -312,7 +319,7 @@ public partial class V1alpha1WatchOperationSpecOperationTemplate
 }
 
 /// <summary>Watch specifies the resource to watch.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationSpecWatch
 {
@@ -340,7 +347,7 @@ public partial class V1alpha1WatchOperationSpecWatch
 }
 
 /// <summary>WatchOperationSpec specifies the desired state of a WatchOperation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationSpec
 {
@@ -369,7 +376,7 @@ public partial class V1alpha1WatchOperationSpec
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationStatusConditions
 {
@@ -412,7 +419,7 @@ public partial class V1alpha1WatchOperationStatusConditions
 }
 
 /// <summary>A RunningOperationRef is a reference to a running operation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationStatusRunningOperationRefs
 {
@@ -422,7 +429,7 @@ public partial class V1alpha1WatchOperationStatusRunningOperationRefs
 }
 
 /// <summary>WatchOperationStatus represents the observed state of a WatchOperation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1WatchOperationStatus
 {
@@ -457,7 +464,7 @@ public partial class V1alpha1WatchOperationStatus
 }
 
 /// <summary>A WatchOperation creates Operations when watched resources change.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1WatchOperation : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1WatchOperationSpec?>, IStatus<V1alpha1WatchOperationStatus?>

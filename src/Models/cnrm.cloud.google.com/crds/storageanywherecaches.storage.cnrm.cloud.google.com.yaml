@@ -56,7 +56,7 @@ spec:
             properties:
               admissionPolicy:
                 default: admit-on-first-miss
-                description: 'Cache admission policy. Valid values include: `admit-on-first-miss` and `admit-on-second-miss`. Defaults to `admit-on-first-miss`.'
+                description: 'Cache admission policy. Valid values include: `admit-on-first-miss` and `admit-on-second-miss`. Defaults to `admit-on-first-miss`. Note: `admit-on-second-miss` is deprecated; the Cloud Storage API treats `admit-on-second-miss` as `admit-on-first-miss`.'
                 enum:
                 - admit-on-first-miss
                 - admit-on-second-miss
@@ -79,7 +79,7 @@ spec:
                   - external
                 properties:
                   external:
-                    description: A reference to an externally-managed StorageBucket resource.
+                    description: A reference to an externally managed StorageBucket resource. Should be in the format "projects/{{projectID}}/buckets/{{bucketID}}".
                     type: string
                   name:
                     description: The name of a StorageBucket resource.
@@ -90,7 +90,7 @@ spec:
                 type: object
               desiredState:
                 default: running
-                description: The desired state of the cache. Possible values include "running", "disabled", and "paused". If not specified, the default value is "running". This field controls the runtime behavior of the cache. Please note that changes to the `desiredState` are prioritized over any other updates. For instance, if both the `desiredState` and `ttl` are updated simultaneously, the state would be updated first, followed by `ttl`.
+                description: 'The desired state of the cache. Possible values include "running", "disabled", and "paused". If not specified, the default value is "running". This field controls the runtime behavior of the cache. Note: "paused" is deprecated because cache pause is no longer supported by the Cloud Storage API; setting desiredState to "paused" will result in a Ready condition error. Please note that changes to the `desiredState` are prioritized over any other updates. For instance, if both the `desiredState` and `ttl` are updated simultaneously, the state would be updated first, followed by `ttl`.'
                 enum:
                 - running
                 - paused
@@ -148,7 +148,7 @@ spec:
                     description: Output only. Time when Anywhere cache instance is allocated.
                     type: string
                   pendingUpdate:
-                    description: Output only. True if there is an active update operation against this cache instance. Subsequential update requests will be rejected if this field is true. Output only.
+                    description: Output only. True if there is an active update operation against this cache instance. Subsequent update requests will be rejected if this field is true. Output only.
                     type: boolean
                   state:
                     description: Output only. Cache state including "running", "creating", "disabled" and "paused".
@@ -199,7 +199,7 @@ spec:
             properties:
               admissionPolicy:
                 default: admit-on-first-miss
-                description: 'Cache admission policy. Valid values include: `admit-on-first-miss` and `admit-on-second-miss`. Defaults to `admit-on-first-miss`.'
+                description: 'Cache admission policy. Valid values include: `admit-on-first-miss` and `admit-on-second-miss`. Defaults to `admit-on-first-miss`. Note: `admit-on-second-miss` is deprecated; the Cloud Storage API treats `admit-on-second-miss` as `admit-on-first-miss`.'
                 enum:
                 - admit-on-first-miss
                 - admit-on-second-miss
@@ -222,7 +222,7 @@ spec:
                   - external
                 properties:
                   external:
-                    description: A reference to an externally-managed StorageBucket resource.
+                    description: A reference to an externally managed StorageBucket resource. Should be in the format "projects/{{projectID}}/buckets/{{bucketID}}".
                     type: string
                   name:
                     description: The name of a StorageBucket resource.
@@ -233,7 +233,7 @@ spec:
                 type: object
               desiredState:
                 default: running
-                description: The desired state of the cache. Possible values include "running", "disabled", and "paused". If not specified, the default value is "running". This field controls the runtime behavior of the cache. Please note that changes to the `desiredState` are prioritized over any other updates. For instance, if both the `desiredState` and `ttl` are updated simultaneously, the state would be updated first, followed by `ttl`.
+                description: 'The desired state of the cache. Possible values include "running", "disabled", and "paused". If not specified, the default value is "running". This field controls the runtime behavior of the cache. Note: "paused" is deprecated because cache pause is no longer supported by the Cloud Storage API; setting desiredState to "paused" will result in a Ready condition error. Please note that changes to the `desiredState` are prioritized over any other updates. For instance, if both the `desiredState` and `ttl` are updated simultaneously, the state would be updated first, followed by `ttl`.'
                 enum:
                 - running
                 - paused
@@ -291,7 +291,7 @@ spec:
                     description: Output only. Time when Anywhere cache instance is allocated.
                     type: string
                   pendingUpdate:
-                    description: Output only. True if there is an active update operation against this cache instance. Subsequential update requests will be rejected if this field is true. Output only.
+                    description: Output only. True if there is an active update operation against this cache instance. Subsequent update requests will be rejected if this field is true. Output only.
                     type: boolean
                   state:
                     description: Output only. Cache state including "running", "creating", "disabled" and "paused".

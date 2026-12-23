@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.fsx.aws.upbound.io;
 /// <summary>OntapVolume is the Schema for the OntapVolumes API. Manages a FSx ONTAP Volume.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1OntapVolumeList : IKubernetesObject<V1ListMeta>, IItems<V1beta1OntapVolume>
@@ -46,7 +46,7 @@ public partial class V1beta1OntapVolumeList : IKubernetesObject<V1ListMeta>, IIt
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1OntapVolumeSpecDeletionPolicyEnum>))]
 public enum V1beta1OntapVolumeSpecDeletionPolicyEnum
 {
@@ -57,7 +57,7 @@ public enum V1beta1OntapVolumeSpecDeletionPolicyEnum
 }
 
 /// <summary>Aggregate configuration only applies to FLEXGROUP volumes. See [aggregate_configuration Block] for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProviderAggregateConfiguration
 {
@@ -71,7 +71,7 @@ public partial class V1beta1OntapVolumeSpecForProviderAggregateConfiguration
 }
 
 /// <summary>Configuration object for setting the autocommit period of files in an FSx for ONTAP SnapLock volume. See autocommit_period Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProviderSnaplockConfigurationAutocommitPeriod
 {
@@ -85,7 +85,7 @@ public partial class V1beta1OntapVolumeSpecForProviderSnaplockConfigurationAutoc
 }
 
 /// <summary>Retention period assigned to a write once, read many (WORM) file by default if an explicit retention period is not set for an FSx for ONTAP SnapLock volume. The default retention period must be greater than or equal to the minimum retention period and less than or equal to the maximum retention period. See default_retention Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProviderSnaplockConfigurationRetentionPeriodDefaultRetention
 {
@@ -99,7 +99,7 @@ public partial class V1beta1OntapVolumeSpecForProviderSnaplockConfigurationReten
 }
 
 /// <summary>Longest retention period that can be assigned to a WORM file on an FSx for ONTAP SnapLock volume. See maximum_retention Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProviderSnaplockConfigurationRetentionPeriodMaximumRetention
 {
@@ -113,7 +113,7 @@ public partial class V1beta1OntapVolumeSpecForProviderSnaplockConfigurationReten
 }
 
 /// <summary>Shortest retention period that can be assigned to a WORM file on an FSx for ONTAP SnapLock volume. See minimum_retention Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProviderSnaplockConfigurationRetentionPeriodMinimumRetention
 {
@@ -127,7 +127,7 @@ public partial class V1beta1OntapVolumeSpecForProviderSnaplockConfigurationReten
 }
 
 /// <summary>Retention period of an FSx for ONTAP SnapLock volume. See retention_period Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProviderSnaplockConfigurationRetentionPeriod
 {
@@ -145,7 +145,7 @@ public partial class V1beta1OntapVolumeSpecForProviderSnaplockConfigurationReten
 }
 
 /// <summary>SnapLock configuration for an FSx for ONTAP volume. See snaplock_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProviderSnaplockConfiguration
 {
@@ -180,7 +180,7 @@ public partial class V1beta1OntapVolumeSpecForProviderSnaplockConfiguration
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdRefPolicyResolutionEnum>))]
 public enum V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdRefPolicyResolutionEnum
 {
@@ -196,7 +196,7 @@ public enum V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdRefPolicyRes
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdRefPolicyResolveEnum>))]
 public enum V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdRefPolicyResolveEnum
 {
@@ -207,7 +207,7 @@ public enum V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdRefPolicyRes
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdRefPolicy
 {
@@ -231,7 +231,7 @@ public partial class V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdRef
 }
 
 /// <summary>Reference to a OntapStorageVirtualMachine in fsx to populate storageVirtualMachineId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdRef
 {
@@ -250,7 +250,7 @@ public partial class V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdSelectorPolicyResolutionEnum
 {
@@ -266,7 +266,7 @@ public enum V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdSelectorPoli
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdSelectorPolicyResolveEnum>))]
 public enum V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdSelectorPolicyResolveEnum
 {
@@ -277,7 +277,7 @@ public enum V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdSelectorPoli
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdSelectorPolicy
 {
@@ -301,7 +301,7 @@ public partial class V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdSel
 }
 
 /// <summary>Selector for a OntapStorageVirtualMachine in fsx to populate storageVirtualMachineId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdSelector
 {
@@ -322,7 +322,7 @@ public partial class V1beta1OntapVolumeSpecForProviderStorageVirtualMachineIdSel
 }
 
 /// <summary>Data tiering policy for an FSx for ONTAP volume. See tiering_policy Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProviderTieringPolicy
 {
@@ -335,7 +335,7 @@ public partial class V1beta1OntapVolumeSpecForProviderTieringPolicy
     public string? Name { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecForProvider
 {
@@ -432,7 +432,7 @@ public partial class V1beta1OntapVolumeSpecForProvider
 }
 
 /// <summary>Aggregate configuration only applies to FLEXGROUP volumes. See [aggregate_configuration Block] for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProviderAggregateConfiguration
 {
@@ -446,7 +446,7 @@ public partial class V1beta1OntapVolumeSpecInitProviderAggregateConfiguration
 }
 
 /// <summary>Configuration object for setting the autocommit period of files in an FSx for ONTAP SnapLock volume. See autocommit_period Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProviderSnaplockConfigurationAutocommitPeriod
 {
@@ -460,7 +460,7 @@ public partial class V1beta1OntapVolumeSpecInitProviderSnaplockConfigurationAuto
 }
 
 /// <summary>Retention period assigned to a write once, read many (WORM) file by default if an explicit retention period is not set for an FSx for ONTAP SnapLock volume. The default retention period must be greater than or equal to the minimum retention period and less than or equal to the maximum retention period. See default_retention Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProviderSnaplockConfigurationRetentionPeriodDefaultRetention
 {
@@ -474,7 +474,7 @@ public partial class V1beta1OntapVolumeSpecInitProviderSnaplockConfigurationRete
 }
 
 /// <summary>Longest retention period that can be assigned to a WORM file on an FSx for ONTAP SnapLock volume. See maximum_retention Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProviderSnaplockConfigurationRetentionPeriodMaximumRetention
 {
@@ -488,7 +488,7 @@ public partial class V1beta1OntapVolumeSpecInitProviderSnaplockConfigurationRete
 }
 
 /// <summary>Shortest retention period that can be assigned to a WORM file on an FSx for ONTAP SnapLock volume. See minimum_retention Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProviderSnaplockConfigurationRetentionPeriodMinimumRetention
 {
@@ -502,7 +502,7 @@ public partial class V1beta1OntapVolumeSpecInitProviderSnaplockConfigurationRete
 }
 
 /// <summary>Retention period of an FSx for ONTAP SnapLock volume. See retention_period Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProviderSnaplockConfigurationRetentionPeriod
 {
@@ -520,7 +520,7 @@ public partial class V1beta1OntapVolumeSpecInitProviderSnaplockConfigurationRete
 }
 
 /// <summary>SnapLock configuration for an FSx for ONTAP volume. See snaplock_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProviderSnaplockConfiguration
 {
@@ -555,7 +555,7 @@ public partial class V1beta1OntapVolumeSpecInitProviderSnaplockConfiguration
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdRefPolicyResolutionEnum>))]
 public enum V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdRefPolicyResolutionEnum
 {
@@ -571,7 +571,7 @@ public enum V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdRefPolicyRe
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdRefPolicyResolveEnum>))]
 public enum V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdRefPolicyResolveEnum
 {
@@ -582,7 +582,7 @@ public enum V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdRefPolicyRe
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdRefPolicy
 {
@@ -606,7 +606,7 @@ public partial class V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdRe
 }
 
 /// <summary>Reference to a OntapStorageVirtualMachine in fsx to populate storageVirtualMachineId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdRef
 {
@@ -625,7 +625,7 @@ public partial class V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdRe
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdSelectorPolicyResolutionEnum
 {
@@ -641,7 +641,7 @@ public enum V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdSelectorPol
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdSelectorPolicyResolveEnum>))]
 public enum V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdSelectorPolicyResolveEnum
 {
@@ -652,7 +652,7 @@ public enum V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdSelectorPol
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdSelectorPolicy
 {
@@ -676,7 +676,7 @@ public partial class V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdSe
 }
 
 /// <summary>Selector for a OntapStorageVirtualMachine in fsx to populate storageVirtualMachineId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdSelector
 {
@@ -697,7 +697,7 @@ public partial class V1beta1OntapVolumeSpecInitProviderStorageVirtualMachineIdSe
 }
 
 /// <summary>Data tiering policy for an FSx for ONTAP volume. See tiering_policy Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProviderTieringPolicy
 {
@@ -722,7 +722,7 @@ public partial class V1beta1OntapVolumeSpecInitProviderTieringPolicy
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecInitProvider
 {
@@ -815,7 +815,7 @@ public partial class V1beta1OntapVolumeSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1OntapVolumeSpecManagementPoliciesEnum>))]
 public enum V1beta1OntapVolumeSpecManagementPoliciesEnum
 {
@@ -839,7 +839,7 @@ public enum V1beta1OntapVolumeSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1OntapVolumeSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1beta1OntapVolumeSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -855,7 +855,7 @@ public enum V1beta1OntapVolumeSpecProviderConfigRefPolicyResolutionEnum
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1OntapVolumeSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1beta1OntapVolumeSpecProviderConfigRefPolicyResolveEnum
 {
@@ -866,7 +866,7 @@ public enum V1beta1OntapVolumeSpecProviderConfigRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecProviderConfigRefPolicy
 {
@@ -894,7 +894,7 @@ public partial class V1beta1OntapVolumeSpecProviderConfigRefPolicy
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecProviderConfigRef
 {
@@ -913,7 +913,7 @@ public partial class V1beta1OntapVolumeSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpecWriteConnectionSecretToRef
 {
@@ -927,7 +927,7 @@ public partial class V1beta1OntapVolumeSpecWriteConnectionSecretToRef
 }
 
 /// <summary>OntapVolumeSpec defines the desired state of OntapVolume</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeSpec
 {
@@ -995,7 +995,7 @@ public partial class V1beta1OntapVolumeSpec
 }
 
 /// <summary>Aggregate configuration only applies to FLEXGROUP volumes. See [aggregate_configuration Block] for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeStatusAtProviderAggregateConfiguration
 {
@@ -1013,7 +1013,7 @@ public partial class V1beta1OntapVolumeStatusAtProviderAggregateConfiguration
 }
 
 /// <summary>Configuration object for setting the autocommit period of files in an FSx for ONTAP SnapLock volume. See autocommit_period Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeStatusAtProviderSnaplockConfigurationAutocommitPeriod
 {
@@ -1027,7 +1027,7 @@ public partial class V1beta1OntapVolumeStatusAtProviderSnaplockConfigurationAuto
 }
 
 /// <summary>Retention period assigned to a write once, read many (WORM) file by default if an explicit retention period is not set for an FSx for ONTAP SnapLock volume. The default retention period must be greater than or equal to the minimum retention period and less than or equal to the maximum retention period. See default_retention Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeStatusAtProviderSnaplockConfigurationRetentionPeriodDefaultRetention
 {
@@ -1041,7 +1041,7 @@ public partial class V1beta1OntapVolumeStatusAtProviderSnaplockConfigurationRete
 }
 
 /// <summary>Longest retention period that can be assigned to a WORM file on an FSx for ONTAP SnapLock volume. See maximum_retention Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeStatusAtProviderSnaplockConfigurationRetentionPeriodMaximumRetention
 {
@@ -1055,7 +1055,7 @@ public partial class V1beta1OntapVolumeStatusAtProviderSnaplockConfigurationRete
 }
 
 /// <summary>Shortest retention period that can be assigned to a WORM file on an FSx for ONTAP SnapLock volume. See minimum_retention Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeStatusAtProviderSnaplockConfigurationRetentionPeriodMinimumRetention
 {
@@ -1069,7 +1069,7 @@ public partial class V1beta1OntapVolumeStatusAtProviderSnaplockConfigurationRete
 }
 
 /// <summary>Retention period of an FSx for ONTAP SnapLock volume. See retention_period Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeStatusAtProviderSnaplockConfigurationRetentionPeriod
 {
@@ -1087,7 +1087,7 @@ public partial class V1beta1OntapVolumeStatusAtProviderSnaplockConfigurationRete
 }
 
 /// <summary>SnapLock configuration for an FSx for ONTAP volume. See snaplock_configuration Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeStatusAtProviderSnaplockConfiguration
 {
@@ -1117,7 +1117,7 @@ public partial class V1beta1OntapVolumeStatusAtProviderSnaplockConfiguration
 }
 
 /// <summary>Data tiering policy for an FSx for ONTAP volume. See tiering_policy Block for details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeStatusAtProviderTieringPolicy
 {
@@ -1130,7 +1130,7 @@ public partial class V1beta1OntapVolumeStatusAtProviderTieringPolicy
     public string? Name { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeStatusAtProvider
 {
@@ -1243,7 +1243,7 @@ public partial class V1beta1OntapVolumeStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeStatusConditions
 {
@@ -1286,7 +1286,7 @@ public partial class V1beta1OntapVolumeStatusConditions
 }
 
 /// <summary>OntapVolumeStatus defines the observed state of OntapVolume.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1OntapVolumeStatus
 {
@@ -1316,7 +1316,7 @@ public partial class V1beta1OntapVolumeStatus
 }
 
 /// <summary>OntapVolume is the Schema for the OntapVolumes API. Manages a FSx ONTAP Volume.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1OntapVolume : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1OntapVolumeSpec>, IStatus<V1beta1OntapVolumeStatus?>

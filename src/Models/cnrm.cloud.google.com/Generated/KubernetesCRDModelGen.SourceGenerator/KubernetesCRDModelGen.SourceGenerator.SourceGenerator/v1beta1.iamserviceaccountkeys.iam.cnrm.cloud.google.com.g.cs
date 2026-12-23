@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.iam.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>IAMServiceAccountKey is the Schema for the IAMServiceAccountKey API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1IAMServiceAccountKeyList : IKubernetesObject<V1ListMeta>, IItems<V1beta1IAMServiceAccountKey>
@@ -36,11 +37,12 @@ public partial class V1beta1IAMServiceAccountKeyList : IKubernetesObject<V1ListM
     public required IList<V1beta1IAMServiceAccountKey> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Immutable. The Service Account to create a key for.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1IAMServiceAccountKeySpecServiceAccountRef
 {
-    /// <summary>Allowed value: The `email` field of an `IAMServiceAccount` resource.</summary>
+    /// <summary>The `email` field of an `IAMServiceAccount` resource.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -53,7 +55,8 @@ public partial class V1beta1IAMServiceAccountKeySpecServiceAccountRef
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>IAMServiceAccountKeySpec defines the desired state of IAMServiceAccountKey</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1IAMServiceAccountKeySpec
 {
@@ -61,7 +64,7 @@ public partial class V1beta1IAMServiceAccountKeySpec
     [JsonPropertyName("keyAlgorithm")]
     public string? KeyAlgorithm { get; set; }
 
-    /// <summary>Immutable.</summary>
+    /// <summary>Immutable. The output format of the private key. TYPE_GOOGLE_CREDENTIALS_FILE is the default output format.</summary>
     [JsonPropertyName("privateKeyType")]
     public string? PrivateKeyType { get; set; }
 
@@ -69,15 +72,16 @@ public partial class V1beta1IAMServiceAccountKeySpec
     [JsonPropertyName("publicKeyData")]
     public string? PublicKeyData { get; set; }
 
-    /// <summary>Immutable.</summary>
+    /// <summary>Immutable. The output format for the public key. TYPE_NONE is the default for public key output.</summary>
     [JsonPropertyName("publicKeyType")]
     public string? PublicKeyType { get; set; }
 
+    /// <summary>Immutable. The Service Account to create a key for.</summary>
     [JsonPropertyName("serviceAccountRef")]
     public required V1beta1IAMServiceAccountKeySpecServiceAccountRef ServiceAccountRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1IAMServiceAccountKeyStatusConditions
 {
@@ -102,11 +106,12 @@ public partial class V1beta1IAMServiceAccountKeyStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>IAMServiceAccountKeyStatus defines the config connector machine state of IAMServiceAccountKey</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1IAMServiceAccountKeyStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the object&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1beta1IAMServiceAccountKeyStatusConditions>? Conditions { get; set; }
 
@@ -116,7 +121,7 @@ public partial class V1beta1IAMServiceAccountKeyStatus
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 
     /// <summary>The private key in JSON format, base64 encoded. This is what you normally get as a file when creating service account keys through the CLI or web console. This is only populated when creating a new key.</summary>
     [JsonPropertyName("privateKey")]
@@ -135,7 +140,8 @@ public partial class V1beta1IAMServiceAccountKeyStatus
     public string? ValidBefore { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>IAMServiceAccountKey is the Schema for the IAMServiceAccountKey API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1IAMServiceAccountKey : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1IAMServiceAccountKeySpec>, IStatus<V1beta1IAMServiceAccountKeyStatus?>
@@ -156,9 +162,11 @@ public partial class V1beta1IAMServiceAccountKey : IKubernetesObject<V1ObjectMet
     [JsonPropertyName("metadata")]
     public V1ObjectMeta Metadata { get; set; }
 
+    /// <summary>IAMServiceAccountKeySpec defines the desired state of IAMServiceAccountKey</summary>
     [JsonPropertyName("spec")]
     public required V1beta1IAMServiceAccountKeySpec Spec { get; set; }
 
+    /// <summary>IAMServiceAccountKeyStatus defines the config connector machine state of IAMServiceAccountKey</summary>
     [JsonPropertyName("status")]
     public V1beta1IAMServiceAccountKeyStatus? Status { get; set; }
 }
