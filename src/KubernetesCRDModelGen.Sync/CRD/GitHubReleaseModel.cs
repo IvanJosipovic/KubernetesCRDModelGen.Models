@@ -2,8 +2,8 @@
 
 class GitHubReleaseModel
 {
-    //public string tag_name { get; set; }
-    public string name { get; set; } = default!;
+    public string? tag_name { get; set; }
+    public string? name { get; set; }
     //public bool draft { get; set; }
     public bool prerelease { get; set; } = default!;
     public Asset[] assets { get; set; } = default!;
