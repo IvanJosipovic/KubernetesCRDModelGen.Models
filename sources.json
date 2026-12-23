@@ -445,7 +445,7 @@
       "Helm": [
         {
           "Chart": "base",
-          "Repo": "https://istio-release.storage.googleapis.com/charts"
+          "Repo": "https://blob.istio.io/istio-release/charts"
         }
       ]
     },
