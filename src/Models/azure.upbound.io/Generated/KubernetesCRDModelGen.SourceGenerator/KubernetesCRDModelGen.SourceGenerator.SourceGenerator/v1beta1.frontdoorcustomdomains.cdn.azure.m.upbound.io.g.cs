@@ -10,9 +10,13 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.cdn.azure.m.upbound.io;
-/// <summary>FrontdoorCustomDomain is the Schema for the FrontdoorCustomDomains API. Manages a Front Door (standard/premium) Custom Domain.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>
+/// FrontdoorCustomDomain is the Schema for the FrontdoorCustomDomains API. Manages a Front Door (standard/premium) Custom Domain.
+/// Deprecated: This API version (v1beta1) has been deprecated in release v3.0.0.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1FrontdoorCustomDomainList : IKubernetesObject<V1ListMeta>, IItems<V1beta1FrontdoorCustomDomain>
 {
@@ -43,8 +47,9 @@ public partial class V1beta1FrontdoorCustomDomainList : IKubernetesObject<V1List
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -59,8 +64,9 @@ public enum V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdRefP
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -70,8 +76,9 @@ public enum V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdRefP
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdRefPolicy
 {
     /// <summary>
@@ -94,8 +101,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProf
 }
 
 /// <summary>Reference to a FrontdoorProfile in cdn to populate cdnFrontdoorProfileId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -117,8 +125,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProf
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -133,8 +142,9 @@ public enum V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdSele
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -144,8 +154,9 @@ public enum V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdSele
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdSelectorPolicy
 {
     /// <summary>
@@ -168,8 +179,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProf
 }
 
 /// <summary>Selector for a FrontdoorProfile in cdn to populate cdnFrontdoorProfileId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProfileIdSelector
 {
     /// <summary>
@@ -198,8 +210,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderCdnFrontdoorProf
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -214,8 +227,9 @@ public enum V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdRefPolicyResolut
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -225,8 +239,9 @@ public enum V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdRefPolicyResolve
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdRefPolicy
 {
     /// <summary>
@@ -249,8 +264,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdRefPoli
 }
 
 /// <summary>Reference to a DNSZone in network to populate dnsZoneId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -272,8 +288,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -288,8 +305,9 @@ public enum V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdSelectorPolicyRe
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -299,8 +317,9 @@ public enum V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdSelectorPolicyRe
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdSelectorPolicy
 {
     /// <summary>
@@ -323,8 +342,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdSelecto
 }
 
 /// <summary>Selector for a DNSZone in network to populate dnsZoneId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdSelector
 {
     /// <summary>
@@ -353,8 +373,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderDnsZoneIdSelecto
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecForProviderHostNameRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecForProviderHostNameRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -369,8 +390,9 @@ public enum V1beta1FrontdoorCustomDomainSpecForProviderHostNameRefPolicyResoluti
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecForProviderHostNameRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecForProviderHostNameRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -380,8 +402,9 @@ public enum V1beta1FrontdoorCustomDomainSpecForProviderHostNameRefPolicyResolveE
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderHostNameRefPolicy
 {
     /// <summary>
@@ -404,8 +427,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderHostNameRefPolic
 }
 
 /// <summary>Reference to a FrontdoorOrigin in cdn to populate hostName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderHostNameRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -427,8 +451,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderHostNameRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecForProviderHostNameSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecForProviderHostNameSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -443,8 +468,9 @@ public enum V1beta1FrontdoorCustomDomainSpecForProviderHostNameSelectorPolicyRes
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecForProviderHostNameSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecForProviderHostNameSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -454,8 +480,9 @@ public enum V1beta1FrontdoorCustomDomainSpecForProviderHostNameSelectorPolicyRes
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderHostNameSelectorPolicy
 {
     /// <summary>
@@ -478,8 +505,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderHostNameSelector
 }
 
 /// <summary>Selector for a FrontdoorOrigin in cdn to populate hostName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderHostNameSelector
 {
     /// <summary>
@@ -503,8 +531,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderHostNameSelector
 }
 
 /// <summary>A custom_ciphers block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderTlsCipherSuiteCustomCiphers
 {
     /// <summary>A set of TLS 1.2 cipher suites. Possible values are ECDHE_RSA_AES128_GCM_SHA256, ECDHE_RSA_AES128_SHA256, ECDHE_RSA_AES256_GCM_SHA384, and ECDHE_RSA_AES256_SHA384.</summary>
@@ -517,8 +546,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderTlsCipherSuiteCu
 }
 
 /// <summary>A cipher_suite block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderTlsCipherSuite
 {
     /// <summary>A custom_ciphers block as defined below.</summary>
@@ -531,8 +561,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderTlsCipherSuite
 }
 
 /// <summary>A tls block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProviderTls
 {
     /// <summary>Resource ID of the Front Door Secret.</summary>
@@ -555,8 +586,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProviderTls
     public string? MinimumVersion { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecForProvider
 {
     /// <summary>The ID of the Front Door Profile. Changing this forces a new resource to be created.</summary>
@@ -606,8 +638,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecForProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -622,8 +655,9 @@ public enum V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdRefPolicyResolu
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -633,8 +667,9 @@ public enum V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdRefPolicyResolv
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdRefPolicy
 {
     /// <summary>
@@ -657,8 +692,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdRefPol
 }
 
 /// <summary>Reference to a DNSZone in network to populate dnsZoneId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -680,8 +716,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -696,8 +733,9 @@ public enum V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdSelectorPolicyR
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -707,8 +745,9 @@ public enum V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdSelectorPolicyR
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdSelectorPolicy
 {
     /// <summary>
@@ -731,8 +770,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdSelect
 }
 
 /// <summary>Selector for a DNSZone in network to populate dnsZoneId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdSelector
 {
     /// <summary>
@@ -761,8 +801,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecInitProviderDnsZoneIdSelect
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecInitProviderHostNameRefPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecInitProviderHostNameRefPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -777,8 +818,9 @@ public enum V1beta1FrontdoorCustomDomainSpecInitProviderHostNameRefPolicyResolut
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecInitProviderHostNameRefPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecInitProviderHostNameRefPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -788,8 +830,9 @@ public enum V1beta1FrontdoorCustomDomainSpecInitProviderHostNameRefPolicyResolve
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecInitProviderHostNameRefPolicy
 {
     /// <summary>
@@ -812,8 +855,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecInitProviderHostNameRefPoli
 }
 
 /// <summary>Reference to a FrontdoorOrigin in cdn to populate hostName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecInitProviderHostNameRef
 {
     /// <summary>Name of the referenced object.</summary>
@@ -835,8 +879,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecInitProviderHostNameRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecInitProviderHostNameSelectorPolicyResolutionEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecInitProviderHostNameSelectorPolicyResolutionEnum
 {
     [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
@@ -851,8 +896,9 @@ public enum V1beta1FrontdoorCustomDomainSpecInitProviderHostNameSelectorPolicyRe
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecInitProviderHostNameSelectorPolicyResolveEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecInitProviderHostNameSelectorPolicyResolveEnum
 {
     [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
@@ -862,8 +908,9 @@ public enum V1beta1FrontdoorCustomDomainSpecInitProviderHostNameSelectorPolicyRe
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecInitProviderHostNameSelectorPolicy
 {
     /// <summary>
@@ -886,8 +933,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecInitProviderHostNameSelecto
 }
 
 /// <summary>Selector for a FrontdoorOrigin in cdn to populate hostName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecInitProviderHostNameSelector
 {
     /// <summary>
@@ -911,8 +959,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecInitProviderHostNameSelecto
 }
 
 /// <summary>A custom_ciphers block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecInitProviderTlsCipherSuiteCustomCiphers
 {
     /// <summary>A set of TLS 1.2 cipher suites. Possible values are ECDHE_RSA_AES128_GCM_SHA256, ECDHE_RSA_AES128_SHA256, ECDHE_RSA_AES256_GCM_SHA384, and ECDHE_RSA_AES256_SHA384.</summary>
@@ -925,8 +974,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecInitProviderTlsCipherSuiteC
 }
 
 /// <summary>A cipher_suite block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecInitProviderTlsCipherSuite
 {
     /// <summary>A custom_ciphers block as defined below.</summary>
@@ -939,8 +989,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecInitProviderTlsCipherSuite
 }
 
 /// <summary>A tls block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecInitProviderTls
 {
     /// <summary>Resource ID of the Front Door Secret.</summary>
@@ -975,8 +1026,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecInitProviderTls
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecInitProvider
 {
     /// <summary>The ID of the Azure DNS Zone which should be used for this Front Door Custom Domain.</summary>
@@ -1012,8 +1064,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1FrontdoorCustomDomainSpecManagementPoliciesEnum>))]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public enum V1beta1FrontdoorCustomDomainSpecManagementPoliciesEnum
 {
     [EnumMember(Value = "Observe"), JsonStringEnumMemberName("Observe")]
@@ -1035,8 +1088,9 @@ public enum V1beta1FrontdoorCustomDomainSpecManagementPoliciesEnum
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecProviderConfigRef
 {
     /// <summary>Kind of the referenced object.</summary>
@@ -1054,8 +1108,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpecWriteConnectionSecretToRef
 {
     /// <summary>Name of the secret.</summary>
@@ -1064,8 +1119,9 @@ public partial class V1beta1FrontdoorCustomDomainSpecWriteConnectionSecretToRef
 }
 
 /// <summary>FrontdoorCustomDomainSpec defines the desired state of FrontdoorCustomDomain</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainSpec
 {
     [JsonPropertyName("forProvider")]
@@ -1116,8 +1172,9 @@ public partial class V1beta1FrontdoorCustomDomainSpec
 }
 
 /// <summary>A custom_ciphers block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainStatusAtProviderTlsCipherSuiteCustomCiphers
 {
     /// <summary>A set of TLS 1.2 cipher suites. Possible values are ECDHE_RSA_AES128_GCM_SHA256, ECDHE_RSA_AES128_SHA256, ECDHE_RSA_AES256_GCM_SHA384, and ECDHE_RSA_AES256_SHA384.</summary>
@@ -1130,8 +1187,9 @@ public partial class V1beta1FrontdoorCustomDomainStatusAtProviderTlsCipherSuiteC
 }
 
 /// <summary>A cipher_suite block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainStatusAtProviderTlsCipherSuite
 {
     /// <summary>A custom_ciphers block as defined below.</summary>
@@ -1144,8 +1202,9 @@ public partial class V1beta1FrontdoorCustomDomainStatusAtProviderTlsCipherSuite
 }
 
 /// <summary>A tls block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainStatusAtProviderTls
 {
     /// <summary>Resource ID of the Front Door Secret.</summary>
@@ -1168,8 +1227,9 @@ public partial class V1beta1FrontdoorCustomDomainStatusAtProviderTls
     public string? MinimumVersion { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainStatusAtProvider
 {
     /// <summary>The ID of the Front Door Profile. Changing this forces a new resource to be created.</summary>
@@ -1202,8 +1262,9 @@ public partial class V1beta1FrontdoorCustomDomainStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainStatusConditions
 {
     /// <summary>
@@ -1245,8 +1306,9 @@ public partial class V1beta1FrontdoorCustomDomainStatusConditions
 }
 
 /// <summary>FrontdoorCustomDomainStatus defines the observed state of FrontdoorCustomDomain.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 public partial class V1beta1FrontdoorCustomDomainStatus
 {
     [JsonPropertyName("atProvider")]
@@ -1274,9 +1336,13 @@ public partial class V1beta1FrontdoorCustomDomainStatus
     public long? ObservedGeneration { get; set; }
 }
 
-/// <summary>FrontdoorCustomDomain is the Schema for the FrontdoorCustomDomains API. Manages a Front Door (standard/premium) Custom Domain.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>
+/// FrontdoorCustomDomain is the Schema for the FrontdoorCustomDomains API. Manages a Front Door (standard/premium) Custom Domain.
+/// Deprecated: This API version (v1beta1) has been deprecated in release v3.0.0.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+[global::System.Obsolete("v1beta1 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta2. Deprecated since v3.0.0.")]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1FrontdoorCustomDomain : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1FrontdoorCustomDomainSpec>, IStatus<V1beta1FrontdoorCustomDomainStatus?>
 {

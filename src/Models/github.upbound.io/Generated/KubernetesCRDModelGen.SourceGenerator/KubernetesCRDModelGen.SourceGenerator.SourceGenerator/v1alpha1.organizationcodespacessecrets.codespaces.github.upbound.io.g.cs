@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.codespaces.github.upbound.io;
 /// <summary>OrganizationCodespacesSecret is the Schema for the OrganizationCodespacesSecrets API. Creates and manages an Codespaces Secret within a GitHub organization</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1OrganizationCodespacesSecretList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1OrganizationCodespacesSecret>
@@ -46,7 +46,7 @@ public partial class V1alpha1OrganizationCodespacesSecretList : IKubernetesObjec
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationCodespacesSecretSpecDeletionPolicyEnum>))]
 public enum V1alpha1OrganizationCodespacesSecretSpecDeletionPolicyEnum
 {
@@ -60,7 +60,7 @@ public enum V1alpha1OrganizationCodespacesSecretSpecDeletionPolicyEnum
 /// Encrypted value of the secret using the GitHub public key in Base64 format.
 /// Encrypted value of the secret using the GitHub public key in Base64 format.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretSpecForProviderEncryptedValueSecretRef
 {
@@ -81,7 +81,7 @@ public partial class V1alpha1OrganizationCodespacesSecretSpecForProviderEncrypte
 /// Plaintext value of the secret to be encrypted
 /// Plaintext value of the secret to be encrypted.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretSpecForProviderPlaintextValueSecretRef
 {
@@ -98,7 +98,7 @@ public partial class V1alpha1OrganizationCodespacesSecretSpecForProviderPlaintex
     public required string Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretSpecForProvider
 {
@@ -142,7 +142,7 @@ public partial class V1alpha1OrganizationCodespacesSecretSpecForProvider
 /// Encrypted value of the secret using the GitHub public key in Base64 format.
 /// Encrypted value of the secret using the GitHub public key in Base64 format.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretSpecInitProviderEncryptedValueSecretRef
 {
@@ -163,7 +163,7 @@ public partial class V1alpha1OrganizationCodespacesSecretSpecInitProviderEncrypt
 /// Plaintext value of the secret to be encrypted
 /// Plaintext value of the secret to be encrypted.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretSpecInitProviderPlaintextValueSecretRef
 {
@@ -192,7 +192,7 @@ public partial class V1alpha1OrganizationCodespacesSecretSpecInitProviderPlainte
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretSpecInitProvider
 {
@@ -236,7 +236,7 @@ public partial class V1alpha1OrganizationCodespacesSecretSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationCodespacesSecretSpecManagementPoliciesEnum>))]
 public enum V1alpha1OrganizationCodespacesSecretSpecManagementPoliciesEnum
 {
@@ -260,7 +260,7 @@ public enum V1alpha1OrganizationCodespacesSecretSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationCodespacesSecretSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1alpha1OrganizationCodespacesSecretSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -276,7 +276,7 @@ public enum V1alpha1OrganizationCodespacesSecretSpecProviderConfigRefPolicyResol
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationCodespacesSecretSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1alpha1OrganizationCodespacesSecretSpecProviderConfigRefPolicyResolveEnum
 {
@@ -287,7 +287,7 @@ public enum V1alpha1OrganizationCodespacesSecretSpecProviderConfigRefPolicyResol
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretSpecProviderConfigRefPolicy
 {
@@ -315,7 +315,7 @@ public partial class V1alpha1OrganizationCodespacesSecretSpecProviderConfigRefPo
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretSpecProviderConfigRef
 {
@@ -334,7 +334,7 @@ public partial class V1alpha1OrganizationCodespacesSecretSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretSpecWriteConnectionSecretToRef
 {
@@ -348,7 +348,7 @@ public partial class V1alpha1OrganizationCodespacesSecretSpecWriteConnectionSecr
 }
 
 /// <summary>OrganizationCodespacesSecretSpec defines the desired state of OrganizationCodespacesSecret</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretSpec
 {
@@ -415,7 +415,7 @@ public partial class V1alpha1OrganizationCodespacesSecretSpec
     public V1alpha1OrganizationCodespacesSecretSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretStatusAtProvider
 {
@@ -459,7 +459,7 @@ public partial class V1alpha1OrganizationCodespacesSecretStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretStatusConditions
 {
@@ -502,7 +502,7 @@ public partial class V1alpha1OrganizationCodespacesSecretStatusConditions
 }
 
 /// <summary>OrganizationCodespacesSecretStatus defines the observed state of OrganizationCodespacesSecret.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationCodespacesSecretStatus
 {
@@ -532,7 +532,7 @@ public partial class V1alpha1OrganizationCodespacesSecretStatus
 }
 
 /// <summary>OrganizationCodespacesSecret is the Schema for the OrganizationCodespacesSecrets API. Creates and manages an Codespaces Secret within a GitHub organization</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1OrganizationCodespacesSecret : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1OrganizationCodespacesSecretSpec>, IStatus<V1alpha1OrganizationCodespacesSecretStatus?>

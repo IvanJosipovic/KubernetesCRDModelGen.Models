@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: services.signalrservice.azure.m.upbound.io
 spec:
   group: signalrservice.azure.m.upbound.io
@@ -64,7 +64,7 @@ spec:
                     description: Specifies if Connectivity Logs are enabled or not. Defaults to false.
                     type: boolean
                   cors:
-                    description: A cors block as documented below.
+                    description: A cors block as defined below.
                     items:
                       properties:
                         allowedOrigins:
@@ -210,7 +210,7 @@ spec:
                     description: Specifies the service mode. Possible values are Classic, Default and Serverless. Defaults to Default.
                     type: string
                   sku:
-                    description: A sku block as documented below.
+                    description: A sku block as defined below.
                     properties:
                       capacity:
                         description: Specifies the number of units associated with this SignalR service. Valid values are 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300, 400, 500, 600, 700, 800, 900 and 1000.
@@ -229,7 +229,7 @@ spec:
                     description: Whether to request client certificate during TLS handshake? Defaults to false.
                     type: boolean
                   upstreamEndpoint:
-                    description: An upstream_endpoint block as documented below. Using this block requires the SignalR service to be Serverless. When creating multiple blocks they will be processed in the order they are defined in.
+                    description: An upstream_endpoint block as defined below. Using this block requires the SignalR service to be Serverless. When creating multiple blocks they will be processed in the order they are defined in.
                     items:
                       properties:
                         categoryPattern:
@@ -276,7 +276,7 @@ spec:
                     description: Specifies if Connectivity Logs are enabled or not. Defaults to false.
                     type: boolean
                   cors:
-                    description: A cors block as documented below.
+                    description: A cors block as defined below.
                     items:
                       properties:
                         allowedOrigins:
@@ -340,7 +340,7 @@ spec:
                     description: Specifies the service mode. Possible values are Classic, Default and Serverless. Defaults to Default.
                     type: string
                   sku:
-                    description: A sku block as documented below.
+                    description: A sku block as defined below.
                     properties:
                       capacity:
                         description: Specifies the number of units associated with this SignalR service. Valid values are 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300, 400, 500, 600, 700, 800, 900 and 1000.
@@ -359,7 +359,7 @@ spec:
                     description: Whether to request client certificate during TLS handshake? Defaults to false.
                     type: boolean
                   upstreamEndpoint:
-                    description: An upstream_endpoint block as documented below. Using this block requires the SignalR service to be Serverless. When creating multiple blocks they will be processed in the order they are defined in.
+                    description: An upstream_endpoint block as defined below. Using this block requires the SignalR service to be Serverless. When creating multiple blocks they will be processed in the order they are defined in.
                     items:
                       properties:
                         categoryPattern:
@@ -461,7 +461,7 @@ spec:
                     description: Specifies if Connectivity Logs are enabled or not. Defaults to false.
                     type: boolean
                   cors:
-                    description: A cors block as documented below.
+                    description: A cors block as defined below.
                     items:
                       properties:
                         allowedOrigins:
@@ -549,7 +549,7 @@ spec:
                     description: Specifies the service mode. Possible values are Classic, Default and Serverless. Defaults to Default.
                     type: string
                   sku:
-                    description: A sku block as documented below.
+                    description: A sku block as defined below.
                     properties:
                       capacity:
                         description: Specifies the number of units associated with this SignalR service. Valid values are 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300, 400, 500, 600, 700, 800, 900 and 1000.
@@ -568,7 +568,7 @@ spec:
                     description: Whether to request client certificate during TLS handshake? Defaults to false.
                     type: boolean
                   upstreamEndpoint:
-                    description: An upstream_endpoint block as documented below. Using this block requires the SignalR service to be Serverless. When creating multiple blocks they will be processed in the order they are defined in.
+                    description: An upstream_endpoint block as defined below. Using this block requires the SignalR service to be Serverless. When creating multiple blocks they will be processed in the order they are defined in.
                     items:
                       properties:
                         categoryPattern:

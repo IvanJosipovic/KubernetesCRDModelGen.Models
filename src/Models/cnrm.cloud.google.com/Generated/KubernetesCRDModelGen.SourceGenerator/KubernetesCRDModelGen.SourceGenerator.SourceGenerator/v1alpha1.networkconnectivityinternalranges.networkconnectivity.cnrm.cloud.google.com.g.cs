@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.networkconnectivity.cnrm.cloud.google.com;
 /// <summary>NetworkConnectivityInternalRange is the Schema for the NetworkConnectivityInternalRange API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1NetworkConnectivityInternalRangeList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1NetworkConnectivityInternalRange>
@@ -37,8 +37,22 @@ public partial class V1alpha1NetworkConnectivityInternalRangeList : IKubernetesO
     public required IList<V1alpha1NetworkConnectivityInternalRange> Items { get; set; }
 }
 
+/// <summary>Optional. Range auto-allocation options, may be set only when auto-allocation is selected by not setting ip_cidr_range (and setting prefix_length).</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1NetworkConnectivityInternalRangeSpecAllocationOptions
+{
+    /// <summary>Optional. Allocation strategy. Not setting this field when the allocation is requested means an implementation defined strategy is used.</summary>
+    [JsonPropertyName("allocationStrategy")]
+    public string? AllocationStrategy { get; set; }
+
+    /// <summary>Optional. This field must be set only when allocation_strategy is set to RANDOM_FIRST_N_AVAILABLE. The value should be the maximum expected parallelism of range creation requests issued to the same space of peered networks.</summary>
+    [JsonPropertyName("firstAvailableRangesLookupSize")]
+    public int? FirstAvailableRangesLookupSize { get; set; }
+}
+
 /// <summary>Optional. Must be present if usage is set to FOR_MIGRATION. This field is for internal use.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1NetworkConnectivityInternalRangeSpecMigration
 {
@@ -46,31 +60,31 @@ public partial class V1alpha1NetworkConnectivityInternalRangeSpecMigration
     [JsonPropertyName("source")]
     public string? Source { get; set; }
 
-    /// <summary>Immutable. Resource path of the target resource. The target project can be different, as in the cases when migrating to peer networks. The resource For example: /projects/{project}/regions/{region}/subnetworks/{subnet}</summary>
+    /// <summary>Immutable. Resource path of the target resource. The target project can be different, as in the cases when migrating to peer networks. For example: /projects/{project}/regions/{region}/subnetworks/{subnet}</summary>
     [JsonPropertyName("target")]
     public string? Target { get; set; }
 }
 
 /// <summary>The network in which to reserve the internal range. The network cannot be deleted if there are any reserved internal ranges referring to it. Legacy networks are not supported. For example: https://www.googleapis.com/compute/v1/projects/{project}/locations/global/networks/{network} projects/{project}/locations/global/networks/{network} {network}</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1NetworkConnectivityInternalRangeSpecNetworkRef
 {
-    /// <summary>A reference to an externally-managed Compute Network resource. Should be in the format `projects/{{projectID}}/global/networks/{{network}}`.</summary>
+    /// <summary>A reference to an externally managed ComputeNetwork resource. Should be in the format &quot;projects/{{projectID}}/global/networks/{{networkID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `name` field of a `ComputeNetwork` resource.</summary>
+    /// <summary>The name of a ComputeNetwork resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `namespace` field of a `ComputeNetwork` resource.</summary>
+    /// <summary>The namespace of a ComputeNetwork resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Required. The host project of the application.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1NetworkConnectivityInternalRangeSpecProjectRef
 {
@@ -92,10 +106,14 @@ public partial class V1alpha1NetworkConnectivityInternalRangeSpecProjectRef
 }
 
 /// <summary>NetworkConnectivityInternalRangeSpec defines the desired state of NetworkConnectivityInternalRange</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1NetworkConnectivityInternalRangeSpec
 {
+    /// <summary>Optional. Range auto-allocation options, may be set only when auto-allocation is selected by not setting ip_cidr_range (and setting prefix_length).</summary>
+    [JsonPropertyName("allocationOptions")]
+    public V1alpha1NetworkConnectivityInternalRangeSpecAllocationOptions? AllocationOptions { get; set; }
+
     /// <summary>A description of this resource.</summary>
     [JsonPropertyName("description")]
     public string? Description { get; set; }
@@ -149,7 +167,7 @@ public partial class V1alpha1NetworkConnectivityInternalRangeSpec
     public string? Usage { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1NetworkConnectivityInternalRangeStatusConditions
 {
@@ -175,7 +193,7 @@ public partial class V1alpha1NetworkConnectivityInternalRangeStatusConditions
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1NetworkConnectivityInternalRangeStatusObservedState
 {
@@ -193,7 +211,7 @@ public partial class V1alpha1NetworkConnectivityInternalRangeStatusObservedState
 }
 
 /// <summary>NetworkConnectivityInternalRangeStatus defines the config connector machine state of NetworkConnectivityInternalRange</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1NetworkConnectivityInternalRangeStatus
 {
@@ -215,7 +233,7 @@ public partial class V1alpha1NetworkConnectivityInternalRangeStatus
 }
 
 /// <summary>NetworkConnectivityInternalRange is the Schema for the NetworkConnectivityInternalRange API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1NetworkConnectivityInternalRange : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1NetworkConnectivityInternalRangeSpec>, IStatus<V1alpha1NetworkConnectivityInternalRangeStatus?>

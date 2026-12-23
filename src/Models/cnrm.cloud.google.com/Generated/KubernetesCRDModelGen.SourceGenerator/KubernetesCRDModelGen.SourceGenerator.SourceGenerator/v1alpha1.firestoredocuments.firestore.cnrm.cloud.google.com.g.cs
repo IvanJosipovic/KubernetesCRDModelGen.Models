@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.firestore.cnrm.cloud.google.com;
 /// <summary>FirestoreDocument is the Schema for the FirestoreDocument API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1FirestoreDocumentList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1FirestoreDocument>
@@ -37,11 +37,37 @@ public partial class V1alpha1FirestoreDocumentList : IKubernetesObject<V1ListMet
     public required IList<V1alpha1FirestoreDocument> Items { get; set; }
 }
 
+/// <summary>DatabaseRef references the FirestoreDatabase in which to create the document.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1FirestoreDocumentSpecDatabaseRef
+{
+    /// <summary>A reference to an externally managed Firestore database resource. Should be in the format &quot;projects/{{projectID}}/databases/{{databaseID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a FirestoreDatabase resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a FirestoreDatabase resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
 /// <summary>FirestoreDocumentSpec defines the desired state of FirestoreDocument</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirestoreDocumentSpec
 {
+    /// <summary>Collection is the identity of the firestore collection in which to create the document.</summary>
+    [JsonPropertyName("collection")]
+    public string? Collection { get; set; }
+
+    /// <summary>DatabaseRef references the FirestoreDatabase in which to create the document.</summary>
+    [JsonPropertyName("databaseRef")]
+    public required V1alpha1FirestoreDocumentSpecDatabaseRef DatabaseRef { get; set; }
+
     /// <summary>Fields holds the field values; values follow JSON typing conventions.</summary>
     [JsonPropertyName("fields")]
     public IDictionary<string, JsonNode>? Fields { get; set; }
@@ -51,7 +77,7 @@ public partial class V1alpha1FirestoreDocumentSpec
     public string? ResourceID { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirestoreDocumentStatusConditions
 {
@@ -77,7 +103,7 @@ public partial class V1alpha1FirestoreDocumentStatusConditions
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirestoreDocumentStatusObservedState
 {
@@ -103,7 +129,7 @@ public partial class V1alpha1FirestoreDocumentStatusObservedState
 }
 
 /// <summary>FirestoreDocumentStatus defines the config connector machine state of FirestoreDocument</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirestoreDocumentStatus
 {
@@ -125,7 +151,7 @@ public partial class V1alpha1FirestoreDocumentStatus
 }
 
 /// <summary>FirestoreDocument is the Schema for the FirestoreDocument API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1FirestoreDocument : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1FirestoreDocumentSpec>, IStatus<V1alpha1FirestoreDocumentStatus?>

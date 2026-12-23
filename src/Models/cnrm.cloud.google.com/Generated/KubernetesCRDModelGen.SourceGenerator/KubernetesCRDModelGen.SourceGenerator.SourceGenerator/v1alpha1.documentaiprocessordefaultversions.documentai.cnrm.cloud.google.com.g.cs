@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.documentai.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>DocumentAIProcessorDefaultVersion is the Schema for the DocumentAIProcessorDefaultVersion API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DocumentAIProcessorDefaultVersionList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1DocumentAIProcessorDefaultVersion>
@@ -36,7 +37,7 @@ public partial class V1alpha1DocumentAIProcessorDefaultVersionList : IKubernetes
     public required IList<V1alpha1DocumentAIProcessorDefaultVersion> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DocumentAIProcessorDefaultVersionSpec
 {
@@ -44,15 +45,12 @@ public partial class V1alpha1DocumentAIProcessorDefaultVersionSpec
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
 
-    /// <summary>
-    /// Immutable. The version to set. Using &apos;stable&apos; or &apos;rc&apos; will cause the API to return the latest version in that release channel.
-    /// Apply &apos;lifecycle.ignore_changes&apos; to the &apos;version&apos; field to suppress this diff.
-    /// </summary>
+    /// <summary>Immutable. The version to set. Using &apos;stable&apos; or &apos;rc&apos; will cause the API to return the latest version in that release channel. Apply &apos;lifecycle.ignore_changes&apos; to the &apos;version&apos; field to suppress this diff.</summary>
     [JsonPropertyName("version")]
     public required string Version { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DocumentAIProcessorDefaultVersionStatusConditions
 {
@@ -77,7 +75,7 @@ public partial class V1alpha1DocumentAIProcessorDefaultVersionStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DocumentAIProcessorDefaultVersionStatus
 {
@@ -87,10 +85,11 @@ public partial class V1alpha1DocumentAIProcessorDefaultVersionStatus
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>DocumentAIProcessorDefaultVersion is the Schema for the DocumentAIProcessorDefaultVersion API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DocumentAIProcessorDefaultVersion : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1DocumentAIProcessorDefaultVersionSpec>, IStatus<V1alpha1DocumentAIProcessorDefaultVersionStatus?>

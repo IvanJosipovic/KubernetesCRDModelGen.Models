@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: webapplicationfirewallpolicies.network.azure.m.upbound.io
 spec:
   group: network.azure.m.upbound.io
@@ -211,7 +211,7 @@ spec:
                         description: Describes if the policy is in enabled state or disabled state. Defaults to true.
                         type: boolean
                       fileUploadEnforcement:
-                        description: '- Whether the firewall should block a request with upload size greater then file_upload_limit_in_mb.'
+                        description: '- Whether the firewall should block a request with upload size greater then file_upload_limit_in_mb. Defaults to true.'
                         type: boolean
                       fileUploadLimitInMb:
                         description: The File Upload Limit in MB. Accepted values are in the range 1 to 4000. Defaults to 100.
@@ -518,7 +518,7 @@ spec:
                         description: Describes if the policy is in enabled state or disabled state. Defaults to true.
                         type: boolean
                       fileUploadEnforcement:
-                        description: '- Whether the firewall should block a request with upload size greater then file_upload_limit_in_mb.'
+                        description: '- Whether the firewall should block a request with upload size greater then file_upload_limit_in_mb. Defaults to true.'
                         type: boolean
                       fileUploadLimitInMb:
                         description: The File Upload Limit in MB. Accepted values are in the range 1 to 4000. Defaults to 100.
@@ -811,7 +811,7 @@ spec:
                         description: Describes if the policy is in enabled state or disabled state. Defaults to true.
                         type: boolean
                       fileUploadEnforcement:
-                        description: '- Whether the firewall should block a request with upload size greater then file_upload_limit_in_mb.'
+                        description: '- Whether the firewall should block a request with upload size greater then file_upload_limit_in_mb. Defaults to true.'
                         type: boolean
                       fileUploadLimitInMb:
                         description: The File Upload Limit in MB. Accepted values are in the range 1 to 4000. Defaults to 100.

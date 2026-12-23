@@ -160,6 +160,11 @@ spec:
                               items:
                                 type: string
                               type: array
+                            dependsOn:
+                              description: Names of the containers that must start before this container.
+                              items:
+                                type: string
+                              type: array
                             env:
                               description: List of environment variables to set in the container.
                               items:
@@ -194,7 +199,7 @@ spec:
                                               - external
                                             properties:
                                               external:
-                                                description: A reference to an externally managed SecretManagerSecret resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/secrets/{{secretID}}".
+                                                description: A reference to an externally managed SecretManagerSecret resource. Should be in the format "projects/{{projectID}}/secrets/{{secretID}}".
                                                 type: string
                                               name:
                                                 description: The name of a SecretManagerSecret resource.
@@ -221,7 +226,7 @@ spec:
                                               - external
                                             properties:
                                               external:
-                                                description: A reference to an externally managed SecretManagerSecretVersion resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/secretversions/{{secretversionID}}".
+                                                description: A reference to an externally managed SecretManagerSecretVersion resource. Should be in the format "projects/{{projectID}}/secrets/{{secretID}}/versions/{{versionID}}".
                                                 type: string
                                               name:
                                                 description: The name of a SecretManagerSecretVersion resource.
@@ -262,6 +267,10 @@ spec:
                                     path:
                                       description: Optional. Path to access on the HTTP server. Defaults to '/'.
                                       type: string
+                                    port:
+                                      description: Optional. Port number to access on the container. Must be in the range 1 to 65535. If not specified, defaults to the exposed port of the container, which is the value of container.ports[0].containerPort.
+                                      format: int32
+                                      type: integer
                                   type: object
                                 initialDelaySeconds:
                                   description: Optional. Number of seconds after the container has started before the probe is initiated. Defaults to 0 seconds. Minimum value is 0. Maximum value for liveness probe is 3600. Maximum value for startup probe is 240.
@@ -348,6 +357,10 @@ spec:
                                     path:
                                       description: Optional. Path to access on the HTTP server. Defaults to '/'.
                                       type: string
+                                    port:
+                                      description: Optional. Port number to access on the container. Must be in the range 1 to 65535. If not specified, defaults to the exposed port of the container, which is the value of container.ports[0].containerPort.
+                                      format: int32
+                                      type: integer
                                   type: object
                                 initialDelaySeconds:
                                   description: Optional. Number of seconds after the container has started before the probe is initiated. Defaults to 0 seconds. Minimum value is 0. Maximum value for liveness probe is 3600. Maximum value for startup probe is 240.
@@ -405,13 +418,13 @@ spec:
                           - external
                         properties:
                           external:
-                            description: A reference to an externally managed KMSCryptoKey. Should be in the format `projects/[kms_project_id]/locations/[region]/keyRings/[key_ring_id]/cryptoKeys/[key]`.
+                            description: A reference to an externally managed KMSCryptoKey resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}".
                             type: string
                           name:
-                            description: The `name` of a `KMSCryptoKey` resource.
+                            description: The name of a KMSCryptoKey resource.
                             type: string
                           namespace:
-                            description: The `namespace` of a `KMSCryptoKey` resource.
+                            description: The namespace of a KMSCryptoKey resource.
                             type: string
                         type: object
                       executionEnvironment:
@@ -498,9 +511,61 @@ spec:
                                   description: 'Limit on the storage usable by this EmptyDir volume. The size limit is also applicable for memory medium. The maximum usage on memory medium EmptyDir would be the minimum value between the SizeLimit specified here and the sum of memory limits of all containers. The default is nil which means that the limit is undefined. More info: https://cloud.google.com/run/docs/configuring/in-memory-volumes#configure-volume. Info in Kubernetes: https://kubernetes.io/docs/concepts/storage/volumes/#emptydir'
                                   type: string
                               type: object
+                            gcs:
+                              description: Persistent storage backed by a Google Cloud Storage bucket.
+                              properties:
+                                bucketRef:
+                                  description: Cloud Storage Bucket name.
+                                  oneOf:
+                                  - not:
+                                      required:
+                                      - external
+                                    required:
+                                    - name
+                                  - not:
+                                      anyOf:
+                                      - required:
+                                        - name
+                                      - required:
+                                        - namespace
+                                    required:
+                                    - external
+                                  properties:
+                                    external:
+                                      description: A reference to an externally managed StorageBucket resource. Should be in the format "projects/{{projectID}}/buckets/{{bucketID}}".
+                                      type: string
+                                    name:
+                                      description: The name of a StorageBucket resource.
+                                      type: string
+                                    namespace:
+                                      description: The namespace of a StorageBucket resource.
+                                      type: string
+                                  type: object
+                                mountOptions:
+                                  description: A list of additional flags to pass to the gcsfuse CLI. Options should be specified without the leading "--".
+                                  items:
+                                    type: string
+                                  type: array
+                                readOnly:
+                                  description: If true, the volume will be mounted as read only for all mounts.
+                                  type: boolean
+                              type: object
                             name:
                               description: Required. Volume's name.
                               type: string
+                            nfs:
+                              description: For Nfs Volumes, contains the path to the nfs Volume
+                              properties:
+                                path:
+                                  description: Path that is exported by the NFS server.
+                                  type: string
+                                readOnly:
+                                  description: If true, the volume will be mounted as read only for all mounts.
+                                  type: boolean
+                                server:
+                                  description: Hostname or IP address of the NFS server
+                                  type: string
+                              type: object
                             secret:
                               description: Secret represents a secret that should populate this volume.
                               properties:
@@ -568,7 +633,7 @@ spec:
                                           - external
                                         properties:
                                           external:
-                                            description: A reference to an externally managed SecretManagerSecretVersion resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/secretversions/{{secretversionID}}".
+                                            description: A reference to an externally managed SecretManagerSecretVersion resource. Should be in the format "projects/{{projectID}}/secrets/{{secretID}}/versions/{{versionID}}".
                                             type: string
                                           name:
                                             description: The name of a SecretManagerSecretVersion resource.
@@ -597,7 +662,7 @@ spec:
                                     - external
                                   properties:
                                     external:
-                                      description: A reference to an externally managed SecretManagerSecret resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/secrets/{{secretID}}".
+                                      description: A reference to an externally managed SecretManagerSecret resource. Should be in the format "projects/{{projectID}}/secrets/{{secretID}}".
                                       type: string
                                     name:
                                       description: The name of a SecretManagerSecret resource.
@@ -664,13 +729,13 @@ spec:
                                     - external
                                   properties:
                                     external:
-                                      description: A reference to an externally-managed Compute Network resource. Should be in the format `projects/{{projectID}}/global/networks/{{network}}`.
+                                      description: A reference to an externally managed ComputeNetwork resource. Should be in the format "projects/{{projectID}}/global/networks/{{networkID}}".
                                       type: string
                                     name:
-                                      description: The `name` field of a `ComputeNetwork` resource.
+                                      description: The name of a ComputeNetwork resource.
                                       type: string
                                     namespace:
-                                      description: The `namespace` field of a `ComputeNetwork` resource.
+                                      description: The namespace of a ComputeNetwork resource.
                                       type: string
                                   type: object
                                 subnetworkRef:
@@ -691,13 +756,13 @@ spec:
                                     - external
                                   properties:
                                     external:
-                                      description: The ComputeSubnetwork selflink of form "projects/{{project}}/regions/{{region}}/subnetworks/{{name}}", when not managed by Config Connector.
+                                      description: A reference to an externally managed ComputeSubnetwork resource. Should be in the format "projects/{{projectID}}/regions/{{region}}/subnetworks/{{subnetworkID}}".
                                       type: string
                                     name:
-                                      description: The `name` field of a `ComputeSubnetwork` resource.
+                                      description: The name of a ComputeSubnetwork resource.
                                       type: string
                                     namespace:
-                                      description: The `namespace` field of a `ComputeSubnetwork` resource.
+                                      description: The namespace of a ComputeSubnetwork resource.
                                       type: string
                                   type: object
                                 tags:

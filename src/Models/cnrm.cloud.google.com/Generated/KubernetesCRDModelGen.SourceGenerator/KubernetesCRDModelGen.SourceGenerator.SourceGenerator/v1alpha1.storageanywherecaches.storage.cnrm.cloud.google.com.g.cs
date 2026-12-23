@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.storage.cnrm.cloud.google.com;
 /// <summary>StorageAnywhereCache is the Schema for the StorageAnywhereCache API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1StorageAnywhereCacheList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1StorageAnywhereCache>
@@ -37,8 +37,8 @@ public partial class V1alpha1StorageAnywhereCacheList : IKubernetesObject<V1List
     public required IList<V1alpha1StorageAnywhereCache> Items { get; set; }
 }
 
-/// <summary>Cache admission policy. Valid values include: `admit-on-first-miss` and `admit-on-second-miss`. Defaults to `admit-on-first-miss`.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Cache admission policy. Valid values include: `admit-on-first-miss` and `admit-on-second-miss`. Defaults to `admit-on-first-miss`. Note: `admit-on-second-miss` is deprecated; the Cloud Storage API treats `admit-on-second-miss` as `admit-on-first-miss`.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1StorageAnywhereCacheSpecAdmissionPolicyEnum>))]
 public enum V1alpha1StorageAnywhereCacheSpecAdmissionPolicyEnum
 {
@@ -49,11 +49,11 @@ public enum V1alpha1StorageAnywhereCacheSpecAdmissionPolicyEnum
 }
 
 /// <summary>Immutable. The reference to bucket where cache needs to be created.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1StorageAnywhereCacheSpecBucketRef
 {
-    /// <summary>A reference to an externally-managed StorageBucket resource.</summary>
+    /// <summary>A reference to an externally managed StorageBucket resource. Should be in the format &quot;projects/{{projectID}}/buckets/{{bucketID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -66,8 +66,8 @@ public partial class V1alpha1StorageAnywhereCacheSpecBucketRef
     public string? Namespace { get; set; }
 }
 
-/// <summary>The desired state of the cache. Possible values include &quot;running&quot;, &quot;disabled&quot;, and &quot;paused&quot;. If not specified, the default value is &quot;running&quot;. This field controls the runtime behavior of the cache. Please note that changes to the `desiredState` are prioritized over any other updates. For instance, if both the `desiredState` and `ttl` are updated simultaneously, the state would be updated first, followed by `ttl`.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>The desired state of the cache. Possible values include &quot;running&quot;, &quot;disabled&quot;, and &quot;paused&quot;. If not specified, the default value is &quot;running&quot;. This field controls the runtime behavior of the cache. Note: &quot;paused&quot; is deprecated because cache pause is no longer supported by the Cloud Storage API; setting desiredState to &quot;paused&quot; will result in a Ready condition error. Please note that changes to the `desiredState` are prioritized over any other updates. For instance, if both the `desiredState` and `ttl` are updated simultaneously, the state would be updated first, followed by `ttl`.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1StorageAnywhereCacheSpecDesiredStateEnum>))]
 public enum V1alpha1StorageAnywhereCacheSpecDesiredStateEnum
 {
@@ -80,11 +80,11 @@ public enum V1alpha1StorageAnywhereCacheSpecDesiredStateEnum
 }
 
 /// <summary>StorageAnywhereCacheSpec defines the desired state of StorageAnywhereCache</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1StorageAnywhereCacheSpec
 {
-    /// <summary>Cache admission policy. Valid values include: `admit-on-first-miss` and `admit-on-second-miss`. Defaults to `admit-on-first-miss`.</summary>
+    /// <summary>Cache admission policy. Valid values include: `admit-on-first-miss` and `admit-on-second-miss`. Defaults to `admit-on-first-miss`. Note: `admit-on-second-miss` is deprecated; the Cloud Storage API treats `admit-on-second-miss` as `admit-on-first-miss`.</summary>
     [JsonPropertyName("admissionPolicy")]
     public V1alpha1StorageAnywhereCacheSpecAdmissionPolicyEnum? AdmissionPolicy { get; set; }
 
@@ -92,7 +92,7 @@ public partial class V1alpha1StorageAnywhereCacheSpec
     [JsonPropertyName("bucketRef")]
     public required V1alpha1StorageAnywhereCacheSpecBucketRef BucketRef { get; set; }
 
-    /// <summary>The desired state of the cache. Possible values include &quot;running&quot;, &quot;disabled&quot;, and &quot;paused&quot;. If not specified, the default value is &quot;running&quot;. This field controls the runtime behavior of the cache. Please note that changes to the `desiredState` are prioritized over any other updates. For instance, if both the `desiredState` and `ttl` are updated simultaneously, the state would be updated first, followed by `ttl`.</summary>
+    /// <summary>The desired state of the cache. Possible values include &quot;running&quot;, &quot;disabled&quot;, and &quot;paused&quot;. If not specified, the default value is &quot;running&quot;. This field controls the runtime behavior of the cache. Note: &quot;paused&quot; is deprecated because cache pause is no longer supported by the Cloud Storage API; setting desiredState to &quot;paused&quot; will result in a Ready condition error. Please note that changes to the `desiredState` are prioritized over any other updates. For instance, if both the `desiredState` and `ttl` are updated simultaneously, the state would be updated first, followed by `ttl`.</summary>
     [JsonPropertyName("desiredState")]
     public V1alpha1StorageAnywhereCacheSpecDesiredStateEnum? DesiredState { get; set; }
 
@@ -109,7 +109,7 @@ public partial class V1alpha1StorageAnywhereCacheSpec
     public required string Zone { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1StorageAnywhereCacheStatusConditions
 {
@@ -135,7 +135,7 @@ public partial class V1alpha1StorageAnywhereCacheStatusConditions
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1StorageAnywhereCacheStatusObservedState
 {
@@ -143,7 +143,7 @@ public partial class V1alpha1StorageAnywhereCacheStatusObservedState
     [JsonPropertyName("createTime")]
     public string? CreateTime { get; set; }
 
-    /// <summary>Output only. True if there is an active update operation against this cache instance. Subsequential update requests will be rejected if this field is true. Output only.</summary>
+    /// <summary>Output only. True if there is an active update operation against this cache instance. Subsequent update requests will be rejected if this field is true. Output only.</summary>
     [JsonPropertyName("pendingUpdate")]
     public bool? PendingUpdate { get; set; }
 
@@ -157,7 +157,7 @@ public partial class V1alpha1StorageAnywhereCacheStatusObservedState
 }
 
 /// <summary>StorageAnywhereCacheStatus defines the config connector machine state of StorageAnywhereCache</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1StorageAnywhereCacheStatus
 {
@@ -179,7 +179,7 @@ public partial class V1alpha1StorageAnywhereCacheStatus
 }
 
 /// <summary>StorageAnywhereCache is the Schema for the StorageAnywhereCache API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1StorageAnywhereCache : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1StorageAnywhereCacheSpec>, IStatus<V1alpha1StorageAnywhereCacheStatus?>

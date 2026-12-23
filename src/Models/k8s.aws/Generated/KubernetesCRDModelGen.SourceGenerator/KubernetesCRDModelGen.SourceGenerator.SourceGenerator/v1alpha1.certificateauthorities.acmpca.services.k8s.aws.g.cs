@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.acmpca.services.k8s.aws;
 /// <summary>CertificateAuthority is the Schema for the CertificateAuthorities API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1CertificateAuthorityList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1CertificateAuthority>
@@ -41,7 +41,7 @@ public partial class V1alpha1CertificateAuthorityList : IKubernetesObject<V1List
 /// Defines one or more purposes for which the key contained in the certificate
 /// can be used. Default value for each option is false.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigurationCsrExtensionsKeyUsage
 {
@@ -74,7 +74,7 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
 }
 
 /// <summary>Defines the X.500 relative distinguished name (RDN).</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigurationCsrExtensionsSubjectInformationAccessAccessLocationDirectoryNameCustomAttributes
 {
@@ -93,7 +93,7 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
 /// of relative distinguished names (RDNs). The RDNs are separated by commas
 /// in the certificate.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigurationCsrExtensionsSubjectInformationAccessAccessLocationDirectoryName
 {
@@ -148,7 +148,7 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
 /// defined in Subject Alternative Name (https://datatracker.ietf.org/doc/html/rfc5280)
 /// in RFC 5280.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigurationCsrExtensionsSubjectInformationAccessAccessLocationEdiPartyName
 {
@@ -164,7 +164,7 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
 /// and value. The OID must satisfy the regular expression shown below. For more
 /// information, see NIST&apos;s definition of Object Identifier (OID) (https://csrc.nist.gov/glossary/term/Object_Identifier).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigurationCsrExtensionsSubjectInformationAccessAccessLocationOtherName
 {
@@ -180,7 +180,7 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
 /// Only one of the following naming options should be provided. Providing more
 /// than one option results in an InvalidArgsException error.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigurationCsrExtensionsSubjectInformationAccessAccessLocation
 {
@@ -231,7 +231,7 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
 /// Describes the type and format of extension access. Only one of CustomObjectIdentifier
 /// or AccessMethodType may be provided. Providing both results in InvalidArgsException.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigurationCsrExtensionsSubjectInformationAccessAccessMethod
 {
@@ -246,7 +246,7 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
 /// Provides access information used by the authorityInfoAccess and subjectInfoAccess
 /// extensions described in RFC 5280 (https://datatracker.ietf.org/doc/html/rfc5280).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigurationCsrExtensionsSubjectInformationAccess
 {
@@ -270,7 +270,7 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
 /// Describes the certificate extensions to be added to the certificate signing
 /// request (CSR).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigurationCsrExtensions
 {
@@ -286,7 +286,7 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
 }
 
 /// <summary>Defines the X.500 relative distinguished name (RDN).</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigurationSubjectCustomAttributes
 {
@@ -305,7 +305,7 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
 /// of relative distinguished names (RDNs). The RDNs are separated by commas
 /// in the certificate.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigurationSubject
 {
@@ -358,8 +358,10 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
 /// <summary>
 /// Name and bit size of the private key algorithm, the name of the signing algorithm,
 /// and X.500 certificate subject information.
+/// 
+/// This field is required when creating an independent certificate authority and must be omitted when primaryCA or primaryCARef is set because a replica inherits its configuration from the primary CA.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfiguration
 {
@@ -386,6 +388,42 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
     /// </summary>
     [JsonPropertyName("subject")]
     public V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigurationSubject? Subject { get; set; }
+}
+
+/// <summary>
+/// AWSResourceReference provides all the values necessary to reference another
+/// k8s resource for finding the identifier(Id/ARN/Name)
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1CertificateAuthoritySpecPrimaryCARefFrom
+{
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>
+/// AWSResourceReferenceWrapper provides a wrapper around *AWSResourceReference
+/// type to provide more user friendly syntax for references using &apos;from&apos; field
+/// Ex:
+/// APIIDRef:
+/// 
+/// 	from:
+/// 	  name: my-api
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1CertificateAuthoritySpecPrimaryCARef
+{
+    /// <summary>
+    /// AWSResourceReference provides all the values necessary to reference another
+    /// k8s resource for finding the identifier(Id/ARN/Name)
+    /// </summary>
+    [JsonPropertyName("from")]
+    public V1alpha1CertificateAuthoritySpecPrimaryCARefFrom? From { get; set; }
 }
 
 /// <summary>
@@ -452,7 +490,7 @@ public partial class V1alpha1CertificateAuthoritySpecCertificateAuthorityConfigu
 /// For more information, see Planning a certificate revocation list (CRL) (https://docs.aws.amazon.com/privateca/latest/userguide/crl-planning.html)
 /// in the Amazon Web Services Private Certificate Authority User Guide
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecRevocationConfigurationCrlConfiguration
 {
@@ -479,7 +517,7 @@ public partial class V1alpha1CertificateAuthoritySpecRevocationConfigurationCrlC
 /// When you revoke a certificate, OCSP responses may take up to 60 minutes to
 /// reflect the new status.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecRevocationConfigurationOcspConfiguration
 {
@@ -515,7 +553,7 @@ public partial class V1alpha1CertificateAuthoritySpecRevocationConfigurationOcsp
 /// and CrlConfiguration (https://docs.aws.amazon.com/privateca/latest/APIReference/API_CrlConfiguration.html)
 /// types.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecRevocationConfiguration
 {
@@ -598,6 +636,21 @@ public partial class V1alpha1CertificateAuthoritySpecRevocationConfiguration
 }
 
 /// <summary>
+/// Specifies the Amazon Web Services service that can issue certificates from
+/// the new private CA. Specify this parameter when you set UsageMode to SERVICE_AFFILIATED.
+/// You can&apos;t change the service affiliation after you create the CA.
+/// 
+/// This field must be omitted when primaryCA or primaryCARef is set because a replica inherits its service affiliation from the primary CA.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1CertificateAuthoritySpecServiceAffiliation
+{
+    [JsonPropertyName("serviceAffiliationCode")]
+    public string? ServiceAffiliationCode { get; set; }
+}
+
+/// <summary>
 /// Tags are labels that you can use to identify and organize your private CAs.
 /// Each tag consists of a key and an optional value. You can associate up to
 /// 50 tags with a private CA. To add one or more tags to a private CA, call
@@ -605,7 +658,7 @@ public partial class V1alpha1CertificateAuthoritySpecRevocationConfiguration
 /// action. To remove a tag, call the UntagCertificateAuthority (https://docs.aws.amazon.com/privateca/latest/APIReference/API_UntagCertificateAuthority.html)
 /// action.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpecTags
 {
@@ -632,34 +685,68 @@ public partial class V1alpha1CertificateAuthoritySpecTags
 /// (https://docs.aws.amazon.com/privateca/latest/APIReference/API_ImportCertificateAuthorityCertificate.html)
 /// action to import the signed certificate into Certificate Manager (ACM).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthoritySpec
 {
     /// <summary>
     /// Name and bit size of the private key algorithm, the name of the signing algorithm,
     /// and X.500 certificate subject information.
+    /// 
+    /// This field is required when creating an independent certificate authority and must be omitted when primaryCA or primaryCARef is set because a replica inherits its configuration from the primary CA.
     /// </summary>
     [JsonPropertyName("certificateAuthorityConfiguration")]
-    public required V1alpha1CertificateAuthoritySpecCertificateAuthorityConfiguration CertificateAuthorityConfiguration { get; set; }
+    public V1alpha1CertificateAuthoritySpecCertificateAuthorityConfiguration? CertificateAuthorityConfiguration { get; set; }
 
     /// <summary>
-    /// Specifies a cryptographic key management compliance standard used for handling
-    /// CA keys.
+    /// Specifies a cryptographic key management compliance standard for handling
+    /// and protecting CA keys.
     /// 
     /// Default: FIPS_140_2_LEVEL_3_OR_HIGHER
     /// 
-    /// Some Amazon Web Services Regions do not support the default. When creating
-    /// a CA in these Regions, you must provide FIPS_140_2_LEVEL_2_OR_HIGHER as the
-    /// argument for KeyStorageSecurityStandard. Failure to do this results in an
-    /// InvalidArgsException with the message, &quot;A certificate authority cannot be
-    /// created in this region with the specified security standard.&quot;
+    /// Some Amazon Web Services Regions don&apos;t support the default value. When you
+    /// create a CA in these Regions, you must use CCPC_LEVEL_1_OR_HIGHER for the
+    /// KeyStorageSecurityStandard parameter. If you don&apos;t, the operation returns
+    /// an InvalidArgsException with this message: &quot;A certificate authority cannot
+    /// be created in this region with the specified security standard.&quot;
     /// 
-    /// For information about security standard support in various Regions, see Storage
-    /// and security compliance of Amazon Web Services Private CA private keys (https://docs.aws.amazon.com/privateca/latest/userguide/data-protection.html#private-keys).
+    /// For information about security standard support in different Amazon Web Services
+    /// Regions, see Storage and security compliance of Amazon Web Services Private
+    /// CA private keys (https://docs.aws.amazon.com/privateca/latest/userguide/data-protection.html#private-keys).
+    /// 
+    /// This field must be omitted when primaryCA or primaryCARef is set because a replica inherits its key storage security standard from the primary CA.
     /// </summary>
     [JsonPropertyName("keyStorageSecurityStandard")]
     public string? KeyStorageSecurityStandard { get; set; }
+
+    /// <summary>
+    /// The Amazon Resource Name (ARN) of the primary CA to replicate. This must
+    /// be of the form:
+    /// 
+    /// arn:aws:acm-pca:region:account:certificate-authority/a1b2c3d4-5678-90ab-cdef-EXAMPLE11111
+    /// 
+    /// Regex Pattern: `^arn:[\w+=/,.@-]+:acm-pca:[\w+=/,.@-]*:[0-9]*:[\w+=,.@-]+(/[\w+=,.@-]+)*$`
+    /// 
+    /// When this field is set, the controller creates a replica in the resource&apos;s ACK target Region instead of creating an independent CA. The primary CA must be in a different Region.
+    /// </summary>
+    [JsonPropertyName("primaryCA")]
+    public string? PrimaryCA { get; set; }
+
+    /// <summary>
+    /// AWSResourceReferenceWrapper provides a wrapper around *AWSResourceReference
+    /// type to provide more user friendly syntax for references using &apos;from&apos; field
+    /// Ex:
+    /// APIIDRef:
+    /// 
+    /// 	from:
+    /// 	  name: my-api
+    /// </summary>
+    [JsonPropertyName("primaryCARef")]
+    public V1alpha1CertificateAuthoritySpecPrimaryCARef? PrimaryCARef { get; set; }
+
+    /// <summary>The desired status of a replica certificate authority. When unset, the controller observes replica status without managing it. When set, the value is passed to UpdateCertificateAuthority after the replica reaches an actionable state. This field cannot be used for a primary CA. During deletion, the controller continues to reconcile this field. If the desired value is ACTIVE and the replica is disabled outside the controller, the controller re-enables it and deletion remains blocked. Set this field to DISABLED to allow deletion to proceed.</summary>
+    [JsonPropertyName("replicaStatus")]
+    public string? ReplicaStatus { get; set; }
 
     /// <summary>
     /// Contains information to enable support for Online Certificate Status Protocol
@@ -690,6 +777,16 @@ public partial class V1alpha1CertificateAuthoritySpec
     public V1alpha1CertificateAuthoritySpecRevocationConfiguration? RevocationConfiguration { get; set; }
 
     /// <summary>
+    /// Specifies the Amazon Web Services service that can issue certificates from
+    /// the new private CA. Specify this parameter when you set UsageMode to SERVICE_AFFILIATED.
+    /// You can&apos;t change the service affiliation after you create the CA.
+    /// 
+    /// This field must be omitted when primaryCA or primaryCARef is set because a replica inherits its service affiliation from the primary CA.
+    /// </summary>
+    [JsonPropertyName("serviceAffiliation")]
+    public V1alpha1CertificateAuthoritySpecServiceAffiliation? ServiceAffiliation { get; set; }
+
+    /// <summary>
     /// Key-value pairs that will be attached to the new private CA. You can associate
     /// up to 50 tags with a private CA. For information using tags with IAM to manage
     /// permissions, see Controlling Access Using IAM Tags (https://docs.aws.amazon.com/IAM/latest/UserGuide/access_iam-tags.html).
@@ -697,17 +794,26 @@ public partial class V1alpha1CertificateAuthoritySpec
     [JsonPropertyName("tags")]
     public IList<V1alpha1CertificateAuthoritySpecTags>? Tags { get; set; }
 
-    /// <summary>The type of the certificate authority.</summary>
+    /// <summary>
+    /// The type of the certificate authority.
+    /// 
+    /// This field is required when creating an independent certificate authority and must be omitted when primaryCA or primaryCARef is set because a replica inherits its type from the primary CA.
+    /// </summary>
     [JsonPropertyName("type")]
-    public required string Type { get; set; }
+    public string? Type { get; set; }
 
     /// <summary>
     /// Specifies whether the CA issues general-purpose certificates that typically
-    /// require a revocation mechanism, or short-lived certificates that may optionally
-    /// omit revocation because they expire quickly. Short-lived certificate validity
-    /// is limited to seven days.
+    /// require a revocation mechanism, short-lived certificates that might omit
+    /// revocation because they expire quickly, or certificates that only an affiliated
+    /// Amazon Web Services service can issue. Short-lived certificate validity is
+    /// limited to seven days. For SERVICE_AFFILIATED, you must also specify ServiceAffiliation.
+    /// 
+    /// You can&apos;t change the usage mode after you create the CA.
     /// 
     /// The default value is GENERAL_PURPOSE.
+    /// 
+    /// This field must be omitted when primaryCA or primaryCARef is set because a replica inherits its usage mode from the primary CA.
     /// </summary>
     [JsonPropertyName("usageMode")]
     public string? UsageMode { get; set; }
@@ -718,7 +824,7 @@ public partial class V1alpha1CertificateAuthoritySpec
 /// that is used to contain resource sync state, account ownership,
 /// constructed ARN for the resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthorityStatusAckResourceMetadata
 {
@@ -755,7 +861,7 @@ public partial class V1alpha1CertificateAuthorityStatusAckResourceMetadata
 /// controllers to indicate terminal states  of the CR and its backend AWS
 /// service API resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthorityStatusConditions
 {
@@ -788,8 +894,20 @@ public partial class V1alpha1CertificateAuthorityStatusConditions
     public required string Type { get; set; }
 }
 
+/// <summary>
+/// The multi-Region configuration of the private CA. This field is present only
+/// when the private CA is the primary or a replica of a multi-Region CA.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1CertificateAuthorityStatusMultiRegionConfiguration
+{
+    [JsonPropertyName("multiRegionType")]
+    public string? MultiRegionType { get; set; }
+}
+
 /// <summary>CertificateAuthorityStatus defines the observed state of CertificateAuthority</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1CertificateAuthorityStatus
 {
@@ -829,6 +947,13 @@ public partial class V1alpha1CertificateAuthorityStatus
     [JsonPropertyName("lastStateChangeAt")]
     public DateTime? LastStateChangeAt { get; set; }
 
+    /// <summary>
+    /// The multi-Region configuration of the private CA. This field is present only
+    /// when the private CA is the primary or a replica of a multi-Region CA.
+    /// </summary>
+    [JsonPropertyName("multiRegionConfiguration")]
+    public V1alpha1CertificateAuthorityStatusMultiRegionConfiguration? MultiRegionConfiguration { get; set; }
+
     /// <summary>Date and time after which your private CA certificate is not valid.</summary>
     [JsonPropertyName("notAfter")]
     public DateTime? NotAfter { get; set; }
@@ -864,7 +989,7 @@ public partial class V1alpha1CertificateAuthorityStatus
 }
 
 /// <summary>CertificateAuthority is the Schema for the CertificateAuthorities API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1CertificateAuthority : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1CertificateAuthoritySpec?>, IStatus<V1alpha1CertificateAuthorityStatus?>

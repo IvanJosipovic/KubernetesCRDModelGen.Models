@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.container.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ContainerCluster is the Schema for the ContainerCluster API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ContainerClusterList : IKubernetesObject<V1ListMeta>, IItems<V1beta1ContainerCluster>
@@ -37,7 +38,7 @@ public partial class V1beta1ContainerClusterList : IKubernetesObject<V1ListMeta>
 }
 
 /// <summary>The status of the CloudRun addon. It is disabled by default. Set disabled = false to enable.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfigCloudrunConfig
 {
@@ -49,7 +50,7 @@ public partial class V1beta1ContainerClusterSpecAddonsConfigCloudrunConfig
 }
 
 /// <summary>The of the Config Connector addon.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfigConfigConnectorConfig
 {
@@ -58,7 +59,7 @@ public partial class V1beta1ContainerClusterSpecAddonsConfigConfigConnectorConfi
 }
 
 /// <summary>The status of the NodeLocal DNSCache addon. It is disabled by default. Set enabled = true to enable.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfigDnsCacheConfig
 {
@@ -67,7 +68,7 @@ public partial class V1beta1ContainerClusterSpecAddonsConfigDnsCacheConfig
 }
 
 /// <summary>Whether this cluster should enable the Google Compute Engine Persistent Disk Container Storage Interface (CSI) Driver. Set enabled = true to enable. The Compute Engine persistent disk CSI Driver is enabled by default on newly created clusters for the following versions: Linux clusters: GKE version 1.18.10-gke.2100 or later, or 1.19.3-gke.2100 or later.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfigGcePersistentDiskCsiDriverConfig
 {
@@ -76,7 +77,7 @@ public partial class V1beta1ContainerClusterSpecAddonsConfigGcePersistentDiskCsi
 }
 
 /// <summary>The status of the Filestore CSI driver addon, which allows the usage of filestore instance as volumes. Defaults to disabled; set enabled = true to enable.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfigGcpFilestoreCsiDriverConfig
 {
@@ -84,8 +85,8 @@ public partial class V1beta1ContainerClusterSpecAddonsConfigGcpFilestoreCsiDrive
     public required bool Enabled { get; set; }
 }
 
-/// <summary>The status of the GCS Fuse CSI driver addon, which allows the usage of gcs bucket as volumes. Defaults to disabled; set enabled = true to enable.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>The status of the GCS Fuse CSI driver addon, which allows the usage of GCS bucket as volumes. Defaults to disabled; set enabled = true to enable.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfigGcsFuseCsiDriverConfig
 {
@@ -94,7 +95,7 @@ public partial class V1beta1ContainerClusterSpecAddonsConfigGcsFuseCsiDriverConf
 }
 
 /// <summary>The status of the Backup for GKE Agent addon. It is disabled by default. Set enabled = true to enable.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfigGkeBackupAgentConfig
 {
@@ -103,7 +104,7 @@ public partial class V1beta1ContainerClusterSpecAddonsConfigGkeBackupAgentConfig
 }
 
 /// <summary>The status of the Horizontal Pod Autoscaling addon, which increases or decreases the number of replica pods a replication controller has based on the resource usage of the existing pods. It ensures that a Heapster pod is running in the cluster, which is also used by the Cloud Monitoring service. It is enabled by default; set disabled = true to disable.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfigHorizontalPodAutoscaling
 {
@@ -112,7 +113,7 @@ public partial class V1beta1ContainerClusterSpecAddonsConfigHorizontalPodAutosca
 }
 
 /// <summary>The status of the HTTP (L7) load balancing controller addon, which makes it easy to set up HTTP load balancers for services in a cluster. It is enabled by default; set disabled = true to disable.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfigHttpLoadBalancing
 {
@@ -121,7 +122,7 @@ public partial class V1beta1ContainerClusterSpecAddonsConfigHttpLoadBalancing
 }
 
 /// <summary>The status of the Istio addon.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfigIstioConfig
 {
@@ -135,7 +136,7 @@ public partial class V1beta1ContainerClusterSpecAddonsConfigIstioConfig
 }
 
 /// <summary>Configuration for the KALM addon, which manages the lifecycle of k8s. It is disabled by default; Set enabled = true to enable.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfigKalmConfig
 {
@@ -144,7 +145,7 @@ public partial class V1beta1ContainerClusterSpecAddonsConfigKalmConfig
 }
 
 /// <summary>Whether we should enable the network policy addon for the master. This must be enabled in order to enable network policy for the nodes. To enable this, you must also define a network_policy block, otherwise nothing will happen. It can only be disabled if the nodes already do not have network policies enabled. Defaults to disabled; set disabled = false to enable.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfigNetworkPolicyConfig
 {
@@ -152,8 +153,55 @@ public partial class V1beta1ContainerClusterSpecAddonsConfigNetworkPolicyConfig
     public required bool Disabled { get; set; }
 }
 
+/// <summary>The status of the Parallelstore CSI driver addon, which allows the usage of Parallelstore instance as volumes. Defaults to disabled; set enabled = true to enable.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecAddonsConfigParallelstoreCsiDriverConfig
+{
+    [JsonPropertyName("enabled")]
+    public required bool Enabled { get; set; }
+}
+
+/// <summary>Logging configuration for Ray clusters.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecAddonsConfigRayOperatorConfigRayClusterLoggingConfig
+{
+    /// <summary>Enable log collection for Ray clusters.</summary>
+    [JsonPropertyName("enabled")]
+    public required bool Enabled { get; set; }
+}
+
+/// <summary>Monitoring configuration for Ray clusters.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecAddonsConfigRayOperatorConfigRayClusterMonitoringConfig
+{
+    /// <summary>Enable metrics collection for Ray clusters.</summary>
+    [JsonPropertyName("enabled")]
+    public required bool Enabled { get; set; }
+}
+
+/// <summary>The status of the Ray Operator addon, which enables management of Ray AI/ML jobs on GKE. Defaults to disabled; set enabled = true to enable.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecAddonsConfigRayOperatorConfig
+{
+    /// <summary>Whether the Ray Operator addon is enabled for this cluster.</summary>
+    [JsonPropertyName("enabled")]
+    public required bool Enabled { get; set; }
+
+    /// <summary>Logging configuration for Ray clusters.</summary>
+    [JsonPropertyName("rayClusterLoggingConfig")]
+    public V1beta1ContainerClusterSpecAddonsConfigRayOperatorConfigRayClusterLoggingConfig? RayClusterLoggingConfig { get; set; }
+
+    /// <summary>Monitoring configuration for Ray clusters.</summary>
+    [JsonPropertyName("rayClusterMonitoringConfig")]
+    public V1beta1ContainerClusterSpecAddonsConfigRayOperatorConfigRayClusterMonitoringConfig? RayClusterMonitoringConfig { get; set; }
+}
+
 /// <summary>The configuration for addons supported by GKE.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAddonsConfig
 {
@@ -177,7 +225,7 @@ public partial class V1beta1ContainerClusterSpecAddonsConfig
     [JsonPropertyName("gcpFilestoreCsiDriverConfig")]
     public V1beta1ContainerClusterSpecAddonsConfigGcpFilestoreCsiDriverConfig? GcpFilestoreCsiDriverConfig { get; set; }
 
-    /// <summary>The status of the GCS Fuse CSI driver addon, which allows the usage of gcs bucket as volumes. Defaults to disabled; set enabled = true to enable.</summary>
+    /// <summary>The status of the GCS Fuse CSI driver addon, which allows the usage of GCS bucket as volumes. Defaults to disabled; set enabled = true to enable.</summary>
     [JsonPropertyName("gcsFuseCsiDriverConfig")]
     public V1beta1ContainerClusterSpecAddonsConfigGcsFuseCsiDriverConfig? GcsFuseCsiDriverConfig { get; set; }
 
@@ -204,10 +252,18 @@ public partial class V1beta1ContainerClusterSpecAddonsConfig
     /// <summary>Whether we should enable the network policy addon for the master. This must be enabled in order to enable network policy for the nodes. To enable this, you must also define a network_policy block, otherwise nothing will happen. It can only be disabled if the nodes already do not have network policies enabled. Defaults to disabled; set disabled = false to enable.</summary>
     [JsonPropertyName("networkPolicyConfig")]
     public V1beta1ContainerClusterSpecAddonsConfigNetworkPolicyConfig? NetworkPolicyConfig { get; set; }
+
+    /// <summary>The status of the Parallelstore CSI driver addon, which allows the usage of Parallelstore instance as volumes. Defaults to disabled; set enabled = true to enable.</summary>
+    [JsonPropertyName("parallelstoreCsiDriverConfig")]
+    public V1beta1ContainerClusterSpecAddonsConfigParallelstoreCsiDriverConfig? ParallelstoreCsiDriverConfig { get; set; }
+
+    /// <summary>The status of the Ray Operator addon, which enables management of Ray AI/ML jobs on GKE. Defaults to disabled; set enabled = true to enable.</summary>
+    [JsonPropertyName("rayOperatorConfig")]
+    public V1beta1ContainerClusterSpecAddonsConfigRayOperatorConfig? RayOperatorConfig { get; set; }
 }
 
 /// <summary>Configuration for the Google Groups for GKE feature.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecAuthenticatorGroupsConfig
 {
@@ -217,7 +273,7 @@ public partial class V1beta1ContainerClusterSpecAuthenticatorGroupsConfig
 }
 
 /// <summary>Configuration options for the Binary Authorization feature.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecBinaryAuthorization
 {
@@ -230,28 +286,25 @@ public partial class V1beta1ContainerClusterSpecBinaryAuthorization
     public string? EvaluationMode { get; set; }
 }
 
-/// <summary>
-/// Immutable. The Customer Managed Encryption Key used to encrypt the
-/// boot disk attached to each node in the node pool.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Immutable. The Customer Managed Encryption Key used to encrypt the boot disk attached to each node in the node pool.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioningDefaultsBootDiskKMSKeyRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `KMSCryptoKey` resource.</summary>
+    /// <summary>A reference to an externally managed KMSCryptoKey resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioningDefaultsManagementUpgradeOptions
 {
@@ -265,7 +318,7 @@ public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioni
 }
 
 /// <summary>NodeManagement configuration for this NodePool.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioningDefaultsManagement
 {
@@ -282,11 +335,11 @@ public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioni
     public IList<V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioningDefaultsManagementUpgradeOptions>? UpgradeOptions { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioningDefaultsServiceAccountRef
 {
-    /// <summary>Allowed value: The `email` field of an `IAMServiceAccount` resource.</summary>
+    /// <summary>The `email` field of an `IAMServiceAccount` resource.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -300,21 +353,21 @@ public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioni
 }
 
 /// <summary>Shielded Instance options.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioningDefaultsShieldedInstanceConfig
 {
-    /// <summary>Defines whether the instance has integrity monitoring enabled.</summary>
+    /// <summary>Immutable. Defines whether the instance has integrity monitoring enabled.</summary>
     [JsonPropertyName("enableIntegrityMonitoring")]
     public bool? EnableIntegrityMonitoring { get; set; }
 
-    /// <summary>Defines whether the instance has Secure Boot enabled.</summary>
+    /// <summary>Immutable. Defines whether the instance has Secure Boot enabled.</summary>
     [JsonPropertyName("enableSecureBoot")]
     public bool? EnableSecureBoot { get; set; }
 }
 
 /// <summary>Standard policy for the blue-green upgrade.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioningDefaultsUpgradeSettingsBlueGreenSettingsStandardRolloutPolicy
 {
@@ -326,24 +379,20 @@ public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioni
     [JsonPropertyName("batchPercentage")]
     public double? BatchPercentage { get; set; }
 
-    /// <summary>
-    /// Soak time after each batch gets drained.
-    /// 
-    /// 																			A duration in seconds with up to nine fractional digits, ending with &apos;s&apos;. Example: &quot;3.5s&quot;.
-    /// </summary>
+    /// <summary>Soak time after each batch gets drained. A duration in seconds with up to nine fractional digits, ending with &apos;s&apos;. Example: &quot;3.5s&quot;.</summary>
     [JsonPropertyName("batchSoakDuration")]
     public string? BatchSoakDuration { get; set; }
 }
 
 /// <summary>Settings for blue-green upgrade strategy.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioningDefaultsUpgradeSettingsBlueGreenSettings
 {
     /// <summary>
     /// Time needed after draining entire blue pool. After this period, blue pool will be cleaned up.
     /// 
-    /// 																A duration in seconds with up to nine fractional digits, ending with &apos;s&apos;. Example: &quot;3.5s&quot;.
+    /// A duration in seconds with up to nine fractional digits, ending with &apos;s&apos;. Example: &quot;3.5s&quot;.
     /// </summary>
     [JsonPropertyName("nodePoolSoakDuration")]
     public string? NodePoolSoakDuration { get; set; }
@@ -354,7 +403,7 @@ public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioni
 }
 
 /// <summary>Specifies the upgrade settings for NAP created node pools.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioningDefaultsUpgradeSettings
 {
@@ -376,14 +425,11 @@ public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioni
 }
 
 /// <summary>Contains defaults for a node pool created by NAP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioningDefaults
 {
-    /// <summary>
-    /// Immutable. The Customer Managed Encryption Key used to encrypt the
-    /// boot disk attached to each node in the node pool.
-    /// </summary>
+    /// <summary>Immutable. The Customer Managed Encryption Key used to encrypt the boot disk attached to each node in the node pool.</summary>
     [JsonPropertyName("bootDiskKMSKeyRef")]
     public V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioningDefaultsBootDiskKMSKeyRef? BootDiskKMSKeyRef { get; set; }
 
@@ -419,7 +465,17 @@ public partial class V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioni
     public V1beta1ContainerClusterSpecClusterAutoscalingAutoProvisioningDefaultsUpgradeSettings? UpgradeSettings { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Default compute class is a configuration for default compute class.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecClusterAutoscalingDefaultComputeClassConfig
+{
+    /// <summary>Enables default compute class.</summary>
+    [JsonPropertyName("enabled")]
+    public required bool Enabled { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecClusterAutoscalingResourceLimits
 {
@@ -437,7 +493,7 @@ public partial class V1beta1ContainerClusterSpecClusterAutoscalingResourceLimits
 }
 
 /// <summary>Per-cluster configuration of Node Auto-Provisioning with Cluster Autoscaler to automatically adjust the size of the cluster and create/delete node pools based on the current needs of the cluster&apos;s workload. See the guide to using Node Auto-Provisioning for more details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecClusterAutoscaling
 {
@@ -449,6 +505,10 @@ public partial class V1beta1ContainerClusterSpecClusterAutoscaling
     [JsonPropertyName("autoscalingProfile")]
     public string? AutoscalingProfile { get; set; }
 
+    /// <summary>Default compute class is a configuration for default compute class.</summary>
+    [JsonPropertyName("defaultComputeClassConfig")]
+    public V1beta1ContainerClusterSpecClusterAutoscalingDefaultComputeClassConfig? DefaultComputeClassConfig { get; set; }
+
     /// <summary>Whether node auto-provisioning is enabled. Resource limits for cpu and memory must be defined to enable node auto-provisioning.</summary>
     [JsonPropertyName("enabled")]
     public bool? Enabled { get; set; }
@@ -459,7 +519,7 @@ public partial class V1beta1ContainerClusterSpecClusterAutoscaling
 }
 
 /// <summary>Telemetry integration for the cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecClusterTelemetry
 {
@@ -469,27 +529,35 @@ public partial class V1beta1ContainerClusterSpecClusterTelemetry
 }
 
 /// <summary>Immutable. Configuration for the confidential nodes feature, which makes nodes run on confidential VMs. Warning: This configuration can&apos;t be changed (or added/removed) after cluster creation without deleting and recreating the entire cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecConfidentialNodes
 {
-    /// <summary>Immutable. Whether Confidential Nodes feature is enabled for all nodes in this cluster.</summary>
+    /// <summary>Immutable. Defines the type of technology used by the confidential node.</summary>
+    [JsonPropertyName("confidentialInstanceType")]
+    public string? ConfidentialInstanceType { get; set; }
+
+    /// <summary>Immutable. Whether Confidential Nodes feature is enabled for all nodes in this pool.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; set; }
 }
 
 /// <summary>DNS endpoint configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecControlPlaneEndpointsConfigDnsEndpointConfig
 {
     /// <summary>Controls whether user traffic is allowed over this endpoint. Note that GCP-managed services may still use the endpoint even if this is false.</summary>
     [JsonPropertyName("allowExternalTraffic")]
     public bool? AllowExternalTraffic { get; set; }
+
+    /// <summary>Controls whether the k8s token auth is allowed via DNS.</summary>
+    [JsonPropertyName("enableK8sTokensViaDns")]
+    public bool? EnableK8sTokensViaDns { get; set; }
 }
 
 /// <summary>IP endpoint configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecControlPlaneEndpointsConfigIpEndpointsConfig
 {
@@ -499,7 +567,7 @@ public partial class V1beta1ContainerClusterSpecControlPlaneEndpointsConfigIpEnd
 }
 
 /// <summary>Configuration for all of the cluster&apos;s control plane endpoints. Currently supports only DNS endpoint configuration and disable IP endpoint. Other IP endpoint configurations are available in private_cluster_config.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecControlPlaneEndpointsConfig
 {
@@ -513,7 +581,7 @@ public partial class V1beta1ContainerClusterSpecControlPlaneEndpointsConfig
 }
 
 /// <summary>Cost management configuration for the cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecCostManagementConfig
 {
@@ -523,7 +591,7 @@ public partial class V1beta1ContainerClusterSpecCostManagementConfig
 }
 
 /// <summary>Application-layer Secrets Encryption settings. The object format is {state = string, key_name = string}. Valid values of state are: &quot;ENCRYPTED&quot;; &quot;DECRYPTED&quot;. key_name is the name of a CloudKMS key.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecDatabaseEncryption
 {
@@ -531,13 +599,13 @@ public partial class V1beta1ContainerClusterSpecDatabaseEncryption
     [JsonPropertyName("keyName")]
     public string? KeyName { get; set; }
 
-    /// <summary>ENCRYPTED or DECRYPTED.</summary>
+    /// <summary>ENCRYPTED, ALL_OBJECTS_ENCRYPTION_ENABLED or DECRYPTED.</summary>
     [JsonPropertyName("state")]
     public required string State { get; set; }
 }
 
 /// <summary>Whether the cluster disables default in-node sNAT rules. In-node sNAT rules will be disabled when defaultSnatStatus is disabled.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecDefaultSnatStatus
 {
@@ -547,7 +615,7 @@ public partial class V1beta1ContainerClusterSpecDefaultSnatStatus
 }
 
 /// <summary>Immutable. Configuration for Cloud DNS for Kubernetes Engine.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecDnsConfig
 {
@@ -565,7 +633,7 @@ public partial class V1beta1ContainerClusterSpecDnsConfig
 }
 
 /// <summary>Configuration for Kubernetes Beta APIs.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecEnableK8sBetaApis
 {
@@ -575,7 +643,7 @@ public partial class V1beta1ContainerClusterSpecEnableK8sBetaApis
 }
 
 /// <summary>Configuration for GKE Gateway API controller.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecGatewayApiConfig
 {
@@ -585,7 +653,7 @@ public partial class V1beta1ContainerClusterSpecGatewayApiConfig
 }
 
 /// <summary>Configuration for Identity Service which allows customers to use external identity providers with the K8S API.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecIdentityServiceConfig
 {
@@ -594,8 +662,43 @@ public partial class V1beta1ContainerClusterSpecIdentityServiceConfig
     public bool? Enabled { get; set; }
 }
 
+/// <summary>The subnetwork path for the additional IP range. Format: projects/{project}/regions/{region}/subnetworks/{subnetwork}.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecIpAllocationPolicyAdditionalIpRangesConfigsSubnetworkRef
+{
+    /// <summary>A reference to an externally managed ComputeSubnetwork resource. Should be in the format &quot;projects/{{projectID}}/regions/{{region}}/subnetworks/{{subnetworkID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a ComputeSubnetwork resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a ComputeSubnetwork resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecIpAllocationPolicyAdditionalIpRangesConfigs
+{
+    /// <summary>List of secondary ranges names within this subnetwork that can be used for pod IPs.</summary>
+    [JsonPropertyName("podIpv4RangeNames")]
+    public IList<string>? PodIpv4RangeNames { get; set; }
+
+    /// <summary>Status of the subnetwork, If in draining status, subnet will not be selected for new node pools.</summary>
+    [JsonPropertyName("status")]
+    public string? Status { get; set; }
+
+    /// <summary>The subnetwork path for the additional IP range. Format: projects/{project}/regions/{region}/subnetworks/{subnetwork}.</summary>
+    [JsonPropertyName("subnetworkRef")]
+    public required V1beta1ContainerClusterSpecIpAllocationPolicyAdditionalIpRangesConfigsSubnetworkRef SubnetworkRef { get; set; }
+}
+
 /// <summary>AdditionalPodRangesConfig is the configuration for additional pod secondary ranges supporting the ClusterUpdate message.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecIpAllocationPolicyAdditionalPodRangesConfig
 {
@@ -605,7 +708,7 @@ public partial class V1beta1ContainerClusterSpecIpAllocationPolicyAdditionalPodR
 }
 
 /// <summary>Immutable. Configuration for cluster level pod cidr overprovision. Default is disabled=false.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecIpAllocationPolicyPodCidrOverprovisionConfig
 {
@@ -614,10 +717,14 @@ public partial class V1beta1ContainerClusterSpecIpAllocationPolicyPodCidrOverpro
 }
 
 /// <summary>Immutable. Configuration of cluster IP allocation for VPC-native clusters. Adding this block enables IP aliasing, making the cluster VPC-native instead of routes-based.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecIpAllocationPolicy
 {
+    /// <summary>AdditionalIPRangesConfig is the configuration for additional pod secondary ranges supporting the ClusterUpdate message. Each AdditionalIPRangesConfig corresponds to a single subnetwork.</summary>
+    [JsonPropertyName("additionalIpRangesConfigs")]
+    public IList<V1beta1ContainerClusterSpecIpAllocationPolicyAdditionalIpRangesConfigs>? AdditionalIpRangesConfigs { get; set; }
+
     /// <summary>AdditionalPodRangesConfig is the configuration for additional pod secondary ranges supporting the ClusterUpdate message.</summary>
     [JsonPropertyName("additionalPodRangesConfig")]
     public V1beta1ContainerClusterSpecIpAllocationPolicyAdditionalPodRangesConfig? AdditionalPodRangesConfig { get; set; }
@@ -648,7 +755,7 @@ public partial class V1beta1ContainerClusterSpecIpAllocationPolicy
 }
 
 /// <summary>Logging configuration for the cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecLoggingConfig
 {
@@ -657,8 +764,8 @@ public partial class V1beta1ContainerClusterSpecLoggingConfig
     public required IList<string> EnableComponents { get; set; }
 }
 
-/// <summary>Time window specified for daily maintenance operations. Specify start_time in RFC3339 format &quot;HH:MM”, where HH : [00-23] and MM : [00-59] GMT.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Time window specified for daily maintenance operations. Specify start_time in RFC3339 format &quot;HH:MM&quot;, where HH : [00-23] and MM : [00-59] GMT.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMaintenancePolicyDailyMaintenanceWindow
 {
@@ -670,7 +777,7 @@ public partial class V1beta1ContainerClusterSpecMaintenancePolicyDailyMaintenanc
 }
 
 /// <summary>Maintenance exclusion related options.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMaintenancePolicyMaintenanceExclusionExclusionOptions
 {
@@ -679,7 +786,7 @@ public partial class V1beta1ContainerClusterSpecMaintenancePolicyMaintenanceExcl
     public required string Scope { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMaintenancePolicyMaintenanceExclusion
 {
@@ -698,7 +805,7 @@ public partial class V1beta1ContainerClusterSpecMaintenancePolicyMaintenanceExcl
 }
 
 /// <summary>Time window for recurring maintenance operations.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMaintenancePolicyRecurringWindow
 {
@@ -713,11 +820,11 @@ public partial class V1beta1ContainerClusterSpecMaintenancePolicyRecurringWindow
 }
 
 /// <summary>The maintenance policy to use for the cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMaintenancePolicy
 {
-    /// <summary>Time window specified for daily maintenance operations. Specify start_time in RFC3339 format &quot;HH:MM”, where HH : [00-23] and MM : [00-59] GMT.</summary>
+    /// <summary>Time window specified for daily maintenance operations. Specify start_time in RFC3339 format &quot;HH:MM&quot;, where HH : [00-23] and MM : [00-59] GMT.</summary>
     [JsonPropertyName("dailyMaintenanceWindow")]
     public V1beta1ContainerClusterSpecMaintenancePolicyDailyMaintenanceWindow? DailyMaintenanceWindow { get; set; }
 
@@ -731,7 +838,7 @@ public partial class V1beta1ContainerClusterSpecMaintenancePolicy
 }
 
 /// <summary>Immutable. Whether client certificate authorization is enabled for this cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMasterAuthClientCertificateConfig
 {
@@ -741,7 +848,7 @@ public partial class V1beta1ContainerClusterSpecMasterAuthClientCertificateConfi
 }
 
 /// <summary>Reference to a value with the given key in the given Secret in the resource&apos;s namespace.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMasterAuthPasswordValueFromSecretKeyRef
 {
@@ -755,7 +862,7 @@ public partial class V1beta1ContainerClusterSpecMasterAuthPasswordValueFromSecre
 }
 
 /// <summary>Source for the field&apos;s value. Cannot be used if &apos;value&apos; is specified.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMasterAuthPasswordValueFrom
 {
@@ -765,7 +872,7 @@ public partial class V1beta1ContainerClusterSpecMasterAuthPasswordValueFrom
 }
 
 /// <summary>The password to use for HTTP basic authentication when accessing the Kubernetes master endpoint.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMasterAuthPassword
 {
@@ -779,7 +886,7 @@ public partial class V1beta1ContainerClusterSpecMasterAuthPassword
 }
 
 /// <summary>DEPRECATED. Basic authentication was removed for GKE cluster versions &gt;= 1.19. The authentication information for accessing the Kubernetes master. Some values in this block are only returned by the API if your service account has permission to get credentials for your GKE cluster. If you see an unexpected diff unsetting your client cert, ensure you have the container.clusters.getCredentials permission.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMasterAuth
 {
@@ -808,7 +915,7 @@ public partial class V1beta1ContainerClusterSpecMasterAuth
     public string? Username { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMasterAuthorizedNetworksConfigCidrBlocks
 {
@@ -822,7 +929,7 @@ public partial class V1beta1ContainerClusterSpecMasterAuthorizedNetworksConfigCi
 }
 
 /// <summary>The desired configuration options for master authorized networks. Omit the nested cidr_blocks attribute to disallow external access (except the cluster node IPs, which GKE automatically whitelists).</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMasterAuthorizedNetworksConfig
 {
@@ -830,13 +937,13 @@ public partial class V1beta1ContainerClusterSpecMasterAuthorizedNetworksConfig
     [JsonPropertyName("cidrBlocks")]
     public IList<V1beta1ContainerClusterSpecMasterAuthorizedNetworksConfigCidrBlocks>? CidrBlocks { get; set; }
 
-    /// <summary>Whether master is accessbile via Google Compute Engine Public IP addresses.</summary>
+    /// <summary>Whether master is accessible via Google Compute Engine Public IP addresses.</summary>
     [JsonPropertyName("gcpPublicCidrsAccessEnabled")]
     public bool? GcpPublicCidrsAccessEnabled { get; set; }
 }
 
 /// <summary>If set, and enable_certificates=true, the GKE Workload Identity Certificates controller and node agent will be deployed in the cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMeshCertificates
 {
@@ -845,7 +952,7 @@ public partial class V1beta1ContainerClusterSpecMeshCertificates
     public required bool EnableCertificates { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMonitoringConfigAdvancedDatapathObservabilityConfig
 {
@@ -859,7 +966,7 @@ public partial class V1beta1ContainerClusterSpecMonitoringConfigAdvancedDatapath
 }
 
 /// <summary>Configuration for Google Cloud Managed Services for Prometheus.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMonitoringConfigManagedPrometheus
 {
@@ -869,7 +976,7 @@ public partial class V1beta1ContainerClusterSpecMonitoringConfigManagedPrometheu
 }
 
 /// <summary>Monitoring configuration for the cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecMonitoringConfig
 {
@@ -887,7 +994,7 @@ public partial class V1beta1ContainerClusterSpecMonitoringConfig
 }
 
 /// <summary>Configuration options for the NetworkPolicy feature.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNetworkPolicy
 {
@@ -900,62 +1007,310 @@ public partial class V1beta1ContainerClusterSpecNetworkPolicy
     public string? Provider { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ComputeNetworkRef is a reference to a GCP ComputeNetwork.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNetworkRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `ComputeNetwork` resource.</summary>
+    /// <summary>A reference to an externally managed ComputeNetwork resource. Should be in the format &quot;projects/{{projectID}}/global/networks/{{networkID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a ComputeNetwork resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a ComputeNetwork resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Immutable. Specifies options for controlling advanced machine features.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigAdvancedMachineFeatures
 {
+    /// <summary>Immutable. Whether or not to enable nested virtualization (defaults to false).</summary>
+    [JsonPropertyName("enableNestedVirtualization")]
+    public bool? EnableNestedVirtualization { get; set; }
+
     /// <summary>Immutable. The number of threads per physical core. To disable simultaneous multithreading (SMT) set this to 1. If unset, the maximum number of threads supported per core by the underlying processor is assumed.</summary>
     [JsonPropertyName("threadsPerCore")]
-    public required int ThreadsPerCore { get; set; }
+    public int? ThreadsPerCore { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>KMSCryptoKeyRef is a reference to a KMSCryptoKey.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigBootDiskKMSCryptoKeyRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `KMSCryptoKey` resource.</summary>
+    /// <summary>A reference to an externally managed KMSCryptoKey resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Immutable. Configuration for the confidential nodes feature, which makes nodes run on confidential VMs. Warning: This configuration can&apos;t be changed (or added/removed) after pool creation without deleting and recreating the entire pool.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigConfidentialNodes
 {
+    /// <summary>Immutable. Defines the type of technology used by the confidential node.</summary>
+    [JsonPropertyName("confidentialInstanceType")]
+    public string? ConfidentialInstanceType { get; set; }
+
     /// <summary>Immutable. Whether Confidential Nodes feature is enabled for all nodes in this pool.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; set; }
 }
 
+/// <summary>SecretRef is a reference to a SecretManagerSecretVersion resource.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigPrivateRegistryAccessConfigCertificateAuthorityDomainConfigGcpSecretManagerCertificateConfigSecretRef
+{
+    /// <summary>A reference to an externally managed SecretManagerSecretVersion resource. Should be in the format &quot;projects/{{projectID}}/secrets/{{secretID}}/versions/{{versionID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a SecretManagerSecretVersion resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a SecretManagerSecretVersion resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Google Secret Manager (GCP) certificate configuration.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigPrivateRegistryAccessConfigCertificateAuthorityDomainConfigGcpSecretManagerCertificateConfig
+{
+    /// <summary>SecretRef is a reference to a SecretManagerSecretVersion resource.</summary>
+    [JsonPropertyName("secretRef")]
+    public V1beta1ContainerClusterSpecNodeConfigContainerdConfigPrivateRegistryAccessConfigCertificateAuthorityDomainConfigGcpSecretManagerCertificateConfigSecretRef? SecretRef { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigPrivateRegistryAccessConfigCertificateAuthorityDomainConfig
+{
+    /// <summary>List of fully qualified domain names (FQDN). Specifying port is supported. Wildcards are NOT supported.</summary>
+    [JsonPropertyName("fqdns")]
+    public IList<string>? Fqdns { get; set; }
+
+    /// <summary>Google Secret Manager (GCP) certificate configuration.</summary>
+    [JsonPropertyName("gcpSecretManagerCertificateConfig")]
+    public V1beta1ContainerClusterSpecNodeConfigContainerdConfigPrivateRegistryAccessConfigCertificateAuthorityDomainConfigGcpSecretManagerCertificateConfig? GcpSecretManagerCertificateConfig { get; set; }
+}
+
+/// <summary>Parameters for private container registries configuration.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigPrivateRegistryAccessConfig
+{
+    /// <summary>Private registry access configuration.</summary>
+    [JsonPropertyName("certificateAuthorityDomainConfig")]
+    public IList<V1beta1ContainerClusterSpecNodeConfigContainerdConfigPrivateRegistryAccessConfigCertificateAuthorityDomainConfig>? CertificateAuthorityDomainConfig { get; set; }
+
+    /// <summary>Private registry access is enabled.</summary>
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+}
+
+/// <summary>Reference to SecretManagerSecretVersion for the CA certificate.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsCaSecretRef
+{
+    /// <summary>A reference to an externally managed SecretManagerSecretVersion resource. Should be in the format &quot;projects/{{projectID}}/secrets/{{secretID}}/versions/{{versionID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a SecretManagerSecretVersion resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a SecretManagerSecretVersion resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsCa
+{
+    /// <summary>Reference to SecretManagerSecretVersion for the CA certificate.</summary>
+    [JsonPropertyName("secretRef")]
+    public V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsCaSecretRef? SecretRef { get; set; }
+}
+
+/// <summary>Reference to SecretManagerSecretVersion for the client certificate.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsClientCertSecretRef
+{
+    /// <summary>A reference to an externally managed SecretManagerSecretVersion resource. Should be in the format &quot;projects/{{projectID}}/secrets/{{secretID}}/versions/{{versionID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a SecretManagerSecretVersion resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a SecretManagerSecretVersion resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Configures the client certificate.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsClientCert
+{
+    /// <summary>Reference to SecretManagerSecretVersion for the client certificate.</summary>
+    [JsonPropertyName("secretRef")]
+    public V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsClientCertSecretRef? SecretRef { get; set; }
+}
+
+/// <summary>Reference to SecretManagerSecretVersion for the client key.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsClientKeySecretRef
+{
+    /// <summary>A reference to an externally managed SecretManagerSecretVersion resource. Should be in the format &quot;projects/{{projectID}}/secrets/{{secretID}}/versions/{{versionID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a SecretManagerSecretVersion resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a SecretManagerSecretVersion resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Configures the client private key.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsClientKey
+{
+    /// <summary>Reference to SecretManagerSecretVersion for the client key.</summary>
+    [JsonPropertyName("secretRef")]
+    public V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsClientKeySecretRef? SecretRef { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsClient
+{
+    /// <summary>Configures the client certificate.</summary>
+    [JsonPropertyName("cert")]
+    public V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsClientCert? Cert { get; set; }
+
+    /// <summary>Configures the client private key.</summary>
+    [JsonPropertyName("key")]
+    public V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsClientKey? Key { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsHeader
+{
+    /// <summary>Configures the header key.</summary>
+    [JsonPropertyName("key")]
+    public string? Key { get; set; }
+
+    /// <summary>Configures the header value.</summary>
+    [JsonPropertyName("value")]
+    public IList<string>? Value { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHosts
+{
+    /// <summary>Configures the registry host certificate.</summary>
+    [JsonPropertyName("ca")]
+    public IList<V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsCa>? Ca { get; set; }
+
+    /// <summary>Represent the capabilities of the registry host, specifying what operations a host is capable of performing.</summary>
+    [JsonPropertyName("capabilities")]
+    public IList<string>? Capabilities { get; set; }
+
+    /// <summary>Configures the registry host client certificate and key.</summary>
+    [JsonPropertyName("client")]
+    public IList<V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsClient>? Client { get; set; }
+
+    /// <summary>Specifies the maximum duration allowed for a connection attempt to complete.</summary>
+    [JsonPropertyName("dialTimeout")]
+    public string? DialTimeout { get; set; }
+
+    /// <summary>Configures the registry host headers.</summary>
+    [JsonPropertyName("header")]
+    public IList<V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHostsHeader>? Header { get; set; }
+
+    /// <summary>Configures the registry host/mirror.</summary>
+    [JsonPropertyName("host")]
+    public string? Host { get; set; }
+
+    /// <summary>Indicate the host&apos;s API root endpoint is defined in the URL path rather than by the API specification.</summary>
+    [JsonPropertyName("overridePath")]
+    public bool? OverridePath { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHosts
+{
+    /// <summary>Configures a list of host-specific configurations for the server.</summary>
+    [JsonPropertyName("hosts")]
+    public IList<V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHostsHosts>? Hosts { get; set; }
+
+    /// <summary>Defines the host name of the registry server.</summary>
+    [JsonPropertyName("server")]
+    public string? Server { get; set; }
+}
+
+/// <summary>Parameters for writable cgroups configuration.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfigWritableCgroups
+{
+    /// <summary>Whether writable cgroups are enabled.</summary>
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+}
+
+/// <summary>Parameters for containerd customization.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigContainerdConfig
+{
+    /// <summary>Parameters for private container registries configuration.</summary>
+    [JsonPropertyName("privateRegistryAccessConfig")]
+    public V1beta1ContainerClusterSpecNodeConfigContainerdConfigPrivateRegistryAccessConfig? PrivateRegistryAccessConfig { get; set; }
+
+    /// <summary>Configures containerd registry host configuration. Each registryHosts entry represents a hosts.toml file.</summary>
+    [JsonPropertyName("registryHosts")]
+    public IList<V1beta1ContainerClusterSpecNodeConfigContainerdConfigRegistryHosts>? RegistryHosts { get; set; }
+
+    /// <summary>Parameters for writable cgroups configuration.</summary>
+    [JsonPropertyName("writableCgroups")]
+    public V1beta1ContainerClusterSpecNodeConfigContainerdConfigWritableCgroups? WritableCgroups { get; set; }
+}
+
 /// <summary>Immutable. Parameters for the ephemeral storage filesystem. If unspecified, ephemeral storage is backed by the boot disk.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigEphemeralStorageConfig
 {
@@ -965,17 +1320,21 @@ public partial class V1beta1ContainerClusterSpecNodeConfigEphemeralStorageConfig
 }
 
 /// <summary>Immutable. Parameters for the ephemeral storage filesystem. If unspecified, ephemeral storage is backed by the boot disk.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigEphemeralStorageLocalSsdConfig
 {
+    /// <summary>Immutable. Number of local SSDs to be utilized for GKE Data Cache. Uses NVMe interfaces.</summary>
+    [JsonPropertyName("dataCacheCount")]
+    public int? DataCacheCount { get; set; }
+
     /// <summary>Immutable. Number of local SSDs to use to back ephemeral storage. Uses NVMe interfaces. Each local SSD must be 375 or 3000 GB in size, and all local SSDs must share the same size.</summary>
     [JsonPropertyName("localSsdCount")]
     public required int LocalSsdCount { get; set; }
 }
 
 /// <summary>Enable or disable NCCL Fast Socket in the node pool.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigFastSocket
 {
@@ -985,17 +1344,17 @@ public partial class V1beta1ContainerClusterSpecNodeConfigFastSocket
 }
 
 /// <summary>Immutable. GCFS configuration for this node.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigGcfsConfig
 {
-    /// <summary>Immutable. Whether or not GCFS is enabled.</summary>
+    /// <summary>Whether or not GCFS is enabled.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; set; }
 }
 
 /// <summary>Immutable. Configuration for auto installation of GPU driver.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigGuestAcceleratorGpuDriverInstallationConfig
 {
@@ -1005,7 +1364,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfigGuestAcceleratorGpuDri
 }
 
 /// <summary>Immutable. Configuration for GPU sharing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigGuestAcceleratorGpuSharingConfig
 {
@@ -1018,7 +1377,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfigGuestAcceleratorGpuSha
     public required int MaxSharedClientsPerGpu { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigGuestAccelerator
 {
@@ -1044,7 +1403,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfigGuestAccelerator
 }
 
 /// <summary>Immutable. Enable or disable gvnic in the node pool.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigGvnic
 {
@@ -1054,7 +1413,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfigGvnic
 }
 
 /// <summary>Immutable. The maintenance policy for the hosts on which the GKE VMs run on.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigHostMaintenancePolicy
 {
@@ -1064,11 +1423,11 @@ public partial class V1beta1ContainerClusterSpecNodeConfigHostMaintenancePolicy
 }
 
 /// <summary>Node kubelet configs.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigKubeletConfig
 {
-    /// <summary>Enable CPU CFS quota enforcement for containers that specify CPU limits.</summary>
+    /// <summary>Enable CPU CFS quota enforcement for containers that specify CPU limits. Note: If nodeConfig.kubeletConfig is specified, you must explicitly set cpuCfsQuota: true to maintain GKE&apos;s default behavior; otherwise, omitting this field defaults to false which disabled CPU quota enforcement.</summary>
     [JsonPropertyName("cpuCfsQuota")]
     public bool? CpuCfsQuota { get; set; }
 
@@ -1080,13 +1439,103 @@ public partial class V1beta1ContainerClusterSpecNodeConfigKubeletConfig
     [JsonPropertyName("cpuManagerPolicy")]
     public required string CpuManagerPolicy { get; set; }
 
+    /// <summary>Percent of disk usage after which image garbage collection is always run.</summary>
+    [JsonPropertyName("imageGcHighThresholdPercent")]
+    public int? ImageGcHighThresholdPercent { get; set; }
+
+    /// <summary>Percent of disk usage before which image garbage collection is never run. Lowest disk usage to garbage collect to.</summary>
+    [JsonPropertyName("imageGcLowThresholdPercent")]
+    public int? ImageGcLowThresholdPercent { get; set; }
+
+    /// <summary>Maximum age an image can be unused before it is garbage collected.</summary>
+    [JsonPropertyName("imageMaximumGcAge")]
+    public string? ImageMaximumGcAge { get; set; }
+
+    /// <summary>Minimum age for an unused image before it is garbage collected.</summary>
+    [JsonPropertyName("imageMinimumGcAge")]
+    public string? ImageMinimumGcAge { get; set; }
+
     /// <summary>Controls the maximum number of processes allowed to run in a pod.</summary>
     [JsonPropertyName("podPidsLimit")]
     public int? PodPidsLimit { get; set; }
 }
 
+/// <summary>BootDiskProfile specifies the configuration for swap on the node&apos;s boot disk.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigLinuxNodeConfigSwapConfigBootDiskProfile
+{
+    /// <summary>Swap size in GiB.</summary>
+    [JsonPropertyName("swapSizeGib")]
+    public int? SwapSizeGib { get; set; }
+
+    /// <summary>Swap size as a percentage of the boot disk size.</summary>
+    [JsonPropertyName("swapSizePercent")]
+    public int? SwapSizePercent { get; set; }
+}
+
+/// <summary>DedicatedLocalSsdProfile specifies the configuration for swap on dedicated local NVMe SSDs.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigLinuxNodeConfigSwapConfigDedicatedLocalSsdProfile
+{
+    /// <summary>The number of physical local NVMe SSD disks to attach.</summary>
+    [JsonPropertyName("diskCount")]
+    public int? DiskCount { get; set; }
+}
+
+/// <summary>EncryptionConfig specifies the encryption configuration for swap.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigLinuxNodeConfigSwapConfigEncryptionConfig
+{
+    /// <summary>If true, swap space will not be encrypted.</summary>
+    [JsonPropertyName("disabled")]
+    public bool? Disabled { get; set; }
+}
+
+/// <summary>EphemeralLocalSsdProfile specifies the configuration for swap on ephemeral local SSDs.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile
+{
+    /// <summary>Swap size in GiB.</summary>
+    [JsonPropertyName("swapSizeGib")]
+    public int? SwapSizeGib { get; set; }
+
+    /// <summary>Swap size as a percentage of the ephemeral local SSD capacity.</summary>
+    [JsonPropertyName("swapSizePercent")]
+    public int? SwapSizePercent { get; set; }
+}
+
+/// <summary>SwapConfig specifies the swap configuration on the nodes.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecNodeConfigLinuxNodeConfigSwapConfig
+{
+    /// <summary>BootDiskProfile specifies the configuration for swap on the node&apos;s boot disk.</summary>
+    [JsonPropertyName("bootDiskProfile")]
+    public V1beta1ContainerClusterSpecNodeConfigLinuxNodeConfigSwapConfigBootDiskProfile? BootDiskProfile { get; set; }
+
+    /// <summary>DedicatedLocalSsdProfile specifies the configuration for swap on dedicated local NVMe SSDs.</summary>
+    [JsonPropertyName("dedicatedLocalSsdProfile")]
+    public V1beta1ContainerClusterSpecNodeConfigLinuxNodeConfigSwapConfigDedicatedLocalSsdProfile? DedicatedLocalSsdProfile { get; set; }
+
+    /// <summary>Whether swap is enabled.</summary>
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+
+    /// <summary>EncryptionConfig specifies the encryption configuration for swap.</summary>
+    [JsonPropertyName("encryptionConfig")]
+    public V1beta1ContainerClusterSpecNodeConfigLinuxNodeConfigSwapConfigEncryptionConfig? EncryptionConfig { get; set; }
+
+    /// <summary>EphemeralLocalSsdProfile specifies the configuration for swap on ephemeral local SSDs.</summary>
+    [JsonPropertyName("ephemeralLocalSsdProfile")]
+    public V1beta1ContainerClusterSpecNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile? EphemeralLocalSsdProfile { get; set; }
+}
+
 /// <summary>Parameters that can be configured on Linux nodes.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigLinuxNodeConfig
 {
@@ -1094,13 +1543,17 @@ public partial class V1beta1ContainerClusterSpecNodeConfigLinuxNodeConfig
     [JsonPropertyName("cgroupMode")]
     public string? CgroupMode { get; set; }
 
+    /// <summary>SwapConfig specifies the swap configuration on the nodes.</summary>
+    [JsonPropertyName("swapConfig")]
+    public V1beta1ContainerClusterSpecNodeConfigLinuxNodeConfigSwapConfig? SwapConfig { get; set; }
+
     /// <summary>The Linux kernel parameters to be applied to the nodes and all pods running on the nodes.</summary>
     [JsonPropertyName("sysctls")]
     public IDictionary<string, string>? Sysctls { get; set; }
 }
 
 /// <summary>Immutable. Parameters for raw-block local NVMe SSDs.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigLocalNvmeSsdBlockConfig
 {
@@ -1109,30 +1562,26 @@ public partial class V1beta1ContainerClusterSpecNodeConfigLocalNvmeSsdBlockConfi
     public required int LocalSsdCount { get; set; }
 }
 
-/// <summary>
-/// Immutable. Setting this field will assign instances
-/// of this pool to run on the specified node group. This is useful
-/// for running workloads on sole tenant nodes.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Immutable. Setting this field will assign instances of this pool to run on the specified node group. This is useful for running workloads on sole tenant nodes.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigNodeGroupRef
 {
-    /// <summary>Allowed value: The `name` field of a `ComputeNodeGroup` resource.</summary>
+    /// <summary>A reference to an externally managed ComputeNodeGroup resource. Should be in the format &quot;projects/{{projectID}}/zones/{{zone}}/nodeGroups/{{nodeGroupID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a ComputeNodeGroup resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a ComputeNodeGroup resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Immutable. The reservation affinity configuration for the node pool.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigReservationAffinity
 {
@@ -1150,7 +1599,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfigReservationAffinity
 }
 
 /// <summary>Immutable. Sandbox configuration for this node.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigSandboxConfig
 {
@@ -1159,11 +1608,11 @@ public partial class V1beta1ContainerClusterSpecNodeConfigSandboxConfig
     public required string SandboxType { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigServiceAccountRef
 {
-    /// <summary>Allowed value: The `email` field of an `IAMServiceAccount` resource.</summary>
+    /// <summary>The `email` field of an `IAMServiceAccount` resource.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -1177,7 +1626,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfigServiceAccountRef
 }
 
 /// <summary>Immutable. Shielded Instance options.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigShieldedInstanceConfig
 {
@@ -1190,7 +1639,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfigShieldedInstanceConfig
     public bool? EnableSecureBoot { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigSoleTenantConfigNodeAffinity
 {
@@ -1208,7 +1657,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfigSoleTenantConfigNodeAf
 }
 
 /// <summary>Immutable. Node affinity options for sole tenant node pools.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigSoleTenantConfig
 {
@@ -1217,7 +1666,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfigSoleTenantConfig
     public required IList<V1beta1ContainerClusterSpecNodeConfigSoleTenantConfigNodeAffinity> NodeAffinity { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigTaint
 {
@@ -1235,7 +1684,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfigTaint
 }
 
 /// <summary>Immutable. The workload metadata configuration for this node.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfigWorkloadMetadataConfig
 {
@@ -1249,7 +1698,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfigWorkloadMetadataConfig
 }
 
 /// <summary>Immutable. The configuration of the nodepool.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodeConfig
 {
@@ -1257,12 +1706,17 @@ public partial class V1beta1ContainerClusterSpecNodeConfig
     [JsonPropertyName("advancedMachineFeatures")]
     public V1beta1ContainerClusterSpecNodeConfigAdvancedMachineFeatures? AdvancedMachineFeatures { get; set; }
 
+    /// <summary>KMSCryptoKeyRef is a reference to a KMSCryptoKey.</summary>
     [JsonPropertyName("bootDiskKMSCryptoKeyRef")]
     public V1beta1ContainerClusterSpecNodeConfigBootDiskKMSCryptoKeyRef? BootDiskKMSCryptoKeyRef { get; set; }
 
     /// <summary>Immutable. Configuration for the confidential nodes feature, which makes nodes run on confidential VMs. Warning: This configuration can&apos;t be changed (or added/removed) after pool creation without deleting and recreating the entire pool.</summary>
     [JsonPropertyName("confidentialNodes")]
     public V1beta1ContainerClusterSpecNodeConfigConfidentialNodes? ConfidentialNodes { get; set; }
+
+    /// <summary>Parameters for containerd customization.</summary>
+    [JsonPropertyName("containerdConfig")]
+    public V1beta1ContainerClusterSpecNodeConfigContainerdConfig? ContainerdConfig { get; set; }
 
     /// <summary>Immutable. Size of the disk attached to each node, specified in GB. The smallest allowed disk size is 10GB.</summary>
     [JsonPropertyName("diskSizeGb")]
@@ -1340,11 +1794,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfig
     [JsonPropertyName("minCpuPlatform")]
     public string? MinCpuPlatform { get; set; }
 
-    /// <summary>
-    /// Immutable. Setting this field will assign instances
-    /// of this pool to run on the specified node group. This is useful
-    /// for running workloads on sole tenant nodes.
-    /// </summary>
+    /// <summary>Immutable. Setting this field will assign instances of this pool to run on the specified node group. This is useful for running workloads on sole tenant nodes.</summary>
     [JsonPropertyName("nodeGroupRef")]
     public V1beta1ContainerClusterSpecNodeConfigNodeGroupRef? NodeGroupRef { get; set; }
 
@@ -1363,6 +1813,10 @@ public partial class V1beta1ContainerClusterSpecNodeConfig
     /// <summary>The GCE resource labels (a map of key/value pairs) to be applied to the node pool.</summary>
     [JsonPropertyName("resourceLabels")]
     public IDictionary<string, string>? ResourceLabels { get; set; }
+
+    /// <summary>The resource manager tags (a map of key/value pairs) to be applied to GKE nodes. Keys must be in the format tagKeys/{tag_key_id}, and values are in the format tagValues/{tag_value_id}.</summary>
+    [JsonPropertyName("resourceManagerTags")]
+    public IDictionary<string, string>? ResourceManagerTags { get; set; }
 
     /// <summary>Immutable. Sandbox configuration for this node.</summary>
     [JsonPropertyName("sandboxConfig")]
@@ -1397,7 +1851,7 @@ public partial class V1beta1ContainerClusterSpecNodeConfig
 }
 
 /// <summary>Collection of Compute Engine network tags that can be applied to a node&apos;s underlying VM instance.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodePoolAutoConfigNetworkTags
 {
@@ -1407,17 +1861,21 @@ public partial class V1beta1ContainerClusterSpecNodePoolAutoConfigNetworkTags
 }
 
 /// <summary>Node pool configs that apply to all auto-provisioned node pools in autopilot clusters and node auto-provisioning enabled clusters.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodePoolAutoConfig
 {
     /// <summary>Collection of Compute Engine network tags that can be applied to a node&apos;s underlying VM instance.</summary>
     [JsonPropertyName("networkTags")]
     public V1beta1ContainerClusterSpecNodePoolAutoConfigNetworkTags? NetworkTags { get; set; }
+
+    /// <summary>Collection of Resource Manager tags to be applied to GKE Autopilot node pools. Keys must be in the format tagKeys/{tag_key_id}, and values are in the format tagValues/{tag_value_id}.</summary>
+    [JsonPropertyName("resourceManagerTags")]
+    public IDictionary<string, string>? ResourceManagerTags { get; set; }
 }
 
 /// <summary>GCFS configuration for this node.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodePoolDefaultsNodeConfigDefaultsGcfsConfig
 {
@@ -1427,7 +1885,7 @@ public partial class V1beta1ContainerClusterSpecNodePoolDefaultsNodeConfigDefaul
 }
 
 /// <summary>Subset of NodeConfig message that has defaults.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodePoolDefaultsNodeConfigDefaults
 {
@@ -1441,7 +1899,7 @@ public partial class V1beta1ContainerClusterSpecNodePoolDefaultsNodeConfigDefaul
 }
 
 /// <summary>The default nodel pool settings for the entire cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNodePoolDefaults
 {
@@ -1451,7 +1909,7 @@ public partial class V1beta1ContainerClusterSpecNodePoolDefaults
 }
 
 /// <summary>Allows filtering to one or more specific event types. If event types are present, those and only those event types will be transmitted to the cluster. Other types will be skipped. If no filter is specified, or no event types are present, all event types will be sent.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNotificationConfigPubsubFilter
 {
@@ -1461,25 +1919,25 @@ public partial class V1beta1ContainerClusterSpecNotificationConfigPubsubFilter
 }
 
 /// <summary>The PubSubTopic to send the notification to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNotificationConfigPubsubTopicRef
 {
-    /// <summary>Allowed value: string of the format `projects/{{project}}/topics/{{value}}`, where {{value}} is the `name` field of a `PubSubTopic` resource.</summary>
+    /// <summary>A reference to an externally managed PubSubTopic resource. Should be in the format &quot;projects/{{projectID}}/topics/{{topicID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a PubSubTopic resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a PubSubTopic resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Notification config for Cloud Pub/Sub.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNotificationConfigPubsub
 {
@@ -1497,7 +1955,7 @@ public partial class V1beta1ContainerClusterSpecNotificationConfigPubsub
 }
 
 /// <summary>The notification config for sending cluster upgrade notifications.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecNotificationConfig
 {
@@ -1507,7 +1965,7 @@ public partial class V1beta1ContainerClusterSpecNotificationConfig
 }
 
 /// <summary>Configuration for the PodSecurityPolicy feature.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecPodSecurityPolicyConfig
 {
@@ -1517,7 +1975,7 @@ public partial class V1beta1ContainerClusterSpecPodSecurityPolicyConfig
 }
 
 /// <summary>Controls cluster master global access settings.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecPrivateClusterConfigMasterGlobalAccessConfig
 {
@@ -1526,29 +1984,26 @@ public partial class V1beta1ContainerClusterSpecPrivateClusterConfigMasterGlobal
     public required bool Enabled { get; set; }
 }
 
-/// <summary>
-/// Immutable. Subnetwork in cluster&apos;s network where master&apos;s endpoint
-/// will be provisioned.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Immutable. Subnetwork in cluster&apos;s network where master&apos;s endpoint will be provisioned.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecPrivateClusterConfigPrivateEndpointSubnetworkRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `ComputeSubnetwork` resource.</summary>
+    /// <summary>A reference to an externally managed ComputeSubnetwork resource. Should be in the format &quot;projects/{{projectID}}/regions/{{region}}/subnetworks/{{subnetworkID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a ComputeSubnetwork resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a ComputeSubnetwork resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Configuration for private clusters, clusters with private nodes.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecPrivateClusterConfig
 {
@@ -1576,10 +2031,7 @@ public partial class V1beta1ContainerClusterSpecPrivateClusterConfig
     [JsonPropertyName("privateEndpoint")]
     public string? PrivateEndpoint { get; set; }
 
-    /// <summary>
-    /// Immutable. Subnetwork in cluster&apos;s network where master&apos;s endpoint
-    /// will be provisioned.
-    /// </summary>
+    /// <summary>Immutable. Subnetwork in cluster&apos;s network where master&apos;s endpoint will be provisioned.</summary>
     [JsonPropertyName("privateEndpointSubnetworkRef")]
     public V1beta1ContainerClusterSpecPrivateClusterConfigPrivateEndpointSubnetworkRef? PrivateEndpointSubnetworkRef { get; set; }
 
@@ -1588,8 +2040,18 @@ public partial class V1beta1ContainerClusterSpecPrivateClusterConfig
     public string? PublicEndpoint { get; set; }
 }
 
+/// <summary>Policy for privileged workloads admission.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ContainerClusterSpecPrivilegedAdmissionConfig
+{
+    /// <summary>The customer allowlist Cloud Storage paths for the cluster. These paths are used with the `--autopilot-privileged-admission` flag to authorize privileged workloads in Autopilot clusters.</summary>
+    [JsonPropertyName("allowlistPaths")]
+    public IList<string>? AllowlistPaths { get; set; }
+}
+
 /// <summary>WorkloadConfig defines which actions are enabled for a cluster&apos;s workload configurations.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecProtectConfigWorkloadConfig
 {
@@ -1599,7 +2061,7 @@ public partial class V1beta1ContainerClusterSpecProtectConfigWorkloadConfig
 }
 
 /// <summary>Enable/Disable Protect API features for the cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecProtectConfig
 {
@@ -1613,23 +2075,17 @@ public partial class V1beta1ContainerClusterSpecProtectConfig
 }
 
 /// <summary>Configuration options for the Release channel feature, which provide more control over automatic upgrades of your GKE clusters. Note that removing this field from your config will not unenroll it. Instead, use the &quot;UNSPECIFIED&quot; channel.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecReleaseChannel
 {
-    /// <summary>
-    /// The selected release channel. Accepted values are:
-    /// * UNSPECIFIED: Not set.
-    /// * RAPID: Weekly upgrade cadence; Early testers and developers who requires new features.
-    /// * REGULAR: Multiple per month upgrade cadence; Production users who need features not yet offered in the Stable channel.
-    /// * STABLE: Every few months upgrade cadence; Production users who need stability above all else, and for whom frequent upgrades are too risky.
-    /// </summary>
+    /// <summary>The selected release channel. Accepted values are: * UNSPECIFIED: Not set. * RAPID: Weekly upgrade cadence; Early testers and developers who requires new features. * REGULAR: Multiple per month upgrade cadence; Production users who need features not yet offered in the Stable channel. * STABLE: Every few months upgrade cadence; Production users who need stability above all else, and for whom frequent upgrades are too risky.</summary>
     [JsonPropertyName("channel")]
     public required string Channel { get; set; }
 }
 
 /// <summary>Parameters for using BigQuery as the destination of resource usage export.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecResourceUsageExportConfigBigqueryDestination
 {
@@ -1639,7 +2095,7 @@ public partial class V1beta1ContainerClusterSpecResourceUsageExportConfigBigquer
 }
 
 /// <summary>Configuration for the ResourceUsageExportConfig feature.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecResourceUsageExportConfig
 {
@@ -1657,7 +2113,7 @@ public partial class V1beta1ContainerClusterSpecResourceUsageExportConfig
 }
 
 /// <summary>Defines the config needed to enable/disable features for the Security Posture API.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecSecurityPostureConfig
 {
@@ -1671,7 +2127,7 @@ public partial class V1beta1ContainerClusterSpecSecurityPostureConfig
 }
 
 /// <summary>If set, and enabled=true, services with external ips field will not be blocked.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecServiceExternalIpsConfig
 {
@@ -1680,25 +2136,26 @@ public partial class V1beta1ContainerClusterSpecServiceExternalIpsConfig
     public required bool Enabled { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ComputeSubnetworkRef is a reference to a GCP ComputeSubnetwork.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecSubnetworkRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `ComputeSubnetwork` resource.</summary>
+    /// <summary>A reference to an externally managed ComputeSubnetwork resource. Should be in the format &quot;projects/{{projectID}}/regions/{{region}}/subnetworks/{{subnetworkID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a ComputeSubnetwork resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a ComputeSubnetwork resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Vertical Pod Autoscaling automatically adjusts the resources of pods controlled by it.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecVerticalPodAutoscaling
 {
@@ -1708,14 +2165,11 @@ public partial class V1beta1ContainerClusterSpecVerticalPodAutoscaling
 }
 
 /// <summary>Configuration for the use of Kubernetes Service Accounts in GCP IAM policies.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpecWorkloadIdentityConfig
 {
-    /// <summary>
-    /// DEPRECATED. This field will be removed in a future major release as it has been deprecated in the API. Use `workloadPool` instead; `workloadPool` field will supersede this field.
-    /// Enables workload identity.
-    /// </summary>
+    /// <summary>DEPRECATED. This field will be removed in a future major release as it has been deprecated in the API. Use `workloadPool` instead; `workloadPool` field will supersede this field. Enables workload identity.</summary>
     [JsonPropertyName("identityNamespace")]
     public string? IdentityNamespace { get; set; }
 
@@ -1724,7 +2178,7 @@ public partial class V1beta1ContainerClusterSpecWorkloadIdentityConfig
     public string? WorkloadPool { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterSpec
 {
@@ -1788,6 +2242,10 @@ public partial class V1beta1ContainerClusterSpec
     [JsonPropertyName("description")]
     public string? Description { get; set; }
 
+    /// <summary>Whether the cluster disables L4 LB firewall reconciliation.</summary>
+    [JsonPropertyName("disableL4LbFirewallReconciliation")]
+    public bool? DisableL4LbFirewallReconciliation { get; set; }
+
     /// <summary>Immutable. Configuration for Cloud DNS for Kubernetes Engine.</summary>
     [JsonPropertyName("dnsConfig")]
     public V1beta1ContainerClusterSpecDnsConfig? DnsConfig { get; set; }
@@ -1799,6 +2257,10 @@ public partial class V1beta1ContainerClusterSpec
     /// <summary>DEPRECATED. Deprecated in favor of binary_authorization. Enable Binary Authorization for this cluster. If enabled, all container images will be validated by Google Binary Authorization.</summary>
     [JsonPropertyName("enableBinaryAuthorization")]
     public bool? EnableBinaryAuthorization { get; set; }
+
+    /// <summary>Whether Cilium cluster-wide network policy is enabled on this cluster.</summary>
+    [JsonPropertyName("enableCiliumClusterwideNetworkPolicy")]
+    public bool? EnableCiliumClusterwideNetworkPolicy { get; set; }
 
     /// <summary>Whether FQDN Network Policy is enabled on this cluster.</summary>
     [JsonPropertyName("enableFqdnNetworkPolicy")]
@@ -1843,6 +2305,10 @@ public partial class V1beta1ContainerClusterSpec
     /// <summary>Configuration for Identity Service which allows customers to use external identity providers with the K8S API.</summary>
     [JsonPropertyName("identityServiceConfig")]
     public V1beta1ContainerClusterSpecIdentityServiceConfig? IdentityServiceConfig { get; set; }
+
+    /// <summary>In-transit encryption options for the cluster. Possible values are IN_TRANSIT_ENCRYPTION_CONFIG_UNSPECIFIED, IN_TRANSIT_ENCRYPTION_DISABLED, IN_TRANSIT_ENCRYPTION_INTER_NODE_TRANSPARENT</summary>
+    [JsonPropertyName("inTransitEncryptionConfig")]
+    public string? InTransitEncryptionConfig { get; set; }
 
     /// <summary>Immutable. The number of nodes to create in this cluster&apos;s default node pool. In regional or multi-zonal clusters, this is the number of nodes per zone. Must be set if node_pool is not set. If you&apos;re using google_container_node_pool objects with no default node pool, you&apos;ll need to set this to a value of at least 1, alongside setting remove_default_node_pool to true.</summary>
     [JsonPropertyName("initialNodeCount")]
@@ -1896,6 +2362,7 @@ public partial class V1beta1ContainerClusterSpec
     [JsonPropertyName("networkPolicy")]
     public V1beta1ContainerClusterSpecNetworkPolicy? NetworkPolicy { get; set; }
 
+    /// <summary>ComputeNetworkRef is a reference to a GCP ComputeNetwork.</summary>
     [JsonPropertyName("networkRef")]
     public V1beta1ContainerClusterSpecNetworkRef? NetworkRef { get; set; }
 
@@ -1938,6 +2405,10 @@ public partial class V1beta1ContainerClusterSpec
     [JsonPropertyName("privateIpv6GoogleAccess")]
     public string? PrivateIpv6GoogleAccess { get; set; }
 
+    /// <summary>Policy for privileged workloads admission.</summary>
+    [JsonPropertyName("privilegedAdmissionConfig")]
+    public V1beta1ContainerClusterSpecPrivilegedAdmissionConfig? PrivilegedAdmissionConfig { get; set; }
+
     /// <summary>Enable/Disable Protect API features for the cluster.</summary>
     [JsonPropertyName("protectConfig")]
     public V1beta1ContainerClusterSpecProtectConfig? ProtectConfig { get; set; }
@@ -1962,6 +2433,7 @@ public partial class V1beta1ContainerClusterSpec
     [JsonPropertyName("serviceExternalIpsConfig")]
     public V1beta1ContainerClusterSpecServiceExternalIpsConfig? ServiceExternalIpsConfig { get; set; }
 
+    /// <summary>ComputeSubnetworkRef is a reference to a GCP ComputeSubnetwork.</summary>
     [JsonPropertyName("subnetworkRef")]
     public V1beta1ContainerClusterSpecSubnetworkRef? SubnetworkRef { get; set; }
 
@@ -1974,7 +2446,7 @@ public partial class V1beta1ContainerClusterSpec
     public V1beta1ContainerClusterSpecWorkloadIdentityConfig? WorkloadIdentityConfig { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterStatusConditions
 {
@@ -2000,7 +2472,7 @@ public partial class V1beta1ContainerClusterStatusConditions
 }
 
 /// <summary>DNS endpoint configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterStatusObservedStateControlPlaneEndpointsConfigDnsEndpointConfig
 {
@@ -2010,7 +2482,7 @@ public partial class V1beta1ContainerClusterStatusObservedStateControlPlaneEndpo
 }
 
 /// <summary>Configuration for all of the cluster&apos;s control plane endpoints. Currently supports only DNS endpoint configuration and disable IP endpoint. Other IP endpoint configurations are available in private_cluster_config.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterStatusObservedStateControlPlaneEndpointsConfig
 {
@@ -2020,7 +2492,7 @@ public partial class V1beta1ContainerClusterStatusObservedStateControlPlaneEndpo
 }
 
 /// <summary>DEPRECATED. Basic authentication was removed for GKE cluster versions &gt;= 1.19. The authentication information for accessing the Kubernetes master. Some values in this block are only returned by the API if your service account has permission to get credentials for your GKE cluster. If you see an unexpected diff unsetting your client cert, ensure you have the container.clusters.getCredentials permission.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterStatusObservedStateMasterAuth
 {
@@ -2034,7 +2506,7 @@ public partial class V1beta1ContainerClusterStatusObservedStateMasterAuth
 }
 
 /// <summary>Configuration for private clusters, clusters with private nodes.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterStatusObservedStatePrivateClusterConfig
 {
@@ -2048,7 +2520,7 @@ public partial class V1beta1ContainerClusterStatusObservedStatePrivateClusterCon
 }
 
 /// <summary>The observed state of the underlying GCP resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterStatusObservedState
 {
@@ -2065,11 +2537,11 @@ public partial class V1beta1ContainerClusterStatusObservedState
     public V1beta1ContainerClusterStatusObservedStatePrivateClusterConfig? PrivateClusterConfig { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerClusterStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the ContainerCluster&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1beta1ContainerClusterStatusConditions>? Conditions { get; set; }
 
@@ -2087,7 +2559,7 @@ public partial class V1beta1ContainerClusterStatus
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 
     /// <summary>The observed state of the underlying GCP resource.</summary>
     [JsonPropertyName("observedState")]
@@ -2109,7 +2581,8 @@ public partial class V1beta1ContainerClusterStatus
     public string? TpuIpv4CidrBlock { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ContainerCluster is the Schema for the ContainerCluster API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ContainerCluster : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1ContainerClusterSpec>, IStatus<V1beta1ContainerClusterStatus?>

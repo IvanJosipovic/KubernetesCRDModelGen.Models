@@ -17,7 +17,7 @@ namespace KubernetesCRDModelGen.Models.apiextensions.crossplane.io;
 /// Crossplane creates and manages CompositionRevisions. Don&apos;t directly edit
 /// CompositionRevisions.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1CompositionRevisionList : IKubernetesObject<V1ListMeta>, IItems<V1CompositionRevision>
@@ -47,7 +47,7 @@ public partial class V1CompositionRevisionList : IKubernetesObject<V1ListMeta>, 
 /// CompositeTypeRef specifies the type of composite resource that this
 /// composition is compatible with.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CompositionRevisionSpecCompositeTypeRef
 {
@@ -61,13 +61,43 @@ public partial class V1CompositionRevisionSpecCompositeTypeRef
 }
 
 /// <summary>
+/// DeletionPolicy determines how this Composition handles the deletion of
+/// its composite resources. &quot;Background&quot; is Crossplane&apos;s default behavior,
+/// used when this field is unset. It stops managing the composite resource
+/// as soon as it&apos;s deleted, and Kubernetes deletes its composed resources
+/// once it&apos;s gone. &quot;Foreground&quot; deletes the composed resources and keeps
+/// the composite resource until they&apos;re gone. &quot;Pipeline&quot; is like
+/// &quot;Foreground&quot;, but keeps running the function pipeline, which decides
+/// when each composed resource may be deleted. The pipeline must
+/// eventually stop desiring every composed resource, or the composite
+/// resource will never finish deleting.
+/// 
+/// Crossplane ignores this field for legacy cluster scoped composite
+/// resources, which always use &quot;Background&quot;.
+/// 
+/// This is an alpha field. It&apos;s ignored unless Crossplane runs with the
+/// --enable-function-controlled-deletion flag.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1CompositionRevisionSpecDeletionPolicyEnum>))]
+public enum V1CompositionRevisionSpecDeletionPolicyEnum
+{
+    [EnumMember(Value = "Background"), JsonStringEnumMemberName("Background")]
+    Background,
+    [EnumMember(Value = "Foreground"), JsonStringEnumMemberName("Foreground")]
+    Foreground,
+    [EnumMember(Value = "Pipeline"), JsonStringEnumMemberName("Pipeline")]
+    Pipeline
+}
+
+/// <summary>
 /// Mode controls what type or &quot;mode&quot; of Composition will be used.
 /// 
 /// &quot;Pipeline&quot; indicates that a Composition specifies a pipeline of
 /// functions, each of which is responsible for producing composed
 /// resources that Crossplane should create or update.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1CompositionRevisionSpecModeEnum>))]
 public enum V1CompositionRevisionSpecModeEnum
 {
@@ -76,10 +106,35 @@ public enum V1CompositionRevisionSpecModeEnum
 }
 
 /// <summary>
+/// ResolvePolicy specifies how to handle missing credentials. When set to
+/// &quot;Optional&quot;, if the referenced secret does not exist, the function will be
+/// called without these credentials rather than failing the pipeline step.
+/// When set to &quot;Required&quot; or unspecified, missing credentials will cause
+/// the pipeline step to fail with an error.
+/// 
+/// Note that only &quot;not found&quot; errors are handled gracefully when ResolvePolicy
+/// is &quot;Optional&quot;. Permission errors (forbidden, unauthorized) will still cause
+/// the pipeline step to fail regardless of this setting. Similarly, if the
+/// secret exists but the referenced key is missing, the pipeline step will fail.
+/// 
+/// When an optional secret is not found, an informational event is recorded
+/// on the composite resource, but reconciliation continues normally.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1CompositionRevisionSpecPipelineCredentialsResolvePolicyEnum>))]
+public enum V1CompositionRevisionSpecPipelineCredentialsResolvePolicyEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
 /// A SecretRef is a reference to a secret containing credentials that should
 /// be supplied to the function.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CompositionRevisionSpecPipelineCredentialsSecretRef
 {
@@ -93,7 +148,7 @@ public partial class V1CompositionRevisionSpecPipelineCredentialsSecretRef
 }
 
 /// <summary>Source of the function credentials.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1CompositionRevisionSpecPipelineCredentialsSourceEnum>))]
 public enum V1CompositionRevisionSpecPipelineCredentialsSourceEnum
 {
@@ -104,16 +159,40 @@ public enum V1CompositionRevisionSpecPipelineCredentialsSourceEnum
 }
 
 /// <summary>
-/// FunctionCredentials are optional credentials that a function
-/// needs to run.
+/// FunctionCredentials specifies credentials that a function needs to run.
+/// Credentials are typically sourced from Kubernetes secrets and passed to
+/// functions during pipeline execution.
+/// 
+/// Credentials can be marked as optional, allowing functions to run even when
+/// the referenced secret does not exist. This is useful for functions that can
+/// operate with or without certain credentials, or during initial setup when
+/// secrets may not yet be provisioned.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CompositionRevisionSpecPipelineCredentials
 {
     /// <summary>Name of this set of credentials.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; set; }
+
+    /// <summary>
+    /// ResolvePolicy specifies how to handle missing credentials. When set to
+    /// &quot;Optional&quot;, if the referenced secret does not exist, the function will be
+    /// called without these credentials rather than failing the pipeline step.
+    /// When set to &quot;Required&quot; or unspecified, missing credentials will cause
+    /// the pipeline step to fail with an error.
+    /// 
+    /// Note that only &quot;not found&quot; errors are handled gracefully when ResolvePolicy
+    /// is &quot;Optional&quot;. Permission errors (forbidden, unauthorized) will still cause
+    /// the pipeline step to fail regardless of this setting. Similarly, if the
+    /// secret exists but the referenced key is missing, the pipeline step will fail.
+    /// 
+    /// When an optional secret is not found, an informational event is recorded
+    /// on the composite resource, but reconciliation continues normally.
+    /// </summary>
+    [JsonPropertyName("resolvePolicy")]
+    public V1CompositionRevisionSpecPipelineCredentialsResolvePolicyEnum? ResolvePolicy { get; set; }
 
     /// <summary>
     /// A SecretRef is a reference to a secret containing credentials that should
@@ -131,7 +210,7 @@ public partial class V1CompositionRevisionSpecPipelineCredentials
 /// FunctionRef is a reference to the function this step should
 /// execute.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CompositionRevisionSpecPipelineFunctionRef
 {
@@ -141,7 +220,7 @@ public partial class V1CompositionRevisionSpecPipelineFunctionRef
 }
 
 /// <summary>RequiredResourceSelector selects a required resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CompositionRevisionSpecPipelineRequirementsRequiredResources
 {
@@ -177,7 +256,7 @@ public partial class V1CompositionRevisionSpecPipelineRequirementsRequiredResour
 }
 
 /// <summary>RequiredSchemaSelector selects a required OpenAPI schema.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CompositionRevisionSpecPipelineRequirementsRequiredSchemas
 {
@@ -203,7 +282,7 @@ public partial class V1CompositionRevisionSpecPipelineRequirementsRequiredSchema
 /// pre-populating required resources without requiring a function to
 /// request them first.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CompositionRevisionSpecPipelineRequirements
 {
@@ -223,7 +302,7 @@ public partial class V1CompositionRevisionSpecPipelineRequirements
 }
 
 /// <summary>A PipelineStep in a function pipeline.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CompositionRevisionSpecPipeline
 {
@@ -232,11 +311,18 @@ public partial class V1CompositionRevisionSpecPipeline
     public IList<V1CompositionRevisionSpecPipelineCredentials>? Credentials { get; set; }
 
     /// <summary>
+    /// Function is a fully-qualified OCI reference to the function package this
+    /// step should execute. The package must be specified by digest.
+    /// </summary>
+    [JsonPropertyName("function")]
+    public string? Function { get; set; }
+
+    /// <summary>
     /// FunctionRef is a reference to the function this step should
     /// execute.
     /// </summary>
     [JsonPropertyName("functionRef")]
-    public required V1CompositionRevisionSpecPipelineFunctionRef FunctionRef { get; set; }
+    public V1CompositionRevisionSpecPipelineFunctionRef? FunctionRef { get; set; }
 
     /// <summary>
     /// Input is an optional, arbitrary Kubernetes resource (i.e. a resource
@@ -264,7 +350,7 @@ public partial class V1CompositionRevisionSpecPipeline
 /// CompositionRevisionSpec specifies the desired state of the composition
 /// revision.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CompositionRevisionSpec
 {
@@ -274,6 +360,27 @@ public partial class V1CompositionRevisionSpec
     /// </summary>
     [JsonPropertyName("compositeTypeRef")]
     public required V1CompositionRevisionSpecCompositeTypeRef CompositeTypeRef { get; set; }
+
+    /// <summary>
+    /// DeletionPolicy determines how this Composition handles the deletion of
+    /// its composite resources. &quot;Background&quot; is Crossplane&apos;s default behavior,
+    /// used when this field is unset. It stops managing the composite resource
+    /// as soon as it&apos;s deleted, and Kubernetes deletes its composed resources
+    /// once it&apos;s gone. &quot;Foreground&quot; deletes the composed resources and keeps
+    /// the composite resource until they&apos;re gone. &quot;Pipeline&quot; is like
+    /// &quot;Foreground&quot;, but keeps running the function pipeline, which decides
+    /// when each composed resource may be deleted. The pipeline must
+    /// eventually stop desiring every composed resource, or the composite
+    /// resource will never finish deleting.
+    /// 
+    /// Crossplane ignores this field for legacy cluster scoped composite
+    /// resources, which always use &quot;Background&quot;.
+    /// 
+    /// This is an alpha field. It&apos;s ignored unless Crossplane runs with the
+    /// --enable-function-controlled-deletion flag.
+    /// </summary>
+    [JsonPropertyName("deletionPolicy")]
+    public V1CompositionRevisionSpecDeletionPolicyEnum? DeletionPolicy { get; set; }
 
     /// <summary>
     /// Mode controls what type or &quot;mode&quot; of Composition will be used.
@@ -316,7 +423,7 @@ public partial class V1CompositionRevisionSpec
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CompositionRevisionStatusConditions
 {
@@ -362,7 +469,7 @@ public partial class V1CompositionRevisionStatusConditions
 /// CompositionRevisionStatus shows the observed state of the composition
 /// revision.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CompositionRevisionStatus
 {
@@ -378,7 +485,7 @@ public partial class V1CompositionRevisionStatus
 /// Crossplane creates and manages CompositionRevisions. Don&apos;t directly edit
 /// CompositionRevisions.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1CompositionRevision : IKubernetesObject<V1ObjectMeta>, ISpec<V1CompositionRevisionSpec?>, IStatus<V1CompositionRevisionStatus?>

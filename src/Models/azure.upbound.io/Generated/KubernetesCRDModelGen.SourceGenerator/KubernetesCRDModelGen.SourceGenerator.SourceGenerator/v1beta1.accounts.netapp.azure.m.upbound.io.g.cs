@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.netapp.azure.m.upbound.io;
 /// <summary>Account is the Schema for the Accounts API. Manages a NetApp Account.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1AccountList : IKubernetesObject<V1ListMeta>, IItems<V1beta1Account>
@@ -37,8 +37,38 @@ public partial class V1beta1AccountList : IKubernetesObject<V1ListMeta>, IItems<
     public required IList<V1beta1Account> Items { get; set; }
 }
 
+/// <summary>
+/// An ldap_search_scope block as defined below.
+/// Specifies the LDAP search scope for the LDAP client.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AccountSpecForProviderActiveDirectoryLdapSearchScope
+{
+    /// <summary>
+    /// Specifies the group DN, which overrides the base DN for group lookups.
+    /// Specifies the group DN, which overrides the base DN for group lookups.
+    /// </summary>
+    [JsonPropertyName("groupDn")]
+    public string? GroupDn { get; set; }
+
+    /// <summary>
+    /// Specifies the custom LDAP search filter to be used when looking up group membership from LDAP server.
+    /// Specifies the custom LDAP search filter to be used when looking up group membership from LDAP server.
+    /// </summary>
+    [JsonPropertyName("groupMembershipFilter")]
+    public string? GroupMembershipFilter { get; set; }
+
+    /// <summary>
+    /// Specifies the user DN, which overrides the base DN for user lookups.
+    /// Specifies the user DN, which overrides the base DN for user lookups.
+    /// </summary>
+    [JsonPropertyName("userDn")]
+    public string? UserDn { get; set; }
+}
+
 /// <summary>The password associated with the username.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProviderActiveDirectoryPasswordSecretRef
 {
@@ -54,7 +84,7 @@ public partial class V1beta1AccountSpecForProviderActiveDirectoryPasswordSecretR
 /// When LDAP over SSL/TLS is enabled, the LDAP client is required to have a base64 encoded Active Directory Certificate Service&apos;s self-signed root CA certificate, this optional parameter is used only for dual protocol with LDAP user-mapping volumes. Required if ldap_over_tls_enabled is set to true.
 /// When LDAP over SSL/TLS is enabled, the LDAP client is required to have base64 encoded Active Directory Certificate Service&apos;s self-signed root CA certificate, this optional parameter is used only for dual protocol with LDAP user-mapping volumes.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProviderActiveDirectoryServerRootCaCertificateSecretRef
 {
@@ -67,16 +97,30 @@ public partial class V1beta1AccountSpecForProviderActiveDirectoryServerRootCaCer
 }
 
 /// <summary>A active_directory block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProviderActiveDirectory
 {
+    /// <summary>
+    /// A list of Active Directory users to be added to the built-in Administrators active directory group. Usernames cannot contain the characters @ or \ and can be up to 255 characters long.
+    /// Domain users to be added to the built-in Administrators active directory group.
+    /// </summary>
+    [JsonPropertyName("administratorUsers")]
+    public IList<string>? AdministratorUsers { get; set; }
+
     /// <summary>
     /// If enabled, AES encryption will be enabled for SMB communication. Defaults to false.
     /// If enabled, AES encryption will be enabled for SMB communication.
     /// </summary>
     [JsonPropertyName("aesEncryptionEnabled")]
     public bool? AesEncryptionEnabled { get; set; }
+
+    /// <summary>
+    /// A list of Active Directory users to be added to the built-in Backup Operators active directory group. Usernames cannot contain the characters @ or \ and can be up to 255 characters long.
+    /// Domain users to be added to the built-in Backup Operators active directory group.
+    /// </summary>
+    [JsonPropertyName("backupUsers")]
+    public IList<string>? BackupUsers { get; set; }
 
     /// <summary>A list of DNS server IP addresses for the Active Directory domain. Only allows IPv4 address.</summary>
     [JsonPropertyName("dnsServers")]
@@ -85,6 +129,13 @@ public partial class V1beta1AccountSpecForProviderActiveDirectory
     /// <summary>The name of the Active Directory domain.</summary>
     [JsonPropertyName("domain")]
     public string? Domain { get; set; }
+
+    /// <summary>
+    /// If enabled, the connection between Active Directory and SMB server will be encrypted. Defaults to false.
+    /// Specifies if traffic between the Domain Controller and SMB server is encrypted.
+    /// </summary>
+    [JsonPropertyName("domainControllerConnectionEncryptionEnabled")]
+    public bool? DomainControllerConnectionEncryptionEnabled { get; set; }
 
     /// <summary>
     /// Name of the active directory machine.
@@ -101,11 +152,25 @@ public partial class V1beta1AccountSpecForProviderActiveDirectory
     public string? KerberosKdcIp { get; set; }
 
     /// <summary>
+    /// Specifies the preferred LDAP server IPs for the LDAP client. Maximum of 2 IPv4 addresses are allowed.
+    /// Specifies the preferred LDAP server IPs for the LDAP client.
+    /// </summary>
+    [JsonPropertyName("ldapClientPreferredServers")]
+    public IList<string>? LdapClientPreferredServers { get; set; }
+
+    /// <summary>
     /// Specifies whether or not the LDAP traffic needs to be secured via TLS. Defaults to false.
     /// Specifies whether or not the LDAP traffic needs to be secured via TLS.
     /// </summary>
     [JsonPropertyName("ldapOverTlsEnabled")]
     public bool? LdapOverTlsEnabled { get; set; }
+
+    /// <summary>
+    /// An ldap_search_scope block as defined below.
+    /// Specifies the LDAP search scope for the LDAP client.
+    /// </summary>
+    [JsonPropertyName("ldapSearchScope")]
+    public V1beta1AccountSpecForProviderActiveDirectoryLdapSearchScope? LdapSearchScope { get; set; }
 
     /// <summary>
     /// Specifies whether or not the LDAP traffic needs to be signed. Defaults to false.
@@ -131,6 +196,13 @@ public partial class V1beta1AccountSpecForProviderActiveDirectory
     /// <summary>The password associated with the username.</summary>
     [JsonPropertyName("passwordSecretRef")]
     public V1beta1AccountSpecForProviderActiveDirectoryPasswordSecretRef? PasswordSecretRef { get; set; }
+
+    /// <summary>
+    /// A list of Active Directory users to be given SeSecurityPrivilege privilege. Usernames cannot contain the characters @ or \ and can be up to 255 characters long.
+    /// Domain users to be given SeSecurityPrivilege privilege.
+    /// </summary>
+    [JsonPropertyName("securityUsers")]
+    public IList<string>? SecurityUsers { get; set; }
 
     /// <summary>
     /// When LDAP over SSL/TLS is enabled, the LDAP client is required to have a base64 encoded Active Directory Certificate Service&apos;s self-signed root CA certificate, this optional parameter is used only for dual protocol with LDAP user-mapping volumes. Required if ldap_over_tls_enabled is set to true.
@@ -161,7 +233,7 @@ public partial class V1beta1AccountSpecForProviderActiveDirectory
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecForProviderIdentityIdentityIdsRefsPolicyResolutionEnum>))]
 public enum V1beta1AccountSpecForProviderIdentityIdentityIdsRefsPolicyResolutionEnum
 {
@@ -177,7 +249,7 @@ public enum V1beta1AccountSpecForProviderIdentityIdentityIdsRefsPolicyResolution
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecForProviderIdentityIdentityIdsRefsPolicyResolveEnum>))]
 public enum V1beta1AccountSpecForProviderIdentityIdentityIdsRefsPolicyResolveEnum
 {
@@ -188,7 +260,7 @@ public enum V1beta1AccountSpecForProviderIdentityIdentityIdsRefsPolicyResolveEnu
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProviderIdentityIdentityIdsRefsPolicy
 {
@@ -212,7 +284,7 @@ public partial class V1beta1AccountSpecForProviderIdentityIdentityIdsRefsPolicy
 }
 
 /// <summary>A NamespacedReference to a named object.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProviderIdentityIdentityIdsRefs
 {
@@ -235,7 +307,7 @@ public partial class V1beta1AccountSpecForProviderIdentityIdentityIdsRefs
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecForProviderIdentityIdentityIdsSelectorPolicyResolutionEnum>))]
 public enum V1beta1AccountSpecForProviderIdentityIdentityIdsSelectorPolicyResolutionEnum
 {
@@ -251,7 +323,7 @@ public enum V1beta1AccountSpecForProviderIdentityIdentityIdsSelectorPolicyResolu
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecForProviderIdentityIdentityIdsSelectorPolicyResolveEnum>))]
 public enum V1beta1AccountSpecForProviderIdentityIdentityIdsSelectorPolicyResolveEnum
 {
@@ -262,7 +334,7 @@ public enum V1beta1AccountSpecForProviderIdentityIdentityIdsSelectorPolicyResolv
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProviderIdentityIdentityIdsSelectorPolicy
 {
@@ -286,7 +358,7 @@ public partial class V1beta1AccountSpecForProviderIdentityIdentityIdsSelectorPol
 }
 
 /// <summary>Selector for a list of UserAssignedIdentity in managedidentity to populate identityIds.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProviderIdentityIdentityIdsSelector
 {
@@ -311,7 +383,7 @@ public partial class V1beta1AccountSpecForProviderIdentityIdentityIdsSelector
 }
 
 /// <summary>The identity block where it is used when customer managed keys based encryption will be enabled as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProviderIdentity
 {
@@ -338,7 +410,7 @@ public partial class V1beta1AccountSpecForProviderIdentity
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecForProviderResourceGroupNameRefPolicyResolutionEnum>))]
 public enum V1beta1AccountSpecForProviderResourceGroupNameRefPolicyResolutionEnum
 {
@@ -354,7 +426,7 @@ public enum V1beta1AccountSpecForProviderResourceGroupNameRefPolicyResolutionEnu
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecForProviderResourceGroupNameRefPolicyResolveEnum>))]
 public enum V1beta1AccountSpecForProviderResourceGroupNameRefPolicyResolveEnum
 {
@@ -365,7 +437,7 @@ public enum V1beta1AccountSpecForProviderResourceGroupNameRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProviderResourceGroupNameRefPolicy
 {
@@ -389,7 +461,7 @@ public partial class V1beta1AccountSpecForProviderResourceGroupNameRefPolicy
 }
 
 /// <summary>Reference to a ResourceGroup in azure to populate resourceGroupName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProviderResourceGroupNameRef
 {
@@ -412,7 +484,7 @@ public partial class V1beta1AccountSpecForProviderResourceGroupNameRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecForProviderResourceGroupNameSelectorPolicyResolutionEnum>))]
 public enum V1beta1AccountSpecForProviderResourceGroupNameSelectorPolicyResolutionEnum
 {
@@ -428,7 +500,7 @@ public enum V1beta1AccountSpecForProviderResourceGroupNameSelectorPolicyResoluti
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecForProviderResourceGroupNameSelectorPolicyResolveEnum>))]
 public enum V1beta1AccountSpecForProviderResourceGroupNameSelectorPolicyResolveEnum
 {
@@ -439,7 +511,7 @@ public enum V1beta1AccountSpecForProviderResourceGroupNameSelectorPolicyResolveE
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProviderResourceGroupNameSelectorPolicy
 {
@@ -463,7 +535,7 @@ public partial class V1beta1AccountSpecForProviderResourceGroupNameSelectorPolic
 }
 
 /// <summary>Selector for a ResourceGroup in azure to populate resourceGroupName.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProviderResourceGroupNameSelector
 {
@@ -487,7 +559,7 @@ public partial class V1beta1AccountSpecForProviderResourceGroupNameSelector
     public V1beta1AccountSpecForProviderResourceGroupNameSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecForProvider
 {
@@ -520,8 +592,38 @@ public partial class V1beta1AccountSpecForProvider
     public IDictionary<string, string>? Tags { get; set; }
 }
 
+/// <summary>
+/// An ldap_search_scope block as defined below.
+/// Specifies the LDAP search scope for the LDAP client.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AccountSpecInitProviderActiveDirectoryLdapSearchScope
+{
+    /// <summary>
+    /// Specifies the group DN, which overrides the base DN for group lookups.
+    /// Specifies the group DN, which overrides the base DN for group lookups.
+    /// </summary>
+    [JsonPropertyName("groupDn")]
+    public string? GroupDn { get; set; }
+
+    /// <summary>
+    /// Specifies the custom LDAP search filter to be used when looking up group membership from LDAP server.
+    /// Specifies the custom LDAP search filter to be used when looking up group membership from LDAP server.
+    /// </summary>
+    [JsonPropertyName("groupMembershipFilter")]
+    public string? GroupMembershipFilter { get; set; }
+
+    /// <summary>
+    /// Specifies the user DN, which overrides the base DN for user lookups.
+    /// Specifies the user DN, which overrides the base DN for user lookups.
+    /// </summary>
+    [JsonPropertyName("userDn")]
+    public string? UserDn { get; set; }
+}
+
 /// <summary>The password associated with the username.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecInitProviderActiveDirectoryPasswordSecretRef
 {
@@ -537,7 +639,7 @@ public partial class V1beta1AccountSpecInitProviderActiveDirectoryPasswordSecret
 /// When LDAP over SSL/TLS is enabled, the LDAP client is required to have a base64 encoded Active Directory Certificate Service&apos;s self-signed root CA certificate, this optional parameter is used only for dual protocol with LDAP user-mapping volumes. Required if ldap_over_tls_enabled is set to true.
 /// When LDAP over SSL/TLS is enabled, the LDAP client is required to have base64 encoded Active Directory Certificate Service&apos;s self-signed root CA certificate, this optional parameter is used only for dual protocol with LDAP user-mapping volumes.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecInitProviderActiveDirectoryServerRootCaCertificateSecretRef
 {
@@ -550,16 +652,30 @@ public partial class V1beta1AccountSpecInitProviderActiveDirectoryServerRootCaCe
 }
 
 /// <summary>A active_directory block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecInitProviderActiveDirectory
 {
+    /// <summary>
+    /// A list of Active Directory users to be added to the built-in Administrators active directory group. Usernames cannot contain the characters @ or \ and can be up to 255 characters long.
+    /// Domain users to be added to the built-in Administrators active directory group.
+    /// </summary>
+    [JsonPropertyName("administratorUsers")]
+    public IList<string>? AdministratorUsers { get; set; }
+
     /// <summary>
     /// If enabled, AES encryption will be enabled for SMB communication. Defaults to false.
     /// If enabled, AES encryption will be enabled for SMB communication.
     /// </summary>
     [JsonPropertyName("aesEncryptionEnabled")]
     public bool? AesEncryptionEnabled { get; set; }
+
+    /// <summary>
+    /// A list of Active Directory users to be added to the built-in Backup Operators active directory group. Usernames cannot contain the characters @ or \ and can be up to 255 characters long.
+    /// Domain users to be added to the built-in Backup Operators active directory group.
+    /// </summary>
+    [JsonPropertyName("backupUsers")]
+    public IList<string>? BackupUsers { get; set; }
 
     /// <summary>A list of DNS server IP addresses for the Active Directory domain. Only allows IPv4 address.</summary>
     [JsonPropertyName("dnsServers")]
@@ -568,6 +684,13 @@ public partial class V1beta1AccountSpecInitProviderActiveDirectory
     /// <summary>The name of the Active Directory domain.</summary>
     [JsonPropertyName("domain")]
     public string? Domain { get; set; }
+
+    /// <summary>
+    /// If enabled, the connection between Active Directory and SMB server will be encrypted. Defaults to false.
+    /// Specifies if traffic between the Domain Controller and SMB server is encrypted.
+    /// </summary>
+    [JsonPropertyName("domainControllerConnectionEncryptionEnabled")]
+    public bool? DomainControllerConnectionEncryptionEnabled { get; set; }
 
     /// <summary>
     /// Name of the active directory machine.
@@ -584,11 +707,25 @@ public partial class V1beta1AccountSpecInitProviderActiveDirectory
     public string? KerberosKdcIp { get; set; }
 
     /// <summary>
+    /// Specifies the preferred LDAP server IPs for the LDAP client. Maximum of 2 IPv4 addresses are allowed.
+    /// Specifies the preferred LDAP server IPs for the LDAP client.
+    /// </summary>
+    [JsonPropertyName("ldapClientPreferredServers")]
+    public IList<string>? LdapClientPreferredServers { get; set; }
+
+    /// <summary>
     /// Specifies whether or not the LDAP traffic needs to be secured via TLS. Defaults to false.
     /// Specifies whether or not the LDAP traffic needs to be secured via TLS.
     /// </summary>
     [JsonPropertyName("ldapOverTlsEnabled")]
     public bool? LdapOverTlsEnabled { get; set; }
+
+    /// <summary>
+    /// An ldap_search_scope block as defined below.
+    /// Specifies the LDAP search scope for the LDAP client.
+    /// </summary>
+    [JsonPropertyName("ldapSearchScope")]
+    public V1beta1AccountSpecInitProviderActiveDirectoryLdapSearchScope? LdapSearchScope { get; set; }
 
     /// <summary>
     /// Specifies whether or not the LDAP traffic needs to be signed. Defaults to false.
@@ -614,6 +751,13 @@ public partial class V1beta1AccountSpecInitProviderActiveDirectory
     /// <summary>The password associated with the username.</summary>
     [JsonPropertyName("passwordSecretRef")]
     public required V1beta1AccountSpecInitProviderActiveDirectoryPasswordSecretRef PasswordSecretRef { get; set; }
+
+    /// <summary>
+    /// A list of Active Directory users to be given SeSecurityPrivilege privilege. Usernames cannot contain the characters @ or \ and can be up to 255 characters long.
+    /// Domain users to be given SeSecurityPrivilege privilege.
+    /// </summary>
+    [JsonPropertyName("securityUsers")]
+    public IList<string>? SecurityUsers { get; set; }
 
     /// <summary>
     /// When LDAP over SSL/TLS is enabled, the LDAP client is required to have a base64 encoded Active Directory Certificate Service&apos;s self-signed root CA certificate, this optional parameter is used only for dual protocol with LDAP user-mapping volumes. Required if ldap_over_tls_enabled is set to true.
@@ -644,7 +788,7 @@ public partial class V1beta1AccountSpecInitProviderActiveDirectory
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecInitProviderIdentityIdentityIdsRefsPolicyResolutionEnum>))]
 public enum V1beta1AccountSpecInitProviderIdentityIdentityIdsRefsPolicyResolutionEnum
 {
@@ -660,7 +804,7 @@ public enum V1beta1AccountSpecInitProviderIdentityIdentityIdsRefsPolicyResolutio
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecInitProviderIdentityIdentityIdsRefsPolicyResolveEnum>))]
 public enum V1beta1AccountSpecInitProviderIdentityIdentityIdsRefsPolicyResolveEnum
 {
@@ -671,7 +815,7 @@ public enum V1beta1AccountSpecInitProviderIdentityIdentityIdsRefsPolicyResolveEn
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecInitProviderIdentityIdentityIdsRefsPolicy
 {
@@ -695,7 +839,7 @@ public partial class V1beta1AccountSpecInitProviderIdentityIdentityIdsRefsPolicy
 }
 
 /// <summary>A NamespacedReference to a named object.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecInitProviderIdentityIdentityIdsRefs
 {
@@ -718,7 +862,7 @@ public partial class V1beta1AccountSpecInitProviderIdentityIdentityIdsRefs
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecInitProviderIdentityIdentityIdsSelectorPolicyResolutionEnum>))]
 public enum V1beta1AccountSpecInitProviderIdentityIdentityIdsSelectorPolicyResolutionEnum
 {
@@ -734,7 +878,7 @@ public enum V1beta1AccountSpecInitProviderIdentityIdentityIdsSelectorPolicyResol
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecInitProviderIdentityIdentityIdsSelectorPolicyResolveEnum>))]
 public enum V1beta1AccountSpecInitProviderIdentityIdentityIdsSelectorPolicyResolveEnum
 {
@@ -745,7 +889,7 @@ public enum V1beta1AccountSpecInitProviderIdentityIdentityIdsSelectorPolicyResol
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecInitProviderIdentityIdentityIdsSelectorPolicy
 {
@@ -769,7 +913,7 @@ public partial class V1beta1AccountSpecInitProviderIdentityIdentityIdsSelectorPo
 }
 
 /// <summary>Selector for a list of UserAssignedIdentity in managedidentity to populate identityIds.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecInitProviderIdentityIdentityIdsSelector
 {
@@ -794,7 +938,7 @@ public partial class V1beta1AccountSpecInitProviderIdentityIdentityIdsSelector
 }
 
 /// <summary>The identity block where it is used when customer managed keys based encryption will be enabled as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecInitProviderIdentity
 {
@@ -827,7 +971,7 @@ public partial class V1beta1AccountSpecInitProviderIdentity
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecInitProvider
 {
@@ -852,7 +996,7 @@ public partial class V1beta1AccountSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1AccountSpecManagementPoliciesEnum>))]
 public enum V1beta1AccountSpecManagementPoliciesEnum
 {
@@ -875,7 +1019,7 @@ public enum V1beta1AccountSpecManagementPoliciesEnum
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecProviderConfigRef
 {
@@ -894,7 +1038,7 @@ public partial class V1beta1AccountSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpecWriteConnectionSecretToRef
 {
@@ -904,7 +1048,7 @@ public partial class V1beta1AccountSpecWriteConnectionSecretToRef
 }
 
 /// <summary>AccountSpec defines the desired state of Account</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountSpec
 {
@@ -955,17 +1099,61 @@ public partial class V1beta1AccountSpec
     public V1beta1AccountSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
+/// <summary>
+/// An ldap_search_scope block as defined below.
+/// Specifies the LDAP search scope for the LDAP client.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AccountStatusAtProviderActiveDirectoryLdapSearchScope
+{
+    /// <summary>
+    /// Specifies the group DN, which overrides the base DN for group lookups.
+    /// Specifies the group DN, which overrides the base DN for group lookups.
+    /// </summary>
+    [JsonPropertyName("groupDn")]
+    public string? GroupDn { get; set; }
+
+    /// <summary>
+    /// Specifies the custom LDAP search filter to be used when looking up group membership from LDAP server.
+    /// Specifies the custom LDAP search filter to be used when looking up group membership from LDAP server.
+    /// </summary>
+    [JsonPropertyName("groupMembershipFilter")]
+    public string? GroupMembershipFilter { get; set; }
+
+    /// <summary>
+    /// Specifies the user DN, which overrides the base DN for user lookups.
+    /// Specifies the user DN, which overrides the base DN for user lookups.
+    /// </summary>
+    [JsonPropertyName("userDn")]
+    public string? UserDn { get; set; }
+}
+
 /// <summary>A active_directory block as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountStatusAtProviderActiveDirectory
 {
+    /// <summary>
+    /// A list of Active Directory users to be added to the built-in Administrators active directory group. Usernames cannot contain the characters @ or \ and can be up to 255 characters long.
+    /// Domain users to be added to the built-in Administrators active directory group.
+    /// </summary>
+    [JsonPropertyName("administratorUsers")]
+    public IList<string>? AdministratorUsers { get; set; }
+
     /// <summary>
     /// If enabled, AES encryption will be enabled for SMB communication. Defaults to false.
     /// If enabled, AES encryption will be enabled for SMB communication.
     /// </summary>
     [JsonPropertyName("aesEncryptionEnabled")]
     public bool? AesEncryptionEnabled { get; set; }
+
+    /// <summary>
+    /// A list of Active Directory users to be added to the built-in Backup Operators active directory group. Usernames cannot contain the characters @ or \ and can be up to 255 characters long.
+    /// Domain users to be added to the built-in Backup Operators active directory group.
+    /// </summary>
+    [JsonPropertyName("backupUsers")]
+    public IList<string>? BackupUsers { get; set; }
 
     /// <summary>A list of DNS server IP addresses for the Active Directory domain. Only allows IPv4 address.</summary>
     [JsonPropertyName("dnsServers")]
@@ -974,6 +1162,13 @@ public partial class V1beta1AccountStatusAtProviderActiveDirectory
     /// <summary>The name of the Active Directory domain.</summary>
     [JsonPropertyName("domain")]
     public string? Domain { get; set; }
+
+    /// <summary>
+    /// If enabled, the connection between Active Directory and SMB server will be encrypted. Defaults to false.
+    /// Specifies if traffic between the Domain Controller and SMB server is encrypted.
+    /// </summary>
+    [JsonPropertyName("domainControllerConnectionEncryptionEnabled")]
+    public bool? DomainControllerConnectionEncryptionEnabled { get; set; }
 
     /// <summary>
     /// Name of the active directory machine.
@@ -990,11 +1185,25 @@ public partial class V1beta1AccountStatusAtProviderActiveDirectory
     public string? KerberosKdcIp { get; set; }
 
     /// <summary>
+    /// Specifies the preferred LDAP server IPs for the LDAP client. Maximum of 2 IPv4 addresses are allowed.
+    /// Specifies the preferred LDAP server IPs for the LDAP client.
+    /// </summary>
+    [JsonPropertyName("ldapClientPreferredServers")]
+    public IList<string>? LdapClientPreferredServers { get; set; }
+
+    /// <summary>
     /// Specifies whether or not the LDAP traffic needs to be secured via TLS. Defaults to false.
     /// Specifies whether or not the LDAP traffic needs to be secured via TLS.
     /// </summary>
     [JsonPropertyName("ldapOverTlsEnabled")]
     public bool? LdapOverTlsEnabled { get; set; }
+
+    /// <summary>
+    /// An ldap_search_scope block as defined below.
+    /// Specifies the LDAP search scope for the LDAP client.
+    /// </summary>
+    [JsonPropertyName("ldapSearchScope")]
+    public V1beta1AccountStatusAtProviderActiveDirectoryLdapSearchScope? LdapSearchScope { get; set; }
 
     /// <summary>
     /// Specifies whether or not the LDAP traffic needs to be signed. Defaults to false.
@@ -1018,6 +1227,13 @@ public partial class V1beta1AccountStatusAtProviderActiveDirectory
     public string? OrganizationalUnit { get; set; }
 
     /// <summary>
+    /// A list of Active Directory users to be given SeSecurityPrivilege privilege. Usernames cannot contain the characters @ or \ and can be up to 255 characters long.
+    /// Domain users to be given SeSecurityPrivilege privilege.
+    /// </summary>
+    [JsonPropertyName("securityUsers")]
+    public IList<string>? SecurityUsers { get; set; }
+
+    /// <summary>
     /// The Active Directory site the service will limit Domain Controller discovery to. If blank, defaults to Default-First-Site-Name.
     /// The Active Directory site the service will limit Domain Controller discovery to. If blank, defaults to &apos;Default-First-Site-Name&apos;
     /// </summary>
@@ -1034,7 +1250,7 @@ public partial class V1beta1AccountStatusAtProviderActiveDirectory
 }
 
 /// <summary>The identity block where it is used when customer managed keys based encryption will be enabled as defined below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountStatusAtProviderIdentity
 {
@@ -1055,7 +1271,7 @@ public partial class V1beta1AccountStatusAtProviderIdentity
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountStatusAtProvider
 {
@@ -1085,7 +1301,7 @@ public partial class V1beta1AccountStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountStatusConditions
 {
@@ -1128,7 +1344,7 @@ public partial class V1beta1AccountStatusConditions
 }
 
 /// <summary>AccountStatus defines the observed state of Account.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AccountStatus
 {
@@ -1158,7 +1374,7 @@ public partial class V1beta1AccountStatus
 }
 
 /// <summary>Account is the Schema for the Accounts API. Manages a NetApp Account.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1Account : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1AccountSpec>, IStatus<V1beta1AccountStatus?>

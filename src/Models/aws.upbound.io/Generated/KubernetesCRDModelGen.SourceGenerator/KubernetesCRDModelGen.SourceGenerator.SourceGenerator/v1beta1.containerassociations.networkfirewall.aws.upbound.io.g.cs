@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.networkfirewall.aws.upbound.io;
 /// <summary>ContainerAssociation is the Schema for the ContainerAssociations API. Manages an AWS Network Firewall Container Association.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ContainerAssociationList : IKubernetesObject<V1ListMeta>, IItems<V1beta1ContainerAssociation>
@@ -46,7 +46,7 @@ public partial class V1beta1ContainerAssociationList : IKubernetesObject<V1ListM
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ContainerAssociationSpecDeletionPolicyEnum>))]
 public enum V1beta1ContainerAssociationSpecDeletionPolicyEnum
 {
@@ -56,7 +56,7 @@ public enum V1beta1ContainerAssociationSpecDeletionPolicyEnum
     Delete
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationAttributeFilter
 {
@@ -75,7 +75,7 @@ public partial class V1beta1ContainerAssociationSpecForProviderContainerMonitori
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnRefPolicyResolutionEnum>))]
 public enum V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnRefPolicyResolutionEnum
 {
@@ -91,7 +91,7 @@ public enum V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigu
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnRefPolicyResolveEnum>))]
 public enum V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnRefPolicyResolveEnum
 {
@@ -102,7 +102,7 @@ public enum V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigu
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnRefPolicy
 {
@@ -126,7 +126,7 @@ public partial class V1beta1ContainerAssociationSpecForProviderContainerMonitori
 }
 
 /// <summary>Reference to a Cluster in eks to populate clusterArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnRef
 {
@@ -145,7 +145,7 @@ public partial class V1beta1ContainerAssociationSpecForProviderContainerMonitori
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnSelectorPolicyResolutionEnum
 {
@@ -161,7 +161,7 @@ public enum V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigu
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnSelectorPolicyResolveEnum>))]
 public enum V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnSelectorPolicyResolveEnum
 {
@@ -172,7 +172,7 @@ public enum V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigu
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnSelectorPolicy
 {
@@ -196,7 +196,7 @@ public partial class V1beta1ContainerAssociationSpecForProviderContainerMonitori
 }
 
 /// <summary>Selector for a Cluster in eks to populate clusterArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnSelector
 {
@@ -216,7 +216,7 @@ public partial class V1beta1ContainerAssociationSpecForProviderContainerMonitori
     public V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfiguration
 {
@@ -237,7 +237,7 @@ public partial class V1beta1ContainerAssociationSpecForProviderContainerMonitori
     public V1beta1ContainerAssociationSpecForProviderContainerMonitoringConfigurationClusterArnSelector? ClusterArnSelector { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecForProvider
 {
@@ -269,7 +269,7 @@ public partial class V1beta1ContainerAssociationSpecForProvider
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationAttributeFilter
 {
@@ -288,7 +288,7 @@ public partial class V1beta1ContainerAssociationSpecInitProviderContainerMonitor
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnRefPolicyResolutionEnum>))]
 public enum V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnRefPolicyResolutionEnum
 {
@@ -304,7 +304,7 @@ public enum V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfig
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnRefPolicyResolveEnum>))]
 public enum V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnRefPolicyResolveEnum
 {
@@ -315,7 +315,7 @@ public enum V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfig
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnRefPolicy
 {
@@ -339,7 +339,7 @@ public partial class V1beta1ContainerAssociationSpecInitProviderContainerMonitor
 }
 
 /// <summary>Reference to a Cluster in eks to populate clusterArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnRef
 {
@@ -358,7 +358,7 @@ public partial class V1beta1ContainerAssociationSpecInitProviderContainerMonitor
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnSelectorPolicyResolutionEnum
 {
@@ -374,7 +374,7 @@ public enum V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfig
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnSelectorPolicyResolveEnum>))]
 public enum V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnSelectorPolicyResolveEnum
 {
@@ -385,7 +385,7 @@ public enum V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfig
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnSelectorPolicy
 {
@@ -409,7 +409,7 @@ public partial class V1beta1ContainerAssociationSpecInitProviderContainerMonitor
 }
 
 /// <summary>Selector for a Cluster in eks to populate clusterArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnSelector
 {
@@ -429,7 +429,7 @@ public partial class V1beta1ContainerAssociationSpecInitProviderContainerMonitor
     public V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfigurationClusterArnSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecInitProviderContainerMonitoringConfiguration
 {
@@ -462,7 +462,7 @@ public partial class V1beta1ContainerAssociationSpecInitProviderContainerMonitor
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecInitProvider
 {
@@ -491,7 +491,7 @@ public partial class V1beta1ContainerAssociationSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ContainerAssociationSpecManagementPoliciesEnum>))]
 public enum V1beta1ContainerAssociationSpecManagementPoliciesEnum
 {
@@ -515,7 +515,7 @@ public enum V1beta1ContainerAssociationSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ContainerAssociationSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1beta1ContainerAssociationSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -531,7 +531,7 @@ public enum V1beta1ContainerAssociationSpecProviderConfigRefPolicyResolutionEnum
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ContainerAssociationSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1beta1ContainerAssociationSpecProviderConfigRefPolicyResolveEnum
 {
@@ -542,7 +542,7 @@ public enum V1beta1ContainerAssociationSpecProviderConfigRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecProviderConfigRefPolicy
 {
@@ -570,7 +570,7 @@ public partial class V1beta1ContainerAssociationSpecProviderConfigRefPolicy
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecProviderConfigRef
 {
@@ -589,7 +589,7 @@ public partial class V1beta1ContainerAssociationSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpecWriteConnectionSecretToRef
 {
@@ -603,7 +603,7 @@ public partial class V1beta1ContainerAssociationSpecWriteConnectionSecretToRef
 }
 
 /// <summary>ContainerAssociationSpec defines the desired state of ContainerAssociation</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationSpec
 {
@@ -670,7 +670,7 @@ public partial class V1beta1ContainerAssociationSpec
     public V1beta1ContainerAssociationSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationStatusAtProviderContainerMonitoringConfigurationAttributeFilter
 {
@@ -683,7 +683,7 @@ public partial class V1beta1ContainerAssociationStatusAtProviderContainerMonitor
     public string? Value { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationStatusAtProviderContainerMonitoringConfiguration
 {
@@ -696,7 +696,7 @@ public partial class V1beta1ContainerAssociationStatusAtProviderContainerMonitor
     public string? ClusterArn { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationStatusAtProvider
 {
@@ -748,7 +748,7 @@ public partial class V1beta1ContainerAssociationStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationStatusConditions
 {
@@ -791,7 +791,7 @@ public partial class V1beta1ContainerAssociationStatusConditions
 }
 
 /// <summary>ContainerAssociationStatus defines the observed state of ContainerAssociation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ContainerAssociationStatus
 {
@@ -821,7 +821,7 @@ public partial class V1beta1ContainerAssociationStatus
 }
 
 /// <summary>ContainerAssociation is the Schema for the ContainerAssociations API. Manages an AWS Network Firewall Container Association.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ContainerAssociation : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1ContainerAssociationSpec>, IStatus<V1beta1ContainerAssociationStatus?>

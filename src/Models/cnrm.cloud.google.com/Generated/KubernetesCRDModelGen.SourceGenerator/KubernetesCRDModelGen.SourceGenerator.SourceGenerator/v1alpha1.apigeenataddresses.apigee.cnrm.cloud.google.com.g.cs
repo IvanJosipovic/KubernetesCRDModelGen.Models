@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.apigee.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ApigeeNATAddress is the Schema for the apigee API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ApigeeNATAddressList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1ApigeeNATAddress>
@@ -36,14 +37,11 @@ public partial class V1alpha1ApigeeNATAddressList : IKubernetesObject<V1ListMeta
     public required IList<V1alpha1ApigeeNATAddress> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ApigeeNATAddressSpec
 {
-    /// <summary>
-    /// Immutable. The Apigee instance associated with the Apigee environment,
-    /// in the format &apos;organizations/{{org_name}}/instances/{{instance_name}}&apos;.
-    /// </summary>
+    /// <summary>Immutable. The Apigee instance associated with the Apigee environment, in the format &apos;organizations/{{org_name}}/instances/{{instance_name}}&apos;.</summary>
     [JsonPropertyName("instanceId")]
     public required string InstanceId { get; set; }
 
@@ -52,7 +50,7 @@ public partial class V1alpha1ApigeeNATAddressSpec
     public string? ResourceID { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ApigeeNATAddressStatusConditions
 {
@@ -77,11 +75,11 @@ public partial class V1alpha1ApigeeNATAddressStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ApigeeNATAddressStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the ApigeeNATAddress&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1alpha1ApigeeNATAddressStatusConditions>? Conditions { get; set; }
 
@@ -91,14 +89,15 @@ public partial class V1alpha1ApigeeNATAddressStatus
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 
     /// <summary>State of the NAT IP address.</summary>
     [JsonPropertyName("state")]
     public string? State { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ApigeeNATAddress is the Schema for the apigee API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ApigeeNATAddress : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1ApigeeNATAddressSpec>, IStatus<V1alpha1ApigeeNATAddressStatus?>

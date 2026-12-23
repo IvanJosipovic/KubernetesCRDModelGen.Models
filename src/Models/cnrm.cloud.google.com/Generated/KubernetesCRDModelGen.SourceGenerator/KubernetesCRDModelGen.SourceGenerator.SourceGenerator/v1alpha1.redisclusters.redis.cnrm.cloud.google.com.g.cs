@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.redis.cnrm.cloud.google.com;
 /// <summary>RedisCluster is the Schema for the RedisCluster API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1RedisClusterList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1RedisCluster>
@@ -37,8 +37,310 @@ public partial class V1alpha1RedisClusterList : IKubernetesObject<V1ListMeta>, I
     public required IList<V1alpha1RedisCluster> Items { get; set; }
 }
 
+/// <summary>Required. The start time of every automated backup in UTC. It must be set to the start of an hour. This field is required.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecAutomatedBackupConfigFixedFrequencyScheduleStartTime
+{
+    /// <summary>Hours of day in 24 hour format. Should be from 0 to 23. An API may choose to allow the value &quot;24:00:00&quot; for scenarios like business closing time.</summary>
+    [JsonPropertyName("hours")]
+    public int? Hours { get; set; }
+
+    /// <summary>Minutes of hour of day. Must be from 0 to 59.</summary>
+    [JsonPropertyName("minutes")]
+    public int? Minutes { get; set; }
+
+    /// <summary>Fractions of seconds in nanoseconds. Must be from 0 to 999,999,999.</summary>
+    [JsonPropertyName("nanos")]
+    public int? Nanos { get; set; }
+
+    /// <summary>Seconds of minutes of the time. Must normally be from 0 to 59. An API may allow the value 60 if it allows leap-seconds.</summary>
+    [JsonPropertyName("seconds")]
+    public int? Seconds { get; set; }
+}
+
+/// <summary>Optional. Trigger automated backups at a fixed frequency.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecAutomatedBackupConfigFixedFrequencySchedule
+{
+    /// <summary>Required. The start time of every automated backup in UTC. It must be set to the start of an hour. This field is required.</summary>
+    [JsonPropertyName("startTime")]
+    public V1alpha1RedisClusterSpecAutomatedBackupConfigFixedFrequencyScheduleStartTime? StartTime { get; set; }
+}
+
+/// <summary>Optional. The automated backup config for the cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecAutomatedBackupConfig
+{
+    /// <summary>Optional. The automated backup mode. If the mode is disabled, the other fields will be ignored.</summary>
+    [JsonPropertyName("automatedBackupMode")]
+    public string? AutomatedBackupMode { get; set; }
+
+    /// <summary>Optional. Trigger automated backups at a fixed frequency.</summary>
+    [JsonPropertyName("fixedFrequencySchedule")]
+    public V1alpha1RedisClusterSpecAutomatedBackupConfigFixedFrequencySchedule? FixedFrequencySchedule { get; set; }
+
+    /// <summary>Optional. How long to keep automated backups before the backups are deleted. The value should be between 1 day and 365 days. If not specified, the default value is 35 days.</summary>
+    [JsonPropertyName("retention")]
+    public string? Retention { get; set; }
+}
+
+/// <summary>Required. The consumer network where the IP address resides.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecClusterEndpointsConnectionsPscAutoConnectionNetworkRef
+{
+    /// <summary>A reference to an externally managed ComputeNetwork resource. Should be in the format &quot;projects/{{projectID}}/global/networks/{{networkID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a ComputeNetwork resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a ComputeNetwork resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Required. The consumer project where the forwarding rule is created.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecClusterEndpointsConnectionsPscAutoConnectionProjectRef
+{
+    /// <summary>The `projectID` field of a project, when not managed by Config Connector.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The kind of the Project resource; optional but must be `Project` if provided.</summary>
+    [JsonPropertyName("kind")]
+    public string? Kind { get; set; }
+
+    /// <summary>The `name` field of a `Project` resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The `namespace` field of a `Project` resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Detailed information of a PSC connection that is created through service connectivity automation.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecClusterEndpointsConnectionsPscAutoConnection
+{
+    /// <summary>Required. The consumer network where the IP address resides.</summary>
+    [JsonPropertyName("networkRef")]
+    public V1alpha1RedisClusterSpecClusterEndpointsConnectionsPscAutoConnectionNetworkRef? NetworkRef { get; set; }
+
+    /// <summary>Required. The consumer project where the forwarding rule is created.</summary>
+    [JsonPropertyName("projectRef")]
+    public V1alpha1RedisClusterSpecClusterEndpointsConnectionsPscAutoConnectionProjectRef? ProjectRef { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecClusterEndpointsConnections
+{
+    /// <summary>Detailed information of a PSC connection that is created through service connectivity automation.</summary>
+    [JsonPropertyName("pscAutoConnection")]
+    public V1alpha1RedisClusterSpecClusterEndpointsConnectionsPscAutoConnection? PscAutoConnection { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecClusterEndpoints
+{
+    /// <summary>A group of PSC connections. They are created in the same VPC network, one for each service attachment in the cluster.</summary>
+    [JsonPropertyName("connections")]
+    public IList<V1alpha1RedisClusterSpecClusterEndpointsConnections>? Connections { get; set; }
+}
+
+/// <summary>The full resource path of the remote cluster in the format: projects/&lt;project&gt;/locations/&lt;region&gt;/clusters/&lt;cluster-id&gt;</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecCrossClusterReplicationConfigPrimaryClusterClusterRef
+{
+    /// <summary>A reference to an externally managed RedisCluster resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/clusters/{{clusterID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a RedisCluster resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a RedisCluster resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>
+/// Details of the primary cluster that is used as the replication source for
+///  this secondary cluster.
+/// 
+///  This field is only set for a secondary cluster.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecCrossClusterReplicationConfigPrimaryCluster
+{
+    /// <summary>The full resource path of the remote cluster in the format: projects/&lt;project&gt;/locations/&lt;region&gt;/clusters/&lt;cluster-id&gt;</summary>
+    [JsonPropertyName("clusterRef")]
+    public V1alpha1RedisClusterSpecCrossClusterReplicationConfigPrimaryClusterClusterRef? ClusterRef { get; set; }
+}
+
+/// <summary>The full resource path of the remote cluster in the format: projects/&lt;project&gt;/locations/&lt;region&gt;/clusters/&lt;cluster-id&gt;</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecCrossClusterReplicationConfigSecondaryClustersClusterRef
+{
+    /// <summary>A reference to an externally managed RedisCluster resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/clusters/{{clusterID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a RedisCluster resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a RedisCluster resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecCrossClusterReplicationConfigSecondaryClusters
+{
+    /// <summary>The full resource path of the remote cluster in the format: projects/&lt;project&gt;/locations/&lt;region&gt;/clusters/&lt;cluster-id&gt;</summary>
+    [JsonPropertyName("clusterRef")]
+    public V1alpha1RedisClusterSpecCrossClusterReplicationConfigSecondaryClustersClusterRef? ClusterRef { get; set; }
+}
+
+/// <summary>Optional. Cross cluster replication config.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecCrossClusterReplicationConfig
+{
+    /// <summary>The role of the cluster in cross cluster replication.</summary>
+    [JsonPropertyName("clusterRole")]
+    public string? ClusterRole { get; set; }
+
+    /// <summary>
+    /// Details of the primary cluster that is used as the replication source for
+    ///  this secondary cluster.
+    /// 
+    ///  This field is only set for a secondary cluster.
+    /// </summary>
+    [JsonPropertyName("primaryCluster")]
+    public V1alpha1RedisClusterSpecCrossClusterReplicationConfigPrimaryCluster? PrimaryCluster { get; set; }
+
+    /// <summary>
+    /// List of secondary clusters that are replicating from this primary cluster.
+    /// 
+    ///  This field is only set for a primary cluster.
+    /// </summary>
+    [JsonPropertyName("secondaryClusters")]
+    public IList<V1alpha1RedisClusterSpecCrossClusterReplicationConfigSecondaryClusters>? SecondaryClusters { get; set; }
+}
+
+/// <summary>Optional. Backups stored in Cloud Storage buckets.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecGcsSource
+{
+    /// <summary>Optional. URIs of the GCS objects to import. Example: gs://bucket1/object1, gs://bucket2/folder2/object2</summary>
+    [JsonPropertyName("uris")]
+    public IList<string>? Uris { get; set; }
+}
+
+/// <summary>Optional. The KMS key name to encrypt data at rest.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecKmsKeyRef
+{
+    /// <summary>A reference to an externally managed KMSCryptoKey resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a KMSCryptoKey resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a KMSCryptoKey resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Start time of the window in UTC.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecMaintenancePolicyWeeklyMaintenanceWindowStartTime
+{
+    /// <summary>Hours of day in 24 hour format. Should be from 0 to 23. An API may choose to allow the value &quot;24:00:00&quot; for scenarios like business closing time.</summary>
+    [JsonPropertyName("hours")]
+    public int? Hours { get; set; }
+
+    /// <summary>Minutes of hour of day. Must be from 0 to 59.</summary>
+    [JsonPropertyName("minutes")]
+    public int? Minutes { get; set; }
+
+    /// <summary>Fractions of seconds in nanoseconds. Must be from 0 to 999,999,999.</summary>
+    [JsonPropertyName("nanos")]
+    public int? Nanos { get; set; }
+
+    /// <summary>Seconds of minutes of the time. Must normally be from 0 to 59. An API may allow the value 60 if it allows leap-seconds.</summary>
+    [JsonPropertyName("seconds")]
+    public int? Seconds { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecMaintenancePolicyWeeklyMaintenanceWindow
+{
+    /// <summary>Allows to define schedule that runs specified day of the week.</summary>
+    [JsonPropertyName("day")]
+    public string? Day { get; set; }
+
+    /// <summary>Start time of the window in UTC.</summary>
+    [JsonPropertyName("startTime")]
+    public V1alpha1RedisClusterSpecMaintenancePolicyWeeklyMaintenanceWindowStartTime? StartTime { get; set; }
+}
+
+/// <summary>Optional. ClusterMaintenancePolicy determines when to allow or deny updates.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecMaintenancePolicy
+{
+    /// <summary>Optional. Maintenance window that is applied to resources covered by this policy. Minimum 1. For the current version, the maximum number of weekly_maintenance_window is expected to be one.</summary>
+    [JsonPropertyName("weeklyMaintenanceWindow")]
+    public IList<V1alpha1RedisClusterSpecMaintenancePolicyWeeklyMaintenanceWindow>? WeeklyMaintenanceWindow { get; set; }
+}
+
+/// <summary>Optional. The RedisBackup resource that this managed backup source represents.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecManagedBackupSourceBackupRef
+{
+    /// <summary>A reference to an externally managed RedisBackup resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/backupCollections/{{collectionID}}/backups/{{backupID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+}
+
+/// <summary>Optional. Backups generated and managed by memorystore service.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterSpecManagedBackupSource
+{
+    /// <summary>Optional. The RedisBackup resource that this managed backup source represents.</summary>
+    [JsonPropertyName("backupRef")]
+    public V1alpha1RedisClusterSpecManagedBackupSourceBackupRef? BackupRef { get; set; }
+}
+
 /// <summary>Optional. AOF configuration. This field will be ignored if mode is not AOF.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterSpecPersistenceConfigAofConfig
 {
@@ -48,7 +350,7 @@ public partial class V1alpha1RedisClusterSpecPersistenceConfigAofConfig
 }
 
 /// <summary>Optional. RDB configuration. This field will be ignored if mode is not RDB.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterSpecPersistenceConfigRdbConfig
 {
@@ -62,7 +364,7 @@ public partial class V1alpha1RedisClusterSpecPersistenceConfigRdbConfig
 }
 
 /// <summary>Optional. Persistence config (RDB, AOF) for the cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterSpecPersistenceConfig
 {
@@ -80,7 +382,7 @@ public partial class V1alpha1RedisClusterSpecPersistenceConfig
 }
 
 /// <summary>Immutable. The Project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterSpecProjectRef
 {
@@ -102,24 +404,24 @@ public partial class V1alpha1RedisClusterSpecProjectRef
 }
 
 /// <summary>Required. The network where the IP address of the discovery endpoint will be reserved, in the form of projects/{network_project}/global/networks/{network_id}.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterSpecPscConfigsNetworkRef
 {
-    /// <summary>A reference to an externally-managed Compute Network resource. Should be in the format `projects/{{projectID}}/global/networks/{{network}}`.</summary>
+    /// <summary>A reference to an externally managed ComputeNetwork resource. Should be in the format &quot;projects/{{projectID}}/global/networks/{{networkID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `name` field of a `ComputeNetwork` resource.</summary>
+    /// <summary>The name of a ComputeNetwork resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `namespace` field of a `ComputeNetwork` resource.</summary>
+    /// <summary>The namespace of a ComputeNetwork resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterSpecPscConfigs
 {
@@ -129,7 +431,7 @@ public partial class V1alpha1RedisClusterSpecPscConfigs
 }
 
 /// <summary>Optional. This config will be used to determine how the customer wants us to distribute cluster resources within the region.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterSpecZoneDistributionConfig
 {
@@ -143,7 +445,7 @@ public partial class V1alpha1RedisClusterSpecZoneDistributionConfig
 }
 
 /// <summary>RedisClusterSpec defines the desired state of RedisCluster</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterSpec
 {
@@ -151,13 +453,41 @@ public partial class V1alpha1RedisClusterSpec
     [JsonPropertyName("authorizationMode")]
     public string? AuthorizationMode { get; set; }
 
+    /// <summary>Optional. The automated backup config for the cluster.</summary>
+    [JsonPropertyName("automatedBackupConfig")]
+    public V1alpha1RedisClusterSpecAutomatedBackupConfig? AutomatedBackupConfig { get; set; }
+
+    /// <summary>Optional. A list of cluster endpoints.</summary>
+    [JsonPropertyName("clusterEndpoints")]
+    public IList<V1alpha1RedisClusterSpecClusterEndpoints>? ClusterEndpoints { get; set; }
+
+    /// <summary>Optional. Cross cluster replication config.</summary>
+    [JsonPropertyName("crossClusterReplicationConfig")]
+    public V1alpha1RedisClusterSpecCrossClusterReplicationConfig? CrossClusterReplicationConfig { get; set; }
+
     /// <summary>Optional. The delete operation will fail when the value is set to true.</summary>
     [JsonPropertyName("deletionProtectionEnabled")]
     public bool? DeletionProtectionEnabled { get; set; }
 
+    /// <summary>Optional. Backups stored in Cloud Storage buckets.</summary>
+    [JsonPropertyName("gcsSource")]
+    public V1alpha1RedisClusterSpecGcsSource? GcsSource { get; set; }
+
+    /// <summary>Optional. The KMS key name to encrypt data at rest.</summary>
+    [JsonPropertyName("kmsKeyRef")]
+    public V1alpha1RedisClusterSpecKmsKeyRef? KmsKeyRef { get; set; }
+
     /// <summary>Immutable. Location of the resource.</summary>
     [JsonPropertyName("location")]
     public required string Location { get; set; }
+
+    /// <summary>Optional. ClusterMaintenancePolicy determines when to allow or deny updates.</summary>
+    [JsonPropertyName("maintenancePolicy")]
+    public V1alpha1RedisClusterSpecMaintenancePolicy? MaintenancePolicy { get; set; }
+
+    /// <summary>Optional. Backups generated and managed by memorystore service.</summary>
+    [JsonPropertyName("managedBackupSource")]
+    public V1alpha1RedisClusterSpecManagedBackupSource? ManagedBackupSource { get; set; }
 
     /// <summary>Optional. The type of a redis node in the cluster. NodeType determines the underlying machine-type of a redis node.</summary>
     [JsonPropertyName("nodeType")]
@@ -200,7 +530,7 @@ public partial class V1alpha1RedisClusterSpec
     public V1alpha1RedisClusterSpecZoneDistributionConfig? ZoneDistributionConfig { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterStatusConditions
 {
@@ -225,8 +555,182 @@ public partial class V1alpha1RedisClusterStatusConditions
     public string? Type { get; set; }
 }
 
+/// <summary>Detailed information of a PSC connection that is created through service connectivity automation.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStateClusterEndpointsConnectionsPscAutoConnection
+{
+    /// <summary>Output only. The IP allocated on the consumer network for the PSC forwarding rule.</summary>
+    [JsonPropertyName("address")]
+    public string? Address { get; set; }
+
+    /// <summary>Output only. Type of the PSC connection.</summary>
+    [JsonPropertyName("connectionType")]
+    public string? ConnectionType { get; set; }
+
+    /// <summary>Output only. The URI of the consumer side forwarding rule. Example: projects/{projectNumOrId}/regions/us-east1/forwardingRules/{resourceId}.</summary>
+    [JsonPropertyName("forwardingRule")]
+    public string? ForwardingRule { get; set; }
+
+    /// <summary>Output only. The PSC connection id of the forwarding rule connected to the service attachment.</summary>
+    [JsonPropertyName("pscConnectionID")]
+    public string? PscConnectionID { get; set; }
+
+    /// <summary>Output only. The status of the PSC connection. Please note that this value is updated periodically. Please use Private Service Connect APIs for the latest status.</summary>
+    [JsonPropertyName("pscConnectionStatus")]
+    public string? PscConnectionStatus { get; set; }
+
+    /// <summary>Output only. The service attachment which is the target of the PSC connection, in the form of projects/{project-id}/regions/{region}/serviceAttachments/{service-attachment-id}.</summary>
+    [JsonPropertyName("serviceAttachment")]
+    public string? ServiceAttachment { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStateClusterEndpointsConnections
+{
+    /// <summary>Detailed information of a PSC connection that is created through service connectivity automation.</summary>
+    [JsonPropertyName("pscAutoConnection")]
+    public V1alpha1RedisClusterStatusObservedStateClusterEndpointsConnectionsPscAutoConnection? PscAutoConnection { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStateClusterEndpoints
+{
+    /// <summary>A group of PSC connections. They are created in the same VPC network, one for each service attachment in the cluster.</summary>
+    [JsonPropertyName("connections")]
+    public IList<V1alpha1RedisClusterStatusObservedStateClusterEndpointsConnections>? Connections { get; set; }
+}
+
+/// <summary>Output only. The primary cluster that acts as the source of replication for the secondary clusters.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStateCrossClusterReplicationConfigMembershipPrimaryCluster
+{
+    /// <summary>The full resource path of the remote cluster in the format: projects/&lt;project&gt;/locations/&lt;region&gt;/clusters/&lt;cluster-id&gt;</summary>
+    [JsonPropertyName("cluster")]
+    public string? Cluster { get; set; }
+
+    /// <summary>Output only. The unique identifier of the remote cluster.</summary>
+    [JsonPropertyName("uid")]
+    public string? Uid { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStateCrossClusterReplicationConfigMembershipSecondaryClusters
+{
+    /// <summary>The full resource path of the remote cluster in the format: projects/&lt;project&gt;/locations/&lt;region&gt;/clusters/&lt;cluster-id&gt;</summary>
+    [JsonPropertyName("cluster")]
+    public string? Cluster { get; set; }
+
+    /// <summary>Output only. The unique identifier of the remote cluster.</summary>
+    [JsonPropertyName("uid")]
+    public string? Uid { get; set; }
+}
+
+/// <summary>
+/// Output only. An output only view of all the member clusters participating
+///  in the cross cluster replication. This view will be provided by every
+///  member cluster irrespective of its cluster role(primary or secondary).
+/// 
+///  A primary cluster can provide information about all the secondary clusters
+///  replicating from it. However, a secondary cluster only knows about the
+///  primary cluster from which it is replicating. However, for scenarios, where
+///  the primary cluster is unavailable(e.g. regional outage), a GetCluster
+///  request can be sent to any other member cluster and this field will list
+///  all the member clusters participating in cross cluster replication.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStateCrossClusterReplicationConfigMembership
+{
+    /// <summary>Output only. The primary cluster that acts as the source of replication for the secondary clusters.</summary>
+    [JsonPropertyName("primaryCluster")]
+    public V1alpha1RedisClusterStatusObservedStateCrossClusterReplicationConfigMembershipPrimaryCluster? PrimaryCluster { get; set; }
+
+    /// <summary>Output only. The list of secondary clusters replicating from the primary cluster.</summary>
+    [JsonPropertyName("secondaryClusters")]
+    public IList<V1alpha1RedisClusterStatusObservedStateCrossClusterReplicationConfigMembershipSecondaryClusters>? SecondaryClusters { get; set; }
+}
+
+/// <summary>
+/// Details of the primary cluster that is used as the replication source for
+///  this secondary cluster.
+/// 
+///  This field is only set for a secondary cluster.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStateCrossClusterReplicationConfigPrimaryCluster
+{
+    /// <summary>The full resource path of the remote cluster in the format: projects/&lt;project&gt;/locations/&lt;region&gt;/clusters/&lt;cluster-id&gt;</summary>
+    [JsonPropertyName("cluster")]
+    public string? Cluster { get; set; }
+
+    /// <summary>Output only. The unique identifier of the remote cluster.</summary>
+    [JsonPropertyName("uid")]
+    public string? Uid { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStateCrossClusterReplicationConfigSecondaryClusters
+{
+    /// <summary>The full resource path of the remote cluster in the format: projects/&lt;project&gt;/locations/&lt;region&gt;/clusters/&lt;cluster-id&gt;</summary>
+    [JsonPropertyName("cluster")]
+    public string? Cluster { get; set; }
+
+    /// <summary>Output only. The unique identifier of the remote cluster.</summary>
+    [JsonPropertyName("uid")]
+    public string? Uid { get; set; }
+}
+
+/// <summary>Output only. Cross cluster replication config.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStateCrossClusterReplicationConfig
+{
+    /// <summary>
+    /// Output only. An output only view of all the member clusters participating
+    ///  in the cross cluster replication. This view will be provided by every
+    ///  member cluster irrespective of its cluster role(primary or secondary).
+    /// 
+    ///  A primary cluster can provide information about all the secondary clusters
+    ///  replicating from it. However, a secondary cluster only knows about the
+    ///  primary cluster from which it is replicating. However, for scenarios, where
+    ///  the primary cluster is unavailable(e.g. regional outage), a GetCluster
+    ///  request can be sent to any other member cluster and this field will list
+    ///  all the member clusters participating in cross cluster replication.
+    /// </summary>
+    [JsonPropertyName("membership")]
+    public V1alpha1RedisClusterStatusObservedStateCrossClusterReplicationConfigMembership? Membership { get; set; }
+
+    /// <summary>
+    /// Details of the primary cluster that is used as the replication source for
+    ///  this secondary cluster.
+    /// 
+    ///  This field is only set for a secondary cluster.
+    /// </summary>
+    [JsonPropertyName("primaryCluster")]
+    public V1alpha1RedisClusterStatusObservedStateCrossClusterReplicationConfigPrimaryCluster? PrimaryCluster { get; set; }
+
+    /// <summary>
+    /// List of secondary clusters that are replicating from this primary cluster.
+    /// 
+    ///  This field is only set for a primary cluster.
+    /// </summary>
+    [JsonPropertyName("secondaryClusters")]
+    public IList<V1alpha1RedisClusterStatusObservedStateCrossClusterReplicationConfigSecondaryClusters>? SecondaryClusters { get; set; }
+
+    /// <summary>Output only. The last time cross cluster replication config was updated.</summary>
+    [JsonPropertyName("updateTime")]
+    public string? UpdateTime { get; set; }
+}
+
 /// <summary>Output only. Customer configuration for where the endpoint is created and accessed from.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterStatusObservedStateDiscoveryEndpointsPscConfig
 {
@@ -235,7 +739,7 @@ public partial class V1alpha1RedisClusterStatusObservedStateDiscoveryEndpointsPs
     public string? Network { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterStatusObservedStateDiscoveryEndpoints
 {
@@ -252,33 +756,108 @@ public partial class V1alpha1RedisClusterStatusObservedStateDiscoveryEndpoints
     public V1alpha1RedisClusterStatusObservedStateDiscoveryEndpointsPscConfig? PscConfig { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Output only. Encryption information for the client to retrieve.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStateEncryptionInfo
+{
+    /// <summary>Output only. Type of encryption.</summary>
+    [JsonPropertyName("encryptionType")]
+    public string? EncryptionType { get; set; }
+
+    /// <summary>Output only. The state of the primary version of the KMS key perceived by the system. This field is not populated in backups.</summary>
+    [JsonPropertyName("kmsKeyPrimaryState")]
+    public string? KmsKeyPrimaryState { get; set; }
+
+    /// <summary>Output only. KMS key versions that are being used to protect the data at-rest.</summary>
+    [JsonPropertyName("kmsKeyVersions")]
+    public IList<string>? KmsKeyVersions { get; set; }
+
+    /// <summary>Output only. The most recent time when the encryption info was updated.</summary>
+    [JsonPropertyName("lastUpdateTime")]
+    public string? LastUpdateTime { get; set; }
+}
+
+/// <summary>Optional. ClusterMaintenancePolicy determines when to allow or deny updates.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStateMaintenancePolicy
+{
+    /// <summary>Output only. The time when the policy was created i.e. Maintenance Window or Deny Period was assigned.</summary>
+    [JsonPropertyName("createTime")]
+    public string? CreateTime { get; set; }
+
+    /// <summary>Output only. The time when the policy was updated i.e. Maintenance Window or Deny Period was updated.</summary>
+    [JsonPropertyName("updateTime")]
+    public string? UpdateTime { get; set; }
+}
+
+/// <summary>Output only. ClusterMaintenanceSchedule Output only Published maintenance schedule.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStateMaintenanceSchedule
+{
+    /// <summary>Output only. The end time of any upcoming scheduled maintenance for this instance.</summary>
+    [JsonPropertyName("endTime")]
+    public string? EndTime { get; set; }
+
+    /// <summary>Output only. The start time of any upcoming scheduled maintenance for this instance.</summary>
+    [JsonPropertyName("startTime")]
+    public string? StartTime { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterStatusObservedStatePscConnections
 {
-    /// <summary>Output only. The IP allocated on the consumer network for the PSC forwarding rule.</summary>
+    /// <summary>Required. The IP allocated on the consumer network for the PSC forwarding rule.</summary>
     [JsonPropertyName("address")]
     public string? Address { get; set; }
 
-    /// <summary>Output only. The URI of the consumer side forwarding rule. Example: projects/{projectNumOrId}/regions/us-east1/forwardingRules/{resourceId}.</summary>
+    /// <summary>Output only. Type of the PSC connection.</summary>
+    [JsonPropertyName("connectionType")]
+    public string? ConnectionType { get; set; }
+
+    /// <summary>Required. The URI of the consumer side forwarding rule. Example: projects/{projectNumOrId}/regions/us-east1/forwardingRules/{resourceId}.</summary>
     [JsonPropertyName("forwardingRule")]
     public string? ForwardingRule { get; set; }
 
-    /// <summary>The consumer network where the IP address resides, in the form of projects/{project_id}/global/networks/{network_id}.</summary>
+    /// <summary>Required. The consumer network where the IP address resides, in the form of projects/{project_id}/global/networks/{network_id}.</summary>
     [JsonPropertyName("network")]
     public string? Network { get; set; }
 
-    /// <summary>Output only. The consumer project_id where the forwarding rule is created from.</summary>
+    /// <summary>Optional. Project ID of the consumer project where the forwarding rule is created in.</summary>
     [JsonPropertyName("projectID")]
     public string? ProjectID { get; set; }
 
-    /// <summary>Output only. The PSC connection id of the forwarding rule connected to the service attachment.</summary>
+    /// <summary>Required. The PSC connection id of the forwarding rule connected to the service attachment.</summary>
     [JsonPropertyName("pscConnectionID")]
     public string? PscConnectionID { get; set; }
+
+    /// <summary>Output only. The status of the PSC connection. Please note that this value is updated periodically. To get the latest status of a PSC connection, follow https://cloud.google.com/vpc/docs/configure-private-service-connect-services#endpoint-details.</summary>
+    [JsonPropertyName("pscConnectionStatus")]
+    public string? PscConnectionStatus { get; set; }
+
+    /// <summary>Required. The service attachment which is the target of the PSC connection, in the form of projects/{project-id}/regions/{region}/serviceAttachments/{service-attachment-id}.</summary>
+    [JsonPropertyName("serviceAttachment")]
+    public string? ServiceAttachment { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1RedisClusterStatusObservedStatePscServiceAttachments
+{
+    /// <summary>Output only. Type of a PSC connection targeting this service attachment.</summary>
+    [JsonPropertyName("connectionType")]
+    public string? ConnectionType { get; set; }
+
+    /// <summary>Output only. Service attachment URI which your self-created PscConnection should use as target</summary>
+    [JsonPropertyName("serviceAttachment")]
+    public string? ServiceAttachment { get; set; }
 }
 
 /// <summary>Describes ongoing update on the cluster when cluster state is UPDATING.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterStatusObservedStateStateInfoUpdateInfo
 {
@@ -292,7 +871,7 @@ public partial class V1alpha1RedisClusterStatusObservedStateStateInfoUpdateInfo
 }
 
 /// <summary>Output only. Additional information about the current state of the cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterStatusObservedStateStateInfo
 {
@@ -302,17 +881,37 @@ public partial class V1alpha1RedisClusterStatusObservedStateStateInfo
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterStatusObservedState
 {
+    /// <summary>Output only. A list of cluster endpoints.</summary>
+    [JsonPropertyName("clusterEndpoints")]
+    public IList<V1alpha1RedisClusterStatusObservedStateClusterEndpoints>? ClusterEndpoints { get; set; }
+
     /// <summary>Output only. The timestamp associated with the cluster creation request.</summary>
     [JsonPropertyName("createTime")]
     public string? CreateTime { get; set; }
 
+    /// <summary>Output only. Cross cluster replication config.</summary>
+    [JsonPropertyName("crossClusterReplicationConfig")]
+    public V1alpha1RedisClusterStatusObservedStateCrossClusterReplicationConfig? CrossClusterReplicationConfig { get; set; }
+
     /// <summary>Output only. Endpoints created on each given network, for Redis clients to connect to the cluster. Currently only one discovery endpoint is supported.</summary>
     [JsonPropertyName("discoveryEndpoints")]
     public IList<V1alpha1RedisClusterStatusObservedStateDiscoveryEndpoints>? DiscoveryEndpoints { get; set; }
+
+    /// <summary>Output only. Encryption information for the client to retrieve.</summary>
+    [JsonPropertyName("encryptionInfo")]
+    public V1alpha1RedisClusterStatusObservedStateEncryptionInfo? EncryptionInfo { get; set; }
+
+    /// <summary>Optional. ClusterMaintenancePolicy determines when to allow or deny updates.</summary>
+    [JsonPropertyName("maintenancePolicy")]
+    public V1alpha1RedisClusterStatusObservedStateMaintenancePolicy? MaintenancePolicy { get; set; }
+
+    /// <summary>Output only. ClusterMaintenanceSchedule Output only Published maintenance schedule.</summary>
+    [JsonPropertyName("maintenanceSchedule")]
+    public V1alpha1RedisClusterStatusObservedStateMaintenanceSchedule? MaintenanceSchedule { get; set; }
 
     /// <summary>Output only. Precise value of redis memory size in GB for the entire cluster.</summary>
     [JsonPropertyName("preciseSizeGb")]
@@ -321,6 +920,10 @@ public partial class V1alpha1RedisClusterStatusObservedState
     /// <summary>Output only. PSC connections for discovery of the cluster topology and accessing the cluster.</summary>
     [JsonPropertyName("pscConnections")]
     public IList<V1alpha1RedisClusterStatusObservedStatePscConnections>? PscConnections { get; set; }
+
+    /// <summary>Output only. Service attachment details to configure Psc connections.</summary>
+    [JsonPropertyName("pscServiceAttachments")]
+    public IList<V1alpha1RedisClusterStatusObservedStatePscServiceAttachments>? PscServiceAttachments { get; set; }
 
     /// <summary>Output only. Redis memory size in GB for the entire cluster rounded up to the next integer.</summary>
     [JsonPropertyName("sizeGb")]
@@ -340,7 +943,7 @@ public partial class V1alpha1RedisClusterStatusObservedState
 }
 
 /// <summary>RedisClusterStatus defines the config connector machine state of RedisCluster</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RedisClusterStatus
 {
@@ -362,7 +965,7 @@ public partial class V1alpha1RedisClusterStatus
 }
 
 /// <summary>RedisCluster is the Schema for the RedisCluster API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1RedisCluster : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1RedisClusterSpec?>, IStatus<V1alpha1RedisClusterStatus?>

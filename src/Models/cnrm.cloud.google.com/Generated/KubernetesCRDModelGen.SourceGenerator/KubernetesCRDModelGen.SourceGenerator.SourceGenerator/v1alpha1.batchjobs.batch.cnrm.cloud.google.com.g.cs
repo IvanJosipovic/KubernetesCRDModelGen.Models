@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.batch.cnrm.cloud.google.com;
 /// <summary>BatchJob is the Schema for the BatchJob API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1BatchJobList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1BatchJob>
@@ -37,7 +37,7 @@ public partial class V1alpha1BatchJobList : IKubernetesObject<V1ListMeta>, IItem
     public required IList<V1alpha1BatchJob> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyAccelerators
 {
@@ -66,8 +66,34 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyAccelera
     public string? Type { get; set; }
 }
 
+/// <summary>
+/// URL for a VM image to use as the data source for this disk.
+///  For example, the following are all valid URLs:
+/// 
+///  * Specify the image by its family name:
+///  projects/{project}/global/images/family/{image_family}
+///  * Specify the image version:
+///  projects/{project}/global/images/{image_version}
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyBootDiskImageRef
+{
+    /// <summary>A reference to an externally managed ComputeImage resource. Should be in the format &quot;projects/{{project}}/global/images/{{name}}&quot; or &quot;projects/{{project}}/global/images/family/{{family}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a ComputeImage resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a ComputeImage resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
 /// <summary>Boot disk to be created and attached to each VM by this InstancePolicy. Boot disk will be deleted when the VM is deleted. Batch API now only supports booting from image.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyBootDisk
 {
@@ -83,16 +109,9 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyBootDisk
     ///  projects/{project}/global/images/family/{image_family}
     ///  * Specify the image version:
     ///  projects/{project}/global/images/{image_version}
-    /// 
-    ///  You can also use Batch customized image in short names.
-    ///  The following image values are supported for a boot disk:
-    /// 
-    ///  * `batch-debian`: use Batch Debian images.
-    ///  * `batch-cos`: use Batch Container-Optimized images.
-    ///  * `batch-hpc-rocky`: use Batch HPC Rocky Linux images.
     /// </summary>
-    [JsonPropertyName("image")]
-    public string? Image { get; set; }
+    [JsonPropertyName("imageRef")]
+    public V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyBootDiskImageRef? ImageRef { get; set; }
 
     /// <summary>
     /// Disk size in GB.
@@ -127,7 +146,33 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyBootDisk
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>
+/// URL for a VM image to use as the data source for this disk.
+///  For example, the following are all valid URLs:
+/// 
+///  * Specify the image by its family name:
+///  projects/{project}/global/images/family/{image_family}
+///  * Specify the image version:
+///  projects/{project}/global/images/{image_version}
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyDisksNewDiskImageRef
+{
+    /// <summary>A reference to an externally managed ComputeImage resource. Should be in the format &quot;projects/{{project}}/global/images/{{name}}&quot; or &quot;projects/{{project}}/global/images/family/{{family}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a ComputeImage resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a ComputeImage resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyDisksNewDisk
 {
@@ -143,16 +188,9 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyDisksNew
     ///  projects/{project}/global/images/family/{image_family}
     ///  * Specify the image version:
     ///  projects/{project}/global/images/{image_version}
-    /// 
-    ///  You can also use Batch customized image in short names.
-    ///  The following image values are supported for a boot disk:
-    /// 
-    ///  * `batch-debian`: use Batch Debian images.
-    ///  * `batch-cos`: use Batch Container-Optimized images.
-    ///  * `batch-hpc-rocky`: use Batch HPC Rocky Linux images.
     /// </summary>
-    [JsonPropertyName("image")]
-    public string? Image { get; set; }
+    [JsonPropertyName("imageRef")]
+    public V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyDisksNewDiskImageRef? ImageRef { get; set; }
 
     /// <summary>
     /// Disk size in GB.
@@ -187,7 +225,7 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyDisksNew
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyDisks
 {
@@ -204,7 +242,7 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicyDisks
 }
 
 /// <summary>InstancePolicy.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicy
 {
@@ -237,7 +275,7 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyInstancesPolicy
     public string? Reservation { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicyInstances
 {
@@ -298,7 +336,7 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyInstances
 }
 
 /// <summary>Location where compute resources should be allocated for the Job.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicyLocation
 {
@@ -332,19 +370,19 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyLocation
 ///  * projects/{project}/global/networks/{network}
 ///  * global/networks/{network}
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicyNetworkNetworkInterfacesNetworkRef
 {
-    /// <summary>A reference to an externally-managed Compute Network resource. Should be in the format `projects/{{projectID}}/global/networks/{{network}}`.</summary>
+    /// <summary>A reference to an externally managed ComputeNetwork resource. Should be in the format &quot;projects/{{projectID}}/global/networks/{{networkID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `name` field of a `ComputeNetwork` resource.</summary>
+    /// <summary>The name of a ComputeNetwork resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `namespace` field of a `ComputeNetwork` resource.</summary>
+    /// <summary>The namespace of a ComputeNetwork resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
@@ -359,24 +397,24 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyNetworkNetworkInterface
 ///  * projects/{project}/regions/{region}/subnetworks/{subnetwork}
 ///  * regions/{region}/subnetworks/{subnetwork}
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicyNetworkNetworkInterfacesSubnetworkRef
 {
-    /// <summary>The ComputeSubnetwork selflink of form &quot;projects/{{project}}/regions/{{region}}/subnetworks/{{name}}&quot;, when not managed by Config Connector.</summary>
+    /// <summary>A reference to an externally managed ComputeSubnetwork resource. Should be in the format &quot;projects/{{projectID}}/regions/{{region}}/subnetworks/{{subnetworkID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `name` field of a `ComputeSubnetwork` resource.</summary>
+    /// <summary>The name of a ComputeSubnetwork resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `namespace` field of a `ComputeSubnetwork` resource.</summary>
+    /// <summary>The namespace of a ComputeSubnetwork resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicyNetworkNetworkInterfaces
 {
@@ -418,7 +456,7 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyNetworkNetworkInterface
 ///  Batch will use the network settings in the instance template instead of
 ///  this field.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicyNetwork
 {
@@ -428,7 +466,7 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyNetwork
 }
 
 /// <summary>The placement policy.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicyPlacement
 {
@@ -454,9 +492,9 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyPlacement
 ///   * scopes: Additional OAuth scopes to grant the service account, beyond the
 ///   default cloud-platform scope. (list of strings)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1BatchJobSpecAllocationPolicyServiceAccount
+public partial class V1alpha1BatchJobSpecAllocationPolicyServiceAccountRef
 {
     /// <summary>The `email` field of an `IAMServiceAccount` resource.</summary>
     [JsonPropertyName("external")]
@@ -472,7 +510,7 @@ public partial class V1alpha1BatchJobSpecAllocationPolicyServiceAccount
 }
 
 /// <summary>Compute resource allocation for all TaskGroups in the Job.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecAllocationPolicy
 {
@@ -527,8 +565,8 @@ public partial class V1alpha1BatchJobSpecAllocationPolicy
     ///   * scopes: Additional OAuth scopes to grant the service account, beyond the
     ///   default cloud-platform scope. (list of strings)
     /// </summary>
-    [JsonPropertyName("serviceAccount")]
-    public V1alpha1BatchJobSpecAllocationPolicyServiceAccount? ServiceAccount { get; set; }
+    [JsonPropertyName("serviceAccountRef")]
+    public V1alpha1BatchJobSpecAllocationPolicyServiceAccountRef? ServiceAccountRef { get; set; }
 
     /// <summary>
     /// Optional. Tags applied to the VM instances.
@@ -542,7 +580,7 @@ public partial class V1alpha1BatchJobSpecAllocationPolicy
 }
 
 /// <summary>Optional. When `destination` is set to `CLOUD_LOGGING`, you can optionally set this field to configure additional settings for Cloud Logging.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecLogsPolicyCloudLoggingOption
 {
@@ -552,7 +590,7 @@ public partial class V1alpha1BatchJobSpecLogsPolicyCloudLoggingOption
 }
 
 /// <summary>Log preservation policy for the Job.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecLogsPolicy
 {
@@ -570,7 +608,7 @@ public partial class V1alpha1BatchJobSpecLogsPolicy
 }
 
 /// <summary>The attribute requirements of messages to be sent to this Pub/Sub topic. Without this field, no message will be sent.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecNotificationsMessage
 {
@@ -602,7 +640,7 @@ public partial class V1alpha1BatchJobSpecNotificationsMessage
 ///  a job, see
 ///  https://cloud.google.com/batch/docs/enable-notifications.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecNotificationsPubsubTopicRef
 {
@@ -619,7 +657,7 @@ public partial class V1alpha1BatchJobSpecNotificationsPubsubTopicRef
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecNotifications
 {
@@ -647,7 +685,7 @@ public partial class V1alpha1BatchJobSpecNotifications
 }
 
 /// <summary>The Project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecProjectRef
 {
@@ -669,25 +707,25 @@ public partial class V1alpha1BatchJobSpecProjectRef
 }
 
 /// <summary>The name of the KMS key that will be used to decrypt the cipher text.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskEnvironmentsEncryptedVariablesKmsKeyRef
 {
-    /// <summary>A reference to an externally managed KMSCryptoKey. Should be in the format `projects/[kms_project_id]/locations/[region]/keyRings/[key_ring_id]/cryptoKeys/[key]`.</summary>
+    /// <summary>A reference to an externally managed KMSCryptoKey resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `name` of a `KMSCryptoKey` resource.</summary>
+    /// <summary>The name of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `namespace` of a `KMSCryptoKey` resource.</summary>
+    /// <summary>The namespace of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>An encrypted JSON dictionary where the key/value pairs correspond to environment variable names and their values.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskEnvironmentsEncryptedVariables
 {
@@ -700,7 +738,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskEnvironmentsEncryptedVari
     public V1alpha1BatchJobSpecTaskGroupsTaskEnvironmentsEncryptedVariablesKmsKeyRef? KmsKeyRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskEnvironments
 {
@@ -718,7 +756,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskEnvironments
 }
 
 /// <summary>ComputeResource requirements.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecComputeResource
 {
@@ -772,25 +810,25 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecComputeResource
 }
 
 /// <summary>The name of the KMS key that will be used to decrypt the cipher text.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecEnvironmentEncryptedVariablesKmsKeyRef
 {
-    /// <summary>A reference to an externally managed KMSCryptoKey. Should be in the format `projects/[kms_project_id]/locations/[region]/keyRings/[key_ring_id]/cryptoKeys/[key]`.</summary>
+    /// <summary>A reference to an externally managed KMSCryptoKey resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `name` of a `KMSCryptoKey` resource.</summary>
+    /// <summary>The name of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `namespace` of a `KMSCryptoKey` resource.</summary>
+    /// <summary>The namespace of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>An encrypted JSON dictionary where the key/value pairs correspond to environment variable names and their values.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecEnvironmentEncryptedVariables
 {
@@ -804,7 +842,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecEnvironmentEncryptedV
 }
 
 /// <summary>Environment variables to set before running the Task.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecEnvironment
 {
@@ -822,7 +860,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecEnvironment
 }
 
 /// <summary>Conditions that decide why a task failure is dealt with a specific action.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecLifecyclePoliciesActionCondition
 {
@@ -831,7 +869,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecLifecyclePoliciesActi
     public IList<int>? ExitCodes { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecLifecyclePolicies
 {
@@ -845,7 +883,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecLifecyclePolicies
 }
 
 /// <summary>Barrier runnable.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnablesBarrier
 {
@@ -855,7 +893,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnablesBarrier
 }
 
 /// <summary>Container runnable.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnablesContainer
 {
@@ -940,25 +978,25 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnablesContainer
 }
 
 /// <summary>The name of the KMS key that will be used to decrypt the cipher text.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnablesEnvironmentEncryptedVariablesKmsKeyRef
 {
-    /// <summary>A reference to an externally managed KMSCryptoKey. Should be in the format `projects/[kms_project_id]/locations/[region]/keyRings/[key_ring_id]/cryptoKeys/[key]`.</summary>
+    /// <summary>A reference to an externally managed KMSCryptoKey resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `name` of a `KMSCryptoKey` resource.</summary>
+    /// <summary>The name of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `namespace` of a `KMSCryptoKey` resource.</summary>
+    /// <summary>The namespace of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>An encrypted JSON dictionary where the key/value pairs correspond to environment variable names and their values.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnablesEnvironmentEncryptedVariables
 {
@@ -972,7 +1010,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnablesEnvironmentE
 }
 
 /// <summary>Environment variables for this Runnable (overrides variables set for the whole Task or TaskGroup).</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnablesEnvironment
 {
@@ -990,7 +1028,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnablesEnvironment
 }
 
 /// <summary>Script runnable.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnablesScript
 {
@@ -1023,7 +1061,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnablesScript
     public string? Text { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnables
 {
@@ -1091,7 +1129,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecRunnables
 }
 
 /// <summary>A Google Cloud Storage (GCS) volume.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecVolumesGcs
 {
@@ -1101,7 +1139,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecVolumesGcs
 }
 
 /// <summary>A Network File System (NFS) volume. For example, a Filestore file share.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecVolumesNfs
 {
@@ -1114,7 +1152,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecVolumesNfs
     public string? Server { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecVolumes
 {
@@ -1154,7 +1192,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpecVolumes
 }
 
 /// <summary>Required. Tasks in the group share the same task spec.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpec
 {
@@ -1199,7 +1237,7 @@ public partial class V1alpha1BatchJobSpecTaskGroupsTaskSpec
     public IList<V1alpha1BatchJobSpecTaskGroupsTaskSpecVolumes>? Volumes { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpecTaskGroups
 {
@@ -1251,7 +1289,7 @@ public partial class V1alpha1BatchJobSpecTaskGroups
 }
 
 /// <summary>BatchJobSpec defines the desired state of BatchJob</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobSpec
 {
@@ -1259,6 +1297,7 @@ public partial class V1alpha1BatchJobSpec
     [JsonPropertyName("allocationPolicy")]
     public V1alpha1BatchJobSpecAllocationPolicy? AllocationPolicy { get; set; }
 
+    /// <summary>The location that this resource belongs to.</summary>
     [JsonPropertyName("location")]
     public required string Location { get; set; }
 
@@ -1287,7 +1326,7 @@ public partial class V1alpha1BatchJobSpec
     public IList<V1alpha1BatchJobSpecTaskGroups>? TaskGroups { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobStatusConditions
 {
@@ -1313,7 +1352,7 @@ public partial class V1alpha1BatchJobStatusConditions
 }
 
 /// <summary>Task Execution. This field is only defined for task-level status events where the task fails.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobStatusObservedStateStatusStatusEventsTaskExecution
 {
@@ -1334,7 +1373,7 @@ public partial class V1alpha1BatchJobStatusObservedStateStatusStatusEventsTaskEx
     public int? ExitCode { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobStatusObservedStateStatusStatusEvents
 {
@@ -1360,7 +1399,7 @@ public partial class V1alpha1BatchJobStatusObservedStateStatusStatusEvents
 }
 
 /// <summary>Output only. Job status. It is read only for users.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobStatusObservedStateStatus
 {
@@ -1377,7 +1416,7 @@ public partial class V1alpha1BatchJobStatusObservedStateStatus
     public IList<V1alpha1BatchJobStatusObservedStateStatusStatusEvents>? StatusEvents { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobStatusObservedStateTaskGroups
 {
@@ -1387,7 +1426,7 @@ public partial class V1alpha1BatchJobStatusObservedStateTaskGroups
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobStatusObservedState
 {
@@ -1417,7 +1456,7 @@ public partial class V1alpha1BatchJobStatusObservedState
 }
 
 /// <summary>BatchJobStatus defines the config connector machine state of BatchJob</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BatchJobStatus
 {
@@ -1439,7 +1478,7 @@ public partial class V1alpha1BatchJobStatus
 }
 
 /// <summary>BatchJob is the Schema for the BatchJob API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1BatchJob : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1BatchJobSpec>, IStatus<V1alpha1BatchJobStatus?>

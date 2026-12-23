@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.firestore.cnrm.cloud.google.com;
 /// <summary>FirestoreIndex is the Schema for the FirestoreIndex API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1FirestoreIndexList : IKubernetesObject<V1ListMeta>, IItems<V1beta1FirestoreIndex>
@@ -37,7 +37,7 @@ public partial class V1beta1FirestoreIndexList : IKubernetesObject<V1ListMeta>, 
     public required IList<V1beta1FirestoreIndex> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FirestoreIndexSpecFields
 {
@@ -55,10 +55,14 @@ public partial class V1beta1FirestoreIndexSpecFields
 }
 
 /// <summary>FirestoreIndexSpec defines the desired state of FirestoreIndex</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FirestoreIndexSpec
 {
+    /// <summary>Immutable. The API scope at which a query is run. Default value: &quot;ANY_API&quot; Possible values: [&quot;ANY_API&quot;, &quot;DATASTORE_MODE_API&quot;, &quot;MONGODB_COMPATIBLE_API&quot;].</summary>
+    [JsonPropertyName("apiScope")]
+    public string? ApiScope { get; set; }
+
     /// <summary>Immutable. The collection being indexed.</summary>
     [JsonPropertyName("collection")]
     public required string Collection { get; set; }
@@ -71,12 +75,12 @@ public partial class V1beta1FirestoreIndexSpec
     [JsonPropertyName("fields")]
     public required IList<V1beta1FirestoreIndexSpecFields> Fields { get; set; }
 
-    /// <summary>Immutable. The scope at which a query is run. Default value: &quot;COLLECTION&quot; Possible values: [&quot;COLLECTION&quot;, &quot;COLLECTION_GROUP&quot;].</summary>
+    /// <summary>Immutable. The scope at which a query is run. Default value: &quot;COLLECTION&quot; Possible values: [&quot;COLLECTION&quot;, &quot;COLLECTION_GROUP&quot;, &quot;COLLECTION_RECURSIVE&quot;].</summary>
     [JsonPropertyName("queryScope")]
     public string? QueryScope { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FirestoreIndexStatusConditions
 {
@@ -102,7 +106,7 @@ public partial class V1beta1FirestoreIndexStatusConditions
 }
 
 /// <summary>FirestoreIndexStatus defines the config connector machine state of FirestoreIndex</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1FirestoreIndexStatus
 {
@@ -120,7 +124,7 @@ public partial class V1beta1FirestoreIndexStatus
 }
 
 /// <summary>FirestoreIndex is the Schema for the FirestoreIndex API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1FirestoreIndex : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1FirestoreIndexSpec?>, IStatus<V1beta1FirestoreIndexStatus?>

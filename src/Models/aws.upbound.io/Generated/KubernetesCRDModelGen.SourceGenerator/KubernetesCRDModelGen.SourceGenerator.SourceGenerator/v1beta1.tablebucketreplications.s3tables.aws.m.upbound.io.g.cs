@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.s3tables.aws.m.upbound.io;
 /// <summary>TableBucketReplication is the Schema for the TableBucketReplications API. Manages Amazon S3 Tables Table Bucket Replication configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1TableBucketReplicationList : IKubernetesObject<V1ListMeta>, IItems<V1beta1TableBucketReplication>
@@ -43,7 +43,7 @@ public partial class V1beta1TableBucketReplicationList : IKubernetesObject<V1Lis
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecForProviderRoleRefPolicyResolutionEnum>))]
 public enum V1beta1TableBucketReplicationSpecForProviderRoleRefPolicyResolutionEnum
 {
@@ -59,7 +59,7 @@ public enum V1beta1TableBucketReplicationSpecForProviderRoleRefPolicyResolutionE
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecForProviderRoleRefPolicyResolveEnum>))]
 public enum V1beta1TableBucketReplicationSpecForProviderRoleRefPolicyResolveEnum
 {
@@ -70,7 +70,7 @@ public enum V1beta1TableBucketReplicationSpecForProviderRoleRefPolicyResolveEnum
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderRoleRefPolicy
 {
@@ -94,7 +94,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderRoleRefPolicy
 }
 
 /// <summary>Reference to a Role in iam to populate role.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderRoleRef
 {
@@ -117,7 +117,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderRoleRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecForProviderRoleSelectorPolicyResolutionEnum>))]
 public enum V1beta1TableBucketReplicationSpecForProviderRoleSelectorPolicyResolutionEnum
 {
@@ -133,7 +133,7 @@ public enum V1beta1TableBucketReplicationSpecForProviderRoleSelectorPolicyResolu
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecForProviderRoleSelectorPolicyResolveEnum>))]
 public enum V1beta1TableBucketReplicationSpecForProviderRoleSelectorPolicyResolveEnum
 {
@@ -144,7 +144,7 @@ public enum V1beta1TableBucketReplicationSpecForProviderRoleSelectorPolicyResolv
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderRoleSelectorPolicy
 {
@@ -168,7 +168,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderRoleSelectorPol
 }
 
 /// <summary>Selector for a Role in iam to populate role.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderRoleSelector
 {
@@ -198,7 +198,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderRoleSelector
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnRefPolicyResolutionEnum>))]
 public enum V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnRefPolicyResolutionEnum
 {
@@ -214,7 +214,7 @@ public enum V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinati
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnRefPolicyResolveEnum>))]
 public enum V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnRefPolicyResolveEnum
 {
@@ -225,7 +225,7 @@ public enum V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinati
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnRefPolicy
 {
@@ -249,7 +249,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderRuleDestination
 }
 
 /// <summary>Reference to a TableBucket in s3tables to populate destinationTableBucketArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnRef
 {
@@ -272,7 +272,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderRuleDestination
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnSelectorPolicyResolutionEnum
 {
@@ -288,7 +288,7 @@ public enum V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinati
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnSelectorPolicyResolveEnum>))]
 public enum V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnSelectorPolicyResolveEnum
 {
@@ -299,7 +299,7 @@ public enum V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinati
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnSelectorPolicy
 {
@@ -323,7 +323,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderRuleDestination
 }
 
 /// <summary>Selector for a TableBucket in s3tables to populate destinationTableBucketArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnSelector
 {
@@ -347,7 +347,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderRuleDestination
     public V1beta1TableBucketReplicationSpecForProviderRuleDestinationDestinationTableBucketArnSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderRuleDestination
 {
@@ -365,7 +365,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderRuleDestination
 }
 
 /// <summary>Replication rules. See Rule below for more details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderRule
 {
@@ -380,7 +380,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderRule
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecForProviderTableBucketArnRefPolicyResolutionEnum>))]
 public enum V1beta1TableBucketReplicationSpecForProviderTableBucketArnRefPolicyResolutionEnum
 {
@@ -396,7 +396,7 @@ public enum V1beta1TableBucketReplicationSpecForProviderTableBucketArnRefPolicyR
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecForProviderTableBucketArnRefPolicyResolveEnum>))]
 public enum V1beta1TableBucketReplicationSpecForProviderTableBucketArnRefPolicyResolveEnum
 {
@@ -407,7 +407,7 @@ public enum V1beta1TableBucketReplicationSpecForProviderTableBucketArnRefPolicyR
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderTableBucketArnRefPolicy
 {
@@ -431,7 +431,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderTableBucketArnR
 }
 
 /// <summary>Reference to a TableBucket in s3tables to populate tableBucketArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderTableBucketArnRef
 {
@@ -454,7 +454,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderTableBucketArnR
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecForProviderTableBucketArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1TableBucketReplicationSpecForProviderTableBucketArnSelectorPolicyResolutionEnum
 {
@@ -470,7 +470,7 @@ public enum V1beta1TableBucketReplicationSpecForProviderTableBucketArnSelectorPo
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecForProviderTableBucketArnSelectorPolicyResolveEnum>))]
 public enum V1beta1TableBucketReplicationSpecForProviderTableBucketArnSelectorPolicyResolveEnum
 {
@@ -481,7 +481,7 @@ public enum V1beta1TableBucketReplicationSpecForProviderTableBucketArnSelectorPo
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderTableBucketArnSelectorPolicy
 {
@@ -505,7 +505,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderTableBucketArnS
 }
 
 /// <summary>Selector for a TableBucket in s3tables to populate tableBucketArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProviderTableBucketArnSelector
 {
@@ -529,7 +529,7 @@ public partial class V1beta1TableBucketReplicationSpecForProviderTableBucketArnS
     public V1beta1TableBucketReplicationSpecForProviderTableBucketArnSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecForProvider
 {
@@ -575,7 +575,7 @@ public partial class V1beta1TableBucketReplicationSpecForProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecInitProviderRoleRefPolicyResolutionEnum>))]
 public enum V1beta1TableBucketReplicationSpecInitProviderRoleRefPolicyResolutionEnum
 {
@@ -591,7 +591,7 @@ public enum V1beta1TableBucketReplicationSpecInitProviderRoleRefPolicyResolution
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecInitProviderRoleRefPolicyResolveEnum>))]
 public enum V1beta1TableBucketReplicationSpecInitProviderRoleRefPolicyResolveEnum
 {
@@ -602,7 +602,7 @@ public enum V1beta1TableBucketReplicationSpecInitProviderRoleRefPolicyResolveEnu
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderRoleRefPolicy
 {
@@ -626,7 +626,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderRoleRefPolicy
 }
 
 /// <summary>Reference to a Role in iam to populate role.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderRoleRef
 {
@@ -649,7 +649,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderRoleRef
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecInitProviderRoleSelectorPolicyResolutionEnum>))]
 public enum V1beta1TableBucketReplicationSpecInitProviderRoleSelectorPolicyResolutionEnum
 {
@@ -665,7 +665,7 @@ public enum V1beta1TableBucketReplicationSpecInitProviderRoleSelectorPolicyResol
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecInitProviderRoleSelectorPolicyResolveEnum>))]
 public enum V1beta1TableBucketReplicationSpecInitProviderRoleSelectorPolicyResolveEnum
 {
@@ -676,7 +676,7 @@ public enum V1beta1TableBucketReplicationSpecInitProviderRoleSelectorPolicyResol
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderRoleSelectorPolicy
 {
@@ -700,7 +700,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderRoleSelectorPo
 }
 
 /// <summary>Selector for a Role in iam to populate role.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderRoleSelector
 {
@@ -730,7 +730,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderRoleSelector
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnRefPolicyResolutionEnum>))]
 public enum V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnRefPolicyResolutionEnum
 {
@@ -746,7 +746,7 @@ public enum V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinat
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnRefPolicyResolveEnum>))]
 public enum V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnRefPolicyResolveEnum
 {
@@ -757,7 +757,7 @@ public enum V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinat
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnRefPolicy
 {
@@ -781,7 +781,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderRuleDestinatio
 }
 
 /// <summary>Reference to a TableBucket in s3tables to populate destinationTableBucketArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnRef
 {
@@ -804,7 +804,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderRuleDestinatio
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnSelectorPolicyResolutionEnum
 {
@@ -820,7 +820,7 @@ public enum V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinat
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnSelectorPolicyResolveEnum>))]
 public enum V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnSelectorPolicyResolveEnum
 {
@@ -831,7 +831,7 @@ public enum V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinat
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnSelectorPolicy
 {
@@ -855,7 +855,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderRuleDestinatio
 }
 
 /// <summary>Selector for a TableBucket in s3tables to populate destinationTableBucketArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnSelector
 {
@@ -879,7 +879,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderRuleDestinatio
     public V1beta1TableBucketReplicationSpecInitProviderRuleDestinationDestinationTableBucketArnSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderRuleDestination
 {
@@ -897,7 +897,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderRuleDestinatio
 }
 
 /// <summary>Replication rules. See Rule below for more details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderRule
 {
@@ -912,7 +912,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderRule
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecInitProviderTableBucketArnRefPolicyResolutionEnum>))]
 public enum V1beta1TableBucketReplicationSpecInitProviderTableBucketArnRefPolicyResolutionEnum
 {
@@ -928,7 +928,7 @@ public enum V1beta1TableBucketReplicationSpecInitProviderTableBucketArnRefPolicy
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecInitProviderTableBucketArnRefPolicyResolveEnum>))]
 public enum V1beta1TableBucketReplicationSpecInitProviderTableBucketArnRefPolicyResolveEnum
 {
@@ -939,7 +939,7 @@ public enum V1beta1TableBucketReplicationSpecInitProviderTableBucketArnRefPolicy
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderTableBucketArnRefPolicy
 {
@@ -963,7 +963,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderTableBucketArn
 }
 
 /// <summary>Reference to a TableBucket in s3tables to populate tableBucketArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderTableBucketArnRef
 {
@@ -986,7 +986,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderTableBucketArn
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecInitProviderTableBucketArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1TableBucketReplicationSpecInitProviderTableBucketArnSelectorPolicyResolutionEnum
 {
@@ -1002,7 +1002,7 @@ public enum V1beta1TableBucketReplicationSpecInitProviderTableBucketArnSelectorP
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecInitProviderTableBucketArnSelectorPolicyResolveEnum>))]
 public enum V1beta1TableBucketReplicationSpecInitProviderTableBucketArnSelectorPolicyResolveEnum
 {
@@ -1013,7 +1013,7 @@ public enum V1beta1TableBucketReplicationSpecInitProviderTableBucketArnSelectorP
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderTableBucketArnSelectorPolicy
 {
@@ -1037,7 +1037,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderTableBucketArn
 }
 
 /// <summary>Selector for a TableBucket in s3tables to populate tableBucketArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProviderTableBucketArnSelector
 {
@@ -1073,7 +1073,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProviderTableBucketArn
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecInitProvider
 {
@@ -1110,7 +1110,7 @@ public partial class V1beta1TableBucketReplicationSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1TableBucketReplicationSpecManagementPoliciesEnum>))]
 public enum V1beta1TableBucketReplicationSpecManagementPoliciesEnum
 {
@@ -1133,7 +1133,7 @@ public enum V1beta1TableBucketReplicationSpecManagementPoliciesEnum
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecProviderConfigRef
 {
@@ -1152,7 +1152,7 @@ public partial class V1beta1TableBucketReplicationSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpecWriteConnectionSecretToRef
 {
@@ -1162,7 +1162,7 @@ public partial class V1beta1TableBucketReplicationSpecWriteConnectionSecretToRef
 }
 
 /// <summary>TableBucketReplicationSpec defines the desired state of TableBucketReplication</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationSpec
 {
@@ -1213,7 +1213,7 @@ public partial class V1beta1TableBucketReplicationSpec
     public V1beta1TableBucketReplicationSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationStatusAtProviderRuleDestination
 {
@@ -1223,7 +1223,7 @@ public partial class V1beta1TableBucketReplicationStatusAtProviderRuleDestinatio
 }
 
 /// <summary>Replication rules. See Rule below for more details.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationStatusAtProviderRule
 {
@@ -1232,7 +1232,7 @@ public partial class V1beta1TableBucketReplicationStatusAtProviderRule
     public IList<V1beta1TableBucketReplicationStatusAtProviderRuleDestination>? Destination { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationStatusAtProvider
 {
@@ -1264,7 +1264,7 @@ public partial class V1beta1TableBucketReplicationStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationStatusConditions
 {
@@ -1307,7 +1307,7 @@ public partial class V1beta1TableBucketReplicationStatusConditions
 }
 
 /// <summary>TableBucketReplicationStatus defines the observed state of TableBucketReplication.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1TableBucketReplicationStatus
 {
@@ -1337,7 +1337,7 @@ public partial class V1beta1TableBucketReplicationStatus
 }
 
 /// <summary>TableBucketReplication is the Schema for the TableBucketReplications API. Manages Amazon S3 Tables Table Bucket Replication configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1TableBucketReplication : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1TableBucketReplicationSpec>, IStatus<V1beta1TableBucketReplicationStatus?>

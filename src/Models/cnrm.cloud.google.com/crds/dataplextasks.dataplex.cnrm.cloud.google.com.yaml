@@ -86,21 +86,48 @@ spec:
                       - external
                     properties:
                       external:
-                        description: A reference to an externally managed KMSCryptoKey. Should be in the format `projects/[kms_project_id]/locations/[region]/keyRings/[key_ring_id]/cryptoKeys/[key]`.
+                        description: A reference to an externally managed KMSCryptoKey resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}".
                         type: string
                       name:
-                        description: The `name` of a `KMSCryptoKey` resource.
+                        description: The name of a KMSCryptoKey resource.
                         type: string
                       namespace:
-                        description: The `namespace` of a `KMSCryptoKey` resource.
+                        description: The namespace of a KMSCryptoKey resource.
                         type: string
                     type: object
                   maxJobExecutionLifetime:
                     description: Optional. The maximum duration after which the job execution is expired.
                     type: string
-                  project:
+                  projectRef:
                     description: Optional. The project in which jobs are run. By default, the project containing the Lake is used. If a project is provided, the [ExecutionSpec.service_account][google.cloud.dataplex.v1.Task.ExecutionSpec.service_account] must belong to this project.
-                    type: string
+                    oneOf:
+                    - not:
+                        required:
+                        - external
+                      required:
+                      - name
+                    - not:
+                        anyOf:
+                        - required:
+                          - name
+                        - required:
+                          - namespace
+                      required:
+                      - external
+                    properties:
+                      external:
+                        description: The `projectID` field of a project, when not managed by Config Connector.
+                        type: string
+                      kind:
+                        description: The kind of the Project resource; optional but must be `Project` if provided.
+                        type: string
+                      name:
+                        description: The `name` field of a `Project` resource.
+                        type: string
+                      namespace:
+                        description: The `namespace` field of a `Project` resource.
+                        type: string
+                    type: object
                   serviceAccountRef:
                     description: Required. Service account to use to execute a task. If not provided, the default Compute service account for the project is used.
                     oneOf:
@@ -131,13 +158,8 @@ spec:
                 required:
                 - serviceAccountRef
                 type: object
-              labels:
-                additionalProperties:
-                  type: string
-                description: Optional. User-defined labels for the task.
-                type: object
               lakeRef:
-                description: LakeRef defines the resource reference to DataplexLake, which "External" field holds the GCP identifier for the KRM object.
+                description: LakeRef is a reference to a DataplexLake.
                 oneOf:
                 - not:
                     required:
@@ -339,12 +361,9 @@ spec:
                   type:
                     description: Required. Immutable. Trigger type of the user-specified Task.
                     type: string
-                required:
-                - type
                 type: object
             required:
             - executionSpec
-            - triggerSpec
             type: object
           status:
             description: DataplexTaskStatus defines the config connector machine state of DataplexTask

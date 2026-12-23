@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.dialogflowcx.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>DialogflowCXIntent is the Schema for the dialogflowcx API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DialogflowCXIntentList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1DialogflowCXIntent>
@@ -36,14 +37,11 @@ public partial class V1alpha1DialogflowCXIntentList : IKubernetesObject<V1ListMe
     public required IList<V1alpha1DialogflowCXIntent> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXIntentSpecParameters
 {
-    /// <summary>
-    /// The entity type of the parameter.
-    /// Format: projects/-/locations/-/agents/-/entityTypes/&lt;System Entity Type ID&gt; for system entity types (for example, projects/-/locations/-/agents/-/entityTypes/sys.date), or projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/entityTypes/&lt;Entity Type ID&gt; for developer entity types.
-    /// </summary>
+    /// <summary>The entity type of the parameter. Format: projects/-/locations/-/agents/-/entityTypes/&lt;System Entity Type ID&gt; for system entity types (for example, projects/-/locations/-/agents/-/entityTypes/sys.date), or projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/entityTypes/&lt;Entity Type ID&gt; for developer entity types.</summary>
     [JsonPropertyName("entityType")]
     public required string EntityType { get; set; }
 
@@ -55,15 +53,12 @@ public partial class V1alpha1DialogflowCXIntentSpecParameters
     [JsonPropertyName("isList")]
     public bool? IsList { get; set; }
 
-    /// <summary>
-    /// Indicates whether the parameter content should be redacted in log. If redaction is enabled, the parameter content will be replaced by parameter name during logging.
-    /// Note: the parameter content is subject to redaction if either parameter level redaction or entity type level redaction is enabled.
-    /// </summary>
+    /// <summary>Indicates whether the parameter content should be redacted in log. If redaction is enabled, the parameter content will be replaced by parameter name during logging. Note: the parameter content is subject to redaction if either parameter level redaction or entity type level redaction is enabled.</summary>
     [JsonPropertyName("redact")]
     public bool? Redact { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXIntentSpecTrainingPhrasesParts
 {
@@ -76,7 +71,7 @@ public partial class V1alpha1DialogflowCXIntentSpecTrainingPhrasesParts
     public required string Text { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXIntentSpecTrainingPhrases
 {
@@ -84,15 +79,7 @@ public partial class V1alpha1DialogflowCXIntentSpecTrainingPhrases
     [JsonPropertyName("id")]
     public string? Id { get; set; }
 
-    /// <summary>
-    /// The ordered list of training phrase parts. The parts are concatenated in order to form the training phrase.
-    /// Note: The API does not automatically annotate training phrases like the Dialogflow Console does.
-    /// Note: Do not forget to include whitespace at part boundaries, so the training phrase is well formatted when the parts are concatenated.
-    /// If the training phrase does not need to be annotated with parameters, you just need a single part with only the Part.text field set.
-    /// If you want to annotate the training phrase, you must create multiple parts, where the fields of each part are populated in one of two ways:
-    /// Part.text is set to a part of the phrase that has no parameters.
-    /// Part.text is set to a part of the phrase that you want to annotate, and the parameterId field is set.
-    /// </summary>
+    /// <summary>The ordered list of training phrase parts. The parts are concatenated in order to form the training phrase. Note: The API does not automatically annotate training phrases like the Dialogflow Console does. Note: Do not forget to include whitespace at part boundaries, so the training phrase is well formatted when the parts are concatenated. If the training phrase does not need to be annotated with parameters, you just need a single part with only the Part.text field set. If you want to annotate the training phrase, you must create multiple parts, where the fields of each part are populated in one of two ways: Part.text is set to a part of the phrase that has no parameters. Part.text is set to a part of the phrase that you want to annotate, and the parameterId field is set.</summary>
     [JsonPropertyName("parts")]
     public required IList<V1alpha1DialogflowCXIntentSpecTrainingPhrasesParts> Parts { get; set; }
 
@@ -101,7 +88,7 @@ public partial class V1alpha1DialogflowCXIntentSpecTrainingPhrases
     public int? RepeatCount { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXIntentSpec
 {
@@ -113,18 +100,11 @@ public partial class V1alpha1DialogflowCXIntentSpec
     [JsonPropertyName("displayName")]
     public required string DisplayName { get; set; }
 
-    /// <summary>
-    /// Indicates whether this is a fallback intent. Currently only default fallback intent is allowed in the agent, which is added upon agent creation.
-    /// Adding training phrases to fallback intent is useful in the case of requests that are mistakenly matched, since training phrases assigned to fallback intents act as negative examples that triggers no-match event.
-    /// </summary>
+    /// <summary>Indicates whether this is a fallback intent. Currently only default fallback intent is allowed in the agent, which is added upon agent creation. Adding training phrases to fallback intent is useful in the case of requests that are mistakenly matched, since training phrases assigned to fallback intents act as negative examples that triggers no-match event.</summary>
     [JsonPropertyName("isFallback")]
     public bool? IsFallback { get; set; }
 
-    /// <summary>
-    /// Immutable. The language of the following fields in intent:
-    /// Intent.training_phrases.parts.text
-    /// If not specified, the agent&apos;s default language is used. Many languages are supported. Note: languages must be enabled in the agent before they can be used.
-    /// </summary>
+    /// <summary>Immutable. The language of the following fields in intent: Intent.training_phrases.parts.text If not specified, the agent&apos;s default language is used. Many languages are supported. Note: languages must be enabled in the agent before they can be used.</summary>
     [JsonPropertyName("languageCode")]
     public string? LanguageCode { get; set; }
 
@@ -132,18 +112,11 @@ public partial class V1alpha1DialogflowCXIntentSpec
     [JsonPropertyName("parameters")]
     public IList<V1alpha1DialogflowCXIntentSpecParameters>? Parameters { get; set; }
 
-    /// <summary>
-    /// Immutable. The agent to create an intent for.
-    /// Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;.
-    /// </summary>
+    /// <summary>Immutable. The agent to create an intent for. Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;.</summary>
     [JsonPropertyName("parent")]
     public string? Parent { get; set; }
 
-    /// <summary>
-    /// The priority of this intent. Higher numbers represent higher priorities.
-    /// If the supplied value is unspecified or 0, the service translates the value to 500,000, which corresponds to the Normal priority in the console.
-    /// If the supplied value is negative, the intent is ignored in runtime detect intent requests.
-    /// </summary>
+    /// <summary>The priority of this intent. Higher numbers represent higher priorities. If the supplied value is unspecified or 0, the service translates the value to 500,000, which corresponds to the Normal priority in the console. If the supplied value is negative, the intent is ignored in runtime detect intent requests.</summary>
     [JsonPropertyName("priority")]
     public int? Priority { get; set; }
 
@@ -156,7 +129,7 @@ public partial class V1alpha1DialogflowCXIntentSpec
     public IList<V1alpha1DialogflowCXIntentSpecTrainingPhrases>? TrainingPhrases { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXIntentStatusConditions
 {
@@ -181,18 +154,19 @@ public partial class V1alpha1DialogflowCXIntentStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXIntentStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the DialogflowCXIntent&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1alpha1DialogflowCXIntentStatusConditions>? Conditions { get; set; }
 
-    /// <summary>
-    /// The unique identifier of the intent.
-    /// Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/intents/&lt;Intent ID&gt;.
-    /// </summary>
+    /// <summary>A unique specifier for the DialogflowCXIntent resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
+    /// <summary>The unique identifier of the intent. Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/intents/&lt;Intent ID&gt;.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
@@ -201,7 +175,8 @@ public partial class V1alpha1DialogflowCXIntentStatus
     public int? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>DialogflowCXIntent is the Schema for the dialogflowcx API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DialogflowCXIntent : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1DialogflowCXIntentSpec>, IStatus<V1alpha1DialogflowCXIntentStatus?>

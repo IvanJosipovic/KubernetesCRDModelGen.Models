@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: expressrouteconnections.network.azure.upbound.io
 spec:
   group: network.azure.upbound.io
@@ -31,13 +31,13 @@ spec:
       name: AGE
       type: date
     deprecated: true
-    deprecationWarning: This API version is deprecated. Deprecated since v2.6.0.
-    name: v1beta1
+    deprecationWarning: v1beta2 is deprecated since the Terraform AzureRM v5 bump, please migrate to v1beta3. Deprecated since v3.0.0.
+    name: v1beta2
     schema:
       openAPIV3Schema:
         description: |-
           ExpressRouteConnection is the Schema for the ExpressRouteConnections API. Manages an Express Route Connection.
-          Deprecated: This API version (v1beta1) has been deprecated in release v2.6.0.
+          Deprecated: This API version (v1beta2) has been deprecated in release v3.0.0.
         properties:
           apiVersion:
             description: |-
@@ -79,7 +79,6 @@ spec:
                     description: The authorization key to establish the Express Route Connection.
                     type: string
                   enableInternetSecurity:
-                    description: Is Internet security enabled for this Express Route Connection?
                     type: boolean
                   expressRouteCircuitPeeringId:
                     description: The ID of the Express Route Circuit Peering that this Express Route Connection connects with. Changing this forces a new resource to be created.
@@ -240,40 +239,35 @@ spec:
                     description: Is Internet security enabled for this Express Route Connection? Defaults to false.
                     type: boolean
                   privateLinkFastPathEnabled:
-                    description: Bypass the Express Route gateway when accessing private-links. When enabled express_route_gateway_bypass_enabled must be set to true. Defaults to false.
                     type: boolean
                   routing:
                     description: A routing block as defined below.
-                    items:
-                      properties:
-                        associatedRouteTableId:
-                          description: The ID of the Virtual Hub Route Table associated with this Express Route Connection.
-                          type: string
-                        inboundRouteMapId:
-                          description: The ID of the Route Map associated with this Express Route Connection for inbound routes.
-                          type: string
-                        outboundRouteMapId:
-                          description: The ID of the Route Map associated with this Express Route Connection for outbound routes.
-                          type: string
-                        propagatedRouteTable:
-                          description: A propagated_route_table block as defined below.
-                          items:
-                            properties:
-                              labels:
-                                description: The list of labels to logically group route tables.
-                                items:
-                                  type: string
-                                type: array
-                                x-kubernetes-list-type: set
-                              routeTableIds:
-                                description: A list of IDs of the Virtual Hub Route Table to propagate routes from Express Route Connection to the route table.
-                                items:
-                                  type: string
-                                type: array
-                            type: object
-                          type: array
-                      type: object
-                    type: array
+                    properties:
+                      associatedRouteTableId:
+                        description: The ID of the Virtual Hub Route Table associated with this Express Route Connection.
+                        type: string
+                      inboundRouteMapId:
+                        description: The ID of the Route Map associated with this Express Route Connection for inbound routes.
+                        type: string
+                      outboundRouteMapId:
+                        description: The ID of the Route Map associated with this Express Route Connection for outbound routes.
+                        type: string
+                      propagatedRouteTable:
+                        description: A propagated_route_table block as defined below.
+                        properties:
+                          labels:
+                            description: The list of labels to logically group route tables.
+                            items:
+                              type: string
+                            type: array
+                            x-kubernetes-list-type: set
+                          routeTableIds:
+                            description: A list of IDs of the Virtual Hub Route Table to propagate routes from Express Route Connection to the route table.
+                            items:
+                              type: string
+                            type: array
+                        type: object
+                    type: object
                   routingWeight:
                     description: The routing weight associated to the Express Route Connection. Possible value is between 0 and 32000. Defaults to 0.
                     type: number
@@ -295,7 +289,6 @@ spec:
                     description: The authorization key to establish the Express Route Connection.
                     type: string
                   enableInternetSecurity:
-                    description: Is Internet security enabled for this Express Route Connection?
                     type: boolean
                   expressRouteCircuitPeeringId:
                     description: The ID of the Express Route Circuit Peering that this Express Route Connection connects with. Changing this forces a new resource to be created.
@@ -380,40 +373,35 @@ spec:
                     description: Is Internet security enabled for this Express Route Connection? Defaults to false.
                     type: boolean
                   privateLinkFastPathEnabled:
-                    description: Bypass the Express Route gateway when accessing private-links. When enabled express_route_gateway_bypass_enabled must be set to true. Defaults to false.
                     type: boolean
                   routing:
                     description: A routing block as defined below.
-                    items:
-                      properties:
-                        associatedRouteTableId:
-                          description: The ID of the Virtual Hub Route Table associated with this Express Route Connection.
-                          type: string
-                        inboundRouteMapId:
-                          description: The ID of the Route Map associated with this Express Route Connection for inbound routes.
-                          type: string
-                        outboundRouteMapId:
-                          description: The ID of the Route Map associated with this Express Route Connection for outbound routes.
-                          type: string
-                        propagatedRouteTable:
-                          description: A propagated_route_table block as defined below.
-                          items:
-                            properties:
-                              labels:
-                                description: The list of labels to logically group route tables.
-                                items:
-                                  type: string
-                                type: array
-                                x-kubernetes-list-type: set
-                              routeTableIds:
-                                description: A list of IDs of the Virtual Hub Route Table to propagate routes from Express Route Connection to the route table.
-                                items:
-                                  type: string
-                                type: array
-                            type: object
-                          type: array
-                      type: object
-                    type: array
+                    properties:
+                      associatedRouteTableId:
+                        description: The ID of the Virtual Hub Route Table associated with this Express Route Connection.
+                        type: string
+                      inboundRouteMapId:
+                        description: The ID of the Route Map associated with this Express Route Connection for inbound routes.
+                        type: string
+                      outboundRouteMapId:
+                        description: The ID of the Route Map associated with this Express Route Connection for outbound routes.
+                        type: string
+                      propagatedRouteTable:
+                        description: A propagated_route_table block as defined below.
+                        properties:
+                          labels:
+                            description: The list of labels to logically group route tables.
+                            items:
+                              type: string
+                            type: array
+                            x-kubernetes-list-type: set
+                          routeTableIds:
+                            description: A list of IDs of the Virtual Hub Route Table to propagate routes from Express Route Connection to the route table.
+                            items:
+                              type: string
+                            type: array
+                        type: object
+                    type: object
                   routingWeight:
                     description: The routing weight associated to the Express Route Connection. Possible value is between 0 and 32000. Defaults to 0.
                     type: number
@@ -513,7 +501,6 @@ spec:
                     description: The authorization key to establish the Express Route Connection.
                     type: string
                   enableInternetSecurity:
-                    description: Is Internet security enabled for this Express Route Connection?
                     type: boolean
                   expressRouteCircuitPeeringId:
                     description: The ID of the Express Route Circuit Peering that this Express Route Connection connects with. Changing this forces a new resource to be created.
@@ -531,40 +518,35 @@ spec:
                     description: Is Internet security enabled for this Express Route Connection? Defaults to false.
                     type: boolean
                   privateLinkFastPathEnabled:
-                    description: Bypass the Express Route gateway when accessing private-links. When enabled express_route_gateway_bypass_enabled must be set to true. Defaults to false.
                     type: boolean
                   routing:
                     description: A routing block as defined below.
-                    items:
-                      properties:
-                        associatedRouteTableId:
-                          description: The ID of the Virtual Hub Route Table associated with this Express Route Connection.
-                          type: string
-                        inboundRouteMapId:
-                          description: The ID of the Route Map associated with this Express Route Connection for inbound routes.
-                          type: string
-                        outboundRouteMapId:
-                          description: The ID of the Route Map associated with this Express Route Connection for outbound routes.
-                          type: string
-                        propagatedRouteTable:
-                          description: A propagated_route_table block as defined below.
-                          items:
-                            properties:
-                              labels:
-                                description: The list of labels to logically group route tables.
-                                items:
-                                  type: string
-                                type: array
-                                x-kubernetes-list-type: set
-                              routeTableIds:
-                                description: A list of IDs of the Virtual Hub Route Table to propagate routes from Express Route Connection to the route table.
-                                items:
-                                  type: string
-                                type: array
-                            type: object
-                          type: array
-                      type: object
-                    type: array
+                    properties:
+                      associatedRouteTableId:
+                        description: The ID of the Virtual Hub Route Table associated with this Express Route Connection.
+                        type: string
+                      inboundRouteMapId:
+                        description: The ID of the Route Map associated with this Express Route Connection for inbound routes.
+                        type: string
+                      outboundRouteMapId:
+                        description: The ID of the Route Map associated with this Express Route Connection for outbound routes.
+                        type: string
+                      propagatedRouteTable:
+                        description: A propagated_route_table block as defined below.
+                        properties:
+                          labels:
+                            description: The list of labels to logically group route tables.
+                            items:
+                              type: string
+                            type: array
+                            x-kubernetes-list-type: set
+                          routeTableIds:
+                            description: A list of IDs of the Virtual Hub Route Table to propagate routes from Express Route Connection to the route table.
+                            items:
+                              type: string
+                            type: array
+                        type: object
+                    type: object
                   routingWeight:
                     description: The routing weight associated to the Express Route Connection. Possible value is between 0 and 32000. Defaults to 0.
                     type: number
@@ -648,7 +630,7 @@ spec:
     - jsonPath: .metadata.creationTimestamp
       name: AGE
       type: date
-    name: v1beta2
+    name: v1beta3
     schema:
       openAPIV3Schema:
         description: ExpressRouteConnection is the Schema for the ExpressRouteConnections API. Manages an Express Route Connection.
@@ -692,8 +674,6 @@ spec:
                   authorizationKey:
                     description: The authorization key to establish the Express Route Connection.
                     type: string
-                  enableInternetSecurity:
-                    type: boolean
                   expressRouteCircuitPeeringId:
                     description: The ID of the Express Route Circuit Peering that this Express Route Connection connects with. Changing this forces a new resource to be created.
                     type: string
@@ -852,8 +832,6 @@ spec:
                   internetSecurityEnabled:
                     description: Is Internet security enabled for this Express Route Connection? Defaults to false.
                     type: boolean
-                  privateLinkFastPathEnabled:
-                    type: boolean
                   routing:
                     description: A routing block as defined below.
                     properties:
@@ -902,8 +880,6 @@ spec:
                   authorizationKey:
                     description: The authorization key to establish the Express Route Connection.
                     type: string
-                  enableInternetSecurity:
-                    type: boolean
                   expressRouteCircuitPeeringId:
                     description: The ID of the Express Route Circuit Peering that this Express Route Connection connects with. Changing this forces a new resource to be created.
                     type: string
@@ -985,8 +961,6 @@ spec:
                     type: boolean
                   internetSecurityEnabled:
                     description: Is Internet security enabled for this Express Route Connection? Defaults to false.
-                    type: boolean
-                  privateLinkFastPathEnabled:
                     type: boolean
                   routing:
                     description: A routing block as defined below.
@@ -1114,8 +1088,6 @@ spec:
                   authorizationKey:
                     description: The authorization key to establish the Express Route Connection.
                     type: string
-                  enableInternetSecurity:
-                    type: boolean
                   expressRouteCircuitPeeringId:
                     description: The ID of the Express Route Circuit Peering that this Express Route Connection connects with. Changing this forces a new resource to be created.
                     type: string
@@ -1130,8 +1102,6 @@ spec:
                     type: string
                   internetSecurityEnabled:
                     description: Is Internet security enabled for this Express Route Connection? Defaults to false.
-                    type: boolean
-                  privateLinkFastPathEnabled:
                     type: boolean
                   routing:
                     description: A routing block as defined below.

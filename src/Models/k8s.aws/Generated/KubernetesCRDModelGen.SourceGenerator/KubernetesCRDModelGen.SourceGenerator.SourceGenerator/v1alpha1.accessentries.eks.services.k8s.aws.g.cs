@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.eks.services.k8s.aws;
 /// <summary>AccessEntry is the Schema for the AccessEntries API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1AccessEntryList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1AccessEntry>
@@ -38,7 +38,7 @@ public partial class V1alpha1AccessEntryList : IKubernetesObject<V1ListMeta>, II
 }
 
 /// <summary>The scope of an AccessPolicy that&apos;s associated to an AccessEntry.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AccessEntrySpecAccessPoliciesAccessScope
 {
@@ -49,7 +49,7 @@ public partial class V1alpha1AccessEntrySpecAccessPoliciesAccessScope
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AccessEntrySpecAccessPolicies
 {
@@ -65,7 +65,7 @@ public partial class V1alpha1AccessEntrySpecAccessPolicies
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AccessEntrySpecClusterRefFrom
 {
@@ -85,7 +85,7 @@ public partial class V1alpha1AccessEntrySpecClusterRefFrom
 /// 	from:
 /// 	  name: my-api
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AccessEntrySpecClusterRef
 {
@@ -106,7 +106,7 @@ public partial class V1alpha1AccessEntrySpecClusterRef
 /// (https://docs.aws.amazon.com/eks/latest/userguide/access-entries.html) in
 /// the Amazon EKS User Guide.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AccessEntrySpec
 {
@@ -158,10 +158,10 @@ public partial class V1alpha1AccessEntrySpec
     /// 
     /// The valid principals differ depending on the type of the access entry in
     /// the type field. For STANDARD access entries, you can use every IAM principal
-    /// type. For nodes (EC2 (for EKS Auto Mode), EC2_LINUX, EC2_WINDOWS, FARGATE_LINUX,
-    /// and HYBRID_LINUX), the only valid ARN is IAM roles. You can&apos;t use the STS
-    /// session principal type with access entries because this is a temporary principal
-    /// for each session and not a permanent identity that can be assigned permissions.
+    /// type. For nodes (EC2, EC2_LINUX, EC2_WINDOWS, FARGATE_LINUX, and HYBRID_LINUX),
+    /// the only valid ARN is IAM roles. You can&apos;t use the STS session principal
+    /// type with access entries because this is a temporary principal for each session
+    /// and not a permanent identity that can be assigned permissions.
     /// 
     /// IAM best practices (https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#bp-users-federation-idp)
     /// recommend using IAM roles with temporary credentials, rather than IAM users
@@ -180,7 +180,7 @@ public partial class V1alpha1AccessEntrySpec
 
     /// <summary>
     /// The type of the new access entry. Valid values are STANDARD, FARGATE_LINUX,
-    /// EC2_LINUX, EC2_WINDOWS, EC2 (for EKS Auto Mode), HYBRID_LINUX, and HYPERPOD_LINUX.
+    /// EC2_LINUX, EC2_WINDOWS, EC2, HYBRID_LINUX, and HYPERPOD_LINUX.
     /// 
     /// If the principalArn is for an IAM role that&apos;s used for self-managed Amazon
     /// EC2 nodes, specify EC2_LINUX or EC2_WINDOWS. Amazon EKS grants the necessary
@@ -214,7 +214,7 @@ public partial class V1alpha1AccessEntrySpec
 /// that is used to contain resource sync state, account ownership,
 /// constructed ARN for the resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AccessEntryStatusAckResourceMetadata
 {
@@ -251,7 +251,7 @@ public partial class V1alpha1AccessEntryStatusAckResourceMetadata
 /// controllers to indicate terminal states  of the CR and its backend AWS
 /// service API resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AccessEntryStatusConditions
 {
@@ -285,7 +285,7 @@ public partial class V1alpha1AccessEntryStatusConditions
 }
 
 /// <summary>AccessEntryStatus defines the observed state of AccessEntry</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AccessEntryStatus
 {
@@ -316,7 +316,7 @@ public partial class V1alpha1AccessEntryStatus
 }
 
 /// <summary>AccessEntry is the Schema for the AccessEntries API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1AccessEntry : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1AccessEntrySpec?>, IStatus<V1alpha1AccessEntryStatus?>

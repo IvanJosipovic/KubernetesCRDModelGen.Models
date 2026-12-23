@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.firebasehosting.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>FirebaseHostingChannel is the Schema for the firebasehosting API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1FirebaseHostingChannelList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1FirebaseHostingChannel>
@@ -36,15 +37,11 @@ public partial class V1alpha1FirebaseHostingChannelList : IKubernetesObject<V1Li
     public required IList<V1alpha1FirebaseHostingChannel> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseHostingChannelSpec
 {
-    /// <summary>
-    /// The time at which the channel will be automatically deleted. If null, the channel
-    /// will not be automatically deleted. This field is present in the output whether it&apos;s
-    /// set directly or via the &apos;ttl&apos; field.
-    /// </summary>
+    /// <summary>The time at which the channel will be automatically deleted. If null, the channel will not be automatically deleted. This field is present in the output whether it&apos;s set directly or via the &apos;ttl&apos; field.</summary>
     [JsonPropertyName("expireTime")]
     public string? ExpireTime { get; set; }
 
@@ -52,10 +49,7 @@ public partial class V1alpha1FirebaseHostingChannelSpec
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
 
-    /// <summary>
-    /// The number of previous releases to retain on the channel for rollback or other
-    /// purposes. Must be a number between 1-100. Defaults to 10 for new channels.
-    /// </summary>
+    /// <summary>The number of previous releases to retain on the channel for rollback or other purposes. Must be a number between 1-100. Defaults to 10 for new channels.</summary>
     [JsonPropertyName("retainedReleaseCount")]
     public int? RetainedReleaseCount { get; set; }
 
@@ -63,16 +57,12 @@ public partial class V1alpha1FirebaseHostingChannelSpec
     [JsonPropertyName("siteId")]
     public required string SiteId { get; set; }
 
-    /// <summary>
-    /// Immutable. Input only. A time-to-live for this channel. Sets &apos;expire_time&apos; to the provided
-    /// duration past the time of the request. A duration in seconds with up to nine fractional
-    /// digits, terminated by &apos;s&apos;. Example: &quot;86400s&quot; (one day).
-    /// </summary>
+    /// <summary>Immutable. Input only. A time-to-live for this channel. Sets &apos;expire_time&apos; to the provided duration past the time of the request. A duration in seconds with up to nine fractional digits, terminated by &apos;s&apos;. Example: &quot;86400s&quot; (one day).</summary>
     [JsonPropertyName("ttl")]
     public string? Ttl { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseHostingChannelStatusConditions
 {
@@ -97,7 +87,7 @@ public partial class V1alpha1FirebaseHostingChannelStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseHostingChannelStatus
 {
@@ -105,19 +95,21 @@ public partial class V1alpha1FirebaseHostingChannelStatus
     [JsonPropertyName("conditions")]
     public IList<V1alpha1FirebaseHostingChannelStatusConditions>? Conditions { get; set; }
 
-    /// <summary>
-    /// The fully-qualified resource name for the channel, in the format:
-    /// sites/SITE_ID/channels/CHANNEL_ID.
-    /// </summary>
+    /// <summary>A unique specifier for the FirebaseHostingChannel resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
+    /// <summary>The fully-qualified resource name for the channel, in the format: sites/SITE_ID/channels/CHANNEL_ID.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>FirebaseHostingChannel is the Schema for the firebasehosting API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1FirebaseHostingChannel : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1FirebaseHostingChannelSpec>, IStatus<V1alpha1FirebaseHostingChannelStatus?>

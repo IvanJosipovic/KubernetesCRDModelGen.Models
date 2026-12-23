@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: dedicatedhosts.compute.azure.m.upbound.io
 spec:
   group: compute.azure.m.upbound.io
@@ -64,7 +64,7 @@ spec:
                     description: Specifies the ID of the Dedicated Host Group where the Dedicated Host should exist. Changing this forces a new resource to be created.
                     type: string
                   licenseType:
-                    description: Specifies the software license type that will be applied to the VMs deployed on the Dedicated Host. Possible values are None, Windows_Server_Hybrid and Windows_Server_Perpetual. Defaults to None.
+                    description: Specifies the software license type that will be applied to the VMs deployed on the Dedicated Host. Possible values are Windows_Server_Hybrid and Windows_Server_Perpetual.
                     type: string
                   location:
                     description: Specify the supported Azure location where the resource exists. Changing this forces a new resource to be created.
@@ -101,7 +101,7 @@ spec:
                     description: Should the Dedicated Host automatically be replaced in case of a Hardware Failure? Defaults to true.
                     type: boolean
                   licenseType:
-                    description: Specifies the software license type that will be applied to the VMs deployed on the Dedicated Host. Possible values are None, Windows_Server_Hybrid and Windows_Server_Perpetual. Defaults to None.
+                    description: Specifies the software license type that will be applied to the VMs deployed on the Dedicated Host. Possible values are Windows_Server_Hybrid and Windows_Server_Perpetual.
                     type: string
                   location:
                     description: Specify the supported Azure location where the resource exists. Changing this forces a new resource to be created.
@@ -199,7 +199,7 @@ spec:
                     description: The ID of the Dedicated Host.
                     type: string
                   licenseType:
-                    description: Specifies the software license type that will be applied to the VMs deployed on the Dedicated Host. Possible values are None, Windows_Server_Hybrid and Windows_Server_Perpetual. Defaults to None.
+                    description: Specifies the software license type that will be applied to the VMs deployed on the Dedicated Host. Possible values are Windows_Server_Hybrid and Windows_Server_Perpetual.
                     type: string
                   location:
                     description: Specify the supported Azure location where the resource exists. Changing this forces a new resource to be created.

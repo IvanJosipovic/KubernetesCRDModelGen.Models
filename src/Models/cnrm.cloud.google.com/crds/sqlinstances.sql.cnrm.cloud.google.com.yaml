@@ -108,6 +108,7 @@ spec:
                 description: The MySQL, PostgreSQL or SQL Server (beta) version to use. Supported values include MYSQL_5_6, MYSQL_5_7, MYSQL_8_0, POSTGRES_9_6, POSTGRES_10, POSTGRES_11, POSTGRES_12, POSTGRES_13, POSTGRES_14, POSTGRES_15, SQLSERVER_2017_STANDARD, SQLSERVER_2017_ENTERPRISE, SQLSERVER_2017_EXPRESS, SQLSERVER_2017_WEB. Database Version Policies includes an up-to-date reference of supported versions.
                 type: string
               encryptionKMSCryptoKeyRef:
+                description: KMSCryptoKeyRef is a reference to a KMSCryptoKey.
                 oneOf:
                 - not:
                     required:
@@ -124,13 +125,13 @@ spec:
                   - external
                 properties:
                   external:
-                    description: A reference to an externally managed KMSCryptoKey. Should be in the format `projects/[kms_project_id]/locations/[region]/keyRings/[key_ring_id]/cryptoKeys/[key]`.
+                    description: A reference to an externally managed KMSCryptoKey resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}".
                     type: string
                   name:
-                    description: The `name` of a `KMSCryptoKey` resource.
+                    description: The name of a KMSCryptoKey resource.
                     type: string
                   namespace:
-                    description: The `namespace` of a `KMSCryptoKey` resource.
+                    description: The namespace of a KMSCryptoKey resource.
                     type: string
                 type: object
               instanceType:
@@ -227,6 +228,37 @@ spec:
                   verifyServerCertificate:
                     description: Immutable. True if the master's common name value is checked during the SSL handshake.
                     type: boolean
+                type: object
+              replicationCluster:
+                description: The configuration for the replication cluster.
+                properties:
+                  failoverDrReplicaRef:
+                    description: Optional. If the instance is a primary instance, then this field identifies the disaster recovery (DR) replica. A DR replica is an optional configuration for Enterprise Plus edition instances. If the instance is a read replica, then the field is not set. Set this field to a replica name to designate a DR replica for a primary instance. Remove the replica name to remove the DR replica designation.
+                    oneOf:
+                    - not:
+                        required:
+                        - external
+                      required:
+                      - name
+                    - not:
+                        anyOf:
+                        - required:
+                          - name
+                        - required:
+                          - namespace
+                      required:
+                      - external
+                    properties:
+                      external:
+                        description: The SQLInstance selfLink, when not managed by Config Connector.
+                        type: string
+                      name:
+                        description: The `name` field of a `SQLInstance` resource.
+                        type: string
+                      namespace:
+                        description: The `namespace` field of a `SQLInstance` resource.
+                        type: string
+                    type: object
                 type: object
               resourceID:
                 description: Immutable. Optional. The name of the resource. Used for creation and acquisition. When unset, the value of `metadata.name` is used as the default.
@@ -348,6 +380,9 @@ spec:
                       - value
                       type: object
                     type: array
+                  databaseReplicationEnabled:
+                    description: 'Configuration specific to read replica instances. Indicates whether replication is enabled or not. WARNING: Changing this field restarts the read replica instance.'
+                    type: boolean
                   deletionProtectionEnabled:
                     description: Configuration to protect against accidental instance deletion.
                     type: boolean
@@ -423,6 +458,11 @@ spec:
                           - value
                           type: object
                         type: array
+                      customSubjectAlternativeNames:
+                        description: List of custom Subject Alternative Names (SANs) for the server certificate.
+                        items:
+                          type: string
+                        type: array
                       enablePrivatePathForGoogleCloudServices:
                         description: Whether Google Cloud services such as BigQuery are allowed to access data in this Cloud SQL instance over a private IP connection. SQLSERVER database type is not supported.
                         type: boolean
@@ -430,6 +470,7 @@ spec:
                         description: Whether this Cloud SQL instance should be assigned a public IPV4 address. At least ipv4_enabled must be enabled or a private_network must be configured.
                         type: boolean
                       privateNetworkRef:
+                        description: ComputeNetworkRef is a reference to a GCP ComputeNetwork.
                         oneOf:
                         - not:
                             required:
@@ -446,13 +487,13 @@ spec:
                           - external
                         properties:
                           external:
-                            description: A reference to an externally-managed Compute Network resource. Should be in the format `projects/{{projectID}}/global/networks/{{network}}`.
+                            description: A reference to an externally managed ComputeNetwork resource. Should be in the format "projects/{{projectID}}/global/networks/{{networkID}}".
                             type: string
                           name:
-                            description: The `name` field of a `ComputeNetwork` resource.
+                            description: The name of a ComputeNetwork resource.
                             type: string
                           namespace:
-                            description: The `namespace` field of a `ComputeNetwork` resource.
+                            description: The namespace of a ComputeNetwork resource.
                             type: string
                         type: object
                       pscConfig:
@@ -471,6 +512,36 @@ spec:
                         type: array
                       requireSsl:
                         type: boolean
+                      serverCAMode:
+                        description: 'The CA mode for the server certificate. Enum: GOOGLE_MANAGED_INTERNAL_CA, GOOGLE_MANAGED_CAS_CA, CUSTOMER_MANAGED_CAS_CA.'
+                        type: string
+                      serverCAPoolRef:
+                        description: The CA pool resource for the server certificate when serverCAMode is CUSTOMER_MANAGED_CAS_CA.
+                        oneOf:
+                        - not:
+                            required:
+                            - external
+                          required:
+                          - name
+                        - not:
+                            anyOf:
+                            - required:
+                              - name
+                            - required:
+                              - namespace
+                          required:
+                          - external
+                        properties:
+                          external:
+                            description: A reference to an externally managed PrivateCACAPool resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/caPools/{{caPoolID}}".
+                            type: string
+                          name:
+                            description: The name of a PrivateCACAPool resource.
+                            type: string
+                          namespace:
+                            description: The namespace of a PrivateCACAPool resource.
+                            type: string
+                        type: object
                       sslMode:
                         description: Specify how SSL connection should be enforced in DB connections. This field provides more SSL enforcment options compared to requireSsl. To change this field, also set the correspoding value in requireSsl if it has been set.
                         type: string
@@ -553,7 +624,7 @@ spec:
                           - external
                         properties:
                           external:
-                            description: A reference to an externally-managed StorageBucket resource.
+                            description: A reference to an externally managed StorageBucket resource. Should be in the format "projects/{{projectID}}/buckets/{{bucketID}}".
                             type: string
                           name:
                             description: The name of a StorageBucket resource.
@@ -635,6 +706,26 @@ spec:
                 description: ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.
                 format: int64
                 type: integer
+              observedState:
+                description: The observed state of the resource.
+                properties:
+                  masterInstanceName:
+                    description: The name of the master instance if this instance is currently acting as a replica.
+                    type: string
+                  replicationCluster:
+                    description: The configuration and live state of the replication cluster.
+                    properties:
+                      drReplica:
+                        description: Output only. Read-only field that indicates whether the replica is a DR replica.
+                        type: boolean
+                      failoverDRReplicaName:
+                        description: Output only. The name of the failover DR replica if this instance is acting as the primary.
+                        type: string
+                      psaWriteEndpoint:
+                        description: Output only. If set, this field indicates this instance has a private service access (PSA) DNS endpoint that is pointing to the primary instance of the cluster. If this instance is the primary, then the DNS endpoint points to this instance. After a switchover or replica failover operation, this DNS endpoint points to the promoted instance. This is a read-only field, returned to the user as information. This field can exist even if a standalone instance doesn't have a DR replica yet or the DR replica is deleted.
+                        type: string
+                    type: object
+                type: object
               privateIpAddress:
                 type: string
               pscServiceAttachmentLink:

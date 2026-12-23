@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.repo.github.upbound.io;
 /// <summary>RepositoryDependabotSecurityUpdates is the Schema for the RepositoryDependabotSecurityUpdatess API. Manages automated security fixes for a single repository</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1RepositoryDependabotSecurityUpdates>
@@ -46,7 +46,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesList : IKubernet
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1RepositoryDependabotSecurityUpdatesSpecDeletionPolicyEnum>))]
 public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecDeletionPolicyEnum
 {
@@ -62,7 +62,7 @@ public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecDeletionPolicyEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositoryRefPolicyResolutionEnum>))]
 public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositoryRefPolicyResolutionEnum
 {
@@ -78,7 +78,7 @@ public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepository
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositoryRefPolicyResolveEnum>))]
 public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositoryRefPolicyResolveEnum
 {
@@ -89,7 +89,7 @@ public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepository
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositoryRefPolicy
 {
@@ -113,7 +113,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderR
 }
 
 /// <summary>Reference to a Repository in repo to populate repository.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositoryRef
 {
@@ -132,7 +132,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderR
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositorySelectorPolicyResolutionEnum>))]
 public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositorySelectorPolicyResolutionEnum
 {
@@ -148,7 +148,7 @@ public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepository
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositorySelectorPolicyResolveEnum>))]
 public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositorySelectorPolicyResolveEnum
 {
@@ -159,7 +159,7 @@ public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepository
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositorySelectorPolicy
 {
@@ -183,7 +183,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderR
 }
 
 /// <summary>Selector for a Repository in repo to populate repository.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositorySelector
 {
@@ -203,7 +203,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderR
     public V1alpha1RepositoryDependabotSecurityUpdatesSpecForProviderRepositorySelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecForProvider
 {
@@ -236,7 +236,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecForProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositoryRefPolicyResolutionEnum>))]
 public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositoryRefPolicyResolutionEnum
 {
@@ -252,7 +252,7 @@ public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositor
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositoryRefPolicyResolveEnum>))]
 public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositoryRefPolicyResolveEnum
 {
@@ -263,7 +263,7 @@ public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositor
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositoryRefPolicy
 {
@@ -287,7 +287,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProvider
 }
 
 /// <summary>Reference to a Repository in repo to populate repository.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositoryRef
 {
@@ -306,7 +306,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositorySelectorPolicyResolutionEnum>))]
 public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositorySelectorPolicyResolutionEnum
 {
@@ -322,7 +322,7 @@ public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositor
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositorySelectorPolicyResolveEnum>))]
 public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositorySelectorPolicyResolveEnum
 {
@@ -333,7 +333,7 @@ public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositor
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositorySelectorPolicy
 {
@@ -357,7 +357,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProvider
 }
 
 /// <summary>Selector for a Repository in repo to populate repository.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProviderRepositorySelector
 {
@@ -389,7 +389,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProvider
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProvider
 {
@@ -420,7 +420,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1RepositoryDependabotSecurityUpdatesSpecManagementPoliciesEnum>))]
 public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecManagementPoliciesEnum
 {
@@ -444,7 +444,7 @@ public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecManagementPoliciesEnu
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1RepositoryDependabotSecurityUpdatesSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -460,7 +460,7 @@ public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecProviderConfigRefPoli
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1RepositoryDependabotSecurityUpdatesSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecProviderConfigRefPolicyResolveEnum
 {
@@ -471,7 +471,7 @@ public enum V1alpha1RepositoryDependabotSecurityUpdatesSpecProviderConfigRefPoli
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecProviderConfigRefPolicy
 {
@@ -499,7 +499,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecProviderConf
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecProviderConfigRef
 {
@@ -518,7 +518,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecProviderConf
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecWriteConnectionSecretToRef
 {
@@ -532,7 +532,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpecWriteConnect
 }
 
 /// <summary>RepositoryDependabotSecurityUpdatesSpec defines the desired state of RepositoryDependabotSecurityUpdates</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpec
 {
@@ -599,7 +599,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesSpec
     public V1alpha1RepositoryDependabotSecurityUpdatesSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesStatusAtProvider
 {
@@ -622,7 +622,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesStatusConditions
 {
@@ -665,7 +665,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesStatusConditions
 }
 
 /// <summary>RepositoryDependabotSecurityUpdatesStatus defines the observed state of RepositoryDependabotSecurityUpdates.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1RepositoryDependabotSecurityUpdatesStatus
 {
@@ -695,7 +695,7 @@ public partial class V1alpha1RepositoryDependabotSecurityUpdatesStatus
 }
 
 /// <summary>RepositoryDependabotSecurityUpdates is the Schema for the RepositoryDependabotSecurityUpdatess API. Manages automated security fixes for a single repository</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1RepositoryDependabotSecurityUpdates : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1RepositoryDependabotSecurityUpdatesSpec>, IStatus<V1alpha1RepositoryDependabotSecurityUpdatesStatus?>

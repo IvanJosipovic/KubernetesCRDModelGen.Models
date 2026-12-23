@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.backupdr.cnrm.cloud.google.com;
 /// <summary>BackupDRBackupPlanAssociation is the Schema for the BackupDRBackupPlanAssociation API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1BackupDRBackupPlanAssociationList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1BackupDRBackupPlanAssociation>
@@ -38,11 +38,11 @@ public partial class V1alpha1BackupDRBackupPlanAssociationList : IKubernetesObje
 }
 
 /// <summary>Required. The backup plan which needs to be applied on workload.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BackupDRBackupPlanAssociationSpecBackupPlanRef
 {
-    /// <summary>A reference to an externally managed BackupDRBackupPlan resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/backupplans/{{backupplanID}}&quot;.</summary>
+    /// <summary>A reference to an externally managed BackupDRBackupPlan resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/backupPlans/{{backupplanID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -56,7 +56,7 @@ public partial class V1alpha1BackupDRBackupPlanAssociationSpecBackupPlanRef
 }
 
 /// <summary>The Project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BackupDRBackupPlanAssociationSpecProjectRef
 {
@@ -77,12 +77,12 @@ public partial class V1alpha1BackupDRBackupPlanAssociationSpecProjectRef
     public string? Namespace { get; set; }
 }
 
-/// <summary>InstanceRef defines the resource reference to ComputeInstance, which &quot;External&quot; field holds the GCP identifier for the KRM object.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>InstanceRef is a reference to a ComputeInstance.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BackupDRBackupPlanAssociationSpecResourceComputeInstanceRef
 {
-    /// <summary>A reference to an externally managed ComputeInstance resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/instances/{{instanceID}}&quot;.</summary>
+    /// <summary>A reference to an externally managed ComputeInstance resource. Should be in the format &quot;projects/{{projectID}}/zones/{{zone}}/instances/{{instanceID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
@@ -95,18 +95,38 @@ public partial class V1alpha1BackupDRBackupPlanAssociationSpecResourceComputeIns
     public string? Namespace { get; set; }
 }
 
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1BackupDRBackupPlanAssociationSpecResourceSqlInstanceRef
+{
+    /// <summary>The SQLInstance selfLink, when not managed by Config Connector.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The `name` field of a `SQLInstance` resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The `namespace` field of a `SQLInstance` resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
 /// <summary>Required. Immutable. Resource name of workload on which backupplan is applied</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BackupDRBackupPlanAssociationSpecResource
 {
-    /// <summary>InstanceRef defines the resource reference to ComputeInstance, which &quot;External&quot; field holds the GCP identifier for the KRM object.</summary>
+    /// <summary>InstanceRef is a reference to a ComputeInstance.</summary>
     [JsonPropertyName("computeInstanceRef")]
     public V1alpha1BackupDRBackupPlanAssociationSpecResourceComputeInstanceRef? ComputeInstanceRef { get; set; }
+
+    [JsonPropertyName("sqlInstanceRef")]
+    public V1alpha1BackupDRBackupPlanAssociationSpecResourceSqlInstanceRef? SqlInstanceRef { get; set; }
 }
 
 /// <summary>BackupDRBackupPlanAssociationSpec defines the desired state of BackupDRBackupPlanAssociation</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BackupDRBackupPlanAssociationSpec
 {
@@ -135,7 +155,7 @@ public partial class V1alpha1BackupDRBackupPlanAssociationSpec
     public required string ResourceType { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BackupDRBackupPlanAssociationStatusConditions
 {
@@ -160,39 +180,11 @@ public partial class V1alpha1BackupDRBackupPlanAssociationStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BackupDRBackupPlanAssociationStatusObservedStateRulesConfigInfoLastBackupErrorDetails
 {
-    /// <summary>
-    /// A URL/resource name that uniquely identifies the type of the serialized
-    ///  protocol buffer message. This string must contain at least
-    ///  one &quot;/&quot; character. The last segment of the URL&apos;s path must represent
-    ///  the fully qualified name of the type (as in
-    ///  `path/google.protobuf.Duration`). The name should be in a canonical form
-    ///  (e.g., leading &quot;.&quot; is not accepted).
-    /// 
-    ///  In practice, teams usually precompile into the binary all types that they
-    ///  expect it to use in the context of Any. However, for URLs which use the
-    ///  scheme `http`, `https`, or no scheme, one can optionally set up a type
-    ///  server that maps type URLs to message definitions as follows:
-    /// 
-    ///  * If no scheme is provided, `https` is assumed.
-    ///  * An HTTP GET on the URL must yield a [google.protobuf.Type][]
-    ///    value in binary format, or produce an error.
-    ///  * Applications are allowed to cache lookup results based on the
-    ///    URL, or have them precompiled into a binary to avoid any
-    ///    lookup. Therefore, binary compatibility needs to be preserved
-    ///    on changes to types. (Use versioned type names to manage
-    ///    breaking changes.)
-    /// 
-    ///  Note: this functionality is not currently available in the official
-    ///  protobuf release, and it is not used for type URLs beginning with
-    ///  type.googleapis.com.
-    /// 
-    ///  Schemes other than `http`, `https` (or the empty scheme) might be
-    ///  used with implementation specific semantics.
-    /// </summary>
+    /// <summary>A URL/resource name that uniquely identifies the type of the serialized protocol buffer message.</summary>
     [JsonPropertyName("typeURL")]
     public string? TypeURL { get; set; }
 
@@ -202,7 +194,7 @@ public partial class V1alpha1BackupDRBackupPlanAssociationStatusObservedStateRul
 }
 
 /// <summary>Output only. google.rpc.Status object to store the last backup error.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BackupDRBackupPlanAssociationStatusObservedStateRulesConfigInfoLastBackupError
 {
@@ -210,7 +202,7 @@ public partial class V1alpha1BackupDRBackupPlanAssociationStatusObservedStateRul
     [JsonPropertyName("code")]
     public int? Code { get; set; }
 
-    /// <summary>A list of messages that carry the error details.  There is a common set of message types for APIs to use.</summary>
+    /// <summary>A list of messages that carry the error details.</summary>
     [JsonPropertyName("details")]
     public IList<V1alpha1BackupDRBackupPlanAssociationStatusObservedStateRulesConfigInfoLastBackupErrorDetails>? Details { get; set; }
 
@@ -219,7 +211,7 @@ public partial class V1alpha1BackupDRBackupPlanAssociationStatusObservedStateRul
     public string? Message { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BackupDRBackupPlanAssociationStatusObservedStateRulesConfigInfo
 {
@@ -241,7 +233,7 @@ public partial class V1alpha1BackupDRBackupPlanAssociationStatusObservedStateRul
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BackupDRBackupPlanAssociationStatusObservedState
 {
@@ -267,7 +259,7 @@ public partial class V1alpha1BackupDRBackupPlanAssociationStatusObservedState
 }
 
 /// <summary>BackupDRBackupPlanAssociationStatus defines the config connector machine state of BackupDRBackupPlanAssociation</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BackupDRBackupPlanAssociationStatus
 {
@@ -289,7 +281,7 @@ public partial class V1alpha1BackupDRBackupPlanAssociationStatus
 }
 
 /// <summary>BackupDRBackupPlanAssociation is the Schema for the BackupDRBackupPlanAssociation API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1BackupDRBackupPlanAssociation : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1BackupDRBackupPlanAssociationSpec>, IStatus<V1alpha1BackupDRBackupPlanAssociationStatus?>

@@ -85,24 +85,44 @@ spec:
                   - external
                 properties:
                   external:
-                    description: A reference to an externally managed KMSCryptoKey. Should be in the format `projects/[kms_project_id]/locations/[region]/keyRings/[key_ring_id]/cryptoKeys/[key]`.
+                    description: A reference to an externally managed KMSCryptoKey resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}".
                     type: string
                   name:
-                    description: The `name` of a `KMSCryptoKey` resource.
+                    description: The name of a KMSCryptoKey resource.
                     type: string
                   namespace:
-                    description: The `namespace` of a `KMSCryptoKey` resource.
+                    description: The namespace of a KMSCryptoKey resource.
                     type: string
                 type: object
               kmsKeyVersionNameRef:
                 description: The KMS key version with which data is encrypted.
+                oneOf:
+                - not:
+                    required:
+                    - external
+                  required:
+                  - name
+                - not:
+                    anyOf:
+                    - required:
+                      - name
+                    - required:
+                      - namespace
+                  required:
+                  - external
                 properties:
                   external:
-                    description: A reference to an externally managed cryptoKeyVersion. Should be in the format `projects/{{kms_project_id}}/locations/{{region}}/keyRings/{{key_ring_id}}/cryptoKeys/{{key}}/cryptoKeyVersions/{{version}}`.
+                    description: A reference to an externally managed KMSCryptoKeyVersion resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}/cryptoKeyVersions/{{cryptokeyversion}}".
+                    type: string
+                  name:
+                    description: The name of a KMSCryptoKeyVersion resource.
+                    type: string
+                  namespace:
+                    description: The namespace of a KMSCryptoKeyVersion resource.
                     type: string
                 type: object
               processorRef:
-                description: ProcessorRef defines the resource reference to DocumentAIProcessor, which "External" field holds the GCP identifier for the KRM object.
+                description: ProcessorRef is a reference to a DocumentAIProcessor.
                 oneOf:
                 - not:
                     required:
@@ -469,24 +489,44 @@ spec:
                   - external
                 properties:
                   external:
-                    description: A reference to an externally managed KMSCryptoKey. Should be in the format `projects/[kms_project_id]/locations/[region]/keyRings/[key_ring_id]/cryptoKeys/[key]`.
+                    description: A reference to an externally managed KMSCryptoKey resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}".
                     type: string
                   name:
-                    description: The `name` of a `KMSCryptoKey` resource.
+                    description: The name of a KMSCryptoKey resource.
                     type: string
                   namespace:
-                    description: The `namespace` of a `KMSCryptoKey` resource.
+                    description: The namespace of a KMSCryptoKey resource.
                     type: string
                 type: object
               kmsKeyVersionNameRef:
                 description: The KMS key version with which data is encrypted.
+                oneOf:
+                - not:
+                    required:
+                    - external
+                  required:
+                  - name
+                - not:
+                    anyOf:
+                    - required:
+                      - name
+                    - required:
+                      - namespace
+                  required:
+                  - external
                 properties:
                   external:
-                    description: A reference to an externally managed cryptoKeyVersion. Should be in the format `projects/{{kms_project_id}}/locations/{{region}}/keyRings/{{key_ring_id}}/cryptoKeys/{{key}}/cryptoKeyVersions/{{version}}`.
+                    description: A reference to an externally managed KMSCryptoKeyVersion resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}/cryptoKeyVersions/{{cryptokeyversion}}".
+                    type: string
+                  name:
+                    description: The name of a KMSCryptoKeyVersion resource.
+                    type: string
+                  namespace:
+                    description: The namespace of a KMSCryptoKeyVersion resource.
                     type: string
                 type: object
               processorRef:
-                description: ProcessorRef defines the resource reference to DocumentAIProcessor, which "External" field holds the GCP identifier for the KRM object.
+                description: ProcessorRef is a reference to a DocumentAIProcessor.
                 oneOf:
                 - not:
                     required:

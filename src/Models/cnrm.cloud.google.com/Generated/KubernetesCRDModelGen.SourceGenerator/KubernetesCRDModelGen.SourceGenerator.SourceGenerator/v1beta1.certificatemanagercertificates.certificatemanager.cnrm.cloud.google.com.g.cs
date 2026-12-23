@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.certificatemanager.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>CertificateManagerCertificate is the Schema for the CertificateManagerCertificate API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1CertificateManagerCertificateList : IKubernetesObject<V1ListMeta>, IItems<V1beta1CertificateManagerCertificate>
@@ -36,15 +37,11 @@ public partial class V1beta1CertificateManagerCertificateList : IKubernetesObjec
     public required IList<V1beta1CertificateManagerCertificate> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecManagedAuthorizationAttemptInfo
 {
-    /// <summary>
-    /// Human readable explanation for reaching the state. Provided to help
-    /// address the configuration issues.
-    /// Not guaranteed to be stable. For programmatic access use &apos;failure_reason&apos; field.
-    /// </summary>
+    /// <summary>Human readable explanation for reaching the state. Provided to help address the configuration issues. Not guaranteed to be stable. For programmatic access use &apos;failure_reason&apos; field.</summary>
     [JsonPropertyName("details")]
     public string? Details { get; set; }
 
@@ -61,20 +58,20 @@ public partial class V1beta1CertificateManagerCertificateSpecManagedAuthorizatio
     public string? State { get; set; }
 }
 
-/// <summary>Authorizations that will be used for performing domain authorization. Either issuanceConfig or dnsAuthorizations should be specified, but not both.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>CertificateManagerDNSAuthorizationRef is a reference to a GCP CertificateManagerDNSAuthorization.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecManagedDnsAuthorizationsRefs
 {
-    /// <summary>Allowed value: string of the format `projects/{{project}}/locations/global/dnsAuthorizations/{{value}}`, where {{value}} is the `name` field of a `CertificateManagerDNSAuthorization` resource.</summary>
+    /// <summary>A reference to an externally managed CertificateManagerDNSAuthorization resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/dnsAuthorizations/{{dnsAuthorizationID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a CertificateManagerDNSAuthorization resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a CertificateManagerDNSAuthorization resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
@@ -82,36 +79,32 @@ public partial class V1beta1CertificateManagerCertificateSpecManagedDnsAuthoriza
 /// <summary>
 /// Only the `external` field is supported to configure the reference.
 /// 
-/// Immutable. The resource name for a CertificateIssuanceConfig used to configure private PKI certificates in the format projects/*/locations/*/certificateIssuanceConfigs/*.
+/// Immutable. The resource name for a CertificateIssuanceConfig used to configure private PKI certificates in the format projects/{{project}}/locations/{{location}}/certificateIssuanceConfigs/{{name}}.
 /// If this field is not set, the certificates will instead be publicly signed as documented at https://cloud.google.com/load-balancing/docs/ssl-certificates/google-managed-certs#caa.
 /// Either issuanceConfig or dnsAuthorizations should be specified, but not both.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecManagedIssuanceConfigRef
 {
-    /// <summary>Allowed value: string of the format `projects/{{project}}/locations/{{location}}/certificateIssuanceConfigs/{{name}}`, where {{value}} is the `name` field of a `CertificateManagerCertificateIssuanceConfig` resource.</summary>
+    /// <summary>A reference to an externally managed CertificateManagerCertificateIssuanceConfig resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/certificateIssuanceConfigs/{{certificateIssuanceConfigID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a CertificateManagerCertificateIssuanceConfig resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a CertificateManagerCertificateIssuanceConfig resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecManagedProvisioningIssue
 {
-    /// <summary>
-    /// Human readable explanation about the issue. Provided to help address
-    /// the configuration issues.
-    /// Not guaranteed to be stable. For programmatic access use &apos;reason&apos; field.
-    /// </summary>
+    /// <summary>Human readable explanation about the issue. Provided to help address the configuration issues. Not guaranteed to be stable. For programmatic access use &apos;reason&apos; field.</summary>
     [JsonPropertyName("details")]
     public string? Details { get; set; }
 
@@ -120,36 +113,27 @@ public partial class V1beta1CertificateManagerCertificateSpecManagedProvisioning
     public string? Reason { get; set; }
 }
 
-/// <summary>
-/// Immutable. Configuration and state of a Managed Certificate.
-/// Certificate Manager provisions and renews Managed Certificates
-/// automatically, for as long as it&apos;s authorized to do so.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Immutable. Configuration and state of a Managed Certificate. Certificate Manager provisions and renews Managed Certificates automatically, for as long as it&apos;s authorized to do so.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecManaged
 {
-    /// <summary>
-    /// Detailed state of the latest authorization attempt for each domain
-    /// specified for this Managed Certificate.
-    /// </summary>
+    /// <summary>Detailed state of the latest authorization attempt for each domain specified for this Managed Certificate.</summary>
     [JsonPropertyName("authorizationAttemptInfo")]
     public IList<V1beta1CertificateManagerCertificateSpecManagedAuthorizationAttemptInfo>? AuthorizationAttemptInfo { get; set; }
 
+    /// <summary>Immutable. Authorizations that will be used for performing domain authorization. Either issuanceConfig or dnsAuthorizations should be specified, but not both.</summary>
     [JsonPropertyName("dnsAuthorizationsRefs")]
     public IList<V1beta1CertificateManagerCertificateSpecManagedDnsAuthorizationsRefs>? DnsAuthorizationsRefs { get; set; }
 
-    /// <summary>
-    /// Immutable. The domains for which a managed SSL certificate will be generated.
-    /// Wildcard domains are only supported with DNS challenge resolution.
-    /// </summary>
+    /// <summary>Immutable. The domains for which a managed SSL certificate will be generated. Wildcard domains are only supported with DNS challenge resolution.</summary>
     [JsonPropertyName("domains")]
     public IList<string>? Domains { get; set; }
 
     /// <summary>
     /// Only the `external` field is supported to configure the reference.
     /// 
-    /// Immutable. The resource name for a CertificateIssuanceConfig used to configure private PKI certificates in the format projects/*/locations/*/certificateIssuanceConfigs/*.
+    /// Immutable. The resource name for a CertificateIssuanceConfig used to configure private PKI certificates in the format projects/{{project}}/locations/{{location}}/certificateIssuanceConfigs/{{name}}.
     /// If this field is not set, the certificates will instead be publicly signed as documented at https://cloud.google.com/load-balancing/docs/ssl-certificates/google-managed-certs#caa.
     /// Either issuanceConfig or dnsAuthorizations should be specified, but not both.
     /// </summary>
@@ -166,25 +150,25 @@ public partial class V1beta1CertificateManagerCertificateSpecManaged
 }
 
 /// <summary>The project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecProjectRef
 {
-    /// <summary>Allowed value: The `name` field of a `Project` resource.</summary>
+    /// <summary>The `projectID` field of a project, when not managed by Config Connector.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The `name` field of a `Project` resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The `namespace` field of a `Project` resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Reference to a value with the given key in the given Secret in the resource&apos;s namespace.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecSelfManagedCertificatePemValueFromSecretKeyRef
 {
@@ -198,7 +182,7 @@ public partial class V1beta1CertificateManagerCertificateSpecSelfManagedCertific
 }
 
 /// <summary>Source for the field&apos;s value. Cannot be used if &apos;value&apos; is specified.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecSelfManagedCertificatePemValueFrom
 {
@@ -212,7 +196,7 @@ public partial class V1beta1CertificateManagerCertificateSpecSelfManagedCertific
 /// 
 /// Leaf certificate comes first, followed by intermediate ones if any.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecSelfManagedCertificatePem
 {
@@ -226,7 +210,7 @@ public partial class V1beta1CertificateManagerCertificateSpecSelfManagedCertific
 }
 
 /// <summary>Reference to a value with the given key in the given Secret in the resource&apos;s namespace.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecSelfManagedPemPrivateKeyValueFromSecretKeyRef
 {
@@ -240,7 +224,7 @@ public partial class V1beta1CertificateManagerCertificateSpecSelfManagedPemPriva
 }
 
 /// <summary>Source for the field&apos;s value. Cannot be used if &apos;value&apos; is specified.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecSelfManagedPemPrivateKeyValueFrom
 {
@@ -250,7 +234,7 @@ public partial class V1beta1CertificateManagerCertificateSpecSelfManagedPemPriva
 }
 
 /// <summary>Immutable. The private key of the leaf certificate in PEM-encoded form.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecSelfManagedPemPrivateKey
 {
@@ -264,7 +248,7 @@ public partial class V1beta1CertificateManagerCertificateSpecSelfManagedPemPriva
 }
 
 /// <summary>Reference to a value with the given key in the given Secret in the resource&apos;s namespace.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecSelfManagedPrivateKeyPemValueFromSecretKeyRef
 {
@@ -278,7 +262,7 @@ public partial class V1beta1CertificateManagerCertificateSpecSelfManagedPrivateK
 }
 
 /// <summary>Source for the field&apos;s value. Cannot be used if &apos;value&apos; is specified.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecSelfManagedPrivateKeyPemValueFrom
 {
@@ -288,7 +272,7 @@ public partial class V1beta1CertificateManagerCertificateSpecSelfManagedPrivateK
 }
 
 /// <summary>DEPRECATED. `private_key_pem` is deprecated. Use `pem_private_key` instead. Immutable. The private key of the leaf certificate in PEM-encoded form.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecSelfManagedPrivateKeyPem
 {
@@ -301,12 +285,8 @@ public partial class V1beta1CertificateManagerCertificateSpecSelfManagedPrivateK
     public V1beta1CertificateManagerCertificateSpecSelfManagedPrivateKeyPemValueFrom? ValueFrom { get; set; }
 }
 
-/// <summary>
-/// Immutable. Certificate data for a SelfManaged Certificate.
-/// SelfManaged Certificates are uploaded by the user. Updating such
-/// certificates before they expire remains the user&apos;s responsibility.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Immutable. Certificate data for a SelfManaged Certificate. SelfManaged Certificates are uploaded by the user. Updating such certificates before they expire remains the user&apos;s responsibility.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpecSelfManaged
 {
@@ -335,7 +315,8 @@ public partial class V1beta1CertificateManagerCertificateSpecSelfManaged
     public V1beta1CertificateManagerCertificateSpecSelfManagedPrivateKeyPem? PrivateKeyPem { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>CertificateManagerCertificateSpec defines the desired state of CertificateManagerCertificate</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateSpec
 {
@@ -347,11 +328,7 @@ public partial class V1beta1CertificateManagerCertificateSpec
     [JsonPropertyName("location")]
     public required string Location { get; set; }
 
-    /// <summary>
-    /// Immutable. Configuration and state of a Managed Certificate.
-    /// Certificate Manager provisions and renews Managed Certificates
-    /// automatically, for as long as it&apos;s authorized to do so.
-    /// </summary>
+    /// <summary>Immutable. Configuration and state of a Managed Certificate. Certificate Manager provisions and renews Managed Certificates automatically, for as long as it&apos;s authorized to do so.</summary>
     [JsonPropertyName("managed")]
     public V1beta1CertificateManagerCertificateSpecManaged? Managed { get; set; }
 
@@ -378,16 +355,12 @@ public partial class V1beta1CertificateManagerCertificateSpec
     [JsonPropertyName("scope")]
     public string? Scope { get; set; }
 
-    /// <summary>
-    /// Immutable. Certificate data for a SelfManaged Certificate.
-    /// SelfManaged Certificates are uploaded by the user. Updating such
-    /// certificates before they expire remains the user&apos;s responsibility.
-    /// </summary>
+    /// <summary>Immutable. Certificate data for a SelfManaged Certificate. SelfManaged Certificates are uploaded by the user. Updating such certificates before they expire remains the user&apos;s responsibility.</summary>
     [JsonPropertyName("selfManaged")]
     public V1beta1CertificateManagerCertificateSpecSelfManaged? SelfManaged { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateStatusConditions
 {
@@ -412,20 +385,87 @@ public partial class V1beta1CertificateManagerCertificateStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1CertificateManagerCertificateStatusObservedStateManagedAuthorizationAttemptInfo
+{
+    /// <summary>Human readable explanation for reaching the state. Provided to help address the configuration issues. Not guaranteed to be stable. For programmatic access use &apos;failure_reason&apos; field.</summary>
+    [JsonPropertyName("details")]
+    public string? Details { get; set; }
+
+    /// <summary>Domain name of the authorization attempt.</summary>
+    [JsonPropertyName("domain")]
+    public string? Domain { get; set; }
+
+    /// <summary>Reason for failure of the authorization attempt for the domain.</summary>
+    [JsonPropertyName("failureReason")]
+    public string? FailureReason { get; set; }
+
+    /// <summary>State of the domain for managed certificate issuance.</summary>
+    [JsonPropertyName("state")]
+    public string? State { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1CertificateManagerCertificateStatusObservedStateManagedProvisioningIssue
+{
+    /// <summary>Human readable explanation about the issue. Provided to help address the configuration issues. Not guaranteed to be stable. For programmatic access use &apos;reason&apos; field.</summary>
+    [JsonPropertyName("details")]
+    public string? Details { get; set; }
+
+    /// <summary>Reason for provisioning failures.</summary>
+    [JsonPropertyName("reason")]
+    public string? Reason { get; set; }
+}
+
+/// <summary>Immutable. Configuration and state of a Managed Certificate. Certificate Manager provisions and renews Managed Certificates automatically, for as long as it&apos;s authorized to do so.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1CertificateManagerCertificateStatusObservedStateManaged
+{
+    /// <summary>Detailed state of the latest authorization attempt for each domain specified for this Managed Certificate.</summary>
+    [JsonPropertyName("authorizationAttemptInfo")]
+    public IList<V1beta1CertificateManagerCertificateStatusObservedStateManagedAuthorizationAttemptInfo>? AuthorizationAttemptInfo { get; set; }
+
+    /// <summary>Information about issues with provisioning this Managed Certificate.</summary>
+    [JsonPropertyName("provisioningIssue")]
+    public IList<V1beta1CertificateManagerCertificateStatusObservedStateManagedProvisioningIssue>? ProvisioningIssue { get; set; }
+
+    /// <summary>A state of this Managed Certificate.</summary>
+    [JsonPropertyName("state")]
+    public string? State { get; set; }
+}
+
+/// <summary>The observed state of the underlying GCP resource.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1CertificateManagerCertificateStatusObservedState
+{
+    /// <summary>Immutable. Configuration and state of a Managed Certificate. Certificate Manager provisions and renews Managed Certificates automatically, for as long as it&apos;s authorized to do so.</summary>
+    [JsonPropertyName("managed")]
+    public V1beta1CertificateManagerCertificateStatusObservedStateManaged? Managed { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CertificateManagerCertificateStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the CertificateManagerCertificate&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1beta1CertificateManagerCertificateStatusConditions>? Conditions { get; set; }
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
+
+    /// <summary>The observed state of the underlying GCP resource.</summary>
+    [JsonPropertyName("observedState")]
+    public V1beta1CertificateManagerCertificateStatusObservedState? ObservedState { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>CertificateManagerCertificate is the Schema for the CertificateManagerCertificate API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1CertificateManagerCertificate : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1CertificateManagerCertificateSpec>, IStatus<V1beta1CertificateManagerCertificateStatus?>
@@ -446,6 +486,7 @@ public partial class V1beta1CertificateManagerCertificate : IKubernetesObject<V1
     [JsonPropertyName("metadata")]
     public V1ObjectMeta Metadata { get; set; }
 
+    /// <summary>CertificateManagerCertificateSpec defines the desired state of CertificateManagerCertificate</summary>
     [JsonPropertyName("spec")]
     public required V1beta1CertificateManagerCertificateSpec Spec { get; set; }
 

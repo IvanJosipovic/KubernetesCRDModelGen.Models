@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.pubsub.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>PubSubTopic is the Schema for the PubSubTopic API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1PubSubTopicList : IKubernetesObject<V1ListMeta>, IItems<V1beta1PubSubTopic>
@@ -36,70 +37,58 @@ public partial class V1beta1PubSubTopicList : IKubernetesObject<V1ListMeta>, IIt
     public required IList<V1beta1PubSubTopic> Items { get; set; }
 }
 
-/// <summary>
-/// The KMSCryptoKey to be used to protect access to messages published
-/// on this topic. Your project&apos;s Pub/Sub service account
-/// (&apos;service-{{PROJECT_NUMBER}}@gcp-sa-pubsub.iam.gserviceaccount.com&apos;)
-/// must have &apos;roles/cloudkms.cryptoKeyEncrypterDecrypter&apos; to use this
-/// feature.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>The KMSCryptoKey to be used to protect access to messages published on this topic. Your project&apos;s Pub/Sub service account (&apos;service-{{PROJECT_NUMBER}}@gcp-sa-pubsub.iam.gserviceaccount.com&apos;) must have &apos;roles/cloudkms.cryptoKeyEncrypterDecrypter&apos; to use this feature.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1PubSubTopicSpecKmsKeyRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `KMSCryptoKey` resource.</summary>
+    /// <summary>A reference to an externally managed KMSCryptoKey resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
-/// <summary>
-/// Policy constraining the set of Google Cloud Platform regions where
-/// messages published to the topic may be stored. If not present, then no
-/// constraints are in effect.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Policy constraining the set of Google Cloud Platform regions where messages published to the topic may be stored. If not present, then no constraints are in effect.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1PubSubTopicSpecMessageStoragePolicy
 {
-    /// <summary>
-    /// A list of IDs of GCP regions where messages that are published to
-    /// the topic may be persisted in storage. Messages published by
-    /// publishers running in non-allowed GCP regions (or running outside
-    /// of GCP altogether) will be routed for storage in one of the
-    /// allowed regions. An empty list means that no regions are allowed,
-    /// and is not a valid configuration.
-    /// </summary>
+    /// <summary>A list of IDs of GCP regions where messages that are published to the topic may be persisted in storage. Messages published by publishers running in non-allowed GCP regions (or running outside of GCP altogether) will be routed for storage in one of the allowed regions. An empty list means that no regions are allowed, and is not a valid configuration.</summary>
     [JsonPropertyName("allowedPersistenceRegions")]
     public required IList<string> AllowedPersistenceRegions { get; set; }
+
+    /// <summary>Optional. If true, `allowed_persistence_regions` is also used to enforce in-transit guarantees for messages. That is, Pub/Sub will fail Publish operations on this topic and subscribe operations on any subscription attached to this topic in any region that is not in `allowed_persistence_regions`.</summary>
+    [JsonPropertyName("enforceInTransit")]
+    public bool? EnforceInTransit { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>PubSubSchemaRef is a reference to a PubSubSchema.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1PubSubTopicSpecSchemaSettingsSchemaRef
 {
-    /// <summary>Allowed value: string of the format `projects/{{project}}/schemas/{{value}}`, where {{value}} is the `name` field of a `PubSubSchema` resource.</summary>
+    /// <summary>A reference to an externally managed PubSubSchema resource. Should be in the format &quot;projects/{{projectID}}/schemas/{{schemaID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a PubSubSchema resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a PubSubSchema resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>Settings for validating messages published against a schema.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1PubSubTopicSpecSchemaSettings
 {
@@ -107,41 +96,25 @@ public partial class V1beta1PubSubTopicSpecSchemaSettings
     [JsonPropertyName("encoding")]
     public string? Encoding { get; set; }
 
+    /// <summary>PubSubSchemaRef is a reference to a PubSubSchema.</summary>
     [JsonPropertyName("schemaRef")]
     public required V1beta1PubSubTopicSpecSchemaSettingsSchemaRef SchemaRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>PubSubTopicSpec defines the desired state of PubSubTopic</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1PubSubTopicSpec
 {
-    /// <summary>
-    /// The KMSCryptoKey to be used to protect access to messages published
-    /// on this topic. Your project&apos;s Pub/Sub service account
-    /// (&apos;service-{{PROJECT_NUMBER}}@gcp-sa-pubsub.iam.gserviceaccount.com&apos;)
-    /// must have &apos;roles/cloudkms.cryptoKeyEncrypterDecrypter&apos; to use this
-    /// feature.
-    /// </summary>
+    /// <summary>The KMSCryptoKey to be used to protect access to messages published on this topic. Your project&apos;s Pub/Sub service account (&apos;service-{{PROJECT_NUMBER}}@gcp-sa-pubsub.iam.gserviceaccount.com&apos;) must have &apos;roles/cloudkms.cryptoKeyEncrypterDecrypter&apos; to use this feature.</summary>
     [JsonPropertyName("kmsKeyRef")]
     public V1beta1PubSubTopicSpecKmsKeyRef? KmsKeyRef { get; set; }
 
-    /// <summary>
-    /// Indicates the minimum duration to retain a message after it is published
-    /// to the topic. If this field is set, messages published to the topic in
-    /// the last messageRetentionDuration are always available to subscribers.
-    /// For instance, it allows any attached subscription to seek to a timestamp
-    /// that is up to messageRetentionDuration in the past. If this field is not
-    /// set, message retention is controlled by settings on individual subscriptions.
-    /// Cannot be more than 31 days or less than 10 minutes.
-    /// </summary>
+    /// <summary>Indicates the minimum duration to retain a message after it is published to the topic. If this field is set, messages published to the topic in the last messageRetentionDuration are always available to subscribers. For instance, it allows any attached subscription to seek to a timestamp that is up to messageRetentionDuration in the past. If this field is not set, message retention is controlled by settings on individual subscriptions. Cannot be more than 31 days or less than 10 minutes.</summary>
     [JsonPropertyName("messageRetentionDuration")]
     public string? MessageRetentionDuration { get; set; }
 
-    /// <summary>
-    /// Policy constraining the set of Google Cloud Platform regions where
-    /// messages published to the topic may be stored. If not present, then no
-    /// constraints are in effect.
-    /// </summary>
+    /// <summary>Policy constraining the set of Google Cloud Platform regions where messages published to the topic may be stored. If not present, then no constraints are in effect.</summary>
     [JsonPropertyName("messageStoragePolicy")]
     public V1beta1PubSubTopicSpecMessageStoragePolicy? MessageStoragePolicy { get; set; }
 
@@ -154,7 +127,7 @@ public partial class V1beta1PubSubTopicSpec
     public V1beta1PubSubTopicSpecSchemaSettings? SchemaSettings { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1PubSubTopicStatusConditions
 {
@@ -179,20 +152,22 @@ public partial class V1beta1PubSubTopicStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>PubSubTopicStatus defines the config connector machine state of PubSubTopic</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1PubSubTopicStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the object&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1beta1PubSubTopicStatusConditions>? Conditions { get; set; }
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>PubSubTopic is the Schema for the PubSubTopic API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1PubSubTopic : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1PubSubTopicSpec?>, IStatus<V1beta1PubSubTopicStatus?>
@@ -213,9 +188,11 @@ public partial class V1beta1PubSubTopic : IKubernetesObject<V1ObjectMeta>, ISpec
     [JsonPropertyName("metadata")]
     public V1ObjectMeta Metadata { get; set; }
 
+    /// <summary>PubSubTopicSpec defines the desired state of PubSubTopic</summary>
     [JsonPropertyName("spec")]
     public V1beta1PubSubTopicSpec? Spec { get; set; }
 
+    /// <summary>PubSubTopicStatus defines the config connector machine state of PubSubTopic</summary>
     [JsonPropertyName("status")]
     public V1beta1PubSubTopicStatus? Status { get; set; }
 }

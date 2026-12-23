@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.dialogflowcx.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>DialogflowCXFlow is the Schema for the DialogflowCXFlow API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DialogflowCXFlowList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1DialogflowCXFlow>
@@ -36,26 +37,17 @@ public partial class V1alpha1DialogflowCXFlowList : IKubernetesObject<V1ListMeta
     public required IList<V1alpha1DialogflowCXFlow> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillmentConditionalCases
 {
-    /// <summary>
-    /// A JSON encoded list of cascading if-else conditions. Cases are mutually exclusive. The first one with a matching condition is selected, all the rest ignored.
-    /// See [Case](https://cloud.google.com/dialogflow/cx/docs/reference/rest/v3/Fulfillment#case) for the schema.
-    /// </summary>
+    /// <summary>A JSON encoded list of cascading if-else conditions. Cases are mutually exclusive. The first one with a matching condition is selected, all the rest ignored. See Case for the schema.</summary>
     [JsonPropertyName("cases")]
     public string? Cases { get; set; }
 }
 
-/// <summary>
-/// Indicates that the conversation succeeded, i.e., the bot handled the issue that the customer talked to it about.
-/// Dialogflow only uses this to determine which conversations should be counted as successful and doesn&apos;t process the metadata in this message in any way. Note that Dialogflow also considers conversations that get to the conversation end page as successful even if they don&apos;t return ConversationSuccess.
-/// You may set this, for example:
-/// * In the entryFulfillment of a Page if entering the page indicates that the conversation succeeded.
-/// * In a webhook response when you determine that you handled the customer issue.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Indicates that the conversation succeeded, i.e., the bot handled the issue that the customer talked to it about.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillmentMessagesConversationSuccess
 {
@@ -64,14 +56,8 @@ public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillment
     public string? Metadata { get; set; }
 }
 
-/// <summary>
-/// Indicates that the conversation should be handed off to a live agent.
-/// Dialogflow only uses this to determine which conversations were handed off to a human agent for measurement purposes. What else to do with this signal is up to you and your handoff procedures.
-/// You may set this, for example:
-/// * In the entryFulfillment of a Page if entering the page indicates something went extremely wrong in the conversation.
-/// * In a webhook response when you determine that the customer issue can only be handled by a human.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Indicates that the conversation should be handed off to a live agent.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff
 {
@@ -81,7 +67,7 @@ public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillment
 }
 
 /// <summary>A text or ssml response that is preferentially used for TTS output audio synthesis, as described in the comment on the ResponseMessage message.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillmentMessagesOutputAudioText
 {
@@ -99,7 +85,7 @@ public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillment
 }
 
 /// <summary>Specifies an audio clip to be played by the client as part of the response.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillmentMessagesPlayAudio
 {
@@ -113,7 +99,7 @@ public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillment
 }
 
 /// <summary>Represents the signal that telles the client to transfer the phone call connected to the agent to a third-party endpoint.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillmentMessagesTelephonyTransferCall
 {
@@ -123,7 +109,7 @@ public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillment
 }
 
 /// <summary>The text response message.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillmentMessagesText
 {
@@ -136,7 +122,7 @@ public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillment
     public IList<string>? Text { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillmentMessages
 {
@@ -144,23 +130,11 @@ public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillment
     [JsonPropertyName("channel")]
     public string? Channel { get; set; }
 
-    /// <summary>
-    /// Indicates that the conversation succeeded, i.e., the bot handled the issue that the customer talked to it about.
-    /// Dialogflow only uses this to determine which conversations should be counted as successful and doesn&apos;t process the metadata in this message in any way. Note that Dialogflow also considers conversations that get to the conversation end page as successful even if they don&apos;t return ConversationSuccess.
-    /// You may set this, for example:
-    /// * In the entryFulfillment of a Page if entering the page indicates that the conversation succeeded.
-    /// * In a webhook response when you determine that you handled the customer issue.
-    /// </summary>
+    /// <summary>Indicates that the conversation succeeded, i.e., the bot handled the issue that the customer talked to it about.</summary>
     [JsonPropertyName("conversationSuccess")]
     public V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillmentMessagesConversationSuccess? ConversationSuccess { get; set; }
 
-    /// <summary>
-    /// Indicates that the conversation should be handed off to a live agent.
-    /// Dialogflow only uses this to determine which conversations were handed off to a human agent for measurement purposes. What else to do with this signal is up to you and your handoff procedures.
-    /// You may set this, for example:
-    /// * In the entryFulfillment of a Page if entering the page indicates something went extremely wrong in the conversation.
-    /// * In a webhook response when you determine that the customer issue can only be handled by a human.
-    /// </summary>
+    /// <summary>Indicates that the conversation should be handed off to a live agent.</summary>
     [JsonPropertyName("liveAgentHandoff")]
     public V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillmentMessagesLiveAgentHandoff? LiveAgentHandoff { get; set; }
 
@@ -185,7 +159,7 @@ public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillment
     public V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillmentMessagesText? Text { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillmentSetParameterActions
 {
@@ -199,7 +173,7 @@ public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillment
 }
 
 /// <summary>The fulfillment to call when the event occurs. Handling webhook errors with a fulfillment enabled with webhook could cause infinite loop. It is invalid to specify such fulfillment for a handler handling webhooks.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillment
 {
@@ -228,7 +202,7 @@ public partial class V1alpha1DialogflowCXFlowSpecEventHandlersTriggerFulfillment
     public string? Webhook { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecEventHandlers
 {
@@ -240,17 +214,11 @@ public partial class V1alpha1DialogflowCXFlowSpecEventHandlers
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>
-    /// The target flow to transition to.
-    /// Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/flows/&lt;Flow ID&gt;.
-    /// </summary>
+    /// <summary>The target flow to transition to. Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/flows/&lt;Flow ID&gt;.</summary>
     [JsonPropertyName("targetFlow")]
     public string? TargetFlow { get; set; }
 
-    /// <summary>
-    /// The target page to transition to.
-    /// Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/flows/&lt;Flow ID&gt;/pages/&lt;Page ID&gt;.
-    /// </summary>
+    /// <summary>The target page to transition to. Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/flows/&lt;Flow ID&gt;/pages/&lt;Page ID&gt;.</summary>
     [JsonPropertyName("targetPage")]
     public string? TargetPage { get; set; }
 
@@ -260,54 +228,34 @@ public partial class V1alpha1DialogflowCXFlowSpecEventHandlers
 }
 
 /// <summary>NLU related settings of the flow.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecNluSettings
 {
-    /// <summary>
-    /// To filter out false positive results and still get variety in matched natural language inputs for your agent, you can tune the machine learning classification threshold.
-    /// If the returned score value is less than the threshold value, then a no-match event will be triggered. The score values range from 0.0 (completely uncertain) to 1.0 (completely certain). If set to 0.0, the default of 0.3 is used.
-    /// </summary>
+    /// <summary>To filter out false positive results and still get variety in matched natural language inputs for your agent, you can tune the machine learning classification threshold. If the returned score value is less than the threshold value, then a no-match event will be triggered. The score values range from 0.0 (completely uncertain) to 1.0 (completely certain). If set to 0.0, the default of 0.3 is used.</summary>
     [JsonPropertyName("classificationThreshold")]
     public double? ClassificationThreshold { get; set; }
 
-    /// <summary>
-    /// Indicates NLU model training mode.
-    /// * MODEL_TRAINING_MODE_AUTOMATIC: NLU model training is automatically triggered when a flow gets modified. User can also manually trigger model training in this mode.
-    /// * MODEL_TRAINING_MODE_MANUAL: User needs to manually trigger NLU model training. Best for large flows whose models take long time to train. Possible values: [&quot;MODEL_TRAINING_MODE_AUTOMATIC&quot;, &quot;MODEL_TRAINING_MODE_MANUAL&quot;].
-    /// </summary>
+    /// <summary>Indicates NLU model training mode. * MODEL_TRAINING_MODE_AUTOMATIC: NLU model training is automatically triggered when a flow gets modified. User can also manually trigger model training in this mode. * MODEL_TRAINING_MODE_MANUAL: User needs to manually trigger NLU model training. Best for large flows whose models take long time to train. Possible values: [&quot;MODEL_TRAINING_MODE_AUTOMATIC&quot;, &quot;MODEL_TRAINING_MODE_MANUAL&quot;].</summary>
     [JsonPropertyName("modelTrainingMode")]
     public string? ModelTrainingMode { get; set; }
 
-    /// <summary>
-    /// Indicates the type of NLU model.
-    /// * MODEL_TYPE_STANDARD: Use standard NLU model.
-    /// * MODEL_TYPE_ADVANCED: Use advanced NLU model. Possible values: [&quot;MODEL_TYPE_STANDARD&quot;, &quot;MODEL_TYPE_ADVANCED&quot;].
-    /// </summary>
+    /// <summary>Indicates the type of NLU model. * MODEL_TYPE_STANDARD: Use standard NLU model. * MODEL_TYPE_ADVANCED: Use advanced NLU model. Possible values: [&quot;MODEL_TYPE_STANDARD&quot;, &quot;MODEL_TYPE_ADVANCED&quot;].</summary>
     [JsonPropertyName("modelType")]
     public string? ModelType { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillmentConditionalCases
 {
-    /// <summary>
-    /// A JSON encoded list of cascading if-else conditions. Cases are mutually exclusive. The first one with a matching condition is selected, all the rest ignored.
-    /// See [Case](https://cloud.google.com/dialogflow/cx/docs/reference/rest/v3/Fulfillment#case) for the schema.
-    /// </summary>
+    /// <summary>A JSON encoded list of cascading if-else conditions. Cases are mutually exclusive. The first one with a matching condition is selected, all the rest ignored. See Case for the schema.</summary>
     [JsonPropertyName("cases")]
     public string? Cases { get; set; }
 }
 
-/// <summary>
-/// Indicates that the conversation succeeded, i.e., the bot handled the issue that the customer talked to it about.
-/// Dialogflow only uses this to determine which conversations should be counted as successful and doesn&apos;t process the metadata in this message in any way. Note that Dialogflow also considers conversations that get to the conversation end page as successful even if they don&apos;t return ConversationSuccess.
-/// You may set this, for example:
-/// * In the entryFulfillment of a Page if entering the page indicates that the conversation succeeded.
-/// * In a webhook response when you determine that you handled the customer issue.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Indicates that the conversation succeeded, i.e., the bot handled the issue that the customer talked to it about.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillmentMessagesConversationSuccess
 {
@@ -316,14 +264,8 @@ public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillm
     public string? Metadata { get; set; }
 }
 
-/// <summary>
-/// Indicates that the conversation should be handed off to a live agent.
-/// Dialogflow only uses this to determine which conversations were handed off to a human agent for measurement purposes. What else to do with this signal is up to you and your handoff procedures.
-/// You may set this, for example:
-/// * In the entryFulfillment of a Page if entering the page indicates something went extremely wrong in the conversation.
-/// * In a webhook response when you determine that the customer issue can only be handled by a human.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Indicates that the conversation should be handed off to a live agent.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoff
 {
@@ -333,7 +275,7 @@ public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillm
 }
 
 /// <summary>A text or ssml response that is preferentially used for TTS output audio synthesis, as described in the comment on the ResponseMessage message.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillmentMessagesOutputAudioText
 {
@@ -351,7 +293,7 @@ public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillm
 }
 
 /// <summary>Specifies an audio clip to be played by the client as part of the response.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillmentMessagesPlayAudio
 {
@@ -365,7 +307,7 @@ public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillm
 }
 
 /// <summary>Represents the signal that telles the client to transfer the phone call connected to the agent to a third-party endpoint.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillmentMessagesTelephonyTransferCall
 {
@@ -375,7 +317,7 @@ public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillm
 }
 
 /// <summary>The text response message.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillmentMessagesText
 {
@@ -388,7 +330,7 @@ public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillm
     public IList<string>? Text { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillmentMessages
 {
@@ -396,23 +338,11 @@ public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillm
     [JsonPropertyName("channel")]
     public string? Channel { get; set; }
 
-    /// <summary>
-    /// Indicates that the conversation succeeded, i.e., the bot handled the issue that the customer talked to it about.
-    /// Dialogflow only uses this to determine which conversations should be counted as successful and doesn&apos;t process the metadata in this message in any way. Note that Dialogflow also considers conversations that get to the conversation end page as successful even if they don&apos;t return ConversationSuccess.
-    /// You may set this, for example:
-    /// * In the entryFulfillment of a Page if entering the page indicates that the conversation succeeded.
-    /// * In a webhook response when you determine that you handled the customer issue.
-    /// </summary>
+    /// <summary>Indicates that the conversation succeeded, i.e., the bot handled the issue that the customer talked to it about.</summary>
     [JsonPropertyName("conversationSuccess")]
     public V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillmentMessagesConversationSuccess? ConversationSuccess { get; set; }
 
-    /// <summary>
-    /// Indicates that the conversation should be handed off to a live agent.
-    /// Dialogflow only uses this to determine which conversations were handed off to a human agent for measurement purposes. What else to do with this signal is up to you and your handoff procedures.
-    /// You may set this, for example:
-    /// * In the entryFulfillment of a Page if entering the page indicates something went extremely wrong in the conversation.
-    /// * In a webhook response when you determine that the customer issue can only be handled by a human.
-    /// </summary>
+    /// <summary>Indicates that the conversation should be handed off to a live agent.</summary>
     [JsonPropertyName("liveAgentHandoff")]
     public V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillmentMessagesLiveAgentHandoff? LiveAgentHandoff { get; set; }
 
@@ -437,7 +367,7 @@ public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillm
     public V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillmentMessagesText? Text { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillmentSetParameterActions
 {
@@ -451,7 +381,7 @@ public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillm
 }
 
 /// <summary>The fulfillment to call when the condition is satisfied. At least one of triggerFulfillment and target must be specified. When both are defined, triggerFulfillment is executed first.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillment
 {
@@ -480,21 +410,15 @@ public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillm
     public string? Webhook { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutes
 {
-    /// <summary>
-    /// The condition to evaluate against form parameters or session parameters.
-    /// At least one of intent or condition must be specified. When both intent and condition are specified, the transition can only happen when both are fulfilled.
-    /// </summary>
+    /// <summary>The condition to evaluate against form parameters or session parameters. At least one of intent or condition must be specified. When both intent and condition are specified, the transition can only happen when both are fulfilled.</summary>
     [JsonPropertyName("condition")]
     public string? Condition { get; set; }
 
-    /// <summary>
-    /// The unique identifier of an Intent.
-    /// Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/intents/&lt;Intent ID&gt;. Indicates that the transition can only happen when the given intent is matched. At least one of intent or condition must be specified. When both intent and condition are specified, the transition can only happen when both are fulfilled.
-    /// </summary>
+    /// <summary>The unique identifier of an Intent. Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/intents/&lt;Intent ID&gt;. Indicates that the transition can only happen when the given intent is matched. At least one of intent or condition must be specified. When both intent and condition are specified, the transition can only happen when both are fulfilled.</summary>
     [JsonPropertyName("intent")]
     public string? Intent { get; set; }
 
@@ -502,17 +426,11 @@ public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutes
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>
-    /// The target flow to transition to.
-    /// Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/flows/&lt;Flow ID&gt;.
-    /// </summary>
+    /// <summary>The target flow to transition to. Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/flows/&lt;Flow ID&gt;.</summary>
     [JsonPropertyName("targetFlow")]
     public string? TargetFlow { get; set; }
 
-    /// <summary>
-    /// The target page to transition to.
-    /// Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/flows/&lt;Flow ID&gt;/pages/&lt;Page ID&gt;.
-    /// </summary>
+    /// <summary>The target page to transition to. Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/flows/&lt;Flow ID&gt;/pages/&lt;Page ID&gt;.</summary>
     [JsonPropertyName("targetPage")]
     public string? TargetPage { get; set; }
 
@@ -521,7 +439,7 @@ public partial class V1alpha1DialogflowCXFlowSpecTransitionRoutes
     public V1alpha1DialogflowCXFlowSpecTransitionRoutesTriggerFulfillment? TriggerFulfillment { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowSpec
 {
@@ -533,23 +451,11 @@ public partial class V1alpha1DialogflowCXFlowSpec
     [JsonPropertyName("displayName")]
     public required string DisplayName { get; set; }
 
-    /// <summary>
-    /// A flow&apos;s event handlers serve two purposes:
-    /// They are responsible for handling events (e.g. no match, webhook errors) in the flow.
-    /// They are inherited by every page&apos;s [event handlers][Page.event_handlers], which can be used to handle common events regardless of the current page. Event handlers defined in the page have higher priority than those defined in the flow.
-    /// Unlike transitionRoutes, these handlers are evaluated on a first-match basis. The first one that matches the event get executed, with the rest being ignored.
-    /// </summary>
+    /// <summary>A flow&apos;s event handlers serve two purposes: They are responsible for handling events (e.g. no match, webhook errors) in the flow. They are inherited by every page&apos;s event handlers, which can be used to handle common events regardless of the current page. Event handlers defined in the page have higher priority than those defined in the flow. Unlike transitionRoutes, these handlers are evaluated on a first-match basis. The first one that matches the event get executed, with the rest being ignored.</summary>
     [JsonPropertyName("eventHandlers")]
     public IList<V1alpha1DialogflowCXFlowSpecEventHandlers>? EventHandlers { get; set; }
 
-    /// <summary>
-    /// Immutable. The language of the following fields in flow:
-    /// Flow.event_handlers.trigger_fulfillment.messages
-    /// Flow.event_handlers.trigger_fulfillment.conditional_cases
-    /// Flow.transition_routes.trigger_fulfillment.messages
-    /// Flow.transition_routes.trigger_fulfillment.conditional_cases
-    /// If not specified, the agent&apos;s default language is used. Many languages are supported. Note: languages must be enabled in the agent before they can be used.
-    /// </summary>
+    /// <summary>Immutable. The language of the following fields in flow: Flow.event_handlers.trigger_fulfillment.messages Flow.event_handlers.trigger_fulfillment.conditional_cases Flow.transition_routes.trigger_fulfillment.messages Flow.transition_routes.trigger_fulfillment.conditional_cases If not specified, the agent&apos;s default language is used. Many languages are supported. Note: languages must be enabled in the agent before they can be used.</summary>
     [JsonPropertyName("languageCode")]
     public string? LanguageCode { get; set; }
 
@@ -557,10 +463,7 @@ public partial class V1alpha1DialogflowCXFlowSpec
     [JsonPropertyName("nluSettings")]
     public V1alpha1DialogflowCXFlowSpecNluSettings? NluSettings { get; set; }
 
-    /// <summary>
-    /// Immutable. The agent to create a flow for.
-    /// Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;.
-    /// </summary>
+    /// <summary>Immutable. The agent to create a flow for. Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;.</summary>
     [JsonPropertyName("parent")]
     public string? Parent { get; set; }
 
@@ -568,30 +471,16 @@ public partial class V1alpha1DialogflowCXFlowSpec
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
 
-    /// <summary>
-    /// A flow&apos;s transition route group serve two purposes:
-    /// They are responsible for matching the user&apos;s first utterances in the flow.
-    /// They are inherited by every page&apos;s [transition route groups][Page.transition_route_groups]. Transition route groups defined in the page have higher priority than those defined in the flow.
-    /// Format:projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/flows/&lt;Flow ID&gt;/transitionRouteGroups/&lt;TransitionRouteGroup ID&gt;.
-    /// </summary>
+    /// <summary>A flow&apos;s transition route group serve two purposes: They are responsible for matching the user&apos;s first utterances in the flow. They are inherited by every page&apos;s transition route groups. Transition route groups defined in the page have higher priority than those defined in the flow. Format:projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/flows/&lt;Flow ID&gt;/transitionRouteGroups/&lt;TransitionRouteGroup ID&gt;.</summary>
     [JsonPropertyName("transitionRouteGroups")]
     public IList<string>? TransitionRouteGroups { get; set; }
 
-    /// <summary>
-    /// A flow&apos;s transition routes serve two purposes:
-    /// They are responsible for matching the user&apos;s first utterances in the flow.
-    /// They are inherited by every page&apos;s [transition routes][Page.transition_routes] and can support use cases such as the user saying &quot;help&quot; or &quot;can I talk to a human?&quot;, which can be handled in a common way regardless of the current page. Transition routes defined in the page have higher priority than those defined in the flow.
-    /// 
-    /// TransitionRoutes are evalauted in the following order:
-    ///   TransitionRoutes with intent specified.
-    ///   TransitionRoutes with only condition specified.
-    ///   TransitionRoutes with intent specified are inherited by pages in the flow.
-    /// </summary>
+    /// <summary>A flow&apos;s transition routes serve two purposes: They are responsible for matching the user&apos;s first utterances in the flow. They are inherited by every page&apos;s transition routes and can support use cases such as the user saying &quot;help&quot; or &quot;can I talk to a human?&quot;, which can be handled in a common way regardless of the current page. Transition routes defined in the page have higher priority than those defined in the flow.</summary>
     [JsonPropertyName("transitionRoutes")]
     public IList<V1alpha1DialogflowCXFlowSpecTransitionRoutes>? TransitionRoutes { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowStatusConditions
 {
@@ -616,27 +505,29 @@ public partial class V1alpha1DialogflowCXFlowStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowCXFlowStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the object&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1alpha1DialogflowCXFlowStatusConditions>? Conditions { get; set; }
 
-    /// <summary>
-    /// The unique identifier of the flow.
-    /// Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/flows/&lt;Flow ID&gt;.
-    /// </summary>
+    /// <summary>A unique specifier for the DialogflowCXFlow resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
+    /// <summary>The unique identifier of the flow. Format: projects/&lt;Project ID&gt;/locations/&lt;Location ID&gt;/agents/&lt;Agent ID&gt;/flows/&lt;Flow ID&gt;.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>DialogflowCXFlow is the Schema for the DialogflowCXFlow API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DialogflowCXFlow : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1DialogflowCXFlowSpec>, IStatus<V1alpha1DialogflowCXFlowStatus?>

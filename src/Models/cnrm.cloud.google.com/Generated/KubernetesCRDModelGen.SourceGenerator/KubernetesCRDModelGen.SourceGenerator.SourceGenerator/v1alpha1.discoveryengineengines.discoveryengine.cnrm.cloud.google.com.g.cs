@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.discoveryengine.cnrm.cloud.google.com;
 /// <summary>DiscoveryEngineEngine is the Schema for the DiscoveryEngineEngine API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DiscoveryEngineEngineList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1DiscoveryEngineEngine>
@@ -48,7 +48,7 @@ public partial class V1alpha1DiscoveryEngineEngineList : IKubernetesObject<V1Lis
 ///  [EngineService.ListEngines][google.cloud.discoveryengine.v1.EngineService.ListEngines]
 ///  API after engine creation.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DiscoveryEngineEngineSpecChatEngineConfigAgentCreationConfig
 {
@@ -70,7 +70,7 @@ public partial class V1alpha1DiscoveryEngineEngineSpecChatEngineConfigAgentCreat
 }
 
 /// <summary>Configurations for the Chat Engine. Only applicable if solution_type is SOLUTION_TYPE_CHAT.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DiscoveryEngineEngineSpecChatEngineConfig
 {
@@ -87,6 +87,23 @@ public partial class V1alpha1DiscoveryEngineEngineSpecChatEngineConfig
     /// </summary>
     [JsonPropertyName("agentCreationConfig")]
     public V1alpha1DiscoveryEngineEngineSpecChatEngineConfigAgentCreationConfig? AgentCreationConfig { get; set; }
+
+    /// <summary>
+    /// Optional. If the flag set to true, we allow the agent and engine are in
+    ///  different locations, otherwise the agent and engine are required to be in
+    ///  the same location. The flag is set to false by default.
+    /// 
+    ///  Note that the `allow_cross_region` are one-time consumed by and
+    ///  passed to
+    ///  [EngineService.CreateEngine][google.cloud.discoveryengine.v1.EngineService.CreateEngine].
+    ///  It means they cannot be retrieved using
+    ///  [EngineService.GetEngine][google.cloud.discoveryengine.v1.EngineService.GetEngine]
+    ///  or
+    ///  [EngineService.ListEngines][google.cloud.discoveryengine.v1.EngineService.ListEngines]
+    ///  API after engine creation.
+    /// </summary>
+    [JsonPropertyName("allowCrossRegion")]
+    public bool? AllowCrossRegion { get; set; }
 
     /// <summary>
     /// The resource name of an exist Dialogflow agent to link to this Chat
@@ -110,7 +127,7 @@ public partial class V1alpha1DiscoveryEngineEngineSpecChatEngineConfig
 }
 
 /// <summary>Common config spec that specifies the metadata of the engine.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DiscoveryEngineEngineSpecCommonConfig
 {
@@ -119,8 +136,8 @@ public partial class V1alpha1DiscoveryEngineEngineSpecCommonConfig
     public string? CompanyName { get; set; }
 }
 
-/// <summary>DiscoveryEngineDataStoreRef defines the resource reference to DiscoveryEngineDataStore, which &quot;External&quot; field holds the GCP identifier for the KRM object.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>DiscoveryEngineDataStoreRef is a reference to a DiscoveryEngineDataStore.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DiscoveryEngineEngineSpecDataStoreRefs
 {
@@ -138,7 +155,7 @@ public partial class V1alpha1DiscoveryEngineEngineSpecDataStoreRefs
 }
 
 /// <summary>Immutable. The Project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DiscoveryEngineEngineSpecProjectRef
 {
@@ -160,7 +177,7 @@ public partial class V1alpha1DiscoveryEngineEngineSpecProjectRef
 }
 
 /// <summary>Configurations for the Search Engine. Only applicable if solution_type is SOLUTION_TYPE_SEARCH.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DiscoveryEngineEngineSpecSearchEngineConfig
 {
@@ -183,7 +200,7 @@ public partial class V1alpha1DiscoveryEngineEngineSpecSearchEngineConfig
 }
 
 /// <summary>DiscoveryEngineEngineSpec defines the desired state of DiscoveryEngineEngine</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DiscoveryEngineEngineSpec
 {
@@ -236,7 +253,7 @@ public partial class V1alpha1DiscoveryEngineEngineSpec
     public required string SolutionType { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DiscoveryEngineEngineStatusConditions
 {
@@ -261,15 +278,8 @@ public partial class V1alpha1DiscoveryEngineEngineStatusConditions
     public string? Type { get; set; }
 }
 
-/// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1DiscoveryEngineEngineStatusObservedState
-{
-}
-
 /// <summary>DiscoveryEngineEngineStatus defines the config connector machine state of DiscoveryEngineEngine</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DiscoveryEngineEngineStatus
 {
@@ -284,14 +294,10 @@ public partial class V1alpha1DiscoveryEngineEngineStatus
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
     public long? ObservedGeneration { get; set; }
-
-    /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-    [JsonPropertyName("observedState")]
-    public V1alpha1DiscoveryEngineEngineStatusObservedState? ObservedState { get; set; }
 }
 
 /// <summary>DiscoveryEngineEngine is the Schema for the DiscoveryEngineEngine API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DiscoveryEngineEngine : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1DiscoveryEngineEngineSpec>, IStatus<V1alpha1DiscoveryEngineEngineStatus?>

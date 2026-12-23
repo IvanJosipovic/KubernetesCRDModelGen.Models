@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.bedrockagentcore.aws.m.upbound.io;
 /// <summary>APIKeyCredentialProvider is the Schema for the APIKeyCredentialProviders API. Manages an AWS Bedrock AgentCore API Key Credential Provider.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1APIKeyCredentialProviderList : IKubernetesObject<V1ListMeta>, IItems<V1beta1APIKeyCredentialProvider>
@@ -43,7 +43,7 @@ public partial class V1beta1APIKeyCredentialProviderList : IKubernetesObject<V1L
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecretIdRefPolicyResolutionEnum>))]
 public enum V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecretIdRefPolicyResolutionEnum
 {
@@ -59,7 +59,7 @@ public enum V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecr
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecretIdRefPolicyResolveEnum>))]
 public enum V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecretIdRefPolicyResolveEnum
 {
@@ -70,7 +70,7 @@ public enum V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecr
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecretIdRefPolicy
 {
@@ -94,7 +94,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretC
 }
 
 /// <summary>Reference to a Secret in secretsmanager to populate secretId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecretIdRef
 {
@@ -117,7 +117,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretC
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecretIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecretIdSelectorPolicyResolutionEnum
 {
@@ -133,7 +133,7 @@ public enum V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecr
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecretIdSelectorPolicyResolveEnum>))]
 public enum V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecretIdSelectorPolicyResolveEnum
 {
@@ -144,7 +144,7 @@ public enum V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecr
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecretIdSelectorPolicy
 {
@@ -168,7 +168,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretC
 }
 
 /// <summary>Selector for a Secret in secretsmanager to populate secretId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfigSecretIdSelector
 {
@@ -193,7 +193,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretC
 }
 
 /// <summary>Reference to a customer-managed AWS Secrets Manager secret that stores the API key. Requires api_key_secret_source = &quot;EXTERNAL&quot;. See below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretConfig
 {
@@ -215,7 +215,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretC
 }
 
 /// <summary>API key value. Exactly one of api_key, api_key_secret_config, or api_key_wo must be set.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretRef
 {
@@ -228,7 +228,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeySecretR
 }
 
 /// <summary>Write-only API key value. Conflicts with api_key and api_key_secret_config. If set, requires api_key_wo_version to be set.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeyWoSecretRef
 {
@@ -240,7 +240,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecForProviderApiKeyWoSecre
     public required string Name { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecForProvider
 {
@@ -282,7 +282,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecForProvider
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSecretIdRefPolicyResolutionEnum>))]
 public enum V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSecretIdRefPolicyResolutionEnum
 {
@@ -298,7 +298,7 @@ public enum V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSec
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSecretIdRefPolicyResolveEnum>))]
 public enum V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSecretIdRefPolicyResolveEnum
 {
@@ -309,7 +309,7 @@ public enum V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSec
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSecretIdRefPolicy
 {
@@ -333,7 +333,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecret
 }
 
 /// <summary>Reference to a Secret in secretsmanager to populate secretId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSecretIdRef
 {
@@ -356,7 +356,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecret
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSecretIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSecretIdSelectorPolicyResolutionEnum
 {
@@ -372,7 +372,7 @@ public enum V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSec
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSecretIdSelectorPolicyResolveEnum>))]
 public enum V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSecretIdSelectorPolicyResolveEnum
 {
@@ -383,7 +383,7 @@ public enum V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSec
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSecretIdSelectorPolicy
 {
@@ -407,7 +407,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecret
 }
 
 /// <summary>Selector for a Secret in secretsmanager to populate secretId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfigSecretIdSelector
 {
@@ -432,7 +432,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecret
 }
 
 /// <summary>Reference to a customer-managed AWS Secrets Manager secret that stores the API key. Requires api_key_secret_source = &quot;EXTERNAL&quot;. See below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretConfig
 {
@@ -454,7 +454,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecret
 }
 
 /// <summary>API key value. Exactly one of api_key, api_key_secret_config, or api_key_wo must be set.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecretRef
 {
@@ -467,7 +467,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeySecret
 }
 
 /// <summary>Write-only API key value. Conflicts with api_key and api_key_secret_config. If set, requires api_key_wo_version to be set.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeyWoSecretRef
 {
@@ -491,7 +491,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecInitProviderApiKeyWoSecr
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecInitProvider
 {
@@ -524,7 +524,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1APIKeyCredentialProviderSpecManagementPoliciesEnum>))]
 public enum V1beta1APIKeyCredentialProviderSpecManagementPoliciesEnum
 {
@@ -547,7 +547,7 @@ public enum V1beta1APIKeyCredentialProviderSpecManagementPoliciesEnum
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecProviderConfigRef
 {
@@ -566,7 +566,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecProviderConfigRef
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpecWriteConnectionSecretToRef
 {
@@ -576,7 +576,7 @@ public partial class V1beta1APIKeyCredentialProviderSpecWriteConnectionSecretToR
 }
 
 /// <summary>APIKeyCredentialProviderSpec defines the desired state of APIKeyCredentialProvider</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderSpec
 {
@@ -628,7 +628,7 @@ public partial class V1beta1APIKeyCredentialProviderSpec
 }
 
 /// <summary>ARN of the AWS Secrets Manager secret containing the API key.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderStatusAtProviderApiKeySecretArn
 {
@@ -638,7 +638,7 @@ public partial class V1beta1APIKeyCredentialProviderStatusAtProviderApiKeySecret
 }
 
 /// <summary>Reference to a customer-managed AWS Secrets Manager secret that stores the API key. Requires api_key_secret_source = &quot;EXTERNAL&quot;. See below.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderStatusAtProviderApiKeySecretConfig
 {
@@ -651,7 +651,7 @@ public partial class V1beta1APIKeyCredentialProviderStatusAtProviderApiKeySecret
     public string? SecretId { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderStatusAtProvider
 {
@@ -699,7 +699,7 @@ public partial class V1beta1APIKeyCredentialProviderStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderStatusConditions
 {
@@ -742,7 +742,7 @@ public partial class V1beta1APIKeyCredentialProviderStatusConditions
 }
 
 /// <summary>APIKeyCredentialProviderStatus defines the observed state of APIKeyCredentialProvider.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1APIKeyCredentialProviderStatus
 {
@@ -772,7 +772,7 @@ public partial class V1beta1APIKeyCredentialProviderStatus
 }
 
 /// <summary>APIKeyCredentialProvider is the Schema for the APIKeyCredentialProviders API. Manages an AWS Bedrock AgentCore API Key Credential Provider.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1APIKeyCredentialProvider : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1APIKeyCredentialProviderSpec>, IStatus<V1beta1APIKeyCredentialProviderStatus?>

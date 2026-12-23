@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.postgresql.cnpg.io;
 /// <summary>DatabaseRole is the Schema for the databaseroles API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1DatabaseRoleList : IKubernetesObject<V1ListMeta>, IItems<V1DatabaseRole>
@@ -43,20 +43,39 @@ public partial class V1DatabaseRoleList : IKubernetesObject<V1ListMeta>, IItems<
 /// is stored in a Secret named `&lt;databaserole-name&gt;-client-cert`.
 /// Requires login to be true.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseRoleSpecClientCertificate
 {
+    /// <summary>
+    /// Duration is the lifetime of the generated client certificate, at least one
+    /// minute. Expressed in Go duration units, so a day has to be written as
+    /// hours: 90 days is `2160h`. Defaults to the operator&apos;s
+    /// `CERTIFICATE_DURATION` setting (90 days).
+    /// </summary>
+    [JsonPropertyName("duration")]
+    public string? Duration { get; set; }
+
     /// <summary>
     /// Enabled turns on client certificate issuance for this role. When true,
     /// the role must have login enabled. Defaults to true when the block is present.
     /// </summary>
     [JsonPropertyName("enabled")]
     public bool? Enabled { get; set; }
+
+    /// <summary>
+    /// RenewBefore is how long before expiry the certificate is renewed, in Go
+    /// duration units, at most half of `duration` and only accepted together with
+    /// it. Defaults to the operator&apos;s `EXPIRING_CHECK_THRESHOLD` setting (7 days),
+    /// capped at half the lifetime. Renewal generates a new private key along with
+    /// the new certificate.
+    /// </summary>
+    [JsonPropertyName("renewBefore")]
+    public string? RenewBefore { get; set; }
 }
 
 /// <summary>The corresponding cluster</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseRoleSpecCluster
 {
@@ -72,7 +91,7 @@ public partial class V1DatabaseRoleSpecCluster
 }
 
 /// <summary>The policy for end-of-life maintenance of this role</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseRoleSpecDatabaseRoleReclaimPolicyEnum>))]
 public enum V1DatabaseRoleSpecDatabaseRoleReclaimPolicyEnum
 {
@@ -83,7 +102,7 @@ public enum V1DatabaseRoleSpecDatabaseRoleReclaimPolicyEnum
 }
 
 /// <summary>Ensure the role is `present` or `absent` - defaults to &quot;present&quot;</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseRoleSpecEnsureEnum>))]
 public enum V1DatabaseRoleSpecEnsureEnum
 {
@@ -94,12 +113,152 @@ public enum V1DatabaseRoleSpecEnsureEnum
 }
 
 /// <summary>
+/// Criteria constrains the generated password. Only meaningful when `mode`
+/// is `generate`.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1DatabaseRoleSpecPasswordCriteria
+{
+    /// <summary>
+    /// AllowRepeat allows the same character to appear more than once in the
+    /// generated password.
+    /// </summary>
+    [JsonPropertyName("allowRepeat")]
+    public bool? AllowRepeat { get; set; }
+
+    /// <summary>
+    /// Digits is the number of digits in the generated password. Defaults to 25%
+    /// of its length, and never to more than 10: unless `allowRepeat` is set, the
+    /// generator cannot use the same digit twice.
+    /// </summary>
+    [JsonPropertyName("digits")]
+    public int? Digits { get; set; }
+
+    /// <summary>Length of the generated password.</summary>
+    [JsonPropertyName("length")]
+    public int? Length { get; set; }
+
+    /// <summary>NoUpper disables uppercase characters in the generated password.</summary>
+    [JsonPropertyName("noUpper")]
+    public bool? NoUpper { get; set; }
+
+    /// <summary>
+    /// SymbolCharacters is the set of symbols the generated password can draw
+    /// from. Defaults to the symbols of the generator (``~!@#$%^&amp;*()_+`-={}|[]\:&quot; &lt; &gt;?,./``).
+    /// Only ASCII punctuation is accepted: a letter or a digit here would collide
+    /// with the rest of the password when `allowRepeat` is not set, and whitespace
+    /// would be trimmed away before the password is applied to the role.
+    /// </summary>
+    [JsonPropertyName("symbolCharacters")]
+    public string? SymbolCharacters { get; set; }
+
+    /// <summary>
+    /// Symbols is the number of symbol characters in the generated password.
+    /// Defaults to 0.
+    /// </summary>
+    [JsonPropertyName("symbols")]
+    public int? Symbols { get; set; }
+}
+
+/// <summary>
+/// Mode governs how the operator manages the password of this role, and is
+/// required whenever the `password` stanza is present: `generate` generates
+/// and rotates a password kept in a Secret the operator owns; `secret`
+/// reads the password from an existing Secret named by `secret`, without
+/// generating or owning one; `external` stops managing it, deleting any
+/// Secret previously generated and setting the password it held to NULL,
+/// while leaving a password it never generated untouched; `setNull` sets the
+/// password of the role to NULL in PostgreSQL, disabling password
+/// authentication for it. It has no default, since asking for a password
+/// without saying how it is managed is ambiguous, and cannot be removed
+/// once set: the mode always has to say what happens to the password.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseRoleSpecPasswordModeEnum>))]
+public enum V1DatabaseRoleSpecPasswordModeEnum
+{
+    [EnumMember(Value = "generate"), JsonStringEnumMemberName("generate")]
+    Generate,
+    [EnumMember(Value = "secret"), JsonStringEnumMemberName("secret")]
+    Secret,
+    [EnumMember(Value = "external"), JsonStringEnumMemberName("external")]
+    External,
+    [EnumMember(Value = "setNull"), JsonStringEnumMemberName("setNull")]
+    SetNull
+}
+
+/// <summary>
+/// Password configures how the operator manages the password of this role,
+/// instead of requiring a pre-existing Secret through `passwordSecret` or
+/// disabling it through `disablePassword`. Mutually exclusive with both.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1DatabaseRoleSpecPassword
+{
+    /// <summary>
+    /// Criteria constrains the generated password. Only meaningful when `mode`
+    /// is `generate`.
+    /// </summary>
+    [JsonPropertyName("criteria")]
+    public V1DatabaseRoleSpecPasswordCriteria? Criteria { get; set; }
+
+    /// <summary>
+    /// Duration is the lifetime of the generated password, at least one minute:
+    /// once it is reached, minus `renewBefore`, the operator generates a new
+    /// password and applies it to the role. When unset, the password is generated
+    /// once and never rotated. Only allowed when `mode` is `generate`, since
+    /// nothing else here rotates a password.
+    /// </summary>
+    [JsonPropertyName("duration")]
+    public string? Duration { get; set; }
+
+    /// <summary>
+    /// Mode governs how the operator manages the password of this role, and is
+    /// required whenever the `password` stanza is present: `generate` generates
+    /// and rotates a password kept in a Secret the operator owns; `secret`
+    /// reads the password from an existing Secret named by `secret`, without
+    /// generating or owning one; `external` stops managing it, deleting any
+    /// Secret previously generated and setting the password it held to NULL,
+    /// while leaving a password it never generated untouched; `setNull` sets the
+    /// password of the role to NULL in PostgreSQL, disabling password
+    /// authentication for it. It has no default, since asking for a password
+    /// without saying how it is managed is ambiguous, and cannot be removed
+    /// once set: the mode always has to say what happens to the password.
+    /// </summary>
+    [JsonPropertyName("mode")]
+    public required V1DatabaseRoleSpecPasswordModeEnum Mode { get; set; }
+
+    /// <summary>
+    /// RenewBefore is how long before the end of its lifetime the password is
+    /// rotated. Only meaningful together with `duration`, and it must be at most
+    /// half of it, so that the password is not due for rotation as soon as it is
+    /// generated. Defaults to the operator&apos;s `EXPIRING_CHECK_THRESHOLD` setting
+    /// (7 days), capped at half of the lifetime. Only allowed when `mode` is
+    /// `generate`, since nothing else here rotates a password.
+    /// </summary>
+    [JsonPropertyName("renewBefore")]
+    public string? RenewBefore { get; set; }
+
+    /// <summary>
+    /// Secret is the name of the Secret holding the password of this role: the
+    /// one the operator generates into and never overwrites if it does not own
+    /// (when `mode` is `generate`, defaulting to `&lt;databaserole-name&gt;-password`),
+    /// or an existing one to read the password from, required and never written
+    /// to (when `mode` is `secret`). Only meaningful in those two modes.
+    /// </summary>
+    [JsonPropertyName("secret")]
+    public string? Secret { get; set; }
+}
+
+/// <summary>
 /// Secret containing the password of the role (if present).
 /// If null, the password will be ignored unless DisablePassword is set.
 /// When set, the secret must follow the `kubernetes.io/basic-auth` format
 /// and contain both a `username` and a `password` field.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseRoleSpecPasswordSecret
 {
@@ -112,7 +271,7 @@ public partial class V1DatabaseRoleSpecPasswordSecret
 /// Specification of the desired DatabaseRole.
 /// More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#spec-and-status
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseRoleSpec
 {
@@ -205,6 +364,14 @@ public partial class V1DatabaseRoleSpec
     public required string Name { get; set; }
 
     /// <summary>
+    /// Password configures how the operator manages the password of this role,
+    /// instead of requiring a pre-existing Secret through `passwordSecret` or
+    /// disabling it through `disablePassword`. Mutually exclusive with both.
+    /// </summary>
+    [JsonPropertyName("password")]
+    public V1DatabaseRoleSpecPassword? Password { get; set; }
+
+    /// <summary>
     /// Secret containing the password of the role (if present).
     /// If null, the password will be ignored unless DisablePassword is set.
     /// When set, the secret must follow the `kubernetes.io/basic-auth` format
@@ -237,6 +404,10 @@ public partial class V1DatabaseRoleSpec
     /// <summary>
     /// Date and time after which the role&apos;s password is no longer valid.
     /// When omitted, the password will never expire (default).
+    /// On a `DatabaseRole` whose password the operator generates with a
+    /// `password.duration`, this is controlled by the operator instead: the role
+    /// is valid until the generated password expires, and setting `validUntil`
+    /// explicitly is rejected.
     /// </summary>
     [JsonPropertyName("validUntil")]
     public DateTime? ValidUntil { get; set; }
@@ -246,7 +417,7 @@ public partial class V1DatabaseRoleSpec
 /// ClientCertificate holds the observed state of the generated TLS client
 /// certificate, when client certificate issuance is enabled.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseRoleStatusClientCertificate
 {
@@ -263,7 +434,7 @@ public partial class V1DatabaseRoleStatusClientCertificate
 }
 
 /// <summary>status of the condition, one of True, False, Unknown.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1DatabaseRoleStatusConditionsStatusEnum>))]
 public enum V1DatabaseRoleStatusConditionsStatusEnum
 {
@@ -276,7 +447,7 @@ public enum V1DatabaseRoleStatusConditionsStatusEnum
 }
 
 /// <summary>Condition contains details for one aspect of the current state of this API Resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseRoleStatusConditions
 {
@@ -322,11 +493,72 @@ public partial class V1DatabaseRoleStatusConditions
 }
 
 /// <summary>
+/// Password holds the observed state of the generated password, when password
+/// generation is enabled.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1DatabaseRoleStatusPassword
+{
+    /// <summary>
+    /// AppliedExpiration is the expiration last applied to the role as its
+    /// VALID UNTIL, in RFC3339 format. Written by the instance manager, not the
+    /// operator, and used to tell whether the role still needs to be applied
+    /// after `expiration` moved without the password Secret changing.
+    /// </summary>
+    [JsonPropertyName("appliedExpiration")]
+    public string? AppliedExpiration { get; set; }
+
+    /// <summary>
+    /// Expiration is the time at which the generated password is considered
+    /// expired, in RFC3339 format: the operator rotates it `renewBefore` ahead of
+    /// that. It is empty when rotation is not enabled.
+    /// </summary>
+    [JsonPropertyName("expiration")]
+    public string? Expiration { get; set; }
+
+    /// <summary>
+    /// IssuedAt is the time the current generated password was issued, in RFC3339
+    /// format. The expiration and rotation deadline are derived from it and the
+    /// role&apos;s current duration/renewBefore, recomputed on every reconciliation.
+    /// </summary>
+    [JsonPropertyName("issuedAt")]
+    public string? IssuedAt { get; set; }
+
+    /// <summary>
+    /// Message contains a human-readable explanation of the current password
+    /// status, such as why generation was skipped or why an existing Secret was
+    /// left untouched.
+    /// </summary>
+    [JsonPropertyName("message")]
+    public string? Message { get; set; }
+
+    /// <summary>
+    /// PendingRevocation is set by the operator when it deleted the Secret
+    /// holding a password it had generated, and the role stopped managing the
+    /// password instead of replacing it: the password is still set on the role
+    /// in PostgreSQL and nothing can read it any more, so it has to be set to
+    /// NULL. The instance manager clears it once it has done so.
+    /// </summary>
+    [JsonPropertyName("pendingRevocation")]
+    public bool? PendingRevocation { get; set; }
+
+    /// <summary>
+    /// SecretName is the name of the Secret the password was generated into. The
+    /// operator records it to recognize the Secret as its own once the role stops
+    /// generating a password, or starts generating it somewhere else, and delete
+    /// what it left behind.
+    /// </summary>
+    [JsonPropertyName("secretName")]
+    public string? SecretName { get; set; }
+}
+
+/// <summary>
 /// Most recently observed status of the DatabaseRole. This data may not be up
 /// to date. Populated by the system. Read-only.
 /// More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#spec-and-status
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1DatabaseRoleStatus
 {
@@ -357,6 +589,13 @@ public partial class V1DatabaseRoleStatus
     public long? ObservedGeneration { get; set; }
 
     /// <summary>
+    /// Password holds the observed state of the generated password, when password
+    /// generation is enabled.
+    /// </summary>
+    [JsonPropertyName("password")]
+    public V1DatabaseRoleStatusPassword? Password { get; set; }
+
+    /// <summary>
     /// SecretResourceVersion is the resource version of the password secret
     /// last applied to the role; a change to it triggers reconciliation.
     /// </summary>
@@ -365,7 +604,7 @@ public partial class V1DatabaseRoleStatus
 }
 
 /// <summary>DatabaseRole is the Schema for the databaseroles API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1DatabaseRole : IKubernetesObject<V1ObjectMeta>, ISpec<V1DatabaseRoleSpec>, IStatus<V1DatabaseRoleStatus?>

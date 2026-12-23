@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.bigtable.cnrm.cloud.google.com;
 /// <summary>BigtableAuthorizedView is the Schema for the BigtableAuthorizedView API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1BigtableAuthorizedViewList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1BigtableAuthorizedView>
@@ -38,7 +38,7 @@ public partial class V1alpha1BigtableAuthorizedViewList : IKubernetesObject<V1Li
 }
 
 /// <summary>An AuthorizedView permitting access to an explicit subset of a Table.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableAuthorizedViewSpecSubsetView
 {
@@ -47,8 +47,8 @@ public partial class V1alpha1BigtableAuthorizedViewSpecSubsetView
     public IList<byte[]>? RowPrefixes { get; set; }
 }
 
-/// <summary>TableRef defines the resource reference to BigtableTable, which &quot;External&quot; field holds the GCP identifier for the KRM object.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>TableRef is a reference to a BigtableTable.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableAuthorizedViewSpecTableRef
 {
@@ -66,7 +66,7 @@ public partial class V1alpha1BigtableAuthorizedViewSpecTableRef
 }
 
 /// <summary>BigtableAuthorizedViewSpec defines the desired state of BigtableAuthorizedView</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableAuthorizedViewSpec
 {
@@ -82,12 +82,12 @@ public partial class V1alpha1BigtableAuthorizedViewSpec
     [JsonPropertyName("subsetView")]
     public V1alpha1BigtableAuthorizedViewSpecSubsetView? SubsetView { get; set; }
 
-    /// <summary>TableRef defines the resource reference to BigtableTable, which &quot;External&quot; field holds the GCP identifier for the KRM object.</summary>
+    /// <summary>TableRef is a reference to a BigtableTable.</summary>
     [JsonPropertyName("tableRef")]
     public required V1alpha1BigtableAuthorizedViewSpecTableRef TableRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableAuthorizedViewStatusConditions
 {
@@ -112,15 +112,8 @@ public partial class V1alpha1BigtableAuthorizedViewStatusConditions
     public string? Type { get; set; }
 }
 
-/// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
-[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
-public partial class V1alpha1BigtableAuthorizedViewStatusObservedState
-{
-}
-
 /// <summary>BigtableAuthorizedViewStatus defines the config connector machine state of BigtableAuthorizedView</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1BigtableAuthorizedViewStatus
 {
@@ -135,14 +128,10 @@ public partial class V1alpha1BigtableAuthorizedViewStatus
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
     public long? ObservedGeneration { get; set; }
-
-    /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-    [JsonPropertyName("observedState")]
-    public V1alpha1BigtableAuthorizedViewStatusObservedState? ObservedState { get; set; }
 }
 
 /// <summary>BigtableAuthorizedView is the Schema for the BigtableAuthorizedView API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1BigtableAuthorizedView : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1BigtableAuthorizedViewSpec>, IStatus<V1alpha1BigtableAuthorizedViewStatus?>

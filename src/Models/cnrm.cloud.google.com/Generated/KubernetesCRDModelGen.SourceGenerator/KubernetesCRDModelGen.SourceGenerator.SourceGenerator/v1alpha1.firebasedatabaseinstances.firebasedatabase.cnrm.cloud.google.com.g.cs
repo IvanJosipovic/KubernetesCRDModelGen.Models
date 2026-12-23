@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.firebasedatabase.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>FirebaseDatabaseInstance is the Schema for the firebasedatabase API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1FirebaseDatabaseInstanceList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1FirebaseDatabaseInstance>
@@ -37,24 +38,24 @@ public partial class V1alpha1FirebaseDatabaseInstanceList : IKubernetesObject<V1
 }
 
 /// <summary>The project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseDatabaseInstanceSpecProjectRef
 {
-    /// <summary>Allowed value: The `name` field of a `Project` resource.</summary>
+    /// <summary>The `projectID` field of a project, when not managed by Config Connector.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The `name` field of a `Project` resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The `namespace` field of a `Project` resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseDatabaseInstanceSpec
 {
@@ -66,10 +67,7 @@ public partial class V1alpha1FirebaseDatabaseInstanceSpec
     [JsonPropertyName("projectRef")]
     public required V1alpha1FirebaseDatabaseInstanceSpecProjectRef ProjectRef { get; set; }
 
-    /// <summary>
-    /// Immutable. A reference to the region where the Firebase Realtime database resides.
-    /// Check all [available regions](https://firebase.google.com/docs/projects/locations#rtdb-locations).
-    /// </summary>
+    /// <summary>Immutable. A reference to the region where the Firebase Realtime database resides. Check all [available regions](https://firebase.google.com/docs/projects/locations#rtdb-locations).</summary>
     [JsonPropertyName("region")]
     public required string Region { get; set; }
 
@@ -77,17 +75,12 @@ public partial class V1alpha1FirebaseDatabaseInstanceSpec
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
 
-    /// <summary>
-    /// Immutable. The database type.
-    /// Each project can create one default Firebase Realtime Database, which cannot be deleted once created.
-    /// Creating user Databases is only available for projects on the Blaze plan.
-    /// Projects can be upgraded using the Cloud Billing API https://cloud.google.com/billing/reference/rest/v1/projects/updateBillingInfo. Default value: &quot;USER_DATABASE&quot; Possible values: [&quot;DEFAULT_DATABASE&quot;, &quot;USER_DATABASE&quot;].
-    /// </summary>
+    /// <summary>Immutable. The database type. Each project can create one default Firebase Realtime Database, which cannot be deleted once created. Creating user Databases is only available for projects on the Blaze plan. Projects can be upgraded using the Cloud Billing API https://cloud.google.com/billing/reference/rest/v1/projects/updateBillingInfo. Default value: &quot;USER_DATABASE&quot; Possible values: [&quot;DEFAULT_DATABASE&quot;, &quot;USER_DATABASE&quot;].</summary>
     [JsonPropertyName("type")]
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseDatabaseInstanceStatusConditions
 {
@@ -112,7 +105,7 @@ public partial class V1alpha1FirebaseDatabaseInstanceStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1FirebaseDatabaseInstanceStatus
 {
@@ -120,32 +113,29 @@ public partial class V1alpha1FirebaseDatabaseInstanceStatus
     [JsonPropertyName("conditions")]
     public IList<V1alpha1FirebaseDatabaseInstanceStatusConditions>? Conditions { get; set; }
 
-    /// <summary>
-    /// The database URL in the form of https://{instance-id}.firebaseio.com for us-central1 instances
-    /// or https://{instance-id}.{region}.firebasedatabase.app in other regions.
-    /// </summary>
+    /// <summary>The database URL in the form of https://{instance-id}.firebaseio.com for us-central1 instances or https://{instance-id}.{region}.firebasedatabase.app in other regions.</summary>
     [JsonPropertyName("databaseUrl")]
     public string? DatabaseUrl { get; set; }
 
-    /// <summary>
-    /// The fully-qualified resource name of the Firebase Realtime Database, in the
-    /// format: projects/PROJECT_NUMBER/locations/REGION_IDENTIFIER/instances/INSTANCE_ID
-    /// PROJECT_NUMBER: The Firebase project&apos;s [&apos;ProjectNumber&apos;](https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects#FirebaseProject.FIELDS.project_number)
-    /// Learn more about using project identifiers in Google&apos;s [AIP 2510 standard](https://google.aip.dev/cloud/2510).
-    /// </summary>
+    /// <summary>A unique specifier for the FirebaseDatabaseInstance resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
+    /// <summary>The fully-qualified resource name of the Firebase Realtime Database, in the format: projects/PROJECT_NUMBER/locations/REGION_IDENTIFIER/instances/INSTANCE_ID PROJECT_NUMBER: The Firebase project&apos;s [&apos;ProjectNumber&apos;](https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects#FirebaseProject.FIELDS.project_number) Learn more about using project identifiers in Google&apos;s [AIP 2510 standard](https://google.aip.dev/cloud/2510).</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
+    /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 
     /// <summary>The current database state. Set desired_state to :DISABLED to disable the database and :ACTIVE to reenable the database.</summary>
     [JsonPropertyName("state")]
     public string? State { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>FirebaseDatabaseInstance is the Schema for the firebasedatabase API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1FirebaseDatabaseInstance : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1FirebaseDatabaseInstanceSpec>, IStatus<V1alpha1FirebaseDatabaseInstanceStatus?>

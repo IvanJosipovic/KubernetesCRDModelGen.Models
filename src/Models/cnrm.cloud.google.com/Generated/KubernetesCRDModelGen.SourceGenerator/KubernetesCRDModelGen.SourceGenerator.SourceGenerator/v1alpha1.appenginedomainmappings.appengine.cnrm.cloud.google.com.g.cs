@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.appengine.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>AppEngineDomainMapping is the Schema for the appengine API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1AppEngineDomainMappingList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1AppEngineDomainMapping>
@@ -37,47 +38,28 @@ public partial class V1alpha1AppEngineDomainMappingList : IKubernetesObject<V1Li
 }
 
 /// <summary>SSL configuration for this domain. If unconfigured, this domain will not serve with SSL.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineDomainMappingSpecSslSettings
 {
-    /// <summary>
-    /// ID of the AuthorizedCertificate resource configuring SSL for the application. Clearing this field will
-    /// remove SSL support.
-    /// By default, a managed certificate is automatically created for every domain mapping. To omit SSL support
-    /// or to configure SSL manually, specify &apos;SslManagementType.MANUAL&apos; on a &apos;CREATE&apos; or &apos;UPDATE&apos; request. You must be
-    /// authorized to administer the &apos;AuthorizedCertificate&apos; resource to manually map it to a DomainMapping resource.
-    /// Example: 12345.
-    /// </summary>
+    /// <summary>ID of the AuthorizedCertificate resource configuring SSL for the application. Clearing this field will remove SSL support. By default, a managed certificate is automatically created for every domain mapping. To omit SSL support or to configure SSL manually, specify &apos;SslManagementType.MANUAL&apos; on a &apos;CREATE&apos; or &apos;UPDATE&apos; request. You must be authorized to administer the &apos;AuthorizedCertificate&apos; resource to manually map it to a DomainMapping resource. Example: 12345.</summary>
     [JsonPropertyName("certificateId")]
     public string? CertificateId { get; set; }
 
-    /// <summary>
-    /// ID of the managed &apos;AuthorizedCertificate&apos; resource currently being provisioned, if applicable. Until the new
-    /// managed certificate has been successfully provisioned, the previous SSL state will be preserved. Once the
-    /// provisioning process completes, the &apos;certificateId&apos; field will reflect the new managed certificate and this
-    /// field will be left empty. To remove SSL support while there is still a pending managed certificate, clear the
-    /// &apos;certificateId&apos; field with an update request.
-    /// </summary>
+    /// <summary>ID of the managed &apos;AuthorizedCertificate&apos; resource currently being provisioned, if applicable. Until the new managed certificate has been successfully provisioned, the previous SSL state will be preserved. Once the provisioning process completes, the &apos;certificateId&apos; field will reflect the new managed certificate and this field will be left empty. To remove SSL support while there is still a pending managed certificate, clear the &apos;certificateId&apos; field with an update request.</summary>
     [JsonPropertyName("pendingManagedCertificateId")]
     public string? PendingManagedCertificateId { get; set; }
 
-    /// <summary>
-    /// SSL management type for this domain. If &apos;AUTOMATIC&apos;, a managed certificate is automatically provisioned.
-    /// If &apos;MANUAL&apos;, &apos;certificateId&apos; must be manually specified in order to configure SSL for this domain. Possible values: [&quot;AUTOMATIC&quot;, &quot;MANUAL&quot;].
-    /// </summary>
+    /// <summary>SSL management type for this domain. If &apos;AUTOMATIC&apos;, a managed certificate is automatically provisioned. If &apos;MANUAL&apos;, &apos;certificateId&apos; must be manually specified in order to configure SSL for this domain. Possible values: [&quot;AUTOMATIC&quot;, &quot;MANUAL&quot;].</summary>
     [JsonPropertyName("sslManagementType")]
     public required string SslManagementType { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineDomainMappingSpec
 {
-    /// <summary>
-    /// Whether the domain creation should override any existing mappings for this domain.
-    /// By default, overrides are rejected. Default value: &quot;STRICT&quot; Possible values: [&quot;STRICT&quot;, &quot;OVERRIDE&quot;].
-    /// </summary>
+    /// <summary>Whether the domain creation should override any existing mappings for this domain. By default, overrides are rejected. Default value: &quot;STRICT&quot; Possible values: [&quot;STRICT&quot;, &quot;OVERRIDE&quot;].</summary>
     [JsonPropertyName("overrideStrategy")]
     public string? OverrideStrategy { get; set; }
 
@@ -94,7 +76,7 @@ public partial class V1alpha1AppEngineDomainMappingSpec
     public V1alpha1AppEngineDomainMappingSpecSslSettings? SslSettings { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineDomainMappingStatusConditions
 {
@@ -119,7 +101,7 @@ public partial class V1alpha1AppEngineDomainMappingStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineDomainMappingStatusResourceRecords
 {
@@ -136,7 +118,7 @@ public partial class V1alpha1AppEngineDomainMappingStatusResourceRecords
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineDomainMappingStatus
 {
@@ -150,17 +132,15 @@ public partial class V1alpha1AppEngineDomainMappingStatus
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 
-    /// <summary>
-    /// The resource records required to configure this domain mapping. These records must be added to the domain&apos;s DNS
-    /// configuration in order to serve the application via this domain mapping.
-    /// </summary>
+    /// <summary>The resource records required to configure this domain mapping. These records must be added to the domain&apos;s DNS configuration in order to serve the application via this domain mapping.</summary>
     [JsonPropertyName("resourceRecords")]
     public IList<V1alpha1AppEngineDomainMappingStatusResourceRecords>? ResourceRecords { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>AppEngineDomainMapping is the Schema for the appengine API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1AppEngineDomainMapping : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1AppEngineDomainMappingSpec?>, IStatus<V1alpha1AppEngineDomainMappingStatus?>

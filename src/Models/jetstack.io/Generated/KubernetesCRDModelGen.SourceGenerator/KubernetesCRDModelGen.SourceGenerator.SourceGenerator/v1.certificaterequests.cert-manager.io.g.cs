@@ -21,7 +21,7 @@ namespace KubernetesCRDModelGen.Models.certmanager.io;
 /// A CertificateRequest is a one-shot resource, meaning it represents a single
 /// point in time request for a certificate and cannot be re-used.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1CertificateRequestList : IKubernetesObject<V1ListMeta>, IItems<V1CertificateRequest>
@@ -55,7 +55,7 @@ public partial class V1CertificateRequestList : IKubernetesObject<V1ListMeta>, I
 /// 
 /// The `name` field of the reference must always be specified.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CertificateRequestSpecIssuerRef
 {
@@ -109,7 +109,7 @@ public partial class V1CertificateRequestSpecIssuerRef
 /// &quot;microsoft sgc&quot;,
 /// &quot;netscape sgc&quot;
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1CertificateRequestSpecUsagesEnum>))]
 public enum V1CertificateRequestSpecUsagesEnum
 {
@@ -165,7 +165,7 @@ public enum V1CertificateRequestSpecUsagesEnum
 /// Specification of the desired state of the CertificateRequest resource.
 /// https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#spec-and-status
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CertificateRequestSpec
 {
@@ -244,7 +244,11 @@ public partial class V1CertificateRequestSpec
     /// ExtKeyUsage extension, these extensions must have the same values
     /// as specified here without any additional values.
     /// 
-    /// If unset, defaults to `digital signature` and `key encipherment`.
+    /// If unset, defaults to `digital signature` and `key encipherment`, or to
+    /// `digital signature` alone if the CSR has an ECDSA, Ed25519 or ML-DSA
+    /// public key. A CSR with an ECDSA or Ed25519 public key which encodes
+    /// `digital signature` and `key encipherment` is also accepted, and is
+    /// issued with those usages.
     /// </summary>
     [JsonPropertyName("usages")]
     public IList<V1CertificateRequestSpecUsagesEnum>? Usages { get; set; }
@@ -258,7 +262,7 @@ public partial class V1CertificateRequestSpec
 }
 
 /// <summary>Status of the condition, one of (`True`, `False`, `Unknown`).</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1CertificateRequestStatusConditionsStatusEnum>))]
 public enum V1CertificateRequestStatusConditionsStatusEnum
 {
@@ -271,7 +275,7 @@ public enum V1CertificateRequestStatusConditionsStatusEnum
 }
 
 /// <summary>CertificateRequestCondition contains condition information for a CertificateRequest.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CertificateRequestStatusConditions
 {
@@ -314,7 +318,7 @@ public partial class V1CertificateRequestStatusConditions
 /// Read-only.
 /// More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#spec-and-status
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1CertificateRequestStatus
 {
@@ -363,7 +367,7 @@ public partial class V1CertificateRequestStatus
 /// A CertificateRequest is a one-shot resource, meaning it represents a single
 /// point in time request for a certificate and cannot be re-used.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1CertificateRequest : IKubernetesObject<V1ObjectMeta>, ISpec<V1CertificateRequestSpec?>, IStatus<V1CertificateRequestStatus?>

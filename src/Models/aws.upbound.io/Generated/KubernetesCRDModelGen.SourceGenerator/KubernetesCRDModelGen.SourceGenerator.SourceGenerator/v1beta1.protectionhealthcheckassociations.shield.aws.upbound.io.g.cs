@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.shield.aws.upbound.io;
 /// <summary>ProtectionHealthCheckAssociation is the Schema for the ProtectionHealthCheckAssociations API. Creates an association between a Route53 Health Check and a Shield Advanced protected resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ProtectionHealthCheckAssociationList : IKubernetesObject<V1ListMeta>, IItems<V1beta1ProtectionHealthCheckAssociation>
@@ -46,7 +46,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationList : IKubernetesOb
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProtectionHealthCheckAssociationSpecDeletionPolicyEnum>))]
 public enum V1beta1ProtectionHealthCheckAssociationSpecDeletionPolicyEnum
 {
@@ -62,7 +62,7 @@ public enum V1beta1ProtectionHealthCheckAssociationSpecDeletionPolicyEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArnRefPolicyResolutionEnum>))]
 public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArnRefPolicyResolutionEnum
 {
@@ -78,7 +78,7 @@ public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArn
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArnRefPolicyResolveEnum>))]
 public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArnRefPolicyResolveEnum
 {
@@ -89,7 +89,7 @@ public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArn
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArnRefPolicy
 {
@@ -113,7 +113,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderHealt
 }
 
 /// <summary>Reference to a HealthCheck in route53 to populate healthCheckArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArnRef
 {
@@ -132,7 +132,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderHealt
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArnSelectorPolicyResolutionEnum>))]
 public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArnSelectorPolicyResolutionEnum
 {
@@ -148,7 +148,7 @@ public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArn
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArnSelectorPolicyResolveEnum>))]
 public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArnSelectorPolicyResolveEnum
 {
@@ -159,7 +159,7 @@ public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArn
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArnSelectorPolicy
 {
@@ -183,7 +183,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderHealt
 }
 
 /// <summary>Selector for a HealthCheck in route53 to populate healthCheckArn.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderHealthCheckArnSelector
 {
@@ -209,7 +209,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderHealt
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdRefPolicyResolutionEnum>))]
 public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdRefPolicyResolutionEnum
 {
@@ -225,7 +225,7 @@ public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtecti
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdRefPolicyResolveEnum>))]
 public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdRefPolicyResolveEnum
 {
@@ -236,7 +236,7 @@ public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtecti
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdRefPolicy
 {
@@ -260,7 +260,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderShiel
 }
 
 /// <summary>Reference to a Protection in shield to populate shieldProtectionId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdRef
 {
@@ -279,7 +279,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderShiel
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdSelectorPolicyResolutionEnum>))]
 public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdSelectorPolicyResolutionEnum
 {
@@ -295,7 +295,7 @@ public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtecti
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdSelectorPolicyResolveEnum>))]
 public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdSelectorPolicyResolveEnum
 {
@@ -306,7 +306,7 @@ public enum V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtecti
 }
 
 /// <summary>Policies for selection.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdSelectorPolicy
 {
@@ -330,7 +330,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderShiel
 }
 
 /// <summary>Selector for a Protection in shield to populate shieldProtectionId.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdSelector
 {
@@ -350,7 +350,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecForProviderShiel
     public V1beta1ProtectionHealthCheckAssociationSpecForProviderShieldProtectionIdSelectorPolicy? Policy { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecForProvider
 {
@@ -391,7 +391,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecForProvider
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecInitProvider
 {
@@ -401,7 +401,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecInitProvider
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProtectionHealthCheckAssociationSpecManagementPoliciesEnum>))]
 public enum V1beta1ProtectionHealthCheckAssociationSpecManagementPoliciesEnum
 {
@@ -425,7 +425,7 @@ public enum V1beta1ProtectionHealthCheckAssociationSpecManagementPoliciesEnum
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProtectionHealthCheckAssociationSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1beta1ProtectionHealthCheckAssociationSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -441,7 +441,7 @@ public enum V1beta1ProtectionHealthCheckAssociationSpecProviderConfigRefPolicyRe
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProtectionHealthCheckAssociationSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1beta1ProtectionHealthCheckAssociationSpecProviderConfigRefPolicyResolveEnum
 {
@@ -452,7 +452,7 @@ public enum V1beta1ProtectionHealthCheckAssociationSpecProviderConfigRefPolicyRe
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecProviderConfigRefPolicy
 {
@@ -480,7 +480,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecProviderConfigRe
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecProviderConfigRef
 {
@@ -499,7 +499,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecProviderConfigRe
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpecWriteConnectionSecretToRef
 {
@@ -513,7 +513,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpecWriteConnectionS
 }
 
 /// <summary>ProtectionHealthCheckAssociationSpec defines the desired state of ProtectionHealthCheckAssociation</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationSpec
 {
@@ -580,7 +580,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationSpec
     public V1beta1ProtectionHealthCheckAssociationSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationStatusAtProvider
 {
@@ -598,7 +598,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationStatusAtProvider
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationStatusConditions
 {
@@ -641,7 +641,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationStatusConditions
 }
 
 /// <summary>ProtectionHealthCheckAssociationStatus defines the observed state of ProtectionHealthCheckAssociation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ProtectionHealthCheckAssociationStatus
 {
@@ -671,7 +671,7 @@ public partial class V1beta1ProtectionHealthCheckAssociationStatus
 }
 
 /// <summary>ProtectionHealthCheckAssociation is the Schema for the ProtectionHealthCheckAssociations API. Creates an association between a Route53 Health Check and a Shield Advanced protected resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ProtectionHealthCheckAssociation : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1ProtectionHealthCheckAssociationSpec>, IStatus<V1beta1ProtectionHealthCheckAssociationStatus?>

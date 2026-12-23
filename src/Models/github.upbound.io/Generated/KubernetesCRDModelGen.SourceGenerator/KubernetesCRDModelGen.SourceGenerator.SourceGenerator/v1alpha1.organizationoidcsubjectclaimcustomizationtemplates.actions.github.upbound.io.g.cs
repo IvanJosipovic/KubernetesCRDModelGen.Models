@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.actions.github.upbound.io;
 /// <summary>OrganizationOIDCSubjectClaimCustomizationTemplate is the Schema for the OrganizationOIDCSubjectClaimCustomizationTemplates API. Creates and manages an OpenID Connect subject claim customization template for an organization.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplate>
@@ -46,7 +46,7 @@ public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateLi
 /// non-default values would be honored if the feature flag is enabled.
 /// See the design doc for more information: https://github.com/crossplane/crossplane/blob/499895a25d1a1a0ba1604944ef98ac7a1a71f197/design/design-doc-observe-only-resources.md?plain=1#L223
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecDeletionPolicyEnum>))]
 public enum V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecDeletionPolicyEnum
 {
@@ -56,7 +56,7 @@ public enum V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecDeletio
     Delete
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecForProvider
 {
@@ -80,7 +80,7 @@ public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSp
 /// for example because of an external controller is managing them, like an
 /// autoscaler.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecInitProvider
 {
@@ -96,7 +96,7 @@ public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSp
 /// A ManagementAction represents an action that the Crossplane controllers
 /// can take on an external resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecManagementPoliciesEnum>))]
 public enum V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecManagementPoliciesEnum
 {
@@ -120,7 +120,7 @@ public enum V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecManagem
 /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
 /// a no-op if it cannot be resolved.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecProviderConfigRefPolicyResolutionEnum>))]
 public enum V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecProviderConfigRefPolicyResolutionEnum
 {
@@ -136,7 +136,7 @@ public enum V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecProvide
 /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
 /// reference on every reconcile.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecProviderConfigRefPolicyResolveEnum>))]
 public enum V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecProviderConfigRefPolicyResolveEnum
 {
@@ -147,7 +147,7 @@ public enum V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecProvide
 }
 
 /// <summary>Policies for referencing.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecProviderConfigRefPolicy
 {
@@ -175,7 +175,7 @@ public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSp
 /// create, observe, update, and delete this managed resource should be
 /// configured.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecProviderConfigRef
 {
@@ -194,7 +194,7 @@ public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSp
 /// be written. Connection details frequently include the endpoint, username,
 /// and password required to connect to the managed resource.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecWriteConnectionSecretToRef
 {
@@ -208,7 +208,7 @@ public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSp
 }
 
 /// <summary>OrganizationOIDCSubjectClaimCustomizationTemplateSpec defines the desired state of OrganizationOIDCSubjectClaimCustomizationTemplate</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpec
 {
@@ -275,7 +275,7 @@ public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSp
     public V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateStatusAtProvider
 {
@@ -291,7 +291,7 @@ public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSt
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateStatusConditions
 {
@@ -334,7 +334,7 @@ public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSt
 }
 
 /// <summary>OrganizationOIDCSubjectClaimCustomizationTemplateStatus defines the observed state of OrganizationOIDCSubjectClaimCustomizationTemplate.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateStatus
 {
@@ -364,7 +364,7 @@ public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSt
 }
 
 /// <summary>OrganizationOIDCSubjectClaimCustomizationTemplate is the Schema for the OrganizationOIDCSubjectClaimCustomizationTemplates API. Creates and manages an OpenID Connect subject claim customization template for an organization.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplate : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateSpec>, IStatus<V1alpha1OrganizationOIDCSubjectClaimCustomizationTemplateStatus?>

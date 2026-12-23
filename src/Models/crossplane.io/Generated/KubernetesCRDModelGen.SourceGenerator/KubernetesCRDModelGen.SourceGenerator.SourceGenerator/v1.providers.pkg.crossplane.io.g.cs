@@ -17,7 +17,7 @@ namespace KubernetesCRDModelGen.Models.pkg.crossplane.io;
 /// Read the Crossplane documentation for
 /// [more information about Providers](https://docs.crossplane.io/latest/packages/providers/).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1ProviderList : IKubernetesObject<V1ListMeta>, IItems<V1Provider>
@@ -47,7 +47,7 @@ public partial class V1ProviderList : IKubernetesObject<V1ListMeta>, IItems<V1Pr
 /// LocalObjectReference contains enough information to let you locate the
 /// referenced object inside the same namespace.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1ProviderSpecPackagePullSecrets
 {
@@ -66,7 +66,7 @@ public partial class V1ProviderSpecPackagePullSecrets
 /// RuntimeConfigRef references a RuntimeConfig resource that will be used
 /// to configure the package runtime.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1ProviderSpecRuntimeConfigRef
 {
@@ -87,7 +87,7 @@ public partial class V1ProviderSpecRuntimeConfigRef
 /// ProviderSpec specifies details about a request to install a provider to
 /// Crossplane.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1ProviderSpec
 {
@@ -116,12 +116,15 @@ public partial class V1ProviderSpec
     public bool? IgnoreCrossplaneConstraints { get; set; }
 
     /// <summary>
-    /// Package is the name of the package that is being requested.
-    /// must be a fully qualified image name, including the registry,
-    /// repository, and tag. for example, &quot;registry.example.com/repo/package:tag&quot;.
+    /// Package is the name of the package that is being requested. Must be a
+    /// fully qualified OCI reference, including the registry, repository, and
+    /// tag. For example, &quot;registry.example.com/repo/package:tag&quot;. May be empty
+    /// when revisions are managed externally, in which case the package manager
+    /// will not manage revisions for the package, but will propagate the status
+    /// of any externally-managed revisions.
     /// </summary>
     [JsonPropertyName("package")]
-    public required string Package { get; set; }
+    public string? Package { get; set; }
 
     /// <summary>
     /// PackagePullPolicy defines the pull policy for the package.
@@ -174,7 +177,7 @@ public partial class V1ProviderSpec
 /// ImageConfigRef is a reference to an image config that indicates how the
 /// referenced image config was used by the package manager.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1ProviderStatusAppliedImageConfigRefs
 {
@@ -188,7 +191,7 @@ public partial class V1ProviderStatusAppliedImageConfigRefs
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1ProviderStatusConditions
 {
@@ -231,7 +234,7 @@ public partial class V1ProviderStatusConditions
 }
 
 /// <summary>ProviderStatus represents the observed state of a Provider.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1ProviderStatus
 {
@@ -281,7 +284,7 @@ public partial class V1ProviderStatus
 /// Read the Crossplane documentation for
 /// [more information about Providers](https://docs.crossplane.io/latest/packages/providers/).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1Provider : IKubernetesObject<V1ObjectMeta>, ISpec<V1ProviderSpec?>, IStatus<V1ProviderStatus?>

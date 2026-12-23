@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: managementpolicies.storage.azure.m.upbound.io
 spec:
   group: storage.azure.m.upbound.io
@@ -58,14 +58,14 @@ spec:
               forProvider:
                 properties:
                   rule:
-                    description: A rule block as documented below.
+                    description: A rule block as defined below.
                     items:
                       properties:
                         actions:
-                          description: An actions block as documented below.
+                          description: An actions block as defined below.
                           properties:
                             baseBlob:
-                              description: A base_blob block as documented below.
+                              description: A base_blob block as defined below.
                               properties:
                                 autoTierToHotFromCoolEnabled:
                                   description: Whether a blob should automatically be tiered from cool back to hot if it's accessed again after being tiered to cool. Defaults to false.
@@ -111,7 +111,7 @@ spec:
                                   type: number
                               type: object
                             snapshot:
-                              description: A snapshot block as documented below.
+                              description: A snapshot block as defined below.
                               properties:
                                 changeTierToArchiveAfterDaysSinceCreation:
                                   description: The age in days after creation to tier blob version to archive storage. Must be between 0 and 99999. Defaults to -1.
@@ -130,7 +130,7 @@ spec:
                                   type: number
                               type: object
                             version:
-                              description: A version block as documented below.
+                              description: A version block as defined below.
                               properties:
                                 changeTierToArchiveAfterDaysSinceCreation:
                                   description: The age in days after creation to tier blob version to archive storage. Must be between 0 and 99999. Defaults to -1.
@@ -153,7 +153,7 @@ spec:
                           description: Boolean to specify whether the rule is enabled.
                           type: boolean
                         filters:
-                          description: A filters block as documented below.
+                          description: A filters block as defined below.
                           properties:
                             blobTypes:
                               description: An array of predefined values. Valid options are blockBlob and appendBlob.
@@ -285,14 +285,14 @@ spec:
                   autoscaler.
                 properties:
                   rule:
-                    description: A rule block as documented below.
+                    description: A rule block as defined below.
                     items:
                       properties:
                         actions:
-                          description: An actions block as documented below.
+                          description: An actions block as defined below.
                           properties:
                             baseBlob:
-                              description: A base_blob block as documented below.
+                              description: A base_blob block as defined below.
                               properties:
                                 autoTierToHotFromCoolEnabled:
                                   description: Whether a blob should automatically be tiered from cool back to hot if it's accessed again after being tiered to cool. Defaults to false.
@@ -338,7 +338,7 @@ spec:
                                   type: number
                               type: object
                             snapshot:
-                              description: A snapshot block as documented below.
+                              description: A snapshot block as defined below.
                               properties:
                                 changeTierToArchiveAfterDaysSinceCreation:
                                   description: The age in days after creation to tier blob version to archive storage. Must be between 0 and 99999. Defaults to -1.
@@ -357,7 +357,7 @@ spec:
                                   type: number
                               type: object
                             version:
-                              description: A version block as documented below.
+                              description: A version block as defined below.
                               properties:
                                 changeTierToArchiveAfterDaysSinceCreation:
                                   description: The age in days after creation to tier blob version to archive storage. Must be between 0 and 99999. Defaults to -1.
@@ -380,7 +380,7 @@ spec:
                           description: Boolean to specify whether the rule is enabled.
                           type: boolean
                         filters:
-                          description: A filters block as documented below.
+                          description: A filters block as defined below.
                           properties:
                             blobTypes:
                               description: An array of predefined values. Valid options are blockBlob and appendBlob.
@@ -565,14 +565,14 @@ spec:
                     description: The ID of the Storage Account Management Policy.
                     type: string
                   rule:
-                    description: A rule block as documented below.
+                    description: A rule block as defined below.
                     items:
                       properties:
                         actions:
-                          description: An actions block as documented below.
+                          description: An actions block as defined below.
                           properties:
                             baseBlob:
-                              description: A base_blob block as documented below.
+                              description: A base_blob block as defined below.
                               properties:
                                 autoTierToHotFromCoolEnabled:
                                   description: Whether a blob should automatically be tiered from cool back to hot if it's accessed again after being tiered to cool. Defaults to false.
@@ -618,7 +618,7 @@ spec:
                                   type: number
                               type: object
                             snapshot:
-                              description: A snapshot block as documented below.
+                              description: A snapshot block as defined below.
                               properties:
                                 changeTierToArchiveAfterDaysSinceCreation:
                                   description: The age in days after creation to tier blob version to archive storage. Must be between 0 and 99999. Defaults to -1.
@@ -637,7 +637,7 @@ spec:
                                   type: number
                               type: object
                             version:
-                              description: A version block as documented below.
+                              description: A version block as defined below.
                               properties:
                                 changeTierToArchiveAfterDaysSinceCreation:
                                   description: The age in days after creation to tier blob version to archive storage. Must be between 0 and 99999. Defaults to -1.
@@ -660,7 +660,7 @@ spec:
                           description: Boolean to specify whether the rule is enabled.
                           type: boolean
                         filters:
-                          description: A filters block as documented below.
+                          description: A filters block as defined below.
                           properties:
                             blobTypes:
                               description: An array of predefined values. Valid options are blockBlob and appendBlob.

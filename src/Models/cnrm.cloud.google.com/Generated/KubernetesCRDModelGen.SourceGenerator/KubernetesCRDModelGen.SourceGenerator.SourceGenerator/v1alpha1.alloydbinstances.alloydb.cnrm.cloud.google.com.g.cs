@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.alloydb.cnrm.cloud.google.com;
 /// <summary>AlloyDBInstance is the Schema for the AlloyDBInstance API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1AlloyDBInstanceList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1AlloyDBInstance>
@@ -38,21 +38,35 @@ public partial class V1alpha1AlloyDBInstanceList : IKubernetesObject<V1ListMeta>
 }
 
 /// <summary>The AlloyDBInstance cluster that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AlloyDBInstanceSpecClusterRef
 {
-    /// <summary>If provided must be in the format `projects/[projectId]/locations/[location]/clusters/[clusterId]`.</summary>
+    /// <summary>A reference to an externally managed AlloyDBCluster resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/clusters/{{clusterID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>The `metadata.name` field of a `AlloyDBCluster` resource.</summary>
+    /// <summary>The name of an AlloyDBCluster resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>The `metadata.namespace` field of a `AlloyDBCluster` resource.</summary>
+    /// <summary>The namespace of an AlloyDBCluster resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
+}
+
+/// <summary>Configuration for Managed Connection Pool (MCP).</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AlloyDBInstanceSpecConnectionPoolConfig
+{
+    /// <summary>Optional. Whether to enable Managed Connection Pool (MCP).</summary>
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+
+    /// <summary>Optional. Connection Pool flags, as a list of &quot;key&quot;: &quot;value&quot; pairs.</summary>
+    [JsonPropertyName("flags")]
+    public IDictionary<string, string>? Flags { get; set; }
 }
 
 /// <summary>
@@ -72,7 +86,7 @@ public partial class V1alpha1AlloyDBInstanceSpecClusterRef
 /// If the instance type is SECONDARY, the delete instance operation does not delete the secondary instance but abandons it instead.
 /// Use deletionPolicy = &quot;FORCE&quot; in the associated secondary cluster and delete the cluster forcefully to delete the secondary cluster as well its associated secondary instance.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AlloyDBInstanceSpecInstanceTypeRef
 {
@@ -90,7 +104,7 @@ public partial class V1alpha1AlloyDBInstanceSpecInstanceTypeRef
 }
 
 /// <summary>Configurations for the machines that host the underlying database engine.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AlloyDBInstanceSpecMachineConfig
 {
@@ -103,7 +117,7 @@ public partial class V1alpha1AlloyDBInstanceSpecMachineConfig
     public string? MachineType { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AlloyDBInstanceSpecNetworkConfigAuthorizedExternalNetworks
 {
@@ -113,7 +127,7 @@ public partial class V1alpha1AlloyDBInstanceSpecNetworkConfigAuthorizedExternalN
 }
 
 /// <summary>Instance level network configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AlloyDBInstanceSpecNetworkConfig
 {
@@ -130,8 +144,70 @@ public partial class V1alpha1AlloyDBInstanceSpecNetworkConfig
     public bool? EnablePublicIp { get; set; }
 }
 
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AlloyDBInstanceSpecObservabilityConfig
+{
+    /// <summary>Whether assistive experiences are enabled for this AlloyDB instance.</summary>
+    [JsonPropertyName("assistiveExperiencesEnabled")]
+    public bool? AssistiveExperiencesEnabled { get; set; }
+
+    /// <summary>Observability feature status for an instance. This flag is turned &quot;off&quot; by default.</summary>
+    [JsonPropertyName("enabled")]
+    public bool? Enabled { get; set; }
+
+    /// <summary>Query string length. The default value is 10k.</summary>
+    [JsonPropertyName("maxQueryStringLength")]
+    public int? MaxQueryStringLength { get; set; }
+
+    /// <summary>Preserve comments in query string for an instance. This flag is turned &quot;off&quot; by default.</summary>
+    [JsonPropertyName("preserveComments")]
+    public bool? PreserveComments { get; set; }
+
+    /// <summary>Number of query execution plans captured by Insights per minute for all queries combined. The default value is 200. Any integer between 0 to 200 is considered valid.</summary>
+    [JsonPropertyName("queryPlansPerMinute")]
+    public int? QueryPlansPerMinute { get; set; }
+
+    /// <summary>Record application tags for an instance. This flag is turned &quot;off&quot; by default.</summary>
+    [JsonPropertyName("recordApplicationTags")]
+    public bool? RecordApplicationTags { get; set; }
+
+    /// <summary>Track actively running queries on the instance. If not set, this flag is &quot;off&quot; by default.</summary>
+    [JsonPropertyName("trackActiveQueries")]
+    public bool? TrackActiveQueries { get; set; }
+
+    /// <summary>Track client address for an instance. If not set, default value is &quot;off&quot;.</summary>
+    [JsonPropertyName("trackClientAddress")]
+    public bool? TrackClientAddress { get; set; }
+
+    /// <summary>Track wait events during query execution for an instance. This flag is turned &quot;on&quot; by default but tracking is enabled only after observability enabled flag is also turned on.</summary>
+    [JsonPropertyName("trackWaitEvents")]
+    public bool? TrackWaitEvents { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AlloyDBInstanceSpecQueryInsightsConfig
+{
+    /// <summary>Number of query execution plans captured by Insights per minute for all queries combined. The default value is 5. Any integer between 0 and 20 is considered valid.</summary>
+    [JsonPropertyName("queryPlansPerMinute")]
+    public int? QueryPlansPerMinute { get; set; }
+
+    /// <summary>Query string length. The default value is 1024. Any integer between 256 and 4500 is considered valid.</summary>
+    [JsonPropertyName("queryStringLength")]
+    public int? QueryStringLength { get; set; }
+
+    /// <summary>Record application tags for an instance. This flag is turned &quot;on&quot; by default.</summary>
+    [JsonPropertyName("recordApplicationTags")]
+    public bool? RecordApplicationTags { get; set; }
+
+    /// <summary>Record client address for an instance. Client address is PII information. This flag is turned &quot;on&quot; by default.</summary>
+    [JsonPropertyName("recordClientAddress")]
+    public bool? RecordClientAddress { get; set; }
+}
+
 /// <summary>Read pool specific config. If the instance type is READ_POOL, this configuration must be provided.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AlloyDBInstanceSpecReadPoolConfig
 {
@@ -141,7 +217,7 @@ public partial class V1alpha1AlloyDBInstanceSpecReadPoolConfig
 }
 
 /// <summary>AlloyDBInstanceSpec defines the desired state of AlloyDBInstance</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AlloyDBInstanceSpec
 {
@@ -163,6 +239,10 @@ public partial class V1alpha1AlloyDBInstanceSpec
     /// <summary>The AlloyDBInstance cluster that this resource belongs to.</summary>
     [JsonPropertyName("clusterRef")]
     public required V1alpha1AlloyDBInstanceSpecClusterRef ClusterRef { get; set; }
+
+    /// <summary>Configuration for Managed Connection Pool (MCP).</summary>
+    [JsonPropertyName("connectionPoolConfig")]
+    public V1alpha1AlloyDBInstanceSpecConnectionPoolConfig? ConnectionPoolConfig { get; set; }
 
     /// <summary>Database flags. Set at instance level. * They are copied from primary instance on read instance creation. * Read instances can set new or override existing flags that are relevant for reads, e.g. for enabling columnar cache on a read instance. Flags set on read instance may or may not be present on primary.</summary>
     [JsonPropertyName("databaseFlags")]
@@ -208,6 +288,12 @@ public partial class V1alpha1AlloyDBInstanceSpec
     [JsonPropertyName("networkConfig")]
     public V1alpha1AlloyDBInstanceSpecNetworkConfig? NetworkConfig { get; set; }
 
+    [JsonPropertyName("observabilityConfig")]
+    public V1alpha1AlloyDBInstanceSpecObservabilityConfig? ObservabilityConfig { get; set; }
+
+    [JsonPropertyName("queryInsightsConfig")]
+    public V1alpha1AlloyDBInstanceSpecQueryInsightsConfig? QueryInsightsConfig { get; set; }
+
     /// <summary>Read pool specific config. If the instance type is READ_POOL, this configuration must be provided.</summary>
     [JsonPropertyName("readPoolConfig")]
     public V1alpha1AlloyDBInstanceSpecReadPoolConfig? ReadPoolConfig { get; set; }
@@ -217,7 +303,7 @@ public partial class V1alpha1AlloyDBInstanceSpec
     public string? ResourceID { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AlloyDBInstanceStatusConditions
 {
@@ -242,8 +328,42 @@ public partial class V1alpha1AlloyDBInstanceStatusConditions
     public string? Type { get; set; }
 }
 
+/// <summary>Output for Managed Connection Pool (MCP).</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AlloyDBInstanceStatusObservedStateConnectionPoolConfig
+{
+    /// <summary>Output only. The number of running poolers per instance.</summary>
+    [JsonPropertyName("poolerCount")]
+    public int? PoolerCount { get; set; }
+}
+
+/// <summary>Observability feature status for an instance.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AlloyDBInstanceStatusObservedStateObservabilityConfig
+{
+    /// <summary>Output only. Track wait event types during query execution for an instance. This flag is turned &quot;on&quot; by default but tracking is enabled only after observability enabled flag is also turned on. This is read-only flag and only modifiable by internal API.</summary>
+    [JsonPropertyName("trackWaitEventTypes")]
+    public bool? TrackWaitEventTypes { get; set; }
+}
+
+/// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1alpha1AlloyDBInstanceStatusObservedState
+{
+    /// <summary>Output for Managed Connection Pool (MCP).</summary>
+    [JsonPropertyName("connectionPoolConfig")]
+    public V1alpha1AlloyDBInstanceStatusObservedStateConnectionPoolConfig? ConnectionPoolConfig { get; set; }
+
+    /// <summary>Observability feature status for an instance.</summary>
+    [JsonPropertyName("observabilityConfig")]
+    public V1alpha1AlloyDBInstanceStatusObservedStateObservabilityConfig? ObservabilityConfig { get; set; }
+}
+
 /// <summary>AlloyDBInstanceStatus defines the config connector machine state of AlloyDBInstance</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AlloyDBInstanceStatus
 {
@@ -271,6 +391,10 @@ public partial class V1alpha1AlloyDBInstanceStatus
     [JsonPropertyName("observedGeneration")]
     public long? ObservedGeneration { get; set; }
 
+    /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
+    [JsonPropertyName("observedState")]
+    public V1alpha1AlloyDBInstanceStatusObservedState? ObservedState { get; set; }
+
     /// <summary>The outbound public IP addresses for the instance. This is available ONLY when networkConfig.enableOutboundPublicIp is set to true. These IP addresses are used for outbound connections.</summary>
     [JsonPropertyName("outboundPublicIpAddresses")]
     public IList<string>? OutboundPublicIpAddresses { get; set; }
@@ -297,7 +421,7 @@ public partial class V1alpha1AlloyDBInstanceStatus
 }
 
 /// <summary>AlloyDBInstance is the Schema for the AlloyDBInstance API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1AlloyDBInstance : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1AlloyDBInstanceSpec>, IStatus<V1alpha1AlloyDBInstanceStatus?>

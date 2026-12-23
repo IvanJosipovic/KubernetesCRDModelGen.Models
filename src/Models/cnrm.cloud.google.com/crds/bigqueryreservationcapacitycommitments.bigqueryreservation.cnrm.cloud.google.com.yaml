@@ -4,6 +4,7 @@ metadata:
   annotations:
     cnrm.cloud.google.com/version: 0.0.0-dev
   labels:
+    cnrm.cloud.google.com/default-controller: direct
     cnrm.cloud.google.com/managed-by-kcc: "true"
     cnrm.cloud.google.com/stability-level: alpha
     cnrm.cloud.google.com/system: "true"
@@ -15,6 +16,7 @@ spec:
     kind: BigQueryReservationCapacityCommitment
     categories:
     - gcp
+    listKind: BigQueryReservationCapacityCommitmentList
     plural: bigqueryreservationcapacitycommitments
     shortNames:
     - gcpbigqueryreservationcapacitycommitment
@@ -42,16 +44,18 @@ spec:
     name: v1alpha1
     schema:
       openAPIV3Schema:
+        description: BigQueryReservationCapacityCommitment is the Schema for the BigQueryReservationCapacityCommitment API
         properties:
           apiVersion:
-            description: 'apiVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#resources'
+            description: 'APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources'
             type: string
           kind:
-            description: 'kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#types-kinds'
+            description: 'Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds'
             type: string
           metadata:
             type: object
           spec:
+            description: BigQueryReservationCapacityCommitmentSpec defines the desired state of BigQueryReservationCapacityCommitment
             properties:
               edition:
                 description: Immutable. The edition type. Valid values are STANDARD, ENTERPRISE, ENTERPRISE_PLUS.
@@ -60,9 +64,7 @@ spec:
                 description: Immutable. If true, fail the request if another project in the organization has a capacity commitment.
                 type: string
               location:
-                description: |-
-                  Immutable. The geographic location where the transfer config should reside.
-                  Examples: US, EU, asia-northeast1. The default value is US.
+                description: The location of this resource.
                 type: string
               plan:
                 description: Capacity commitment plan. Valid values are at https://cloud.google.com/bigquery/docs/reference/reservations/rpc/google.cloud.bigquery.reservation.v1#commitmentplan.
@@ -85,23 +87,24 @@ spec:
                   - external
                 properties:
                   external:
-                    description: 'Allowed value: The `name` field of a `Project` resource.'
+                    description: The `projectID` field of a project, when not managed by Config Connector.
                     type: string
                   name:
-                    description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                    description: The `name` field of a `Project` resource.
                     type: string
                   namespace:
-                    description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                    description: The `namespace` field of a `Project` resource.
                     type: string
                 type: object
               renewalPlan:
                 description: The plan this capacity commitment is converted to after commitmentEndTime passes. Once the plan is changed, committed period is extended according to commitment plan. Only applicable some commitment plans.
                 type: string
               resourceID:
-                description: Immutable. Optional. The capacityCommitmentId of the resource. Used for creation and acquisition. When unset, the value of `metadata.name` is used as the default.
+                description: The BigQueryReservationCapacityCommitment name. If not given, the metadata.name will be used.
                 type: string
               slotCount:
                 description: Immutable. Number of slots in this commitment.
+                format: int64
                 type: integer
             required:
             - location
@@ -110,6 +113,7 @@ spec:
             - slotCount
             type: object
           status:
+            description: BigQueryReservationCapacityCommitmentStatus defines the config connector machine state of BigQueryReservationCapacityCommitment
             properties:
               commitmentEndTime:
                 description: The start of the current commitment period. It is applicable only for ACTIVE capacity commitments.
@@ -118,7 +122,7 @@ spec:
                 description: The start of the current commitment period. It is applicable only for ACTIVE capacity commitments.
                 type: string
               conditions:
-                description: Conditions represent the latest available observation of the resource's current state.
+                description: Conditions represent the latest available observations of the BigQueryReservationCapacityCommitment's current state.
                 items:
                   properties:
                     lastTransitionTime:
@@ -143,6 +147,7 @@ spec:
                 type: string
               observedGeneration:
                 description: ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.
+                format: int64
                 type: integer
               state:
                 description: State of the commitment.
@@ -155,9 +160,3 @@ spec:
     storage: true
     subresources:
       status: {}
-status:
-  acceptedNames:
-    kind: ""
-    plural: ""
-  conditions: []
-  storedVersions: []

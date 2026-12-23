@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.bigqueryreservation.cnrm.cloud.google.com;
 /// <summary>BigQueryReservationReservation is the Schema for the BigQueryReservationReservation API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1BigQueryReservationReservationList : IKubernetesObject<V1ListMeta>, IItems<V1beta1BigQueryReservationReservation>
@@ -38,7 +38,7 @@ public partial class V1beta1BigQueryReservationReservationList : IKubernetesObje
 }
 
 /// <summary>Optional. The configuration parameters for the auto scaling feature.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigQueryReservationReservationSpecAutoscale
 {
@@ -48,7 +48,7 @@ public partial class V1beta1BigQueryReservationReservationSpecAutoscale
 }
 
 /// <summary>Optional. This field is only set for reservations using the managed disaster recovery feature. Users can set this to create a failover reservation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigQueryReservationReservationSpecFailover
 {
@@ -68,7 +68,7 @@ public partial class V1beta1BigQueryReservationReservationSpecFailover
 }
 
 /// <summary>The Project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigQueryReservationReservationSpecProjectRef
 {
@@ -89,8 +89,40 @@ public partial class V1beta1BigQueryReservationReservationSpecProjectRef
     public string? Namespace { get; set; }
 }
 
+/// <summary>Optional. The reservation group that this reservation belongs to.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1BigQueryReservationReservationSpecReservationGroupRef
+{
+    /// <summary>A reference to an externally managed BigQueryReservationReservationGroup resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/reservationGroups/{{reservationGroupID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a BigQueryReservationReservationGroup resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a BigQueryReservationReservationGroup resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+/// <summary>Optional. The scheduling policy to use for jobs and queries running under this reservation.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1BigQueryReservationReservationSpecSchedulingPolicy
+{
+    /// <summary>Limit concurrency of jobs for any particular project within the reservation.</summary>
+    [JsonPropertyName("concurrency")]
+    public long? Concurrency { get; set; }
+
+    /// <summary>Limit slot consumption of queries for any particular project within the reservation.</summary>
+    [JsonPropertyName("maxSlots")]
+    public long? MaxSlots { get; set; }
+}
+
 /// <summary>BigQueryReservationReservationSpec defines the desired state of BigQueryReservationReservation</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigQueryReservationReservationSpec
 {
@@ -122,9 +154,17 @@ public partial class V1beta1BigQueryReservationReservationSpec
     [JsonPropertyName("projectRef")]
     public required V1beta1BigQueryReservationReservationSpecProjectRef ProjectRef { get; set; }
 
+    /// <summary>Optional. The reservation group that this reservation belongs to.</summary>
+    [JsonPropertyName("reservationGroupRef")]
+    public V1beta1BigQueryReservationReservationSpecReservationGroupRef? ReservationGroupRef { get; set; }
+
     /// <summary>Immutable. Optional. The BigQuery Reservation ID used for resource creation or acquisition. It must only contain lower case alphanumeric characters or dashes. It must start with a letter and must not end with a dash. Its maximum length is 64 characters. For creation: If specified, this value is used as the Reservation ID. If not provided, a UUID will be generated and assigned as the Reservation ID. For acquisition: This field must be provided to identify the Reservation resource to acquire.</summary>
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
+
+    /// <summary>Optional. The scheduling policy to use for jobs and queries running under this reservation.</summary>
+    [JsonPropertyName("schedulingPolicy")]
+    public V1beta1BigQueryReservationReservationSpecSchedulingPolicy? SchedulingPolicy { get; set; }
 
     /// <summary>
     /// Optional. Baseline slots available to this reservation. A slot is a unit of
@@ -137,7 +177,7 @@ public partial class V1beta1BigQueryReservationReservationSpec
     public long? SlotCapacity { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigQueryReservationReservationStatusConditions
 {
@@ -162,7 +202,7 @@ public partial class V1beta1BigQueryReservationReservationStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigQueryReservationReservationStatusObservedStateAutoscale
 {
@@ -171,7 +211,7 @@ public partial class V1beta1BigQueryReservationReservationStatusObservedStateAut
     public long? CurrentSlots { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigQueryReservationReservationStatusObservedStateFailover
 {
@@ -189,7 +229,7 @@ public partial class V1beta1BigQueryReservationReservationStatusObservedStateFai
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigQueryReservationReservationStatusObservedState
 {
@@ -201,7 +241,7 @@ public partial class V1beta1BigQueryReservationReservationStatusObservedState
 }
 
 /// <summary>BigQueryReservationReservationStatus defines the config connector machine state of BigQueryReservationReservation</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigQueryReservationReservationStatus
 {
@@ -223,7 +263,7 @@ public partial class V1beta1BigQueryReservationReservationStatus
 }
 
 /// <summary>BigQueryReservationReservation is the Schema for the BigQueryReservationReservation API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1BigQueryReservationReservation : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1BigQueryReservationReservationSpec>, IStatus<V1beta1BigQueryReservationReservationStatus?>

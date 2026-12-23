@@ -56,6 +56,21 @@ spec:
           spec:
             description: BigtableTableSpec defines the desired state of BigtableTable
             properties:
+              automatedBackupPolicy:
+                description: If specified, automated backups are enabled for this table. Otherwise, automated backups are disabled.
+                properties:
+                  frequency:
+                    description: How frequently automated backups should occur. The only supported value at this time is 24 hours. An undefined frequency is treated as 24 hours.
+                    type: string
+                  locations:
+                    description: Optional. A list of Cloud Bigtable zones where automated backups are allowed to be created. If empty, automated backups will be created in all zones of the instance. Locations are in the format `projects/{project}/locations/{zone}`. This field can only set for tables in Enterprise Plus instances.
+                    items:
+                      type: string
+                    type: array
+                  retentionPeriod:
+                    description: Required. How long the automated backups should be retained. Values must be at least 3 days and at most 90 days.
+                    type: string
+                type: object
               changeStreamRetention:
                 description: Duration to retain change stream data for the table. Set to 0 to disable. Must be between 1 and 7 days..
                 type: string
@@ -65,6 +80,9 @@ spec:
                   properties:
                     family:
                       description: The name of the column family.
+                      type: string
+                    type:
+                      description: The type of the column family.
                       type: string
                   required:
                   - family

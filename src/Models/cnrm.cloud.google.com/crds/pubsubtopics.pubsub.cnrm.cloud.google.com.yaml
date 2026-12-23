@@ -15,6 +15,7 @@ spec:
     kind: PubSubTopic
     categories:
     - gcp
+    listKind: PubSubTopicList
     plural: pubsubtopics
     shortNames:
     - gcppubsubtopic
@@ -42,24 +43,21 @@ spec:
     name: v1beta1
     schema:
       openAPIV3Schema:
+        description: PubSubTopic is the Schema for the PubSubTopic API
         properties:
           apiVersion:
-            description: 'apiVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#resources'
+            description: 'APIVersion defines the versioned schema of this representation of an object. Servers should convert recognized schemas to the latest internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources'
             type: string
           kind:
-            description: 'kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/api-conventions.md#types-kinds'
+            description: 'Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds'
             type: string
           metadata:
             type: object
           spec:
+            description: PubSubTopicSpec defines the desired state of PubSubTopic
             properties:
               kmsKeyRef:
-                description: |-
-                  The KMSCryptoKey to be used to protect access to messages published
-                  on this topic. Your project's Pub/Sub service account
-                  ('service-{{PROJECT_NUMBER}}@gcp-sa-pubsub.iam.gserviceaccount.com')
-                  must have 'roles/cloudkms.cryptoKeyEncrypterDecrypter' to use this
-                  feature.
+                description: The KMSCryptoKey to be used to protect access to messages published on this topic. Your project's Pub/Sub service account ('service-{{PROJECT_NUMBER}}@gcp-sa-pubsub.iam.gserviceaccount.com') must have 'roles/cloudkms.cryptoKeyEncrypterDecrypter' to use this feature.
                 oneOf:
                 - not:
                     required:
@@ -76,42 +74,29 @@ spec:
                   - external
                 properties:
                   external:
-                    description: 'Allowed value: The `selfLink` field of a `KMSCryptoKey` resource.'
+                    description: A reference to an externally managed KMSCryptoKey resource. Should be in the format "projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}".
                     type: string
                   name:
-                    description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                    description: The name of a KMSCryptoKey resource.
                     type: string
                   namespace:
-                    description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                    description: The namespace of a KMSCryptoKey resource.
                     type: string
                 type: object
               messageRetentionDuration:
-                description: |-
-                  Indicates the minimum duration to retain a message after it is published
-                  to the topic. If this field is set, messages published to the topic in
-                  the last messageRetentionDuration are always available to subscribers.
-                  For instance, it allows any attached subscription to seek to a timestamp
-                  that is up to messageRetentionDuration in the past. If this field is not
-                  set, message retention is controlled by settings on individual subscriptions.
-                  Cannot be more than 31 days or less than 10 minutes.
+                description: Indicates the minimum duration to retain a message after it is published to the topic. If this field is set, messages published to the topic in the last messageRetentionDuration are always available to subscribers. For instance, it allows any attached subscription to seek to a timestamp that is up to messageRetentionDuration in the past. If this field is not set, message retention is controlled by settings on individual subscriptions. Cannot be more than 31 days or less than 10 minutes.
                 type: string
               messageStoragePolicy:
-                description: |-
-                  Policy constraining the set of Google Cloud Platform regions where
-                  messages published to the topic may be stored. If not present, then no
-                  constraints are in effect.
+                description: Policy constraining the set of Google Cloud Platform regions where messages published to the topic may be stored. If not present, then no constraints are in effect.
                 properties:
                   allowedPersistenceRegions:
-                    description: |-
-                      A list of IDs of GCP regions where messages that are published to
-                      the topic may be persisted in storage. Messages published by
-                      publishers running in non-allowed GCP regions (or running outside
-                      of GCP altogether) will be routed for storage in one of the
-                      allowed regions. An empty list means that no regions are allowed,
-                      and is not a valid configuration.
+                    description: A list of IDs of GCP regions where messages that are published to the topic may be persisted in storage. Messages published by publishers running in non-allowed GCP regions (or running outside of GCP altogether) will be routed for storage in one of the allowed regions. An empty list means that no regions are allowed, and is not a valid configuration.
                     items:
                       type: string
                     type: array
+                  enforceInTransit:
+                    description: Optional. If true, `allowed_persistence_regions` is also used to enforce in-transit guarantees for messages. That is, Pub/Sub will fail Publish operations on this topic and subscribe operations on any subscription attached to this topic in any region that is not in `allowed_persistence_regions`.
+                    type: boolean
                 required:
                 - allowedPersistenceRegions
                 type: object
@@ -125,6 +110,7 @@ spec:
                     description: 'The encoding of messages validated against schema. Default value: "ENCODING_UNSPECIFIED" Possible values: ["ENCODING_UNSPECIFIED", "JSON", "BINARY"].'
                     type: string
                   schemaRef:
+                    description: PubSubSchemaRef is a reference to a PubSubSchema.
                     oneOf:
                     - not:
                         required:
@@ -141,13 +127,13 @@ spec:
                       - external
                     properties:
                       external:
-                        description: 'Allowed value: string of the format `projects/{{project}}/schemas/{{value}}`, where {{value}} is the `name` field of a `PubSubSchema` resource.'
+                        description: A reference to an externally managed PubSubSchema resource. Should be in the format "projects/{{projectID}}/schemas/{{schemaID}}".
                         type: string
                       name:
-                        description: 'Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names'
+                        description: The name of a PubSubSchema resource.
                         type: string
                       namespace:
-                        description: 'Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/'
+                        description: The namespace of a PubSubSchema resource.
                         type: string
                     type: object
                 required:
@@ -155,9 +141,10 @@ spec:
                 type: object
             type: object
           status:
+            description: PubSubTopicStatus defines the config connector machine state of PubSubTopic
             properties:
               conditions:
-                description: Conditions represent the latest available observation of the resource's current state.
+                description: Conditions represent the latest available observations of the object's current state.
                 items:
                   properties:
                     lastTransitionTime:
@@ -179,6 +166,7 @@ spec:
                 type: array
               observedGeneration:
                 description: ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.
+                format: int64
                 type: integer
             type: object
         type: object
@@ -186,9 +174,3 @@ spec:
     storage: true
     subresources:
       status: {}
-status:
-  acceptedNames:
-    kind: ""
-    plural: ""
-  conditions: []
-  storedVersions: []

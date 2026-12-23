@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.storage.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>StorageBucket is the Schema for the StorageBucket API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1StorageBucketList : IKubernetesObject<V1ListMeta>, IItems<V1beta1StorageBucket>
@@ -37,16 +38,20 @@ public partial class V1beta1StorageBucketList : IKubernetesObject<V1ListMeta>, I
 }
 
 /// <summary>The bucket&apos;s autoclass configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecAutoclass
 {
     /// <summary>While set to true, autoclass automatically transitions objects in your bucket to appropriate storage classes based on each object&apos;s access pattern.</summary>
     [JsonPropertyName("enabled")]
     public required bool Enabled { get; set; }
+
+    /// <summary>The storage class that objects in the bucket eventually transition to if they are not read for a certain length of time. Supported values include: NEARLINE, ARCHIVE.</summary>
+    [JsonPropertyName("terminalStorageClass")]
+    public string? TerminalStorageClass { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecCors
 {
@@ -68,7 +73,7 @@ public partial class V1beta1StorageBucketSpecCors
 }
 
 /// <summary>The bucket&apos;s custom location configuration, which specifies the individual regions that comprise a dual-region bucket. If the bucket is designated a single or multi-region, the parameters are empty.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecCustomPlacementConfig
 {
@@ -77,34 +82,103 @@ public partial class V1beta1StorageBucketSpecCustomPlacementConfig
     public required IList<string> DataLocations { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>A reference to the KMS Crypto Key that will be used to encrypt objects inserted into this bucket.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecEncryptionKmsKeyRef
 {
-    /// <summary>Allowed value: The `selfLink` field of a `KMSCryptoKey` resource.</summary>
+    /// <summary>A reference to an externally managed KMSCryptoKey resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/keyRings/{{keyring}}/cryptoKeys/{{cryptokey}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The name of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The namespace of a KMSCryptoKey resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
 /// <summary>The bucket&apos;s encryption configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecEncryption
 {
+    /// <summary>A reference to the KMS Crypto Key that will be used to encrypt objects inserted into this bucket.</summary>
     [JsonPropertyName("kmsKeyRef")]
     public required V1beta1StorageBucketSpecEncryptionKmsKeyRef KmsKeyRef { get; set; }
 }
 
+/// <summary>The public network IP address ranges that can access the bucket and its data.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1StorageBucketSpecIpFilterPublicNetworkSource
+{
+    /// <summary>The list of public IPv4, IPv6 cidr ranges that are allowed to access the bucket.</summary>
+    [JsonPropertyName("allowedIpCidrRanges")]
+    public required IList<string> AllowedIpCidrRanges { get; set; }
+}
+
+/// <summary>The VPC network that can access the bucket.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1StorageBucketSpecIpFilterVpcNetworkSourcesNetworkRef
+{
+    /// <summary>A reference to an externally managed ComputeNetwork resource. Should be in the format &quot;projects/{{projectID}}/global/networks/{{networkID}}&quot;.</summary>
+    [JsonPropertyName("external")]
+    public string? External { get; set; }
+
+    /// <summary>The name of a ComputeNetwork resource.</summary>
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    /// <summary>The namespace of a ComputeNetwork resource.</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1StorageBucketSpecIpFilterVpcNetworkSources
+{
+    /// <summary>The list of public or private IPv4 and IPv6 CIDR ranges that can access the bucket.</summary>
+    [JsonPropertyName("allowedIpCidrRanges")]
+    public required IList<string> AllowedIpCidrRanges { get; set; }
+
+    /// <summary>The VPC network that can access the bucket.</summary>
+    [JsonPropertyName("networkRef")]
+    public required V1beta1StorageBucketSpecIpFilterVpcNetworkSourcesNetworkRef NetworkRef { get; set; }
+}
+
+/// <summary>The bucket IP filtering configuration.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1StorageBucketSpecIpFilter
+{
+    /// <summary>Whether to allow all service agents to access the bucket regardless of the IP filter configuration.</summary>
+    [JsonPropertyName("allowAllServiceAgentAccess")]
+    public bool? AllowAllServiceAgentAccess { get; set; }
+
+    /// <summary>Whether to allow cross-org VPCs in the bucket&apos;s IP filter configuration.</summary>
+    [JsonPropertyName("allowCrossOrgVpcs")]
+    public bool? AllowCrossOrgVpcs { get; set; }
+
+    /// <summary>The mode of the IP filter. Valid values are &apos;Enabled&apos; and &apos;Disabled&apos;.</summary>
+    [JsonPropertyName("mode")]
+    public required string Mode { get; set; }
+
+    /// <summary>The public network IP address ranges that can access the bucket and its data.</summary>
+    [JsonPropertyName("publicNetworkSource")]
+    public V1beta1StorageBucketSpecIpFilterPublicNetworkSource? PublicNetworkSource { get; set; }
+
+    /// <summary>The list of VPC networks that can access the bucket.</summary>
+    [JsonPropertyName("vpcNetworkSources")]
+    public IList<V1beta1StorageBucketSpecIpFilterVpcNetworkSources>? VpcNetworkSources { get; set; }
+}
+
 /// <summary>The Lifecycle Rule&apos;s action configuration. A single block of this type is supported.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecLifecycleRuleAction
 {
@@ -118,7 +192,7 @@ public partial class V1beta1StorageBucketSpecLifecycleRuleAction
 }
 
 /// <summary>The Lifecycle Rule&apos;s condition configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecLifecycleRuleCondition
 {
@@ -138,10 +212,7 @@ public partial class V1beta1StorageBucketSpecLifecycleRuleCondition
     [JsonPropertyName("daysSinceCustomTime")]
     public int? DaysSinceCustomTime { get; set; }
 
-    /// <summary>
-    /// Number of days elapsed since the noncurrent timestamp of an object. This
-    /// 										condition is relevant only for versioned objects.
-    /// </summary>
+    /// <summary>Number of days elapsed since the noncurrent timestamp of an object. This condition is relevant only for versioned objects.</summary>
     [JsonPropertyName("daysSinceNoncurrentTime")]
     public int? DaysSinceNoncurrentTime { get; set; }
 
@@ -170,7 +241,7 @@ public partial class V1beta1StorageBucketSpecLifecycleRuleCondition
     public string? WithState { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecLifecycleRule
 {
@@ -184,7 +255,7 @@ public partial class V1beta1StorageBucketSpecLifecycleRule
 }
 
 /// <summary>The bucket&apos;s Access &amp; Storage Logs configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecLogging
 {
@@ -198,7 +269,7 @@ public partial class V1beta1StorageBucketSpecLogging
 }
 
 /// <summary>Configuration of the bucket&apos;s data retention policy for how long objects in the bucket should be retained.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecRetentionPolicy
 {
@@ -212,7 +283,7 @@ public partial class V1beta1StorageBucketSpecRetentionPolicy
 }
 
 /// <summary>The bucket&apos;s soft delete policy, which defines the period of time that soft-deleted objects will be retained, and cannot be permanently deleted. If it is not provided, by default Google Cloud Storage sets this to default soft delete policy.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecSoftDeletePolicy
 {
@@ -222,7 +293,7 @@ public partial class V1beta1StorageBucketSpecSoftDeletePolicy
 }
 
 /// <summary>The bucket&apos;s Versioning configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecVersioning
 {
@@ -232,7 +303,7 @@ public partial class V1beta1StorageBucketSpecVersioning
 }
 
 /// <summary>Configuration if the bucket acts as a website.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpecWebsite
 {
@@ -245,7 +316,8 @@ public partial class V1beta1StorageBucketSpecWebsite
     public string? NotFoundPage { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>StorageBucketSpec defines the desired state of StorageBucket</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketSpec
 {
@@ -253,10 +325,7 @@ public partial class V1beta1StorageBucketSpec
     [JsonPropertyName("autoclass")]
     public V1beta1StorageBucketSpecAutoclass? Autoclass { get; set; }
 
-    /// <summary>
-    /// DEPRECATED. Please use the `uniformBucketLevelAccess` field as this field has been renamed by Google. The `uniformBucketLevelAccess` field will supersede this field.
-    /// Enables Bucket PolicyOnly access to a bucket.
-    /// </summary>
+    /// <summary>DEPRECATED. Please use the `uniformBucketLevelAccess` field as this field has been renamed by Google. The `uniformBucketLevelAccess` field will supersede this field. Enables Bucket PolicyOnly access to a bucket.</summary>
     [JsonPropertyName("bucketPolicyOnly")]
     public bool? BucketPolicyOnly { get; set; }
 
@@ -275,6 +344,10 @@ public partial class V1beta1StorageBucketSpec
     /// <summary>The bucket&apos;s encryption configuration.</summary>
     [JsonPropertyName("encryption")]
     public V1beta1StorageBucketSpecEncryption? Encryption { get; set; }
+
+    /// <summary>The bucket IP filtering configuration.</summary>
+    [JsonPropertyName("ipFilter")]
+    public V1beta1StorageBucketSpecIpFilter? IpFilter { get; set; }
 
     /// <summary>The bucket&apos;s Lifecycle Rules configuration.</summary>
     [JsonPropertyName("lifecycleRule")]
@@ -325,7 +398,7 @@ public partial class V1beta1StorageBucketSpec
     public V1beta1StorageBucketSpecWebsite? Website { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketStatusConditions
 {
@@ -351,7 +424,7 @@ public partial class V1beta1StorageBucketStatusConditions
 }
 
 /// <summary>The bucket&apos;s soft delete policy, which defines the period of time that soft-deleted objects will be retained, and cannot be permanently deleted. If it is not provided, by default Google Cloud Storage sets this to default soft delete policy.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketStatusObservedStateSoftDeletePolicy
 {
@@ -361,32 +434,37 @@ public partial class V1beta1StorageBucketStatusObservedStateSoftDeletePolicy
 
     /// <summary>The duration in seconds that soft-deleted objects in the bucket will be retained and cannot be permanently deleted. Default value is 604800.</summary>
     [JsonPropertyName("retentionDurationSeconds")]
-    public int? RetentionDurationSeconds { get; set; }
+    public long? RetentionDurationSeconds { get; set; }
 }
 
-/// <summary>The observed state of the underlying GCP resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketStatusObservedState
 {
     /// <summary>The bucket&apos;s soft delete policy, which defines the period of time that soft-deleted objects will be retained, and cannot be permanently deleted. If it is not provided, by default Google Cloud Storage sets this to default soft delete policy.</summary>
     [JsonPropertyName("softDeletePolicy")]
     public V1beta1StorageBucketStatusObservedStateSoftDeletePolicy? SoftDeletePolicy { get; set; }
+
+    /// <summary>The Storage Class of the bucket as observed in GCP.</summary>
+    [JsonPropertyName("storageClass")]
+    public string? StorageClass { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>StorageBucketStatus defines the config connector machine state of StorageBucket</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1StorageBucketStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the object&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1beta1StorageBucketStatusConditions>? Conditions { get; set; }
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 
-    /// <summary>The observed state of the underlying GCP resource.</summary>
+    /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
     [JsonPropertyName("observedState")]
     public V1beta1StorageBucketStatusObservedState? ObservedState { get; set; }
 
@@ -399,7 +477,8 @@ public partial class V1beta1StorageBucketStatus
     public string? Url { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>StorageBucket is the Schema for the StorageBucket API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1StorageBucket : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1StorageBucketSpec?>, IStatus<V1beta1StorageBucketStatus?>
@@ -420,9 +499,11 @@ public partial class V1beta1StorageBucket : IKubernetesObject<V1ObjectMeta>, ISp
     [JsonPropertyName("metadata")]
     public V1ObjectMeta Metadata { get; set; }
 
+    /// <summary>StorageBucketSpec defines the desired state of StorageBucket</summary>
     [JsonPropertyName("spec")]
     public V1beta1StorageBucketSpec? Spec { get; set; }
 
+    /// <summary>StorageBucketStatus defines the config connector machine state of StorageBucket</summary>
     [JsonPropertyName("status")]
     public V1beta1StorageBucketStatus? Status { get; set; }
 }

@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: botchanneldirectlines.botservice.azure.upbound.io
 spec:
   group: botservice.azure.upbound.io
@@ -237,7 +237,7 @@ spec:
                           description: Is the endpoint parameters enabled for this site?
                           type: boolean
                         enhancedAuthenticationEnabled:
-                          description: Enables additional security measures for this site, see Enhanced Directline Authentication Features. Disabled by default.
+                          description: Enables additional security measures for this site, see Direct Line enhanced authentication. Disabled by default.
                           type: boolean
                         name:
                           description: The name of the site
@@ -290,7 +290,7 @@ spec:
                           description: Is the endpoint parameters enabled for this site?
                           type: boolean
                         enhancedAuthenticationEnabled:
-                          description: Enables additional security measures for this site, see Enhanced Directline Authentication Features. Disabled by default.
+                          description: Enables additional security measures for this site, see Direct Line enhanced authentication. Disabled by default.
                           type: boolean
                         name:
                           description: The name of the site
@@ -435,7 +435,7 @@ spec:
                           description: Is the endpoint parameters enabled for this site?
                           type: boolean
                         enhancedAuthenticationEnabled:
-                          description: Enables additional security measures for this site, see Enhanced Directline Authentication Features. Disabled by default.
+                          description: Enables additional security measures for this site, see Direct Line enhanced authentication. Disabled by default.
                           type: boolean
                         id:
                           description: Id for the site

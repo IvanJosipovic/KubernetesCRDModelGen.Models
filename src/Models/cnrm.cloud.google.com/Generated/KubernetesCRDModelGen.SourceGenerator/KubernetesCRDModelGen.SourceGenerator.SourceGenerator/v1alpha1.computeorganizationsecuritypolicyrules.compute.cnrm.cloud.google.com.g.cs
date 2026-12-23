@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.compute.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ComputeOrganizationSecurityPolicyRule is the Schema for the compute API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1ComputeOrganizationSecurityPolicyRule>
@@ -36,17 +37,11 @@ public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleList : IKubern
     public required IList<V1alpha1ComputeOrganizationSecurityPolicyRule> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleSpecMatchConfigLayer4Config
 {
-    /// <summary>
-    /// The IP protocol to which this rule applies. The protocol
-    /// type is required when creating a firewall rule.
-    /// This value can either be one of the following well
-    /// known protocol strings (tcp, udp, icmp, esp, ah, ipip, sctp),
-    /// or the IP protocol number.
-    /// </summary>
+    /// <summary>The IP protocol to which this rule applies. The protocol type is required when creating a firewall rule. This value can either be one of the following well known protocol strings (tcp, udp, icmp, esp, ah, ipip, sctp), or the IP protocol number.</summary>
     [JsonPropertyName("ipProtocol")]
     public required string IpProtocol { get; set; }
 
@@ -64,14 +59,11 @@ public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleSpecMatchConfi
 }
 
 /// <summary>The configuration options for matching the rule.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleSpecMatchConfig
 {
-    /// <summary>
-    /// Destination IP address range in CIDR format. Required for
-    /// EGRESS rules.
-    /// </summary>
+    /// <summary>Destination IP address range in CIDR format. Required for EGRESS rules.</summary>
     [JsonPropertyName("destIpRanges")]
     public IList<string>? DestIpRanges { get; set; }
 
@@ -79,16 +71,13 @@ public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleSpecMatchConfi
     [JsonPropertyName("layer4Config")]
     public required IList<V1alpha1ComputeOrganizationSecurityPolicyRuleSpecMatchConfigLayer4Config> Layer4Config { get; set; }
 
-    /// <summary>
-    /// Source IP address range in CIDR format. Required for
-    /// INGRESS rules.
-    /// </summary>
+    /// <summary>Source IP address range in CIDR format. Required for INGRESS rules.</summary>
     [JsonPropertyName("srcIpRanges")]
     public IList<string>? SrcIpRanges { get; set; }
 }
 
 /// <summary>A match condition that incoming traffic is evaluated against. If it evaluates to true, the corresponding &apos;action&apos; is enforced.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleSpecMatch
 {
@@ -100,22 +89,16 @@ public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleSpecMatch
     [JsonPropertyName("description")]
     public string? Description { get; set; }
 
-    /// <summary>
-    /// Preconfigured versioned expression. For organization security policy rules,
-    /// the only supported type is &quot;FIREWALL&quot;. Default value: &quot;FIREWALL&quot; Possible values: [&quot;FIREWALL&quot;].
-    /// </summary>
+    /// <summary>Preconfigured versioned expression. For organization security policy rules, the only supported type is &quot;FIREWALL&quot;. Default value: &quot;FIREWALL&quot; Possible values: [&quot;FIREWALL&quot;].</summary>
     [JsonPropertyName("versionedExpr")]
     public string? VersionedExpr { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleSpec
 {
-    /// <summary>
-    /// The Action to perform when the client connection triggers the rule. Can currently be either
-    /// &quot;allow&quot;, &quot;deny&quot; or &quot;goto_next&quot;.
-    /// </summary>
+    /// <summary>The Action to perform when the client connection triggers the rule. Can currently be either &quot;allow&quot;, &quot;deny&quot; or &quot;goto_next&quot;.</summary>
     [JsonPropertyName("action")]
     public required string Action { get; set; }
 
@@ -127,11 +110,7 @@ public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleSpec
     [JsonPropertyName("direction")]
     public string? Direction { get; set; }
 
-    /// <summary>
-    /// Denotes whether to enable logging for a particular rule.
-    /// If logging is enabled, logs will be exported to the
-    /// configured export destination in Stackdriver.
-    /// </summary>
+    /// <summary>Denotes whether to enable logging for a particular rule. If logging is enabled, logs will be exported to the configured export destination in Stackdriver.</summary>
     [JsonPropertyName("enableLogging")]
     public bool? EnableLogging { get; set; }
 
@@ -151,24 +130,16 @@ public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleSpec
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
 
-    /// <summary>
-    /// A list of network resource URLs to which this rule applies.
-    /// This field allows you to control which network&apos;s VMs get
-    /// this rule. If this field is left blank, all VMs
-    /// within the organization will receive the rule.
-    /// </summary>
+    /// <summary>A list of network resource URLs to which this rule applies. This field allows you to control which network&apos;s VMs get this rule. If this field is left blank, all VMs within the organization will receive the rule.</summary>
     [JsonPropertyName("targetResources")]
     public IList<string>? TargetResources { get; set; }
 
-    /// <summary>
-    /// A list of service accounts indicating the sets of
-    /// instances that are applied with this rule.
-    /// </summary>
+    /// <summary>A list of service accounts indicating the sets of instances that are applied with this rule.</summary>
     [JsonPropertyName("targetServiceAccounts")]
     public IList<string>? TargetServiceAccounts { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleStatusConditions
 {
@@ -193,7 +164,7 @@ public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleStatusConditio
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleStatus
 {
@@ -203,10 +174,11 @@ public partial class V1alpha1ComputeOrganizationSecurityPolicyRuleStatus
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ComputeOrganizationSecurityPolicyRule is the Schema for the compute API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ComputeOrganizationSecurityPolicyRule : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1ComputeOrganizationSecurityPolicyRuleSpec>, IStatus<V1alpha1ComputeOrganizationSecurityPolicyRuleStatus?>

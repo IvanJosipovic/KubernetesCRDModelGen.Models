@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.cloudbuild.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>CloudBuildTrigger is the Schema for the CloudBuildTrigger API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1CloudBuildTriggerList : IKubernetesObject<V1ListMeta>, IItems<V1beta1CloudBuildTrigger>
@@ -36,19 +37,12 @@ public partial class V1beta1CloudBuildTriggerList : IKubernetesObject<V1ListMeta
     public required IList<V1beta1CloudBuildTrigger> Items { get; set; }
 }
 
-/// <summary>
-/// Configuration for manual approval to start a build invocation of this BuildTrigger.
-/// Builds created by this trigger will require approval before they execute.
-/// Any user with a Cloud Build Approver role for the project can approve a build.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Configuration for manual approval to start a build invocation of this BuildTrigger. Builds created by this trigger will require approval before they execute. Any user with a Cloud Build Approver role for the project can approve a build.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecApprovalConfig
 {
-    /// <summary>
-    /// Whether or not approval is needed. If this is set on a build, it will become pending when run,
-    /// and will need to be explicitly approved to start.
-    /// </summary>
+    /// <summary>Whether or not approval is needed. If this is set on a build, it will become pending when run, and will need to be explicitly approved to start.</summary>
     [JsonPropertyName("approvalRequired")]
     public bool? ApprovalRequired { get; set; }
 }
@@ -59,7 +53,7 @@ public partial class V1beta1CloudBuildTriggerSpecApprovalConfig
 /// The full resource name of the bitbucket server config. Format:
 /// projects/{project}/locations/{location}/bitbucketServerConfigs/{id}.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBitbucketServerTriggerConfigBitbucketServerConfigResourceRef
 {
@@ -77,16 +71,13 @@ public partial class V1beta1CloudBuildTriggerSpecBitbucketServerTriggerConfigBit
 }
 
 /// <summary>Filter to match changes in pull requests.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBitbucketServerTriggerConfigPullRequest
 {
-    /// <summary>
-    /// Regex of branches to match.
-    /// The syntax of the regular expressions accepted is the syntax accepted by RE2 and described at https://github.com/google/re2/wiki/Syntax.
-    /// </summary>
+    /// <summary>Regex of branches to match. The syntax of the regular expressions accepted is the syntax accepted by RE2 and described at https://github.com/google/re2/wiki/Syntax.</summary>
     [JsonPropertyName("branch")]
-    public required string Branch { get; set; }
+    public string? Branch { get; set; }
 
     /// <summary>Configure builds to run whether a repository owner or collaborator need to comment /gcbrun. Possible values: [&quot;COMMENTS_DISABLED&quot;, &quot;COMMENTS_ENABLED&quot;, &quot;COMMENTS_ENABLED_FOR_EXTERNAL_CONTRIBUTORS_ONLY&quot;].</summary>
     [JsonPropertyName("commentControl")]
@@ -98,7 +89,7 @@ public partial class V1beta1CloudBuildTriggerSpecBitbucketServerTriggerConfigPul
 }
 
 /// <summary>Filter to match changes in refs like branches, tags.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBitbucketServerTriggerConfigPush
 {
@@ -116,7 +107,7 @@ public partial class V1beta1CloudBuildTriggerSpecBitbucketServerTriggerConfigPus
 }
 
 /// <summary>BitbucketServerTriggerConfig describes the configuration of a trigger that creates a build whenever a Bitbucket Server event is received.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBitbucketServerTriggerConfig
 {
@@ -127,11 +118,11 @@ public partial class V1beta1CloudBuildTriggerSpecBitbucketServerTriggerConfig
     /// projects/{project}/locations/{location}/bitbucketServerConfigs/{id}.
     /// </summary>
     [JsonPropertyName("bitbucketServerConfigResourceRef")]
-    public required V1beta1CloudBuildTriggerSpecBitbucketServerTriggerConfigBitbucketServerConfigResourceRef BitbucketServerConfigResourceRef { get; set; }
+    public V1beta1CloudBuildTriggerSpecBitbucketServerTriggerConfigBitbucketServerConfigResourceRef? BitbucketServerConfigResourceRef { get; set; }
 
     /// <summary>Key of the project that the repo is in. For example: The key for https://mybitbucket.server/projects/TEST/repos/test-repo is &quot;TEST&quot;.</summary>
     [JsonPropertyName("projectKey")]
-    public required string ProjectKey { get; set; }
+    public string? ProjectKey { get; set; }
 
     /// <summary>Filter to match changes in pull requests.</summary>
     [JsonPropertyName("pullRequest")]
@@ -141,15 +132,13 @@ public partial class V1beta1CloudBuildTriggerSpecBitbucketServerTriggerConfig
     [JsonPropertyName("push")]
     public V1beta1CloudBuildTriggerSpecBitbucketServerTriggerConfigPush? Push { get; set; }
 
-    /// <summary>
-    /// Slug of the repository. A repository slug is a URL-friendly version of a repository name, automatically generated by Bitbucket for use in the URL.
-    /// For example, if the repository name is &apos;test repo&apos;, in the URL it would become &apos;test-repo&apos; as in https://mybitbucket.server/projects/TEST/repos/test-repo.
-    /// </summary>
+    /// <summary>Slug of the repository. A repository slug is a URL-friendly version of a repository name, automatically generated by Bitbucket for use in the URL. For example, if the repository name is &apos;test repo&apos;, in the URL it would become &apos;test-repo&apos; as in https://mybitbucket.server/projects/TEST/repos/test-repo.</summary>
     [JsonPropertyName("repoSlug")]
-    public required string RepoSlug { get; set; }
+    public string? RepoSlug { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Output only. Stores timing information for pushing all artifact objects.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildArtifactsObjectsTiming
 {
@@ -182,7 +171,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuildArtifactsObjectsTiming
 /// 
 /// If any objects fail to be pushed, the build is marked FAILURE.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildArtifactsObjects
 {
@@ -205,7 +194,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuildArtifactsObjects
 }
 
 /// <summary>Artifacts produced by the build that should be uploaded upon successful completion of all build steps.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildArtifacts
 {
@@ -235,7 +224,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuildArtifacts
     public V1beta1CloudBuildTriggerSpecBuildArtifactsObjects? Objects { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildAvailableSecretsSecretManagerVersionRef
 {
@@ -252,37 +241,31 @@ public partial class V1beta1CloudBuildTriggerSpecBuildAvailableSecretsSecretMana
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Pairs a secret environment variable with a SecretVersion in Secret Manager.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildAvailableSecretsSecretManager
 {
-    /// <summary>
-    /// Environment variable name to associate with the secret. Secret environment
-    /// variables must be unique across all of a build&apos;s secrets, and must be used
-    /// by at least one build step.
-    /// </summary>
+    /// <summary>Environment variable name to associate with the secret. Secret environment variables must be unique across all of a build&apos;s secrets, and must be used by at least one build step.</summary>
     [JsonPropertyName("env")]
-    public required string Env { get; set; }
+    public string? Env { get; set; }
 
     [JsonPropertyName("versionRef")]
-    public required V1beta1CloudBuildTriggerSpecBuildAvailableSecretsSecretManagerVersionRef VersionRef { get; set; }
+    public V1beta1CloudBuildTriggerSpecBuildAvailableSecretsSecretManagerVersionRef? VersionRef { get; set; }
 }
 
 /// <summary>Secrets and secret environment variables.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildAvailableSecrets
 {
     /// <summary>Pairs a secret environment variable with a SecretVersion in Secret Manager.</summary>
     [JsonPropertyName("secretManager")]
-    public required IList<V1beta1CloudBuildTriggerSpecBuildAvailableSecretsSecretManager> SecretManager { get; set; }
+    public IList<V1beta1CloudBuildTriggerSpecBuildAvailableSecretsSecretManager>? SecretManager { get; set; }
 }
 
-/// <summary>
-/// Google Cloud Storage bucket where logs should be written. Logs file
-/// names will be of the format ${logsBucket}/log-${build_id}.txt.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Google Cloud Storage bucket where logs should be written. Logs file names will be of the format ${logsBucket}/log-${build_id}.txt.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildLogsBucketRef
 {
@@ -299,7 +282,17 @@ public partial class V1beta1CloudBuildTriggerSpecBuildLogsBucketRef
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>
+/// Global list of volumes to mount for ALL build steps
+/// 
+/// Each volume is created as an empty volume prior to starting the build process.
+/// Upon completion of the build, volumes and their contents are discarded. Global
+/// volume names and paths cannot conflict with the volumes defined a build step.
+/// 
+/// Using a global volume in a build with only one step is not valid as it is indicative
+/// of a build request with an incorrect configuration.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildOptionsVolumes
 {
@@ -323,17 +316,11 @@ public partial class V1beta1CloudBuildTriggerSpecBuildOptionsVolumes
 }
 
 /// <summary>Special options for this build.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildOptions
 {
-    /// <summary>
-    /// Requested disk size for the VM that runs the build. Note that this is NOT &quot;disk free&quot;;
-    /// some of the space will be used by the operating system and build utilities.
-    /// Also note that this is the minimum disk size that will be allocated for the build --
-    /// the build may run with a larger disk than requested. At present, the maximum disk size
-    /// is 1000GB; builds that request more than the maximum are rejected with an error.
-    /// </summary>
+    /// <summary>Requested disk size for the VM that runs the build. Note that this is NOT &quot;disk free&quot;; some of the space will be used by the operating system and build utilities. Also note that this is the minimum disk size that will be allocated for the build -- the build may run with a larger disk than requested. At present, the maximum disk size is 1000GB; builds that request more than the maximum are rejected with an error.</summary>
     [JsonPropertyName("diskSizeGb")]
     public int? DiskSizeGb { get; set; }
 
@@ -371,11 +358,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuildOptions
     [JsonPropertyName("requestedVerifyOption")]
     public string? RequestedVerifyOption { get; set; }
 
-    /// <summary>
-    /// A list of global environment variables, which are encrypted using a Cloud Key Management
-    /// Service crypto key. These values must be specified in the build&apos;s Secret. These variables
-    /// will be available to all build steps in this build.
-    /// </summary>
+    /// <summary>A list of global environment variables, which are encrypted using a Cloud Key Management Service crypto key. These values must be specified in the build&apos;s Secret. These variables will be available to all build steps in this build.</summary>
     [JsonPropertyName("secretEnv")]
     public IList<string>? SecretEnv { get; set; }
 
@@ -415,7 +398,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuildOptions
 }
 
 /// <summary>KMS crypto key to use to decrypt these envs.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildSecretKmsKeyRef
 {
@@ -432,29 +415,22 @@ public partial class V1beta1CloudBuildTriggerSpecBuildSecretKmsKeyRef
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Secrets to decrypt using Cloud Key Management Service.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildSecret
 {
     /// <summary>KMS crypto key to use to decrypt these envs.</summary>
     [JsonPropertyName("kmsKeyRef")]
-    public required V1beta1CloudBuildTriggerSpecBuildSecretKmsKeyRef KmsKeyRef { get; set; }
+    public V1beta1CloudBuildTriggerSpecBuildSecretKmsKeyRef? KmsKeyRef { get; set; }
 
-    /// <summary>
-    /// Map of environment variable name to its encrypted value.
-    /// Secret environment variables must be unique across all of a build&apos;s secrets,
-    /// and must be used by at least one build step. Values can be at most 64 KB in size.
-    /// There can be at most 100 secret values across all of a build&apos;s secrets.
-    /// </summary>
+    /// <summary>Map of environment variable name to its encrypted value. Secret environment variables must be unique across all of a build&apos;s secrets, and must be used by at least one build step. Values can be at most 64 KB in size. There can be at most 100 secret values across all of a build&apos;s secrets.</summary>
     [JsonPropertyName("secretEnv")]
     public IDictionary<string, string>? SecretEnv { get; set; }
 }
 
-/// <summary>
-/// The desired Cloud Source Repository. If omitted, &quot;default&quot; is
-/// assumed.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>The desired Cloud Source Repository. If omitted, &quot;default&quot; is assumed.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildSourceRepoSourceRepoRef
 {
@@ -472,15 +448,11 @@ public partial class V1beta1CloudBuildTriggerSpecBuildSourceRepoSourceRepoRef
 }
 
 /// <summary>Location of the source in a Google Cloud Source Repository.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildSourceRepoSource
 {
-    /// <summary>
-    /// Regex matching branches to build. Exactly one a of branch name, tag, or commit SHA must be provided.
-    /// The syntax of the regular expressions accepted is the syntax accepted by RE2 and
-    /// described at https://github.com/google/re2/wiki/Syntax.
-    /// </summary>
+    /// <summary>Regex matching branches to build. Exactly one a of branch name, tag, or commit SHA must be provided. The syntax of the regular expressions accepted is the syntax accepted by RE2 and described at https://github.com/google/re2/wiki/Syntax.</summary>
     [JsonPropertyName("branchName")]
     public string? BranchName { get; set; }
 
@@ -488,11 +460,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuildSourceRepoSource
     [JsonPropertyName("commitSha")]
     public string? CommitSha { get; set; }
 
-    /// <summary>
-    /// Directory, relative to the source root, in which to run the build.
-    /// This must be a relative path. If a step&apos;s dir is specified and is an absolute path,
-    /// this value is ignored for that step&apos;s execution.
-    /// </summary>
+    /// <summary>Directory, relative to the source root, in which to run the build. This must be a relative path. If a step&apos;s dir is specified and is an absolute path, this value is ignored for that step&apos;s execution.</summary>
     [JsonPropertyName("dir")]
     public string? Dir { get; set; }
 
@@ -500,35 +468,25 @@ public partial class V1beta1CloudBuildTriggerSpecBuildSourceRepoSource
     [JsonPropertyName("invertRegex")]
     public bool? InvertRegex { get; set; }
 
-    /// <summary>
-    /// ID of the project that owns the Cloud Source Repository.
-    /// If omitted, the project ID requesting the build is assumed.
-    /// </summary>
+    /// <summary>ID of the project that owns the Cloud Source Repository. If omitted, the project ID requesting the build is assumed.</summary>
     [JsonPropertyName("projectId")]
     public string? ProjectId { get; set; }
 
-    /// <summary>
-    /// The desired Cloud Source Repository. If omitted, &quot;default&quot; is
-    /// assumed.
-    /// </summary>
+    /// <summary>The desired Cloud Source Repository. If omitted, &quot;default&quot; is assumed.</summary>
     [JsonPropertyName("repoRef")]
-    public required V1beta1CloudBuildTriggerSpecBuildSourceRepoSourceRepoRef RepoRef { get; set; }
+    public V1beta1CloudBuildTriggerSpecBuildSourceRepoSourceRepoRef? RepoRef { get; set; }
 
     /// <summary>Substitutions to use in a triggered build. Should only be used with triggers.run.</summary>
     [JsonPropertyName("substitutions")]
     public IDictionary<string, string>? Substitutions { get; set; }
 
-    /// <summary>
-    /// Regex matching tags to build. Exactly one a of branch name, tag, or commit SHA must be provided.
-    /// The syntax of the regular expressions accepted is the syntax accepted by RE2 and
-    /// described at https://github.com/google/re2/wiki/Syntax.
-    /// </summary>
+    /// <summary>Regex matching tags to build. Exactly one a of branch name, tag, or commit SHA must be provided. The syntax of the regular expressions accepted is the syntax accepted by RE2 and described at https://github.com/google/re2/wiki/Syntax.</summary>
     [JsonPropertyName("tagName")]
     public string? TagName { get; set; }
 }
 
 /// <summary>Google Cloud Storage bucket containing the source.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildSourceStorageSourceBucketRef
 {
@@ -546,27 +504,21 @@ public partial class V1beta1CloudBuildTriggerSpecBuildSourceStorageSourceBucketR
 }
 
 /// <summary>Location of the source in an archive file in Google Cloud Storage.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildSourceStorageSource
 {
     /// <summary>Google Cloud Storage bucket containing the source.</summary>
     [JsonPropertyName("bucketRef")]
-    public required V1beta1CloudBuildTriggerSpecBuildSourceStorageSourceBucketRef BucketRef { get; set; }
+    public V1beta1CloudBuildTriggerSpecBuildSourceStorageSourceBucketRef? BucketRef { get; set; }
 
-    /// <summary>
-    /// Google Cloud Storage generation for the object.
-    /// If the generation is omitted, the latest generation will be used.
-    /// </summary>
+    /// <summary>Google Cloud Storage generation for the object. If the generation is omitted, the latest generation will be used.</summary>
     [JsonPropertyName("generation")]
     public string? Generation { get; set; }
 
-    /// <summary>
-    /// Google Cloud Storage object containing the source.
-    /// This object must be a gzipped archive file (.tar.gz) containing source to build.
-    /// </summary>
+    /// <summary>Google Cloud Storage object containing the source. This object must be a gzipped archive file (.tar.gz) containing source to build.</summary>
     [JsonPropertyName("object")]
-    public required string Object { get; set; }
+    public string? Object { get; set; }
 }
 
 /// <summary>
@@ -574,7 +526,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuildSourceStorageSource
 /// 
 /// One of &apos;storageSource&apos; or &apos;repoSource&apos; must be provided.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildSource
 {
@@ -587,7 +539,17 @@ public partial class V1beta1CloudBuildTriggerSpecBuildSource
     public V1beta1CloudBuildTriggerSpecBuildSourceStorageSource? StorageSource { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>
+/// List of volumes to mount into the build step.
+/// 
+/// Each volume is created as an empty volume prior to execution of the
+/// build step. Upon completion of the build, volumes and their contents
+/// are discarded.
+/// 
+/// Using a named volume in only one step is not valid as it is
+/// indicative of a build request with an incorrect configuration.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildStepVolumes
 {
@@ -598,7 +560,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuildStepVolumes
     /// Docker volumes. Each named volume must be used by at least two build steps.
     /// </summary>
     [JsonPropertyName("name")]
-    public required string Name { get; set; }
+    public string? Name { get; set; }
 
     /// <summary>
     /// Path at which to mount the volume.
@@ -607,10 +569,11 @@ public partial class V1beta1CloudBuildTriggerSpecBuildStepVolumes
     /// the same build step or with certain reserved volume paths.
     /// </summary>
     [JsonPropertyName("path")]
-    public required string Path { get; set; }
+    public string? Path { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>The operations to be performed on the workspace.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuildStep
 {
@@ -661,11 +624,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuildStep
     [JsonPropertyName("dir")]
     public string? Dir { get; set; }
 
-    /// <summary>
-    /// Entrypoint to be used instead of the build step image&apos;s
-    /// default entrypoint.
-    /// If unset, the image&apos;s default entrypoint is used.
-    /// </summary>
+    /// <summary>Entrypoint to be used instead of the build step image&apos;s default entrypoint. If unset, the image&apos;s default entrypoint is used.</summary>
     [JsonPropertyName("entrypoint")]
     public string? Entrypoint { get; set; }
 
@@ -679,10 +638,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuildStep
     [JsonPropertyName("env")]
     public IList<string>? Env { get; set; }
 
-    /// <summary>
-    /// Unique identifier for this build step, used in &apos;wait_for&apos; to
-    /// reference this build step as a dependency.
-    /// </summary>
+    /// <summary>Unique identifier for this build step, used in &apos;wait_for&apos; to reference this build step as a dependency.</summary>
     [JsonPropertyName("id")]
     public string? Id { get; set; }
 
@@ -705,37 +661,21 @@ public partial class V1beta1CloudBuildTriggerSpecBuildStep
     /// later build step.
     /// </summary>
     [JsonPropertyName("name")]
-    public required string Name { get; set; }
+    public string? Name { get; set; }
 
-    /// <summary>
-    /// A shell script to be executed in the step.
-    /// When script is provided, the user cannot specify the entrypoint or args.
-    /// </summary>
+    /// <summary>A shell script to be executed in the step. When script is provided, the user cannot specify the entrypoint or args.</summary>
     [JsonPropertyName("script")]
     public string? Script { get; set; }
 
-    /// <summary>
-    /// A list of environment variables which are encrypted using
-    /// a Cloud Key
-    /// Management Service crypto key. These values must be specified in
-    /// the build&apos;s &apos;Secret&apos;.
-    /// </summary>
+    /// <summary>A list of environment variables which are encrypted using a Cloud Key Management Service crypto key. These values must be specified in the build&apos;s &apos;Secret&apos;.</summary>
     [JsonPropertyName("secretEnv")]
     public IList<string>? SecretEnv { get; set; }
 
-    /// <summary>
-    /// Time limit for executing this build step. If not defined,
-    /// the step has no
-    /// time limit and will be allowed to continue to run until either it
-    /// completes or the build itself times out.
-    /// </summary>
+    /// <summary>Time limit for executing this build step. If not defined, the step has no time limit and will be allowed to continue to run until either it completes or the build itself times out.</summary>
     [JsonPropertyName("timeout")]
     public string? Timeout { get; set; }
 
-    /// <summary>
-    /// Output only. Stores timing information for executing this
-    /// build step.
-    /// </summary>
+    /// <summary>Output only. Stores timing information for executing this build step.</summary>
     [JsonPropertyName("timing")]
     public string? Timing { get; set; }
 
@@ -765,7 +705,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuildStep
 }
 
 /// <summary>Contents of the build template. Either a filename or build template must be provided.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecBuild
 {
@@ -777,19 +717,11 @@ public partial class V1beta1CloudBuildTriggerSpecBuild
     [JsonPropertyName("availableSecrets")]
     public V1beta1CloudBuildTriggerSpecBuildAvailableSecrets? AvailableSecrets { get; set; }
 
-    /// <summary>
-    /// A list of images to be pushed upon the successful completion of all build steps.
-    /// The images are pushed using the builder service account&apos;s credentials.
-    /// The digests of the pushed images will be stored in the Build resource&apos;s results field.
-    /// If any of the images fail to be pushed, the build status is marked FAILURE.
-    /// </summary>
+    /// <summary>A list of images to be pushed upon the successful completion of all build steps. The images are pushed using the builder service account&apos;s credentials. The digests of the pushed images will be stored in the Build resource&apos;s results field. If any of the images fail to be pushed, the build status is marked FAILURE.</summary>
     [JsonPropertyName("images")]
     public IList<string>? Images { get; set; }
 
-    /// <summary>
-    /// Google Cloud Storage bucket where logs should be written. Logs file
-    /// names will be of the format ${logsBucket}/log-${build_id}.txt.
-    /// </summary>
+    /// <summary>Google Cloud Storage bucket where logs should be written. Logs file names will be of the format ${logsBucket}/log-${build_id}.txt.</summary>
     [JsonPropertyName("logsBucketRef")]
     public V1beta1CloudBuildTriggerSpecBuildLogsBucketRef? LogsBucketRef { get; set; }
 
@@ -797,12 +729,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuild
     [JsonPropertyName("options")]
     public V1beta1CloudBuildTriggerSpecBuildOptions? Options { get; set; }
 
-    /// <summary>
-    /// TTL in queue for this build. If provided and the build is enqueued longer than this value,
-    /// the build will expire and the build status will be EXPIRED.
-    /// The TTL starts ticking from createTime.
-    /// A duration in seconds with up to nine fractional digits, terminated by &apos;s&apos;. Example: &quot;3.5s&quot;.
-    /// </summary>
+    /// <summary>TTL in queue for this build. If provided and the build is enqueued longer than this value, the build will expire and the build status will be EXPIRED. The TTL starts ticking from createTime. A duration in seconds with up to nine fractional digits, terminated by &apos;s&apos;. Example: &quot;3.5s&quot;.</summary>
     [JsonPropertyName("queueTtl")]
     public string? QueueTtl { get; set; }
 
@@ -820,7 +747,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuild
 
     /// <summary>The operations to be performed on the workspace.</summary>
     [JsonPropertyName("step")]
-    public required IList<V1beta1CloudBuildTriggerSpecBuildStep> Step { get; set; }
+    public IList<V1beta1CloudBuildTriggerSpecBuildStep>? Step { get; set; }
 
     /// <summary>Substitutions data for Build resource.</summary>
     [JsonPropertyName("substitutions")]
@@ -830,13 +757,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuild
     [JsonPropertyName("tags")]
     public IList<string>? Tags { get; set; }
 
-    /// <summary>
-    /// Amount of time that this build should be allowed to run, to second granularity.
-    /// If this amount of time elapses, work on the build will cease and the build status will be TIMEOUT.
-    /// This timeout must be equal to or greater than the sum of the timeouts for build steps within the build.
-    /// The expected format is the number of seconds followed by s.
-    /// Default time is ten minutes (600s).
-    /// </summary>
+    /// <summary>Amount of time that this build should be allowed to run, to second granularity. If this amount of time elapses, work on the build will cease and the build status will be TIMEOUT. This timeout must be equal to or greater than the sum of the timeouts for build steps within the build. The expected format is the number of seconds followed by s. Default time is ten minutes (600s).</summary>
     [JsonPropertyName("timeout")]
     public string? Timeout { get; set; }
 }
@@ -847,7 +768,7 @@ public partial class V1beta1CloudBuildTriggerSpecBuild
 /// The full resource name of the bitbucket server config. Format:
 /// projects/{project}/locations/{location}/bitbucketServerConfigs/{id}.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecGitFileSourceBitbucketServerConfigRef
 {
@@ -870,7 +791,7 @@ public partial class V1beta1CloudBuildTriggerSpecGitFileSourceBitbucketServerCon
 /// The full resource name of the github enterprise config. Format:
 /// projects/{project}/locations/{location}/githubEnterpriseConfigs/{id}.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecGitFileSourceGithubEnterpriseConfigRef
 {
@@ -893,7 +814,7 @@ public partial class V1beta1CloudBuildTriggerSpecGitFileSourceGithubEnterpriseCo
 /// The fully qualified resource name of the Repo API repository. The fully qualified resource name of the Repo API repository.
 /// If unspecified, the repo from which the trigger invocation originated is assumed to be the repo from which to read the specified path.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecGitFileSourceRepositoryRef
 {
@@ -911,7 +832,7 @@ public partial class V1beta1CloudBuildTriggerSpecGitFileSourceRepositoryRef
 }
 
 /// <summary>The file source describing the local or remote Build template.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecGitFileSource
 {
@@ -935,14 +856,11 @@ public partial class V1beta1CloudBuildTriggerSpecGitFileSource
 
     /// <summary>The path of the file, with the repo root as the root of the path.</summary>
     [JsonPropertyName("path")]
-    public required string Path { get; set; }
+    public string? Path { get; set; }
 
-    /// <summary>
-    /// The type of the repo, since it may not be explicit from the repo field (e.g from a URL).
-    /// Values can be UNKNOWN, CLOUD_SOURCE_REPOSITORIES, GITHUB, BITBUCKET_SERVER Possible values: [&quot;UNKNOWN&quot;, &quot;CLOUD_SOURCE_REPOSITORIES&quot;, &quot;GITHUB&quot;, &quot;BITBUCKET_SERVER&quot;].
-    /// </summary>
+    /// <summary>The type of the repo, since it may not be explicit from the repo field (e.g from a URL). Values can be UNKNOWN, CLOUD_SOURCE_REPOSITORIES, GITHUB, BITBUCKET_SERVER Possible values: [&quot;UNKNOWN&quot;, &quot;CLOUD_SOURCE_REPOSITORIES&quot;, &quot;GITHUB&quot;, &quot;BITBUCKET_SERVER&quot;].</summary>
     [JsonPropertyName("repoType")]
-    public required string RepoType { get; set; }
+    public string? RepoType { get; set; }
 
     /// <summary>
     /// Only `external` field is supported to configure the reference.
@@ -953,18 +871,11 @@ public partial class V1beta1CloudBuildTriggerSpecGitFileSource
     [JsonPropertyName("repositoryRef")]
     public V1beta1CloudBuildTriggerSpecGitFileSourceRepositoryRef? RepositoryRef { get; set; }
 
-    /// <summary>
-    /// The branch, tag, arbitrary ref, or SHA version of the repo to use when resolving the
-    /// filename (optional). This field respects the same syntax/resolution as described here: https://git-scm.com/docs/gitrevisions
-    /// If unspecified, the revision from which the trigger invocation originated is assumed to be the revision from which to read the specified path.
-    /// </summary>
+    /// <summary>The branch, tag, arbitrary ref, or SHA version of the repo to use when resolving the filename (optional). This field respects the same syntax/resolution as described here: https://git-scm.com/docs/gitrevisions If unspecified, the revision from which the trigger invocation originated is assumed to be the revision from which to read the specified path.</summary>
     [JsonPropertyName("revision")]
     public string? Revision { get; set; }
 
-    /// <summary>
-    /// The URI of the repo (optional). If unspecified, the repo from which the trigger
-    /// invocation originated is assumed to be the repo from which to read the specified path.
-    /// </summary>
+    /// <summary>The URI of the repo (optional). If unspecified, the repo from which the trigger invocation originated is assumed to be the repo from which to read the specified path.</summary>
     [JsonPropertyName("uri")]
     public string? Uri { get; set; }
 }
@@ -975,7 +886,7 @@ public partial class V1beta1CloudBuildTriggerSpecGitFileSource
 /// The full resource name of the github enterprise config. Format:
 /// projects/{project}/locations/{location}/githubEnterpriseConfigs/{id}.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecGithubEnterpriseConfigResourceNameRef
 {
@@ -993,13 +904,13 @@ public partial class V1beta1CloudBuildTriggerSpecGithubEnterpriseConfigResourceN
 }
 
 /// <summary>filter to match changes in pull requests. Specify only one of &apos;pull_request&apos; or &apos;push&apos;.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecGithubPullRequest
 {
     /// <summary>Regex of branches to match.</summary>
     [JsonPropertyName("branch")]
-    public required string Branch { get; set; }
+    public string? Branch { get; set; }
 
     /// <summary>Whether to block builds on a &quot;/gcbrun&quot; comment from a repository owner or collaborator. Possible values: [&quot;COMMENTS_DISABLED&quot;, &quot;COMMENTS_ENABLED&quot;, &quot;COMMENTS_ENABLED_FOR_EXTERNAL_CONTRIBUTORS_ONLY&quot;].</summary>
     [JsonPropertyName("commentControl")]
@@ -1011,7 +922,7 @@ public partial class V1beta1CloudBuildTriggerSpecGithubPullRequest
 }
 
 /// <summary>filter to match changes in refs, like branches or tags. Specify only one of &apos;pull_request&apos; or &apos;push&apos;.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecGithubPush
 {
@@ -1033,7 +944,7 @@ public partial class V1beta1CloudBuildTriggerSpecGithubPush
 /// 
 /// One of &apos;trigger_template&apos;, &apos;github&apos;, &apos;pubsub_config&apos; or &apos;webhook_config&apos; must be provided.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecGithub
 {
@@ -1046,17 +957,11 @@ public partial class V1beta1CloudBuildTriggerSpecGithub
     [JsonPropertyName("enterpriseConfigResourceNameRef")]
     public V1beta1CloudBuildTriggerSpecGithubEnterpriseConfigResourceNameRef? EnterpriseConfigResourceNameRef { get; set; }
 
-    /// <summary>
-    /// Name of the repository. For example: The name for
-    /// https://github.com/googlecloudplatform/cloud-builders is &quot;cloud-builders&quot;.
-    /// </summary>
+    /// <summary>Name of the repository. For example: The name for https://github.com/googlecloudplatform/cloud-builders is &quot;cloud-builders&quot;.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>
-    /// Owner of the repository. For example: The owner for
-    /// https://github.com/googlecloudplatform/cloud-builders is &quot;googlecloudplatform&quot;.
-    /// </summary>
+    /// <summary>Owner of the repository. For example: The owner for https://github.com/googlecloudplatform/cloud-builders is &quot;googlecloudplatform&quot;.</summary>
     [JsonPropertyName("owner")]
     public string? Owner { get; set; }
 
@@ -1070,7 +975,7 @@ public partial class V1beta1CloudBuildTriggerSpecGithub
 }
 
 /// <summary>Service account that will make the push request.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecPubsubConfigServiceAccountRef
 {
@@ -1087,11 +992,8 @@ public partial class V1beta1CloudBuildTriggerSpecPubsubConfigServiceAccountRef
     public string? Namespace { get; set; }
 }
 
-/// <summary>
-/// The name of the topic from which this subscription
-/// is receiving messages.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>The name of the topic from which this subscription is receiving messages.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecPubsubConfigTopicRef
 {
@@ -1114,7 +1016,7 @@ public partial class V1beta1CloudBuildTriggerSpecPubsubConfigTopicRef
 /// 
 /// One of &apos;trigger_template&apos;, &apos;github&apos;, &apos;pubsub_config&apos; &apos;webhook_config&apos; or &apos;source_to_build&apos; must be provided.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecPubsubConfig
 {
@@ -1122,10 +1024,7 @@ public partial class V1beta1CloudBuildTriggerSpecPubsubConfig
     [JsonPropertyName("serviceAccountRef")]
     public V1beta1CloudBuildTriggerSpecPubsubConfigServiceAccountRef? ServiceAccountRef { get; set; }
 
-    /// <summary>
-    /// Potential issues with the underlying Pub/Sub subscription configuration.
-    /// Only populated on get requests.
-    /// </summary>
+    /// <summary>Potential issues with the underlying Pub/Sub subscription configuration. Only populated on get requests.</summary>
     [JsonPropertyName("state")]
     public string? State { get; set; }
 
@@ -1133,16 +1032,13 @@ public partial class V1beta1CloudBuildTriggerSpecPubsubConfig
     [JsonPropertyName("subscription")]
     public string? Subscription { get; set; }
 
-    /// <summary>
-    /// The name of the topic from which this subscription
-    /// is receiving messages.
-    /// </summary>
+    /// <summary>The name of the topic from which this subscription is receiving messages.</summary>
     [JsonPropertyName("topicRef")]
-    public required V1beta1CloudBuildTriggerSpecPubsubConfigTopicRef TopicRef { get; set; }
+    public V1beta1CloudBuildTriggerSpecPubsubConfigTopicRef? TopicRef { get; set; }
 }
 
 /// <summary>Contains filter properties for matching Pull Requests.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecRepositoryEventConfigPullRequest
 {
@@ -1165,7 +1061,7 @@ public partial class V1beta1CloudBuildTriggerSpecRepositoryEventConfigPullReques
 }
 
 /// <summary>Contains filter properties for matching git pushes.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecRepositoryEventConfigPush
 {
@@ -1193,7 +1089,7 @@ public partial class V1beta1CloudBuildTriggerSpecRepositoryEventConfigPush
 }
 
 /// <summary>The configuration of a trigger that creates a build whenever an event from Repo API is received.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecRepositoryEventConfig
 {
@@ -1220,7 +1116,7 @@ public partial class V1beta1CloudBuildTriggerSpecRepositoryEventConfig
 /// When populating via the external field, the following format is supported:
 /// projects/{PROJECT_ID}/serviceAccounts/{SERVICE_ACCOUNT_EMAIL}
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecServiceAccountRef
 {
@@ -1243,7 +1139,7 @@ public partial class V1beta1CloudBuildTriggerSpecServiceAccountRef
 /// The full resource name of the bitbucket server config. Format:
 /// projects/{project}/locations/{location}/bitbucketServerConfigs/{id}.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecSourceToBuildBitbucketServerConfigRef
 {
@@ -1266,7 +1162,7 @@ public partial class V1beta1CloudBuildTriggerSpecSourceToBuildBitbucketServerCon
 /// The full resource name of the github enterprise config. Format:
 /// projects/{project}/locations/{location}/githubEnterpriseConfigs/{id}.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecSourceToBuildGithubEnterpriseConfigRef
 {
@@ -1289,7 +1185,7 @@ public partial class V1beta1CloudBuildTriggerSpecSourceToBuildGithubEnterpriseCo
 /// The qualified resource name of the Repo API repository.
 /// Either uri or repository can be specified and is required.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecSourceToBuildRepositoryRef
 {
@@ -1314,7 +1210,7 @@ public partial class V1beta1CloudBuildTriggerSpecSourceToBuildRepositoryRef
 /// 
 /// One of &apos;trigger_template&apos;, &apos;github&apos;, &apos;pubsub_config&apos; &apos;webhook_config&apos; or &apos;source_to_build&apos; must be provided.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecSourceToBuild
 {
@@ -1338,14 +1234,11 @@ public partial class V1beta1CloudBuildTriggerSpecSourceToBuild
 
     /// <summary>The branch or tag to use. Must start with &quot;refs/&quot; (required).</summary>
     [JsonPropertyName("ref")]
-    public required string Ref { get; set; }
+    public string? Ref { get; set; }
 
-    /// <summary>
-    /// The type of the repo, since it may not be explicit from the repo field (e.g from a URL).
-    /// Values can be UNKNOWN, CLOUD_SOURCE_REPOSITORIES, GITHUB, BITBUCKET_SERVER Possible values: [&quot;UNKNOWN&quot;, &quot;CLOUD_SOURCE_REPOSITORIES&quot;, &quot;GITHUB&quot;, &quot;BITBUCKET_SERVER&quot;].
-    /// </summary>
+    /// <summary>The type of the repo, since it may not be explicit from the repo field (e.g from a URL). Values can be UNKNOWN, CLOUD_SOURCE_REPOSITORIES, GITHUB, BITBUCKET_SERVER Possible values: [&quot;UNKNOWN&quot;, &quot;CLOUD_SOURCE_REPOSITORIES&quot;, &quot;GITHUB&quot;, &quot;BITBUCKET_SERVER&quot;].</summary>
     [JsonPropertyName("repoType")]
-    public required string RepoType { get; set; }
+    public string? RepoType { get; set; }
 
     /// <summary>
     /// Only `external` field is supported to configure the reference.
@@ -1361,11 +1254,8 @@ public partial class V1beta1CloudBuildTriggerSpecSourceToBuild
     public string? Uri { get; set; }
 }
 
-/// <summary>
-/// The Cloud Source Repository to build. If omitted, the repo with
-/// name &quot;default&quot; is assumed.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>The Cloud Source Repository to build. If omitted, the repo with name &quot;default&quot; is assumed.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecTriggerTemplateRepoRef
 {
@@ -1391,14 +1281,11 @@ public partial class V1beta1CloudBuildTriggerSpecTriggerTemplateRepoRef
 /// 
 /// One of &apos;trigger_template&apos;, &apos;github&apos;, &apos;pubsub_config&apos;, &apos;webhook_config&apos; or &apos;source_to_build&apos; must be provided.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecTriggerTemplate
 {
-    /// <summary>
-    /// Name of the branch to build. Exactly one a of branch name, tag, or commit SHA must be provided.
-    /// This field is a regular expression.
-    /// </summary>
+    /// <summary>Name of the branch to build. Exactly one a of branch name, tag, or commit SHA must be provided. This field is a regular expression.</summary>
     [JsonPropertyName("branchName")]
     public string? BranchName { get; set; }
 
@@ -1420,23 +1307,17 @@ public partial class V1beta1CloudBuildTriggerSpecTriggerTemplate
     [JsonPropertyName("invertRegex")]
     public bool? InvertRegex { get; set; }
 
-    /// <summary>
-    /// The Cloud Source Repository to build. If omitted, the repo with
-    /// name &quot;default&quot; is assumed.
-    /// </summary>
+    /// <summary>The Cloud Source Repository to build. If omitted, the repo with name &quot;default&quot; is assumed.</summary>
     [JsonPropertyName("repoRef")]
     public V1beta1CloudBuildTriggerSpecTriggerTemplateRepoRef? RepoRef { get; set; }
 
-    /// <summary>
-    /// Name of the tag to build. Exactly one of a branch name, tag, or commit SHA must be provided.
-    /// This field is a regular expression.
-    /// </summary>
+    /// <summary>Name of the tag to build. Exactly one of a branch name, tag, or commit SHA must be provided. This field is a regular expression.</summary>
     [JsonPropertyName("tagName")]
     public string? TagName { get; set; }
 }
 
 /// <summary>The secret required</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecWebhookConfigSecretRef
 {
@@ -1459,31 +1340,24 @@ public partial class V1beta1CloudBuildTriggerSpecWebhookConfigSecretRef
 /// 
 /// One of &apos;trigger_template&apos;, &apos;github&apos;, &apos;pubsub_config&apos; &apos;webhook_config&apos; or &apos;source_to_build&apos; must be provided.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpecWebhookConfig
 {
     /// <summary>The secret required</summary>
     [JsonPropertyName("secretRef")]
-    public required V1beta1CloudBuildTriggerSpecWebhookConfigSecretRef SecretRef { get; set; }
+    public V1beta1CloudBuildTriggerSpecWebhookConfigSecretRef? SecretRef { get; set; }
 
-    /// <summary>
-    /// Potential issues with the underlying Pub/Sub subscription configuration.
-    /// Only populated on get requests.
-    /// </summary>
+    /// <summary>Potential issues with the underlying Pub/Sub subscription configuration. Only populated on get requests.</summary>
     [JsonPropertyName("state")]
     public string? State { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerSpec
 {
-    /// <summary>
-    /// Configuration for manual approval to start a build invocation of this BuildTrigger.
-    /// Builds created by this trigger will require approval before they execute.
-    /// Any user with a Cloud Build Approver role for the project can approve a build.
-    /// </summary>
+    /// <summary>Configuration for manual approval to start a build invocation of this BuildTrigger. Builds created by this trigger will require approval before they execute. Any user with a Cloud Build Approver role for the project can approve a build.</summary>
     [JsonPropertyName("approvalConfig")]
     public V1beta1CloudBuildTriggerSpecApprovalConfig? ApprovalConfig { get; set; }
 
@@ -1503,11 +1377,7 @@ public partial class V1beta1CloudBuildTriggerSpec
     [JsonPropertyName("disabled")]
     public bool? Disabled { get; set; }
 
-    /// <summary>
-    /// Path, from the source root, to a file whose contents is used for the template.
-    /// Either a filename or build template must be provided. Set this only when using trigger_template or github.
-    /// When using Pub/Sub, Webhook or Manual set the file name using git_file_source instead.
-    /// </summary>
+    /// <summary>Path, from the source root, to a file whose contents is used for the template. Either a filename or build template must be provided. Set this only when using trigger_template or github. When using Pub/Sub, Webhook or Manual set the file name using git_file_source instead.</summary>
     [JsonPropertyName("filename")]
     public string? Filename { get; set; }
 
@@ -1541,11 +1411,7 @@ public partial class V1beta1CloudBuildTriggerSpec
     [JsonPropertyName("ignoredFiles")]
     public IList<string>? IgnoredFiles { get; set; }
 
-    /// <summary>
-    /// Build logs will be sent back to GitHub as part of the checkrun
-    /// result.  Values can be INCLUDE_BUILD_LOGS_UNSPECIFIED or
-    /// INCLUDE_BUILD_LOGS_WITH_STATUS Possible values: [&quot;INCLUDE_BUILD_LOGS_UNSPECIFIED&quot;, &quot;INCLUDE_BUILD_LOGS_WITH_STATUS&quot;].
-    /// </summary>
+    /// <summary>Build logs will be sent back to GitHub as part of the checkrun result.  Values can be INCLUDE_BUILD_LOGS_UNSPECIFIED or INCLUDE_BUILD_LOGS_WITH_STATUS Possible values: [&quot;INCLUDE_BUILD_LOGS_UNSPECIFIED&quot;, &quot;INCLUDE_BUILD_LOGS_WITH_STATUS&quot;].</summary>
     [JsonPropertyName("includeBuildLogs")]
     public string? IncludeBuildLogs { get; set; }
 
@@ -1567,7 +1433,7 @@ public partial class V1beta1CloudBuildTriggerSpec
 
     /// <summary>Immutable. The location of the Cloud Build trigger. If not specified, &quot;global&quot; is used. More info: cloud.google.com/build/docs/locations.</summary>
     [JsonPropertyName("location")]
-    public string? Location { get; set; }
+    public required string Location { get; set; }
 
     /// <summary>
     /// PubsubConfig describes the configuration of a trigger that creates
@@ -1636,7 +1502,7 @@ public partial class V1beta1CloudBuildTriggerSpec
     public V1beta1CloudBuildTriggerSpecWebhookConfig? WebhookConfig { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerStatusConditions
 {
@@ -1661,11 +1527,26 @@ public partial class V1beta1CloudBuildTriggerStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1CloudBuildTriggerStatusObservedState
+{
+    /// <summary>Output only. Time when the trigger was created.</summary>
+    [JsonPropertyName("createTime")]
+    public string? CreateTime { get; set; }
+
+    /// <summary>Output only. Unique identifier of the trigger.</summary>
+    [JsonPropertyName("id")]
+    public string? Id { get; set; }
+}
+
+/// <summary>CloudBuildTriggerStatus defines the config connector machine state of CloudBuildTrigger</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1CloudBuildTriggerStatus
 {
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the object&apos;s current state. Conditions represent the latest available observation of the resource&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1beta1CloudBuildTriggerStatusConditions>? Conditions { get; set; }
 
@@ -1673,19 +1554,28 @@ public partial class V1beta1CloudBuildTriggerStatus
     [JsonPropertyName("createTime")]
     public string? CreateTime { get; set; }
 
+    /// <summary>A unique specifier for the CloudBuildTrigger resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
+
+    /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
+    [JsonPropertyName("observedState")]
+    public V1beta1CloudBuildTriggerStatusObservedState? ObservedState { get; set; }
 
     /// <summary>The unique identifier for the trigger.</summary>
     [JsonPropertyName("triggerId")]
     public string? TriggerId { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>CloudBuildTrigger is the Schema for the CloudBuildTrigger API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
-public partial class V1beta1CloudBuildTrigger : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1CloudBuildTriggerSpec?>, IStatus<V1beta1CloudBuildTriggerStatus?>
+public partial class V1beta1CloudBuildTrigger : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1CloudBuildTriggerSpec>, IStatus<V1beta1CloudBuildTriggerStatus?>
 {
     public const string KubeApiVersion = "v1beta1";
     public const string KubeKind = "CloudBuildTrigger";
@@ -1704,8 +1594,9 @@ public partial class V1beta1CloudBuildTrigger : IKubernetesObject<V1ObjectMeta>,
     public V1ObjectMeta Metadata { get; set; }
 
     [JsonPropertyName("spec")]
-    public V1beta1CloudBuildTriggerSpec? Spec { get; set; }
+    public required V1beta1CloudBuildTriggerSpec Spec { get; set; }
 
+    /// <summary>CloudBuildTriggerStatus defines the config connector machine state of CloudBuildTrigger</summary>
     [JsonPropertyName("status")]
     public V1beta1CloudBuildTriggerStatus? Status { get; set; }
 }

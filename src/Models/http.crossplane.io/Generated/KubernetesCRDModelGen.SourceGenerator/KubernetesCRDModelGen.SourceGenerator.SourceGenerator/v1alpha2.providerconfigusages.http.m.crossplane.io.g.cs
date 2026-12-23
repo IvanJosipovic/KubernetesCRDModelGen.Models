@@ -10,8 +10,12 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.http.m.crossplane.io;
-/// <summary>A ProviderConfigUsage indicates that a resource is using a ProviderConfig.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>
+/// A ProviderConfigUsage indicates that a resource is using a ProviderConfig or a
+/// ClusterProviderConfig. There is deliberately no cluster scoped usage type, Usages always live in
+/// the namespace of the MR that created them, and record which kind of config they refer to.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha2ProviderConfigUsageList : IKubernetesObject<V1ListMeta>, IItems<V1alpha2ProviderConfigUsage>
@@ -38,7 +42,7 @@ public partial class V1alpha2ProviderConfigUsageList : IKubernetesObject<V1ListM
 }
 
 /// <summary>ProviderConfigReference to the provider config being used.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha2ProviderConfigUsageProviderConfigRef
 {
@@ -52,7 +56,7 @@ public partial class V1alpha2ProviderConfigUsageProviderConfigRef
 }
 
 /// <summary>ResourceReference to the managed resource using the provider config.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha2ProviderConfigUsageResourceRef
 {
@@ -73,8 +77,12 @@ public partial class V1alpha2ProviderConfigUsageResourceRef
     public string? Uid { get; set; }
 }
 
-/// <summary>A ProviderConfigUsage indicates that a resource is using a ProviderConfig.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>
+/// A ProviderConfigUsage indicates that a resource is using a ProviderConfig or a
+/// ClusterProviderConfig. There is deliberately no cluster scoped usage type, Usages always live in
+/// the namespace of the MR that created them, and record which kind of config they refer to.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha2ProviderConfigUsage : IKubernetesObject<V1ObjectMeta>

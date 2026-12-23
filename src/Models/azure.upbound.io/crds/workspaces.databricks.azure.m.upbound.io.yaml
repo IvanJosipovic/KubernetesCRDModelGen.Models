@@ -2,7 +2,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.22.0
+    controller-gen.kubebuilder.io/version: v0.23.0
   name: workspaces.databricks.azure.m.upbound.io
 spec:
   group: databricks.azure.m.upbound.io
@@ -61,7 +61,7 @@ spec:
                     description: Access Connector ID to use when default storage account firewall is enabled.
                     type: string
                   customParameters:
-                    description: A custom_parameters block as documented below.
+                    description: A custom_parameters block as defined below.
                     properties:
                       machineLearningWorkspaceId:
                         description: The ID of a Azure Machine Learning workspace to link with Databricks workspace. Changing this forces a new resource to be created.
@@ -265,7 +265,7 @@ spec:
                     description: Disallow public access to default storage account. Defaults to false.
                     type: boolean
                   enhancedSecurityCompliance:
-                    description: An enhanced_security_compliance block as documented below. This feature is only valid if sku is set to premium.
+                    description: An enhanced_security_compliance block as defined below. This feature is only valid if sku is set to premium.
                     properties:
                       automaticClusterUpdateEnabled:
                         description: Enables automatic cluster updates for this workspace. Defaults to false.
@@ -504,7 +504,7 @@ spec:
                     description: Access Connector ID to use when default storage account firewall is enabled.
                     type: string
                   customParameters:
-                    description: A custom_parameters block as documented below.
+                    description: A custom_parameters block as defined below.
                     properties:
                       machineLearningWorkspaceId:
                         description: The ID of a Azure Machine Learning workspace to link with Databricks workspace. Changing this forces a new resource to be created.
@@ -708,7 +708,7 @@ spec:
                     description: Disallow public access to default storage account. Defaults to false.
                     type: boolean
                   enhancedSecurityCompliance:
-                    description: An enhanced_security_compliance block as documented below. This feature is only valid if sku is set to premium.
+                    description: An enhanced_security_compliance block as defined below. This feature is only valid if sku is set to premium.
                     properties:
                       automaticClusterUpdateEnabled:
                         description: Enables automatic cluster updates for this workspace. Defaults to false.
@@ -920,7 +920,7 @@ spec:
                     description: Access Connector ID to use when default storage account firewall is enabled.
                     type: string
                   customParameters:
-                    description: A custom_parameters block as documented below.
+                    description: A custom_parameters block as defined below.
                     properties:
                       machineLearningWorkspaceId:
                         description: The ID of a Azure Machine Learning workspace to link with Databricks workspace. Changing this forces a new resource to be created.
@@ -969,7 +969,7 @@ spec:
                     description: The ID of Managed Disk Encryption Set created by the Databricks Workspace.
                     type: string
                   enhancedSecurityCompliance:
-                    description: An enhanced_security_compliance block as documented below. This feature is only valid if sku is set to premium.
+                    description: An enhanced_security_compliance block as defined below. This feature is only valid if sku is set to premium.
                     properties:
                       automaticClusterUpdateEnabled:
                         description: Enables automatic cluster updates for this workspace. Defaults to false.
@@ -1009,7 +1009,7 @@ spec:
                     description: Whether customer managed keys for disk encryption will automatically be rotated to the latest version.
                     type: boolean
                   managedDiskIdentity:
-                    description: A managed_disk_identity block as documented below.
+                    description: A managed_disk_identity block as defined below.
                     items:
                       properties:
                         principalId:
@@ -1048,7 +1048,7 @@ spec:
                     description: The sku to use for the Databricks Workspace. Possible values are standard, premium, or trial.
                     type: string
                   storageAccountIdentity:
-                    description: A storage_account_identity block as documented below.
+                    description: A storage_account_identity block as defined below.
                     items:
                       properties:
                         principalId:
@@ -1072,7 +1072,7 @@ spec:
                     description: The unique identifier of the databricks workspace in Databricks control plane.
                     type: string
                   workspaceUrl:
-                    description: The workspace URL which is of the format 'adb-{workspaceId}.{random}.azuredatabricks.net'
+                    description: The workspace URL which is of the format adb-{workspaceId}.{random}.azuredatabricks.net
                     type: string
                 type: object
               conditions:

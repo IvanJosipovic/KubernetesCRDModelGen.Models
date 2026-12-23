@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.bigtable.cnrm.cloud.google.com;
 /// <summary>BigtableTable is the Schema for the BigtableTable API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1BigtableTableList : IKubernetesObject<V1ListMeta>, IItems<V1beta1BigtableTable>
@@ -37,17 +37,39 @@ public partial class V1beta1BigtableTableList : IKubernetesObject<V1ListMeta>, I
     public required IList<V1beta1BigtableTable> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>If specified, automated backups are enabled for this table. Otherwise, automated backups are disabled.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1BigtableTableSpecAutomatedBackupPolicy
+{
+    /// <summary>How frequently automated backups should occur. The only supported value at this time is 24 hours. An undefined frequency is treated as 24 hours.</summary>
+    [JsonPropertyName("frequency")]
+    public string? Frequency { get; set; }
+
+    /// <summary>Optional. A list of Cloud Bigtable zones where automated backups are allowed to be created. If empty, automated backups will be created in all zones of the instance. Locations are in the format `projects/{project}/locations/{zone}`. This field can only set for tables in Enterprise Plus instances.</summary>
+    [JsonPropertyName("locations")]
+    public IList<string>? Locations { get; set; }
+
+    /// <summary>Required. How long the automated backups should be retained. Values must be at least 3 days and at most 90 days.</summary>
+    [JsonPropertyName("retentionPeriod")]
+    public string? RetentionPeriod { get; set; }
+}
+
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigtableTableSpecColumnFamily
 {
     /// <summary>The name of the column family.</summary>
     [JsonPropertyName("family")]
     public required string Family { get; set; }
+
+    /// <summary>The type of the column family.</summary>
+    [JsonPropertyName("type")]
+    public string? Type { get; set; }
 }
 
 /// <summary>Immutable. The instance to create the table in.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigtableTableSpecInstanceRef
 {
@@ -65,10 +87,14 @@ public partial class V1beta1BigtableTableSpecInstanceRef
 }
 
 /// <summary>BigtableTableSpec defines the desired state of BigtableTable</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigtableTableSpec
 {
+    /// <summary>If specified, automated backups are enabled for this table. Otherwise, automated backups are disabled.</summary>
+    [JsonPropertyName("automatedBackupPolicy")]
+    public V1beta1BigtableTableSpecAutomatedBackupPolicy? AutomatedBackupPolicy { get; set; }
+
     /// <summary>Duration to retain change stream data for the table. Set to 0 to disable. Must be between 1 and 7 days..</summary>
     [JsonPropertyName("changeStreamRetention")]
     public string? ChangeStreamRetention { get; set; }
@@ -104,7 +130,7 @@ public partial class V1beta1BigtableTableSpec
     public IList<string>? SplitKeys { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigtableTableStatusConditions
 {
@@ -130,7 +156,7 @@ public partial class V1beta1BigtableTableStatusConditions
 }
 
 /// <summary>BigtableTableStatus defines the config connector machine state of BigtableTable</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1BigtableTableStatus
 {
@@ -148,7 +174,7 @@ public partial class V1beta1BigtableTableStatus
 }
 
 /// <summary>BigtableTable is the Schema for the BigtableTable API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1BigtableTable : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1BigtableTableSpec>, IStatus<V1beta1BigtableTableStatus?>

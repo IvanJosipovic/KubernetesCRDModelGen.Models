@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.logging.cnrm.cloud.google.com;
 /// <summary>LoggingLink is the Schema for the LoggingLink API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1LoggingLinkList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1LoggingLink>
@@ -37,14 +37,18 @@ public partial class V1alpha1LoggingLinkList : IKubernetesObject<V1ListMeta>, II
     public required IList<V1alpha1LoggingLink> Items { get; set; }
 }
 
-/// <summary>The LoggingLogBucket that this Link is associated with</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Required. The LoggingLogBucket that this Link is associated with.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1LoggingLinkSpecLoggingLogBucketRef
 {
     /// <summary>A reference to an externally managed LoggingLogBucket resource. Should be in the format &quot;projects/{{projectID}}/locations/{{location}}/buckets/{{bucketID}}&quot;.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
+
+    /// <summary>The kind of the LoggingLogBucket resource.</summary>
+    [JsonPropertyName("kind")]
+    public string? Kind { get; set; }
 
     /// <summary>The name of a LoggingLogBucket resource.</summary>
     [JsonPropertyName("name")]
@@ -56,15 +60,19 @@ public partial class V1alpha1LoggingLinkSpecLoggingLogBucketRef
 }
 
 /// <summary>LoggingLinkSpec defines the desired state of LoggingLink</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1LoggingLinkSpec
 {
-    /// <summary>Describes this link. The maximum length of the description is 8000 characters.</summary>
+    /// <summary>
+    /// Describes this link.
+    /// 
+    ///  The maximum length of the description is 8000 characters.
+    /// </summary>
     [JsonPropertyName("description")]
     public string? Description { get; set; }
 
-    /// <summary>The LoggingLogBucket that this Link is associated with</summary>
+    /// <summary>Required. The LoggingLogBucket that this Link is associated with.</summary>
     [JsonPropertyName("loggingLogBucketRef")]
     public V1alpha1LoggingLinkSpecLoggingLogBucketRef? LoggingLogBucketRef { get; set; }
 
@@ -73,7 +81,7 @@ public partial class V1alpha1LoggingLinkSpec
     public string? ResourceID { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1LoggingLinkStatusConditions
 {
@@ -99,7 +107,7 @@ public partial class V1alpha1LoggingLinkStatusConditions
 }
 
 /// <summary>The information of a BigQuery Dataset. When a link is created, a BigQuery dataset is created along with it, in the same project as the LogBucket it&apos;s linked to. This dataset will also have BigQuery Views corresponding to the LogViews in the bucket.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1LoggingLinkStatusObservedStateBigQueryDataset
 {
@@ -117,7 +125,7 @@ public partial class V1alpha1LoggingLinkStatusObservedStateBigQueryDataset
 }
 
 /// <summary>ObservedState is the state of the resource as most recently observed in GCP.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1LoggingLinkStatusObservedState
 {
@@ -135,7 +143,7 @@ public partial class V1alpha1LoggingLinkStatusObservedState
 }
 
 /// <summary>LoggingLinkStatus defines the config connector machine state of LoggingLink</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1LoggingLinkStatus
 {
@@ -157,7 +165,7 @@ public partial class V1alpha1LoggingLinkStatus
 }
 
 /// <summary>LoggingLink is the Schema for the LoggingLink API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1LoggingLink : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1LoggingLinkSpec>, IStatus<V1alpha1LoggingLinkStatus?>

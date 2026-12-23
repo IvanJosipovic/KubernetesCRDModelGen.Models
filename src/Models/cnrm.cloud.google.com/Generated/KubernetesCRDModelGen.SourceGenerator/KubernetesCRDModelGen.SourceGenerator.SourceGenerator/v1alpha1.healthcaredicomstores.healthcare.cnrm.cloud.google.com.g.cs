@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.healthcare.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>HealthcareDICOMStore is the Schema for the healthcare API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1HealthcareDICOMStoreList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1HealthcareDICOMStore>
@@ -37,24 +38,17 @@ public partial class V1alpha1HealthcareDICOMStoreList : IKubernetesObject<V1List
 }
 
 /// <summary>A nested object resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1HealthcareDICOMStoreSpecNotificationConfig
 {
-    /// <summary>
-    /// The Cloud Pub/Sub topic that notifications of changes are published on. Supplied by the client.
-    /// PubsubMessage.Data will contain the resource name. PubsubMessage.MessageId is the ID of this message.
-    /// It is guaranteed to be unique within the topic. PubsubMessage.PublishTime is the time at which the message
-    /// was published. Notifications are only sent if the topic is non-empty. Topic names must be scoped to a
-    /// project. service-PROJECT_NUMBER@gcp-sa-healthcare.iam.gserviceaccount.com must have publisher permissions on the given
-    /// Cloud Pub/Sub topic. Not having adequate permissions will cause the calls that send notifications to fail.
-    /// </summary>
+    /// <summary>The Cloud Pub/Sub topic that notifications of changes are published on. Supplied by the client. PubsubMessage.Data will contain the resource name. PubsubMessage.MessageId is the ID of this message. It is guaranteed to be unique within the topic. PubsubMessage.PublishTime is the time at which the message was published. Notifications are only sent if the topic is non-empty. Topic names must be scoped to a project. service-PROJECT_NUMBER@gcp-sa-healthcare.iam.gserviceaccount.com must have publisher permissions on the given Cloud Pub/Sub topic. Not having adequate permissions will cause the calls that send notifications to fail.</summary>
     [JsonPropertyName("pubsubTopic")]
     public required string PubsubTopic { get; set; }
 }
 
 /// <summary>BigQueryDestination to include a fully qualified BigQuery table URI where DICOM instance metadata will be streamed.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1HealthcareDICOMStoreSpecStreamConfigsBigqueryDestination
 {
@@ -63,7 +57,7 @@ public partial class V1alpha1HealthcareDICOMStoreSpecStreamConfigsBigqueryDestin
     public required string TableUri { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1HealthcareDICOMStoreSpecStreamConfigs
 {
@@ -72,14 +66,11 @@ public partial class V1alpha1HealthcareDICOMStoreSpecStreamConfigs
     public required V1alpha1HealthcareDICOMStoreSpecStreamConfigsBigqueryDestination BigqueryDestination { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1HealthcareDICOMStoreSpec
 {
-    /// <summary>
-    /// Immutable. Identifies the dataset addressed by this request. Must be in the format
-    /// &apos;projects/{project}/locations/{location}/datasets/{dataset}&apos;.
-    /// </summary>
+    /// <summary>Immutable. Identifies the dataset addressed by this request. Must be in the format &apos;projects/{project}/locations/{location}/datasets/{dataset}&apos;.</summary>
     [JsonPropertyName("dataset")]
     public required string Dataset { get; set; }
 
@@ -91,15 +82,12 @@ public partial class V1alpha1HealthcareDICOMStoreSpec
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
 
-    /// <summary>
-    /// To enable streaming to BigQuery, configure the streamConfigs object in your DICOM store.
-    /// streamConfigs is an array, so you can specify multiple BigQuery destinations. You can stream metadata from a single DICOM store to up to five BigQuery tables in a BigQuery dataset.
-    /// </summary>
+    /// <summary>To enable streaming to BigQuery, configure the streamConfigs object in your DICOM store. streamConfigs is an array, so you can specify multiple BigQuery destinations. You can stream metadata from a single DICOM store to up to five BigQuery tables in a BigQuery dataset.</summary>
     [JsonPropertyName("streamConfigs")]
     public IList<V1alpha1HealthcareDICOMStoreSpecStreamConfigs>? StreamConfigs { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1HealthcareDICOMStoreStatusConditions
 {
@@ -124,7 +112,7 @@ public partial class V1alpha1HealthcareDICOMStoreStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1HealthcareDICOMStoreStatus
 {
@@ -132,16 +120,21 @@ public partial class V1alpha1HealthcareDICOMStoreStatus
     [JsonPropertyName("conditions")]
     public IList<V1alpha1HealthcareDICOMStoreStatusConditions>? Conditions { get; set; }
 
+    /// <summary>A unique specifier for the HealthcareDICOMStore resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 
     /// <summary>The fully qualified name of this dataset.</summary>
     [JsonPropertyName("selfLink")]
     public string? SelfLink { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>HealthcareDICOMStore is the Schema for the healthcare API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1HealthcareDICOMStore : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1HealthcareDICOMStoreSpec>, IStatus<V1alpha1HealthcareDICOMStoreStatus?>

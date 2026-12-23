@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.dialogflow.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>DialogflowAgent is the Schema for the DialogflowAgent API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DialogflowAgentList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1DialogflowAgent>
@@ -36,43 +37,23 @@ public partial class V1alpha1DialogflowAgentList : IKubernetesObject<V1ListMeta>
     public required IList<V1alpha1DialogflowAgent> Items { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowAgentSpec
 {
-    /// <summary>
-    /// API version displayed in Dialogflow console. If not specified, V2 API is assumed. Clients are free to query
-    /// different service endpoints for different API versions. However, bots connectors and webhook calls will follow
-    /// the specified API version.
-    /// * API_VERSION_V1: Legacy V1 API.
-    /// * API_VERSION_V2: V2 API.
-    /// * API_VERSION_V2_BETA_1: V2beta1 API. Possible values: [&quot;API_VERSION_V1&quot;, &quot;API_VERSION_V2&quot;, &quot;API_VERSION_V2_BETA_1&quot;].
-    /// </summary>
+    /// <summary>API version displayed in Dialogflow console. If not specified, V2 API is assumed. Clients are free to query different service endpoints for different API versions. However, bots connectors and webhook calls will follow the specified API version. * API_VERSION_V1: Legacy V1 API. * API_VERSION_V2: V2 API. * API_VERSION_V2_BETA_1: V2beta1 API. Possible values: [&quot;API_VERSION_V1&quot;, &quot;API_VERSION_V2&quot;, &quot;API_VERSION_V2_BETA_1&quot;].</summary>
     [JsonPropertyName("apiVersion")]
     public string? ApiVersion { get; set; }
 
-    /// <summary>
-    /// The URI of the agent&apos;s avatar, which are used throughout the Dialogflow console. When an image URL is entered
-    /// into this field, the Dialogflow will save the image in the backend. The address of the backend image returned
-    /// from the API will be shown in the [avatarUriBackend] field.
-    /// </summary>
+    /// <summary>The URI of the agent&apos;s avatar, which are used throughout the Dialogflow console. When an image URL is entered into this field, the Dialogflow will save the image in the backend. The address of the backend image returned from the API will be shown in the [avatarUriBackend] field.</summary>
     [JsonPropertyName("avatarUri")]
     public string? AvatarUri { get; set; }
 
-    /// <summary>
-    /// To filter out false positive results and still get variety in matched natural language inputs for your agent,
-    /// you can tune the machine learning classification threshold. If the returned score value is less than the threshold
-    /// value, then a fallback intent will be triggered or, if there are no fallback intents defined, no intent will be
-    /// triggered. The score values range from 0.0 (completely uncertain) to 1.0 (completely certain). If set to 0.0, the
-    /// default of 0.3 is used.
-    /// </summary>
+    /// <summary>To filter out false positive results and still get variety in matched natural language inputs for your agent, you can tune the machine learning classification threshold. If the returned score value is less than the threshold value, then a fallback intent will be triggered or, if there are no fallback intents defined, no intent will be triggered. The score values range from 0.0 (completely uncertain) to 1.0 (completely certain). If set to 0.0, the default of 0.3 is used.</summary>
     [JsonPropertyName("classificationThreshold")]
     public double? ClassificationThreshold { get; set; }
 
-    /// <summary>
-    /// Immutable. The default language of the agent as a language tag. [See Language Support](https://cloud.google.com/dialogflow/docs/reference/language)
-    /// for a list of the currently supported language codes. This field cannot be updated after creation.
-    /// </summary>
+    /// <summary>Immutable. The default language of the agent as a language tag. [See Language Support](https://cloud.google.com/dialogflow/docs/reference/language) for a list of the currently supported language codes. This field cannot be updated after creation.</summary>
     [JsonPropertyName("defaultLanguageCode")]
     public required string DefaultLanguageCode { get; set; }
 
@@ -88,13 +69,7 @@ public partial class V1alpha1DialogflowAgentSpec
     [JsonPropertyName("enableLogging")]
     public bool? EnableLogging { get; set; }
 
-    /// <summary>
-    /// Determines how intents are detected from user queries.
-    /// * MATCH_MODE_HYBRID: Best for agents with a small number of examples in intents and/or wide use of templates
-    /// syntax and composite entities.
-    /// * MATCH_MODE_ML_ONLY: Can be used for agents with a large number of examples in intents, especially the ones
-    /// using @sys.any or very large developer entities. Possible values: [&quot;MATCH_MODE_HYBRID&quot;, &quot;MATCH_MODE_ML_ONLY&quot;].
-    /// </summary>
+    /// <summary>Determines how intents are detected from user queries. * MATCH_MODE_HYBRID: Best for agents with a small number of examples in intents and/or wide use of templates syntax and composite entities. * MATCH_MODE_ML_ONLY: Can be used for agents with a large number of examples in intents, especially the ones using @sys.any or very large developer entities. Possible values: [&quot;MATCH_MODE_HYBRID&quot;, &quot;MATCH_MODE_ML_ONLY&quot;].</summary>
     [JsonPropertyName("matchMode")]
     public string? MatchMode { get; set; }
 
@@ -109,15 +84,12 @@ public partial class V1alpha1DialogflowAgentSpec
     [JsonPropertyName("tier")]
     public string? Tier { get; set; }
 
-    /// <summary>
-    /// The time zone of this agent from the [time zone database](https://www.iana.org/time-zones), e.g., America/New_York,
-    /// Europe/Paris.
-    /// </summary>
+    /// <summary>The time zone of this agent from the [time zone database](https://www.iana.org/time-zones), e.g., America/New_York, Europe/Paris.</summary>
     [JsonPropertyName("timeZone")]
     public required string TimeZone { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowAgentStatusConditions
 {
@@ -142,27 +114,29 @@ public partial class V1alpha1DialogflowAgentStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1DialogflowAgentStatus
 {
-    /// <summary>
-    /// The URI of the agent&apos;s avatar as returned from the API. Output only. To provide an image URL for the agent avatar,
-    /// the [avatarUri] field can be used.
-    /// </summary>
+    /// <summary>The URI of the agent&apos;s avatar as returned from the API. Output only. To provide an image URL for the agent avatar, the [avatarUri] field can be used.</summary>
     [JsonPropertyName("avatarUriBackend")]
     public string? AvatarUriBackend { get; set; }
 
-    /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
+    /// <summary>Conditions represent the latest available observations of the DialogflowAgent&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1alpha1DialogflowAgentStatusConditions>? Conditions { get; set; }
 
+    /// <summary>A unique specifier for the DialogflowAgent resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
+
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>DialogflowAgent is the Schema for the DialogflowAgent API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1DialogflowAgent : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1DialogflowAgentSpec>, IStatus<V1alpha1DialogflowAgentStatus?>

@@ -15,7 +15,7 @@ namespace KubernetesCRDModelGen.Models.documentdb.azure.com;
 /// - Generated from: /mongocluster/resource-manager/Microsoft.DocumentDB/MongoCluster/stable/2024-07-01/mongoCluster.json
 /// - ARM URI: /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/mongoClusters/{mongoClusterName}
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1api20240701MongoClusterList : IKubernetesObject<V1ListMeta>, IItems<V1api20240701MongoCluster>
@@ -46,7 +46,7 @@ public partial class V1api20240701MongoClusterList : IKubernetesObject<V1ListMet
 /// be a secret or a configmap. The value of the expression is stored at the specified location in
 /// the destination.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecOperatorSpecConfigMapExpressions
 {
@@ -87,7 +87,7 @@ public partial class V1api20240701MongoClusterSpecOperatorSpecConfigMapExpressio
 /// be a secret or a configmap. The value of the expression is stored at the specified location in
 /// the destination.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecOperatorSpecSecretExpressions
 {
@@ -127,7 +127,7 @@ public partial class V1api20240701MongoClusterSpecOperatorSpecSecretExpressions
 /// OperatorSpec: The specification for configuring operator behavior. This field is interpreted by the operator and not
 /// passed directly to Azure
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecOperatorSpec
 {
@@ -145,7 +145,7 @@ public partial class V1api20240701MongoClusterSpecOperatorSpec
 /// controls the resources lifecycle. When the owner is deleted the resource will also be deleted. Owner is expected to be a
 /// reference to a resources.azure.com/ResourceGroup resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecOwner
 {
@@ -158,7 +158,7 @@ public partial class V1api20240701MongoClusterSpecOwner
 }
 
 /// <summary>Password: The administrator password.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecPropertiesAdministratorPassword
 {
@@ -174,8 +174,8 @@ public partial class V1api20240701MongoClusterSpecPropertiesAdministratorPasswor
     public required string Name { get; set; }
 }
 
-/// <summary>Administrator: The local administrator properties for the mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Administrator: The local administrator properties for the DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecPropertiesAdministrator
 {
@@ -188,8 +188,8 @@ public partial class V1api20240701MongoClusterSpecPropertiesAdministrator
     public string? UserName { get; set; }
 }
 
-/// <summary>Compute: The compute properties of the mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Compute: The compute properties of the DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecPropertiesCompute
 {
@@ -201,8 +201,8 @@ public partial class V1api20240701MongoClusterSpecPropertiesCompute
     public string? Tier { get; set; }
 }
 
-/// <summary>CreateMode: The mode to create a mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>CreateMode: The mode to create a DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1api20240701MongoClusterSpecPropertiesCreateModeEnum>))]
 public enum V1api20240701MongoClusterSpecPropertiesCreateModeEnum
 {
@@ -217,7 +217,7 @@ public enum V1api20240701MongoClusterSpecPropertiesCreateModeEnum
 }
 
 /// <summary>TargetMode: The target high availability mode requested for the cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1api20240701MongoClusterSpecPropertiesHighAvailabilityTargetModeEnum>))]
 public enum V1api20240701MongoClusterSpecPropertiesHighAvailabilityTargetModeEnum
 {
@@ -229,8 +229,8 @@ public enum V1api20240701MongoClusterSpecPropertiesHighAvailabilityTargetModeEnu
     ZoneRedundantPreferred
 }
 
-/// <summary>HighAvailability: The high availability properties of the mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>HighAvailability: The high availability properties of the DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecPropertiesHighAvailability
 {
@@ -239,8 +239,8 @@ public partial class V1api20240701MongoClusterSpecPropertiesHighAvailability
     public V1api20240701MongoClusterSpecPropertiesHighAvailabilityTargetModeEnum? TargetMode { get; set; }
 }
 
-/// <summary>Preview features that can be enabled on a mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Preview features that can be enabled on a DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1api20240701MongoClusterSpecPropertiesPreviewFeaturesEnum>))]
 public enum V1api20240701MongoClusterSpecPropertiesPreviewFeaturesEnum
 {
@@ -248,8 +248,8 @@ public enum V1api20240701MongoClusterSpecPropertiesPreviewFeaturesEnum
     GeoReplicas
 }
 
-/// <summary>PublicNetworkAccess: Whether or not public endpoint access is allowed for this mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>PublicNetworkAccess: Whether or not public endpoint access is allowed for this DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1api20240701MongoClusterSpecPropertiesPublicNetworkAccessEnum>))]
 public enum V1api20240701MongoClusterSpecPropertiesPublicNetworkAccessEnum
 {
@@ -260,7 +260,7 @@ public enum V1api20240701MongoClusterSpecPropertiesPublicNetworkAccessEnum
 }
 
 /// <summary>SourceResourceReference: The id of the replication source cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecPropertiesReplicaParametersSourceResourceReference
 {
@@ -285,8 +285,8 @@ public partial class V1api20240701MongoClusterSpecPropertiesReplicaParametersSou
     public string? Name { get; set; }
 }
 
-/// <summary>ReplicaParameters: The parameters to create a replica mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ReplicaParameters: The parameters to create a replica DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecPropertiesReplicaParameters
 {
@@ -300,7 +300,7 @@ public partial class V1api20240701MongoClusterSpecPropertiesReplicaParameters
 }
 
 /// <summary>SourceResourceReference: Resource ID to locate the source cluster to restore</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecPropertiesRestoreParametersSourceResourceReference
 {
@@ -325,12 +325,12 @@ public partial class V1api20240701MongoClusterSpecPropertiesRestoreParametersSou
     public string? Name { get; set; }
 }
 
-/// <summary>RestoreParameters: The parameters to create a point-in-time restore mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>RestoreParameters: The parameters to create a point-in-time restore DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecPropertiesRestoreParameters
 {
-    /// <summary>PointInTimeUTC: UTC point in time to restore a mongo cluster</summary>
+    /// <summary>PointInTimeUTC: UTC point in time to restore a DocumentDB cluster</summary>
     [JsonPropertyName("pointInTimeUTC")]
     public string? PointInTimeUTC { get; set; }
 
@@ -339,8 +339,8 @@ public partial class V1api20240701MongoClusterSpecPropertiesRestoreParameters
     public V1api20240701MongoClusterSpecPropertiesRestoreParametersSourceResourceReference? SourceResourceReference { get; set; }
 }
 
-/// <summary>Sharding: The sharding properties of the mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Sharding: The sharding properties of the DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecPropertiesSharding
 {
@@ -349,8 +349,8 @@ public partial class V1api20240701MongoClusterSpecPropertiesSharding
     public int? ShardCount { get; set; }
 }
 
-/// <summary>Storage: The storage properties of the mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Storage: The storage properties of the DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecPropertiesStorage
 {
@@ -360,23 +360,23 @@ public partial class V1api20240701MongoClusterSpecPropertiesStorage
 }
 
 /// <summary>Properties: The resource-specific properties for this resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpecProperties
 {
-    /// <summary>Administrator: The local administrator properties for the mongo cluster.</summary>
+    /// <summary>Administrator: The local administrator properties for the DocumentDB cluster.</summary>
     [JsonPropertyName("administrator")]
     public V1api20240701MongoClusterSpecPropertiesAdministrator? Administrator { get; set; }
 
-    /// <summary>Compute: The compute properties of the mongo cluster.</summary>
+    /// <summary>Compute: The compute properties of the DocumentDB cluster.</summary>
     [JsonPropertyName("compute")]
     public V1api20240701MongoClusterSpecPropertiesCompute? Compute { get; set; }
 
-    /// <summary>CreateMode: The mode to create a mongo cluster.</summary>
+    /// <summary>CreateMode: The mode to create a DocumentDB cluster.</summary>
     [JsonPropertyName("createMode")]
     public V1api20240701MongoClusterSpecPropertiesCreateModeEnum? CreateMode { get; set; }
 
-    /// <summary>HighAvailability: The high availability properties of the mongo cluster.</summary>
+    /// <summary>HighAvailability: The high availability properties of the DocumentDB cluster.</summary>
     [JsonPropertyName("highAvailability")]
     public V1api20240701MongoClusterSpecPropertiesHighAvailability? HighAvailability { get; set; }
 
@@ -384,15 +384,15 @@ public partial class V1api20240701MongoClusterSpecProperties
     [JsonPropertyName("previewFeatures")]
     public IList<V1api20240701MongoClusterSpecPropertiesPreviewFeaturesEnum>? PreviewFeatures { get; set; }
 
-    /// <summary>PublicNetworkAccess: Whether or not public endpoint access is allowed for this mongo cluster.</summary>
+    /// <summary>PublicNetworkAccess: Whether or not public endpoint access is allowed for this DocumentDB cluster.</summary>
     [JsonPropertyName("publicNetworkAccess")]
     public V1api20240701MongoClusterSpecPropertiesPublicNetworkAccessEnum? PublicNetworkAccess { get; set; }
 
-    /// <summary>ReplicaParameters: The parameters to create a replica mongo cluster.</summary>
+    /// <summary>ReplicaParameters: The parameters to create a replica DocumentDB cluster.</summary>
     [JsonPropertyName("replicaParameters")]
     public V1api20240701MongoClusterSpecPropertiesReplicaParameters? ReplicaParameters { get; set; }
 
-    /// <summary>RestoreParameters: The parameters to create a point-in-time restore mongo cluster.</summary>
+    /// <summary>RestoreParameters: The parameters to create a point-in-time restore DocumentDB cluster.</summary>
     [JsonPropertyName("restoreParameters")]
     public V1api20240701MongoClusterSpecPropertiesRestoreParameters? RestoreParameters { get; set; }
 
@@ -400,16 +400,16 @@ public partial class V1api20240701MongoClusterSpecProperties
     [JsonPropertyName("serverVersion")]
     public string? ServerVersion { get; set; }
 
-    /// <summary>Sharding: The sharding properties of the mongo cluster.</summary>
+    /// <summary>Sharding: The sharding properties of the DocumentDB cluster.</summary>
     [JsonPropertyName("sharding")]
     public V1api20240701MongoClusterSpecPropertiesSharding? Sharding { get; set; }
 
-    /// <summary>Storage: The storage properties of the mongo cluster.</summary>
+    /// <summary>Storage: The storage properties of the DocumentDB cluster.</summary>
     [JsonPropertyName("storage")]
     public V1api20240701MongoClusterSpecPropertiesStorage? Storage { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterSpec
 {
@@ -449,7 +449,7 @@ public partial class V1api20240701MongoClusterSpec
 }
 
 /// <summary>Condition defines an extension to status (an observation) of a resource</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusConditions
 {
@@ -494,8 +494,8 @@ public partial class V1api20240701MongoClusterStatusConditions
     public required string Type { get; set; }
 }
 
-/// <summary>Administrator: The local administrator properties for the mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Administrator: The local administrator properties for the DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusPropertiesAdministrator
 {
@@ -504,8 +504,8 @@ public partial class V1api20240701MongoClusterStatusPropertiesAdministrator
     public string? UserName { get; set; }
 }
 
-/// <summary>Backup: The backup properties of the mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Backup: The backup properties of the DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusPropertiesBackup
 {
@@ -514,8 +514,8 @@ public partial class V1api20240701MongoClusterStatusPropertiesBackup
     public string? EarliestRestoreTime { get; set; }
 }
 
-/// <summary>Compute: The compute properties of the mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Compute: The compute properties of the DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusPropertiesCompute
 {
@@ -527,8 +527,8 @@ public partial class V1api20240701MongoClusterStatusPropertiesCompute
     public string? Tier { get; set; }
 }
 
-/// <summary>HighAvailability: The high availability properties of the mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>HighAvailability: The high availability properties of the DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusPropertiesHighAvailability
 {
@@ -538,7 +538,7 @@ public partial class V1api20240701MongoClusterStatusPropertiesHighAvailability
 }
 
 /// <summary>The private endpoint connection resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusPropertiesPrivateEndpointConnections
 {
@@ -550,8 +550,8 @@ public partial class V1api20240701MongoClusterStatusPropertiesPrivateEndpointCon
     public string? Id { get; set; }
 }
 
-/// <summary>Replica: The replication properties for the mongo cluster</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Replica: The replication properties for the DocumentDB cluster</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusPropertiesReplica
 {
@@ -568,8 +568,8 @@ public partial class V1api20240701MongoClusterStatusPropertiesReplica
     public string? SourceResourceId { get; set; }
 }
 
-/// <summary>ReplicaParameters: The parameters to create a replica mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>ReplicaParameters: The parameters to create a replica DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusPropertiesReplicaParameters
 {
@@ -582,12 +582,12 @@ public partial class V1api20240701MongoClusterStatusPropertiesReplicaParameters
     public string? SourceResourceId { get; set; }
 }
 
-/// <summary>RestoreParameters: The parameters to create a point-in-time restore mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>RestoreParameters: The parameters to create a point-in-time restore DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusPropertiesRestoreParameters
 {
-    /// <summary>PointInTimeUTC: UTC point in time to restore a mongo cluster</summary>
+    /// <summary>PointInTimeUTC: UTC point in time to restore a DocumentDB cluster</summary>
     [JsonPropertyName("pointInTimeUTC")]
     public string? PointInTimeUTC { get; set; }
 
@@ -596,8 +596,8 @@ public partial class V1api20240701MongoClusterStatusPropertiesRestoreParameters
     public string? SourceResourceId { get; set; }
 }
 
-/// <summary>Sharding: The sharding properties of the mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Sharding: The sharding properties of the DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusPropertiesSharding
 {
@@ -606,8 +606,8 @@ public partial class V1api20240701MongoClusterStatusPropertiesSharding
     public int? ShardCount { get; set; }
 }
 
-/// <summary>Storage: The storage properties of the mongo cluster.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Storage: The storage properties of the DocumentDB cluster.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusPropertiesStorage
 {
@@ -617,23 +617,23 @@ public partial class V1api20240701MongoClusterStatusPropertiesStorage
 }
 
 /// <summary>Properties: The resource-specific properties for this resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusProperties
 {
-    /// <summary>Administrator: The local administrator properties for the mongo cluster.</summary>
+    /// <summary>Administrator: The local administrator properties for the DocumentDB cluster.</summary>
     [JsonPropertyName("administrator")]
     public V1api20240701MongoClusterStatusPropertiesAdministrator? Administrator { get; set; }
 
-    /// <summary>Backup: The backup properties of the mongo cluster.</summary>
+    /// <summary>Backup: The backup properties of the DocumentDB cluster.</summary>
     [JsonPropertyName("backup")]
     public V1api20240701MongoClusterStatusPropertiesBackup? Backup { get; set; }
 
-    /// <summary>ClusterStatus: The status of the mongo cluster.</summary>
+    /// <summary>ClusterStatus: The status of the DocumentDB cluster.</summary>
     [JsonPropertyName("clusterStatus")]
     public string? ClusterStatus { get; set; }
 
-    /// <summary>Compute: The compute properties of the mongo cluster.</summary>
+    /// <summary>Compute: The compute properties of the DocumentDB cluster.</summary>
     [JsonPropertyName("compute")]
     public V1api20240701MongoClusterStatusPropertiesCompute? Compute { get; set; }
 
@@ -641,11 +641,11 @@ public partial class V1api20240701MongoClusterStatusProperties
     [JsonPropertyName("connectionString")]
     public string? ConnectionString { get; set; }
 
-    /// <summary>CreateMode: The mode to create a mongo cluster.</summary>
+    /// <summary>CreateMode: The mode to create a DocumentDB cluster.</summary>
     [JsonPropertyName("createMode")]
     public string? CreateMode { get; set; }
 
-    /// <summary>HighAvailability: The high availability properties of the mongo cluster.</summary>
+    /// <summary>HighAvailability: The high availability properties of the DocumentDB cluster.</summary>
     [JsonPropertyName("highAvailability")]
     public V1api20240701MongoClusterStatusPropertiesHighAvailability? HighAvailability { get; set; }
 
@@ -661,23 +661,23 @@ public partial class V1api20240701MongoClusterStatusProperties
     [JsonPropertyName("privateEndpointConnections")]
     public IList<V1api20240701MongoClusterStatusPropertiesPrivateEndpointConnections>? PrivateEndpointConnections { get; set; }
 
-    /// <summary>ProvisioningState: The provisioning state of the mongo cluster.</summary>
+    /// <summary>ProvisioningState: The provisioning state of the DocumentDB cluster.</summary>
     [JsonPropertyName("provisioningState")]
     public string? ProvisioningState { get; set; }
 
-    /// <summary>PublicNetworkAccess: Whether or not public endpoint access is allowed for this mongo cluster.</summary>
+    /// <summary>PublicNetworkAccess: Whether or not public endpoint access is allowed for this DocumentDB cluster.</summary>
     [JsonPropertyName("publicNetworkAccess")]
     public string? PublicNetworkAccess { get; set; }
 
-    /// <summary>Replica: The replication properties for the mongo cluster</summary>
+    /// <summary>Replica: The replication properties for the DocumentDB cluster</summary>
     [JsonPropertyName("replica")]
     public V1api20240701MongoClusterStatusPropertiesReplica? Replica { get; set; }
 
-    /// <summary>ReplicaParameters: The parameters to create a replica mongo cluster.</summary>
+    /// <summary>ReplicaParameters: The parameters to create a replica DocumentDB cluster.</summary>
     [JsonPropertyName("replicaParameters")]
     public V1api20240701MongoClusterStatusPropertiesReplicaParameters? ReplicaParameters { get; set; }
 
-    /// <summary>RestoreParameters: The parameters to create a point-in-time restore mongo cluster.</summary>
+    /// <summary>RestoreParameters: The parameters to create a point-in-time restore DocumentDB cluster.</summary>
     [JsonPropertyName("restoreParameters")]
     public V1api20240701MongoClusterStatusPropertiesRestoreParameters? RestoreParameters { get; set; }
 
@@ -685,17 +685,17 @@ public partial class V1api20240701MongoClusterStatusProperties
     [JsonPropertyName("serverVersion")]
     public string? ServerVersion { get; set; }
 
-    /// <summary>Sharding: The sharding properties of the mongo cluster.</summary>
+    /// <summary>Sharding: The sharding properties of the DocumentDB cluster.</summary>
     [JsonPropertyName("sharding")]
     public V1api20240701MongoClusterStatusPropertiesSharding? Sharding { get; set; }
 
-    /// <summary>Storage: The storage properties of the mongo cluster.</summary>
+    /// <summary>Storage: The storage properties of the DocumentDB cluster.</summary>
     [JsonPropertyName("storage")]
     public V1api20240701MongoClusterStatusPropertiesStorage? Storage { get; set; }
 }
 
 /// <summary>SystemData: Azure Resource Manager metadata containing createdBy and modifiedBy information.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatusSystemData
 {
@@ -724,8 +724,8 @@ public partial class V1api20240701MongoClusterStatusSystemData
     public string? LastModifiedByType { get; set; }
 }
 
-/// <summary>Represents a mongo cluster resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Represents a DocumentDB cluster resource.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1api20240701MongoClusterStatus
 {
@@ -770,7 +770,7 @@ public partial class V1api20240701MongoClusterStatus
 /// - Generated from: /mongocluster/resource-manager/Microsoft.DocumentDB/MongoCluster/stable/2024-07-01/mongoCluster.json
 /// - ARM URI: /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/Microsoft.DocumentDB/mongoClusters/{mongoClusterName}
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1api20240701MongoCluster : IKubernetesObject<V1ObjectMeta>, ISpec<V1api20240701MongoClusterSpec?>, IStatus<V1api20240701MongoClusterStatus?>
@@ -794,7 +794,7 @@ public partial class V1api20240701MongoCluster : IKubernetesObject<V1ObjectMeta>
     [JsonPropertyName("spec")]
     public V1api20240701MongoClusterSpec? Spec { get; set; }
 
-    /// <summary>Represents a mongo cluster resource.</summary>
+    /// <summary>Represents a DocumentDB cluster resource.</summary>
     [JsonPropertyName("status")]
     public V1api20240701MongoClusterStatus? Status { get; set; }
 }

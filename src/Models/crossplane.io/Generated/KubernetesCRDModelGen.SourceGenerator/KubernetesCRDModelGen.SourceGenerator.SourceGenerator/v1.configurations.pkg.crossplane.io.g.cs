@@ -18,7 +18,7 @@ namespace KubernetesCRDModelGen.Models.pkg.crossplane.io;
 /// Read the Crossplane documentation for
 /// [more information about Configuration packages]( https://docs.crossplane.io/latest/packages/configurations/).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1ConfigurationList : IKubernetesObject<V1ListMeta>, IItems<V1Configuration>
@@ -48,7 +48,7 @@ public partial class V1ConfigurationList : IKubernetesObject<V1ListMeta>, IItems
 /// LocalObjectReference contains enough information to let you locate the
 /// referenced object inside the same namespace.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1ConfigurationSpecPackagePullSecrets
 {
@@ -67,7 +67,7 @@ public partial class V1ConfigurationSpecPackagePullSecrets
 /// ConfigurationSpec specifies details about a request to install a
 /// configuration to Crossplane.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1ConfigurationSpec
 {
@@ -96,12 +96,15 @@ public partial class V1ConfigurationSpec
     public bool? IgnoreCrossplaneConstraints { get; set; }
 
     /// <summary>
-    /// Package is the name of the package that is being requested.
-    /// must be a fully qualified image name, including the registry,
-    /// repository, and tag. for example, &quot;registry.example.com/repo/package:tag&quot;.
+    /// Package is the name of the package that is being requested. Must be a
+    /// fully qualified OCI reference, including the registry, repository, and
+    /// tag. For example, &quot;registry.example.com/repo/package:tag&quot;. May be empty
+    /// when revisions are managed externally, in which case the package manager
+    /// will not manage revisions for the package, but will propagate the status
+    /// of any externally-managed revisions.
     /// </summary>
     [JsonPropertyName("package")]
-    public required string Package { get; set; }
+    public string? Package { get; set; }
 
     /// <summary>
     /// PackagePullPolicy defines the pull policy for the package.
@@ -147,7 +150,7 @@ public partial class V1ConfigurationSpec
 /// ImageConfigRef is a reference to an image config that indicates how the
 /// referenced image config was used by the package manager.
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1ConfigurationStatusAppliedImageConfigRefs
 {
@@ -161,7 +164,7 @@ public partial class V1ConfigurationStatusAppliedImageConfigRefs
 }
 
 /// <summary>A Condition that may apply to a resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1ConfigurationStatusConditions
 {
@@ -204,7 +207,7 @@ public partial class V1ConfigurationStatusConditions
 }
 
 /// <summary>ConfigurationStatus represents the observed state of a Configuration.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1ConfigurationStatus
 {
@@ -255,7 +258,7 @@ public partial class V1ConfigurationStatus
 /// Read the Crossplane documentation for
 /// [more information about Configuration packages]( https://docs.crossplane.io/latest/packages/configurations/).
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1Configuration : IKubernetesObject<V1ObjectMeta>, ISpec<V1ConfigurationSpec?>, IStatus<V1ConfigurationStatus?>

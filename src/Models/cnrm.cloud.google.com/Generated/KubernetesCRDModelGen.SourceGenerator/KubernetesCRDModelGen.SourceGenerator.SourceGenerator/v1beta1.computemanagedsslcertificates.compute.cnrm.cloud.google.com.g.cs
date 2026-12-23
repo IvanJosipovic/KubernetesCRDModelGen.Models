@@ -10,7 +10,7 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.compute.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ComputeManagedSSLCertificateList : IKubernetesObject<V1ListMeta>, IItems<V1beta1ComputeManagedSSLCertificate>
@@ -36,41 +36,35 @@ public partial class V1beta1ComputeManagedSSLCertificateList : IKubernetesObject
     public required IList<V1beta1ComputeManagedSSLCertificate> Items { get; set; }
 }
 
-/// <summary>
-/// Immutable. Properties relevant to a managed certificate.  These will be used if the
-/// certificate is managed (as indicated by a value of &apos;MANAGED&apos; in &apos;type&apos;).
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Immutable. Properties relevant to a managed certificate.  These will be used if the certificate is managed (as indicated by a value of &apos;MANAGED&apos; in &apos;type&apos;).</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeManagedSSLCertificateSpecManaged
 {
-    /// <summary>
-    /// Immutable. Domains for which a managed SSL certificate will be valid.  Currently,
-    /// there can be up to 100 domains in this list.
-    /// </summary>
+    /// <summary>Immutable. Domains for which a managed SSL certificate will be valid.  Currently, there can be up to 100 domains in this list.</summary>
     [JsonPropertyName("domains")]
     public required IList<string> Domains { get; set; }
 }
 
 /// <summary>The project that this resource belongs to.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeManagedSSLCertificateSpecProjectRef
 {
-    /// <summary>Allowed value: The `name` field of a `Project` resource.</summary>
+    /// <summary>The `projectID` field of a project, when not managed by Config Connector.</summary>
     [JsonPropertyName("external")]
     public string? External { get; set; }
 
-    /// <summary>Name of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/names/#names</summary>
+    /// <summary>The `name` field of a `Project` resource.</summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
 
-    /// <summary>Namespace of the referent. More info: https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/</summary>
+    /// <summary>The `namespace` field of a `Project` resource.</summary>
     [JsonPropertyName("namespace")]
     public string? Namespace { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeManagedSSLCertificateSpec
 {
@@ -78,10 +72,7 @@ public partial class V1beta1ComputeManagedSSLCertificateSpec
     [JsonPropertyName("description")]
     public string? Description { get; set; }
 
-    /// <summary>
-    /// Immutable. Properties relevant to a managed certificate.  These will be used if the
-    /// certificate is managed (as indicated by a value of &apos;MANAGED&apos; in &apos;type&apos;).
-    /// </summary>
+    /// <summary>Immutable. Properties relevant to a managed certificate.  These will be used if the certificate is managed (as indicated by a value of &apos;MANAGED&apos; in &apos;type&apos;).</summary>
     [JsonPropertyName("managed")]
     public V1beta1ComputeManagedSSLCertificateSpecManaged? Managed { get; set; }
 
@@ -93,15 +84,12 @@ public partial class V1beta1ComputeManagedSSLCertificateSpec
     [JsonPropertyName("resourceID")]
     public string? ResourceID { get; set; }
 
-    /// <summary>
-    /// Immutable. Enum field whose value is always &apos;MANAGED&apos; - used to signal to the API
-    /// which type this is. Default value: &quot;MANAGED&quot; Possible values: [&quot;MANAGED&quot;].
-    /// </summary>
+    /// <summary>Immutable. Enum field whose value is always &apos;MANAGED&apos; - used to signal to the API which type this is. Default value: &quot;MANAGED&quot; Possible values: [&quot;MANAGED&quot;].</summary>
     [JsonPropertyName("type")]
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeManagedSSLCertificateStatusConditions
 {
@@ -126,8 +114,22 @@ public partial class V1beta1ComputeManagedSSLCertificateStatusConditions
     public string? Type { get; set; }
 }
 
+/// <summary>[Output only] Properties relevant to a managed certificate.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ComputeManagedSSLCertificateStatusObservedStateManaged
+{
+    /// <summary>[Output only] Detailed statuses of the domains specified for managed certificate resource.</summary>
+    [JsonPropertyName("domainStatus")]
+    public IDictionary<string, string>? DomainStatus { get; set; }
+
+    /// <summary>[Output only] Status of the managed certificate resource. Possible values: [ACTIVE, MANAGED_CERTIFICATE_STATUS_UNSPECIFIED, PROVISIONING, PROVISIONING_FAILED, PROVISIONING_FAILED_PERMANENTLY, RENEWAL_FAILED].</summary>
+    [JsonPropertyName("status")]
+    public string? Status { get; set; }
+}
+
 /// <summary>The observed state of the underlying GCP resource.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeManagedSSLCertificateStatusObservedState
 {
@@ -143,6 +145,10 @@ public partial class V1beta1ComputeManagedSSLCertificateStatusObservedState
     [JsonPropertyName("expireTime")]
     public string? ExpireTime { get; set; }
 
+    /// <summary>[Output only] Properties relevant to a managed certificate.</summary>
+    [JsonPropertyName("managed")]
+    public V1beta1ComputeManagedSSLCertificateStatusObservedStateManaged? Managed { get; set; }
+
     [JsonPropertyName("selfLink")]
     public string? SelfLink { get; set; }
 
@@ -151,13 +157,17 @@ public partial class V1beta1ComputeManagedSSLCertificateStatusObservedState
     public IList<string>? SubjectAlternativeNames { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ComputeManagedSSLCertificateStatus
 {
     /// <summary>Conditions represent the latest available observation of the resource&apos;s current state.</summary>
     [JsonPropertyName("conditions")]
     public IList<V1beta1ComputeManagedSSLCertificateStatusConditions>? Conditions { get; set; }
+
+    /// <summary>A unique specifier for the ComputeManagedSSLCertificate resource in GCP.</summary>
+    [JsonPropertyName("externalRef")]
+    public string? ExternalRef { get; set; }
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
@@ -168,7 +178,7 @@ public partial class V1beta1ComputeManagedSSLCertificateStatus
     public V1beta1ComputeManagedSSLCertificateStatusObservedState? ObservedState { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1beta1ComputeManagedSSLCertificate : IKubernetesObject<V1ObjectMeta>, ISpec<V1beta1ComputeManagedSSLCertificateSpec>, IStatus<V1beta1ComputeManagedSSLCertificateStatus?>

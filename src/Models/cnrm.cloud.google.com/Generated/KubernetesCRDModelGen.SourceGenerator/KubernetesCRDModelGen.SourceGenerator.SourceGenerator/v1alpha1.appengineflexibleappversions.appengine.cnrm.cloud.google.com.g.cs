@@ -10,7 +10,8 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.appengine.cnrm.cloud.google.com;
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>AppEngineFlexibleAppVersion is the Schema for the AppEngineFlexibleAppVersion API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1AppEngineFlexibleAppVersionList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1AppEngineFlexibleAppVersion>
@@ -37,7 +38,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionList : IKubernetesObject
 }
 
 /// <summary>Serving configuration for Google Cloud Endpoints.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecApiConfig
 {
@@ -63,7 +64,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecApiConfig
 }
 
 /// <summary>Target scaling by CPU usage.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecAutomaticScalingCpuUtilization
 {
@@ -77,7 +78,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecAutomaticScalingCpuU
 }
 
 /// <summary>Target scaling by disk usage.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecAutomaticScalingDiskUtilization
 {
@@ -99,7 +100,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecAutomaticScalingDisk
 }
 
 /// <summary>Target scaling by network usage.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecAutomaticScalingNetworkUtilization
 {
@@ -121,7 +122,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecAutomaticScalingNetw
 }
 
 /// <summary>Target scaling by request utilization.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecAutomaticScalingRequestUtilization
 {
@@ -135,15 +136,11 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecAutomaticScalingRequ
 }
 
 /// <summary>Automatic scaling is based on request rate, response latencies, and other application metrics.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecAutomaticScaling
 {
-    /// <summary>
-    /// The time period that the Autoscaler should wait before it starts collecting information from a new instance.
-    /// This prevents the autoscaler from collecting information when the instance is initializing,
-    /// during which the collected usage would not be reliable. Default: 120s.
-    /// </summary>
+    /// <summary>The time period that the Autoscaler should wait before it starts collecting information from a new instance. This prevents the autoscaler from collecting information when the instance is initializing, during which the collected usage would not be reliable. Default: 120s.</summary>
     [JsonPropertyName("coolDownPeriod")]
     public string? CoolDownPeriod { get; set; }
 
@@ -197,7 +194,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecAutomaticScaling
 }
 
 /// <summary>Options for the build operations performed as a part of the version deployment. Only applicable when creating a version using source code directly.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecDeploymentCloudBuildOptions
 {
@@ -215,19 +212,16 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecDeploymentCloudBuild
 }
 
 /// <summary>The Docker image for the container that runs the version.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecDeploymentContainer
 {
-    /// <summary>
-    /// URI to the hosted container image in Google Container Registry. The URI must be fully qualified and include a tag or digest.
-    /// Examples: &quot;gcr.io/my-project/image:tag&quot; or &quot;gcr.io/my-project/image@digest&quot;.
-    /// </summary>
+    /// <summary>URI to the hosted container image in Google Container Registry. The URI must be fully qualified and include a tag or digest. Examples: &quot;gcr.io/my-project/image:tag&quot; or &quot;gcr.io/my-project/image@digest&quot;.</summary>
     [JsonPropertyName("image")]
     public required string Image { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecDeploymentFiles
 {
@@ -244,7 +238,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecDeploymentFiles
 }
 
 /// <summary>Zip File.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecDeploymentZip
 {
@@ -258,7 +252,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecDeploymentZip
 }
 
 /// <summary>Code and application artifacts that make up this version.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecDeployment
 {
@@ -270,10 +264,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecDeployment
     [JsonPropertyName("container")]
     public V1alpha1AppEngineFlexibleAppVersionSpecDeploymentContainer? Container { get; set; }
 
-    /// <summary>
-    /// Manifest of the files stored in Google Cloud Storage that are included as part of this version.
-    /// All files must be readable using the credentials supplied with this call.
-    /// </summary>
+    /// <summary>Manifest of the files stored in Google Cloud Storage that are included as part of this version. All files must be readable using the credentials supplied with this call.</summary>
     [JsonPropertyName("files")]
     public IList<V1alpha1AppEngineFlexibleAppVersionSpecDeploymentFiles>? Files { get; set; }
 
@@ -283,7 +274,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecDeployment
 }
 
 /// <summary>Code and application artifacts that make up this version.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecEndpointsApiService
 {
@@ -304,10 +295,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecEndpointsApiService
     [JsonPropertyName("disableTraceSampling")]
     public bool? DisableTraceSampling { get; set; }
 
-    /// <summary>
-    /// Endpoints service name which is the name of the &quot;service&quot; resource in the Service Management API.
-    /// For example &quot;myapi.endpoints.myproject.cloud.goog&quot;.
-    /// </summary>
+    /// <summary>Endpoints service name which is the name of the &quot;service&quot; resource in the Service Management API. For example &quot;myapi.endpoints.myproject.cloud.goog&quot;.</summary>
     [JsonPropertyName("name")]
     public required string Name { get; set; }
 
@@ -317,7 +305,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecEndpointsApiService
 }
 
 /// <summary>The entrypoint for the application.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecEntrypoint
 {
@@ -326,11 +314,8 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecEntrypoint
     public required string Shell { get; set; }
 }
 
-/// <summary>
-/// Executes a script to handle the requests that match this URL pattern.
-/// Only the auto value is supported for Node.js in the App Engine standard environment, for example &quot;script:&quot; &quot;auto&quot;.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Executes a script to handle the requests that match this URL pattern. Only the auto value is supported for Node.js in the App Engine standard environment, for example &quot;script:&quot; &quot;auto&quot;.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecHandlersScript
 {
@@ -339,48 +324,28 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecHandlersScript
     public required string ScriptPath { get; set; }
 }
 
-/// <summary>
-/// Files served directly to the user for a given URL, such as images, CSS stylesheets, or JavaScript source files.
-/// Static file handlers describe which files in the application directory are static files, and which URLs serve them.
-/// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>Files served directly to the user for a given URL, such as images, CSS stylesheets, or JavaScript source files. Static file handlers describe which files in the application directory are static files, and which URLs serve them.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecHandlersStaticFiles
 {
-    /// <summary>
-    /// Whether files should also be uploaded as code data. By default, files declared in static file handlers are
-    /// uploaded as static data and are only served to end users; they cannot be read by the application. If enabled,
-    /// uploads are charged against both your code and static data storage resource quotas.
-    /// </summary>
+    /// <summary>Whether files should also be uploaded as code data. By default, files declared in static file handlers are uploaded as static data and are only served to end users; they cannot be read by the application. If enabled, uploads are charged against both your code and static data storage resource quotas.</summary>
     [JsonPropertyName("applicationReadable")]
     public bool? ApplicationReadable { get; set; }
 
-    /// <summary>
-    /// Time a static file served by this handler should be cached by web proxies and browsers.
-    /// A duration in seconds with up to nine fractional digits, terminated by &apos;s&apos;. Example &quot;3.5s&quot;.
-    /// Default is &apos;0s&apos;.
-    /// </summary>
+    /// <summary>Time a static file served by this handler should be cached by web proxies and browsers. A duration in seconds with up to nine fractional digits, terminated by &apos;s&apos;. Example &quot;3.5s&quot;. Default is &apos;0s&apos;.</summary>
     [JsonPropertyName("expiration")]
     public string? Expiration { get; set; }
 
-    /// <summary>
-    /// HTTP headers to use for all responses from these URLs.
-    /// An object containing a list of &quot;key:value&quot; value pairs.&quot;.
-    /// </summary>
+    /// <summary>HTTP headers to use for all responses from these URLs. An object containing a list of &quot;key:value&quot; value pairs.&quot;.</summary>
     [JsonPropertyName("httpHeaders")]
     public IDictionary<string, string>? HttpHeaders { get; set; }
 
-    /// <summary>
-    /// MIME type used to serve all files served by this handler.
-    /// Defaults to file-specific MIME types, which are derived from each file&apos;s filename extension.
-    /// </summary>
+    /// <summary>MIME type used to serve all files served by this handler. Defaults to file-specific MIME types, which are derived from each file&apos;s filename extension.</summary>
     [JsonPropertyName("mimeType")]
     public string? MimeType { get; set; }
 
-    /// <summary>
-    /// Path to the static files matched by the URL pattern, from the application root directory.
-    /// The path can refer to text matched in groupings in the URL pattern.
-    /// </summary>
+    /// <summary>Path to the static files matched by the URL pattern, from the application root directory. The path can refer to text matched in groupings in the URL pattern.</summary>
     [JsonPropertyName("path")]
     public string? Path { get; set; }
 
@@ -393,7 +358,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecHandlersStaticFiles
     public string? UploadPathRegex { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecHandlers
 {
@@ -409,10 +374,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecHandlers
     [JsonPropertyName("redirectHttpResponseCode")]
     public string? RedirectHttpResponseCode { get; set; }
 
-    /// <summary>
-    /// Executes a script to handle the requests that match this URL pattern.
-    /// Only the auto value is supported for Node.js in the App Engine standard environment, for example &quot;script:&quot; &quot;auto&quot;.
-    /// </summary>
+    /// <summary>Executes a script to handle the requests that match this URL pattern. Only the auto value is supported for Node.js in the App Engine standard environment, for example &quot;script:&quot; &quot;auto&quot;.</summary>
     [JsonPropertyName("script")]
     public V1alpha1AppEngineFlexibleAppVersionSpecHandlersScript? Script { get; set; }
 
@@ -420,23 +382,17 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecHandlers
     [JsonPropertyName("securityLevel")]
     public string? SecurityLevel { get; set; }
 
-    /// <summary>
-    /// Files served directly to the user for a given URL, such as images, CSS stylesheets, or JavaScript source files.
-    /// Static file handlers describe which files in the application directory are static files, and which URLs serve them.
-    /// </summary>
+    /// <summary>Files served directly to the user for a given URL, such as images, CSS stylesheets, or JavaScript source files. Static file handlers describe which files in the application directory are static files, and which URLs serve them.</summary>
     [JsonPropertyName("staticFiles")]
     public V1alpha1AppEngineFlexibleAppVersionSpecHandlersStaticFiles? StaticFiles { get; set; }
 
-    /// <summary>
-    /// URL prefix. Uses regular expression syntax, which means regexp special characters must be escaped, but should not contain groupings.
-    /// All URLs that begin with this prefix are handled by this handler, using the portion of the URL after the prefix as part of the file path.
-    /// </summary>
+    /// <summary>URL prefix. Uses regular expression syntax, which means regexp special characters must be escaped, but should not contain groupings. All URLs that begin with this prefix are handled by this handler, using the portion of the URL after the prefix as part of the file path.</summary>
     [JsonPropertyName("urlRegex")]
     public string? UrlRegex { get; set; }
 }
 
 /// <summary>Health checking configuration for VM instances. Unhealthy instances are killed and replaced with new instances.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecLivenessCheck
 {
@@ -470,7 +426,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecLivenessCheck
 }
 
 /// <summary>A service with manual scaling runs continuously, allowing you to perform complex initialization and rely on the state of its memory over time.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecManualScaling
 {
@@ -485,7 +441,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecManualScaling
 }
 
 /// <summary>Extra network settings.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecNetwork
 {
@@ -518,14 +474,11 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecNetwork
 }
 
 /// <summary>Configures readiness health checking for instances. Unhealthy instances are not put into the backend traffic rotation.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecReadinessCheck
 {
-    /// <summary>
-    /// A maximum time limit on application initialization, measured from moment the application successfully
-    /// replies to a healthcheck until it is ready to serve traffic. Default: &quot;300s&quot;.
-    /// </summary>
+    /// <summary>A maximum time limit on application initialization, measured from moment the application successfully replies to a healthcheck until it is ready to serve traffic. Default: &quot;300s&quot;.</summary>
     [JsonPropertyName("appStartTimeout")]
     public string? AppStartTimeout { get; set; }
 
@@ -554,7 +507,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecReadinessCheck
     public string? Timeout { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecResourcesVolumes
 {
@@ -572,7 +525,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecResourcesVolumes
 }
 
 /// <summary>Machine resources for a version.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecResources
 {
@@ -593,7 +546,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecResources
     public IList<V1alpha1AppEngineFlexibleAppVersionSpecResourcesVolumes>? Volumes { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecServiceRef
 {
@@ -611,7 +564,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecServiceRef
 }
 
 /// <summary>Enables VPC connectivity for standard apps.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpecVpcAccessConnector
 {
@@ -620,7 +573,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpecVpcAccessConnector
     public required string Name { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionSpec
 {
@@ -636,10 +589,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpec
     [JsonPropertyName("betaSettings")]
     public IDictionary<string, string>? BetaSettings { get; set; }
 
-    /// <summary>
-    /// Duration that static files should be cached by web proxies and browsers.
-    /// Only applicable if the corresponding StaticFilesHandler does not specify its own expiration time.
-    /// </summary>
+    /// <summary>Duration that static files should be cached by web proxies and browsers. Only applicable if the corresponding StaticFilesHandler does not specify its own expiration time.</summary>
     [JsonPropertyName("defaultExpiration")]
     public string? DefaultExpiration { get; set; }
 
@@ -662,10 +612,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpec
     [JsonPropertyName("envVariables")]
     public IDictionary<string, string>? EnvVariables { get; set; }
 
-    /// <summary>
-    /// An ordered list of URL-matching patterns that should be applied to incoming requests.
-    /// The first matching URL handles the request and other request handlers are not attempted.
-    /// </summary>
+    /// <summary>An ordered list of URL-matching patterns that should be applied to incoming requests. The first matching URL handles the request and other request handlers are not attempted.</summary>
     [JsonPropertyName("handlers")]
     public IList<V1alpha1AppEngineFlexibleAppVersionSpecHandlers>? Handlers { get; set; }
 
@@ -673,12 +620,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpec
     [JsonPropertyName("inboundServices")]
     public IList<string>? InboundServices { get; set; }
 
-    /// <summary>
-    /// Instance class that is used to run this version. Valid values are
-    /// AutomaticScaling: F1, F2, F4, F4_1G
-    /// ManualScaling: B1, B2, B4, B8, B4_1G
-    /// Defaults to F1 for AutomaticScaling and B1 for ManualScaling.
-    /// </summary>
+    /// <summary>Instance class that is used to run this version. Valid values are AutomaticScaling: F1, F2, F4, F4_1G ManualScaling: B1, B2, B4, B8, B4_1G Defaults to F1 for AutomaticScaling and B1 for ManualScaling.</summary>
     [JsonPropertyName("instanceClass")]
     public string? InstanceClass { get; set; }
 
@@ -722,11 +664,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpec
     [JsonPropertyName("runtime")]
     public required string Runtime { get; set; }
 
-    /// <summary>
-    /// The version of the API in the given runtime environment.
-    /// Please see the app.yaml reference for valid values at &apos;https://cloud.google.com/appengine/docs/standard/&lt;language&gt;/config/appref&apos;\
-    /// Substitute &apos; &lt;language&gt; &apos; with &apos;python&apos;, &apos;java&apos;, &apos;php&apos;, &apos;ruby&apos;, &apos;go&apos; or &apos;nodejs&apos;.
-    /// </summary>
+    /// <summary>The version of the API in the given runtime environment. Please see the app.yaml reference for valid values at &apos;https://cloud.google.com/appengine/docs/standard/&lt;language&gt;/config/appref&apos;\ Substitute &apos; &lt;language&gt; &apos; with &apos;python&apos;, &apos;java&apos;, &apos;php&apos;, &apos;ruby&apos;, &apos;go&apos; or &apos;nodejs&apos;.</summary>
     [JsonPropertyName("runtimeApiVersion")]
     public string? RuntimeApiVersion { get; set; }
 
@@ -738,10 +676,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpec
     [JsonPropertyName("runtimeMainExecutablePath")]
     public string? RuntimeMainExecutablePath { get; set; }
 
-    /// <summary>
-    /// The identity that the deployed version will run as. Admin API will use the App Engine Appspot service account as
-    /// default if this field is neither provided in app.yaml file nor through CLI flag.
-    /// </summary>
+    /// <summary>The identity that the deployed version will run as. Admin API will use the App Engine Appspot service account as default if this field is neither provided in app.yaml file nor through CLI flag.</summary>
     [JsonPropertyName("serviceAccount")]
     public string? ServiceAccount { get; set; }
 
@@ -757,7 +692,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionSpec
     public V1alpha1AppEngineFlexibleAppVersionSpecVpcAccessConnector? VpcAccessConnector { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionStatusConditions
 {
@@ -782,7 +717,7 @@ public partial class V1alpha1AppEngineFlexibleAppVersionStatusConditions
     public string? Type { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1AppEngineFlexibleAppVersionStatus
 {
@@ -796,10 +731,11 @@ public partial class V1alpha1AppEngineFlexibleAppVersionStatus
 
     /// <summary>ObservedGeneration is the generation of the resource that was most recently observed by the Config Connector controller. If this is equal to metadata.generation, then that means that the current reported status reflects the most recent desired state of the resource.</summary>
     [JsonPropertyName("observedGeneration")]
-    public int? ObservedGeneration { get; set; }
+    public long? ObservedGeneration { get; set; }
 }
 
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+/// <summary>AppEngineFlexibleAppVersion is the Schema for the AppEngineFlexibleAppVersion API</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1AppEngineFlexibleAppVersion : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1AppEngineFlexibleAppVersionSpec>, IStatus<V1alpha1AppEngineFlexibleAppVersionStatus?>

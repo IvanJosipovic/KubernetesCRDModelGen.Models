@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.iam.services.k8s.aws;
 /// <summary>Group is the Schema for the Groups API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1GroupList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1Group>
@@ -41,7 +41,7 @@ public partial class V1alpha1GroupList : IKubernetesObject<V1ListMeta>, IItems<V
 /// AWSResourceReference provides all the values necessary to reference another
 /// k8s resource for finding the identifier(Id/ARN/Name)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1GroupSpecPolicyRefsFrom
 {
@@ -61,7 +61,7 @@ public partial class V1alpha1GroupSpecPolicyRefsFrom
 /// 	from:
 /// 	  name: my-api
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1GroupSpecPolicyRefs
 {
@@ -80,13 +80,13 @@ public partial class V1alpha1GroupSpecPolicyRefs
 /// 
 /// This data type is used as a response element in the following operations:
 /// 
-///   - CreateGroup
+///   - CreateGroup (https://docs.aws.amazon.com/IAM/latest/APIReference/API_CreateGroup.html)
 /// 
-///   - GetGroup
+///   - GetGroup (https://docs.aws.amazon.com/IAM/latest/APIReference/API_GetGroup.html)
 /// 
-///   - ListGroups
+///   - ListGroups (https://docs.aws.amazon.com/IAM/latest/APIReference/API_ListGroups.html)
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1GroupSpec
 {
@@ -137,7 +137,7 @@ public partial class V1alpha1GroupSpec
 /// that is used to contain resource sync state, account ownership,
 /// constructed ARN for the resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1GroupStatusAckResourceMetadata
 {
@@ -174,7 +174,7 @@ public partial class V1alpha1GroupStatusAckResourceMetadata
 /// controllers to indicate terminal states  of the CR and its backend AWS
 /// service API resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1GroupStatusConditions
 {
@@ -208,7 +208,7 @@ public partial class V1alpha1GroupStatusConditions
 }
 
 /// <summary>GroupStatus defines the observed state of Group</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1GroupStatus
 {
@@ -248,7 +248,7 @@ public partial class V1alpha1GroupStatus
 }
 
 /// <summary>Group is the Schema for the Groups API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1Group : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1GroupSpec?>, IStatus<V1alpha1GroupStatus?>
@@ -276,11 +276,11 @@ public partial class V1alpha1Group : IKubernetesObject<V1ObjectMeta>, ISpec<V1al
     /// 
     /// This data type is used as a response element in the following operations:
     /// 
-    ///   - CreateGroup
+    ///   - CreateGroup (https://docs.aws.amazon.com/IAM/latest/APIReference/API_CreateGroup.html)
     /// 
-    ///   - GetGroup
+    ///   - GetGroup (https://docs.aws.amazon.com/IAM/latest/APIReference/API_GetGroup.html)
     /// 
-    ///   - ListGroups
+    ///   - ListGroups (https://docs.aws.amazon.com/IAM/latest/APIReference/API_ListGroups.html)
     /// </summary>
     [JsonPropertyName("spec")]
     public V1alpha1GroupSpec? Spec { get; set; }

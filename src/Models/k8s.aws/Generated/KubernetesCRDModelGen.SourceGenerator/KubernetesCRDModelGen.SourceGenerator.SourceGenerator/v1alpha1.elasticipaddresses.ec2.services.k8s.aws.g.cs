@@ -11,7 +11,7 @@ using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.ec2.services.k8s.aws;
 /// <summary>ElasticIPAddress is the Schema for the ElasticIPAddresses API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ElasticIPAddressList : IKubernetesObject<V1ListMeta>, IItems<V1alpha1ElasticIPAddress>
@@ -38,7 +38,7 @@ public partial class V1alpha1ElasticIPAddressList : IKubernetesObject<V1ListMeta
 }
 
 /// <summary>Describes a tag.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ElasticIPAddressSpecTags
 {
@@ -50,7 +50,7 @@ public partial class V1alpha1ElasticIPAddressSpecTags
 }
 
 /// <summary>ElasticIPAddressSpec defines the desired state of ElasticIPAddress.</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ElasticIPAddressSpec
 {
@@ -65,6 +65,15 @@ public partial class V1alpha1ElasticIPAddressSpec
     /// </summary>
     [JsonPropertyName("customerOwnedIPv4Pool")]
     public string? CustomerOwnedIPv4Pool { get; set; }
+
+    /// <summary>
+    /// The ID of an IPAM pool which has an Amazon-provided or BYOIP public IPv4
+    /// CIDR provisioned to it. For more information, see Allocate sequential Elastic
+    /// IP addresses from an IPAM pool (https://docs.aws.amazon.com/vpc/latest/ipam/tutorials-eip-pool.html)
+    /// in the Amazon VPC IPAM User Guide.
+    /// </summary>
+    [JsonPropertyName("ipamPoolID")]
+    public string? IpamPoolID { get; set; }
 
     /// <summary>
     /// A unique set of Availability Zones, Local Zones, or Wavelength Zones from
@@ -97,7 +106,7 @@ public partial class V1alpha1ElasticIPAddressSpec
 /// that is used to contain resource sync state, account ownership,
 /// constructed ARN for the resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ElasticIPAddressStatusAckResourceMetadata
 {
@@ -134,7 +143,7 @@ public partial class V1alpha1ElasticIPAddressStatusAckResourceMetadata
 /// controllers to indicate terminal states  of the CR and its backend AWS
 /// service API resource
 /// </summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ElasticIPAddressStatusConditions
 {
@@ -168,7 +177,7 @@ public partial class V1alpha1ElasticIPAddressStatusConditions
 }
 
 /// <summary>ElasticIPAddressStatus defines the observed state of ElasticIPAddress</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1alpha1ElasticIPAddressStatus
 {
@@ -213,7 +222,7 @@ public partial class V1alpha1ElasticIPAddressStatus
 }
 
 /// <summary>ElasticIPAddress is the Schema for the ElasticIPAddresses API</summary>
-[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.7+00ac3969291f8562bd89dbcccc16e63b66e09d70")]
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
 public partial class V1alpha1ElasticIPAddress : IKubernetesObject<V1ObjectMeta>, ISpec<V1alpha1ElasticIPAddressSpec?>, IStatus<V1alpha1ElasticIPAddressStatus?>
