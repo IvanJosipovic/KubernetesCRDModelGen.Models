@@ -106,11 +106,17 @@ partial class CRDDownloader
         var releaseNameRegex = config.ReleaseNameRegex != null ? new Regex(config.ReleaseNameRegex, RegexOptions.IgnoreCase) : null;
 
         var release = gitHubReleases
-            .Where(x => releaseNameRegex == null || releaseNameRegex.IsMatch(x.name))
-            .Select(x => new { Release = x, Version = SemVersion.TryParse(x.name, SemVersionStyles.Any, out var ver) ? ver : null })
+            .Where(x => releaseNameRegex == null || (x.name != null && releaseNameRegex.IsMatch(x.name)))
+            .Select(x => new
+            {
+                Release = x,
+                Version = SemVersion.TryParse(x.name, SemVersionStyles.Any, out var ver) ||
+                          SemVersion.TryParse(x.tag_name, SemVersionStyles.Any, out ver) ? ver : null
+            })
             .Where(x => x.Version is not null && (config.PreRelease == true || (!x.Version.IsPrerelease && !x.Release.prerelease)))
             .OrderByDescending(x => x.Version!, SemVersion.SortOrderComparer)
-            .First().Release;
+            .FirstOrDefault()?.Release
+            ?? throw new InvalidOperationException($"No matching versioned GitHub release found for {config.Repo}.");
 
         var assetNameRegex = config.AssetNameRegex != null ? new Regex(config.AssetNameRegex, RegexOptions.IgnoreCase) : null;
 
