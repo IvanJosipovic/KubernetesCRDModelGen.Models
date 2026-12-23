@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.11.1](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/compare/tf.upbound.io-v1.11.0...tf.upbound.io-v1.11.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update dependency kubernetesclient to v21.0.41 ([#271](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/issues/271)) ([04d51d0](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/commit/04d51d0f0c11b3ee43247025eecd54b3f3392917))
+* **deps:** update dependency kubernetescrdmodelgen.sourcegenerator to v1.8.11 ([#257](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/issues/257)) ([4e6068f](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/commit/4e6068f9eff00f342fd4b27f228c5c7637c4b617))
+* **deps:** update dependency system.text.json to 11.0.1 [security] ([#276](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/issues/276)) ([ae088ba](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/commit/ae088ba2ab24b9cfd67970403b72ccea4506ad26))
+
 ## [1.11.0](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/compare/tf.upbound.io-v1.10.2...tf.upbound.io-v1.11.0) (2026-11-10)
 
 
