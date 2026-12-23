@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.24.0](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/compare/azure.com-v1.23.1...azure.com-v1.24.0) (2026-12-23)
+
+
+### Features
+
+* Sync ([#281](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/issues/281)) ([eef26ff](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/commit/eef26ff48d4afb45c6bccb6a99e53fecca1eab41))
+
 ## [1.23.1](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/compare/azure.com-v1.23.0...azure.com-v1.23.1) (2026-12-23)
 
 
