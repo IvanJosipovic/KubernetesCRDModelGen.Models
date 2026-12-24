@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.26.0](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/compare/traefik.io-v1.25.1...traefik.io-v1.26.0) (2026-12-24)
+
+
+### Features
+
+* Sync ([#284](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/issues/284)) ([232731f](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/commit/232731f2eb6d30d83bd9ea61fc8a1607a0e65e13))
+
 ## [1.25.1](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/compare/traefik.io-v1.25.0...traefik.io-v1.25.1) (2026-12-23)
 
 
