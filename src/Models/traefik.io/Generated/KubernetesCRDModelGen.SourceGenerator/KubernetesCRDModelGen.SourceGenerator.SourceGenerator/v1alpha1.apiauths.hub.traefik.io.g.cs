@@ -158,6 +158,10 @@ public partial class V1alpha1APIAuthSpecJwt
     [JsonPropertyName("clientConfig")]
     public V1alpha1APIAuthSpecJwtClientConfig? ClientConfig { get; set; }
 
+    /// <summary>ForwardContextKeys specifies request context keys to fill with claim values, for the middlewares that follow.</summary>
+    [JsonPropertyName("forwardContextKeys")]
+    public IDictionary<string, string>? ForwardContextKeys { get; set; }
+
     /// <summary>ForwardHeaders specifies additional headers to forward with the request.</summary>
     [JsonPropertyName("forwardHeaders")]
     public IDictionary<string, string>? ForwardHeaders { get; set; }
@@ -214,6 +218,13 @@ public partial class V1alpha1APIAuthSpecJwt
     /// </summary>
     [JsonPropertyName("trustedIssuers")]
     public IList<V1alpha1APIAuthSpecJwtTrustedIssuers>? TrustedIssuers { get; set; }
+
+    /// <summary>
+    /// UserIDClaim is the name of the claim holding the identifier of the user.
+    /// This identifier, if provided, will be used in the metrics.
+    /// </summary>
+    [JsonPropertyName("userIdClaim")]
+    public string? UserIdClaim { get; set; }
 }
 
 /// <summary>Keyless configures keyless authentication.</summary>
