@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.52.0](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/compare/aws.upbound.io-v1.51.0...aws.upbound.io-v1.52.0) (2026-12-24)
+
+
+### Features
+
+* Sync ([#283](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/issues/283)) ([2e980bd](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/commit/2e980bd3def4a0f9483b6f8c880f2a6678de5e72))
+
 ## [1.51.0](https://github.com/IvanJosipovic/KubernetesCRDModelGen.Models/compare/aws.upbound.io-v1.50.1...aws.upbound.io-v1.51.0) (2026-12-23)
 
 
