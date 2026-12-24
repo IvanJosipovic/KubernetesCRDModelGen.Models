@@ -61,6 +61,21 @@ public enum V1beta1BucketSpecDeletionPolicyEnum
     Delete
 }
 
+/// <summary>
+/// Tagging API to use for this bucket. Auto follows the embedded provider&apos;s API selection and fallback behavior and is the default when omitted. S3 uses the standard S3 bucket tagging API directly for S3-compatible endpoints without S3 Control.
+/// Selecting S3 leaves this bucket&apos;s client account ID empty and does not support account-regional namespace bucket names.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1BucketSpecForProviderTaggingAPIEnum>))]
+[global::System.Obsolete("This API version is deprecated. Deprecated since v2.6.0.")]
+public enum V1beta1BucketSpecForProviderTaggingAPIEnum
+{
+    [EnumMember(Value = "Auto"), JsonStringEnumMemberName("Auto")]
+    Auto,
+    [EnumMember(Value = "S3"), JsonStringEnumMemberName("S3")]
+    S3
+}
+
 [global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [global::System.Obsolete("This API version is deprecated. Deprecated since v2.6.0.")]
@@ -84,6 +99,13 @@ public partial class V1beta1BucketSpecForProvider
     /// </summary>
     [JsonPropertyName("region")]
     public required string Region { get; set; }
+
+    /// <summary>
+    /// Tagging API to use for this bucket. Auto follows the embedded provider&apos;s API selection and fallback behavior and is the default when omitted. S3 uses the standard S3 bucket tagging API directly for S3-compatible endpoints without S3 Control.
+    /// Selecting S3 leaves this bucket&apos;s client account ID empty and does not support account-regional namespace bucket names.
+    /// </summary>
+    [JsonPropertyName("taggingAPI")]
+    public V1beta1BucketSpecForProviderTaggingAPIEnum? TaggingAPI { get; set; }
 
     /// <summary>Key-value map of resource tags.</summary>
     [JsonPropertyName("tags")]

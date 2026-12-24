@@ -232,7 +232,7 @@ public partial class V1beta1DomainEntrySpecForProvider
 
     /// <summary>Target of the domain entry.</summary>
     [JsonPropertyName("target")]
-    public string? Target { get; set; }
+    public required string Target { get; set; }
 
     /// <summary>Type of record. Valid values: A, AAAA, CNAME, MX, NS, SOA, SRV, TXT.</summary>
     [JsonPropertyName("type")]
@@ -258,10 +258,6 @@ public partial class V1beta1DomainEntrySpecInitProvider
     /// <summary>Whether the entry should be an alias. Default: false.</summary>
     [JsonPropertyName("isAlias")]
     public bool? IsAlias { get; set; }
-
-    /// <summary>Target of the domain entry.</summary>
-    [JsonPropertyName("target")]
-    public string? Target { get; set; }
 }
 
 /// <summary>
