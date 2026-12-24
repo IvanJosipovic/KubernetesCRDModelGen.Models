@@ -192,6 +192,603 @@ public partial class V1beta1AgentSpaceSpecForProviderKmsKeyArnSelector
     public V1beta1AgentSpaceSpecForProviderKmsKeyArnSelectorPolicy? Policy { get; set; }
 }
 
+/// <summary>
+/// Resolution specifies whether resolution of this reference is required.
+/// The default is &apos;Required&apos;, which means the reconcile will fail if the
+/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+/// a no-op if it cannot be resolved.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnRefPolicyResolutionEnum>))]
+public enum V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnRefPolicyResolutionEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
+/// Resolve specifies when this reference should be resolved. The default
+/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+/// reference on every reconcile.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnRefPolicyResolveEnum>))]
+public enum V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnRefPolicyResolveEnum
+{
+    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
+    Always,
+    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
+    IfNotPresent
+}
+
+/// <summary>Policies for referencing.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnRefPolicy
+{
+    /// <summary>
+    /// Resolution specifies whether resolution of this reference is required.
+    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
+    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+    /// a no-op if it cannot be resolved.
+    /// </summary>
+    [JsonPropertyName("resolution")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnRefPolicyResolutionEnum? Resolution { get; set; }
+
+    /// <summary>
+    /// Resolve specifies when this reference should be resolved. The default
+    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+    /// reference on every reconcile.
+    /// </summary>
+    [JsonPropertyName("resolve")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnRefPolicyResolveEnum? Resolve { get; set; }
+}
+
+/// <summary>Reference to a Role in iam to populate operatorAppRoleArn.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnRef
+{
+    /// <summary>Name of the referenced object.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Namespace of the referenced object</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+
+    /// <summary>Policies for referencing.</summary>
+    [JsonPropertyName("policy")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnRefPolicy? Policy { get; set; }
+}
+
+/// <summary>
+/// Resolution specifies whether resolution of this reference is required.
+/// The default is &apos;Required&apos;, which means the reconcile will fail if the
+/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+/// a no-op if it cannot be resolved.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnSelectorPolicyResolutionEnum>))]
+public enum V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnSelectorPolicyResolutionEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
+/// Resolve specifies when this reference should be resolved. The default
+/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+/// reference on every reconcile.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnSelectorPolicyResolveEnum>))]
+public enum V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnSelectorPolicyResolveEnum
+{
+    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
+    Always,
+    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
+    IfNotPresent
+}
+
+/// <summary>Policies for selection.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnSelectorPolicy
+{
+    /// <summary>
+    /// Resolution specifies whether resolution of this reference is required.
+    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
+    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+    /// a no-op if it cannot be resolved.
+    /// </summary>
+    [JsonPropertyName("resolution")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnSelectorPolicyResolutionEnum? Resolution { get; set; }
+
+    /// <summary>
+    /// Resolve specifies when this reference should be resolved. The default
+    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+    /// reference on every reconcile.
+    /// </summary>
+    [JsonPropertyName("resolve")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnSelectorPolicyResolveEnum? Resolve { get; set; }
+}
+
+/// <summary>Selector for a Role in iam to populate operatorAppRoleArn.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnSelector
+{
+    /// <summary>
+    /// MatchControllerRef ensures an object with the same controller reference
+    /// as the selecting object is selected.
+    /// </summary>
+    [JsonPropertyName("matchControllerRef")]
+    public bool? MatchControllerRef { get; set; }
+
+    /// <summary>MatchLabels ensures an object with matching labels is selected.</summary>
+    [JsonPropertyName("matchLabels")]
+    public IDictionary<string, string>? MatchLabels { get; set; }
+
+    /// <summary>Namespace for the selector</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+
+    /// <summary>Policies for selection.</summary>
+    [JsonPropertyName("policy")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnSelectorPolicy? Policy { get; set; }
+}
+
+/// <summary>IAM authentication flow.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIam
+{
+    /// <summary>
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// </summary>
+    [JsonPropertyName("operatorAppRoleArn")]
+    public string? OperatorAppRoleArn { get; set; }
+
+    /// <summary>Reference to a Role in iam to populate operatorAppRoleArn.</summary>
+    [JsonPropertyName("operatorAppRoleArnRef")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnRef? OperatorAppRoleArnRef { get; set; }
+
+    /// <summary>Selector for a Role in iam to populate operatorAppRoleArn.</summary>
+    [JsonPropertyName("operatorAppRoleArnSelector")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIamOperatorAppRoleArnSelector? OperatorAppRoleArnSelector { get; set; }
+}
+
+/// <summary>
+/// Resolution specifies whether resolution of this reference is required.
+/// The default is &apos;Required&apos;, which means the reconcile will fail if the
+/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+/// a no-op if it cannot be resolved.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnRefPolicyResolutionEnum>))]
+public enum V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnRefPolicyResolutionEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
+/// Resolve specifies when this reference should be resolved. The default
+/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+/// reference on every reconcile.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnRefPolicyResolveEnum>))]
+public enum V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnRefPolicyResolveEnum
+{
+    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
+    Always,
+    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
+    IfNotPresent
+}
+
+/// <summary>Policies for referencing.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnRefPolicy
+{
+    /// <summary>
+    /// Resolution specifies whether resolution of this reference is required.
+    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
+    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+    /// a no-op if it cannot be resolved.
+    /// </summary>
+    [JsonPropertyName("resolution")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnRefPolicyResolutionEnum? Resolution { get; set; }
+
+    /// <summary>
+    /// Resolve specifies when this reference should be resolved. The default
+    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+    /// reference on every reconcile.
+    /// </summary>
+    [JsonPropertyName("resolve")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnRefPolicyResolveEnum? Resolve { get; set; }
+}
+
+/// <summary>Reference to a Role in iam to populate operatorAppRoleArn.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnRef
+{
+    /// <summary>Name of the referenced object.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Namespace of the referenced object</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+
+    /// <summary>Policies for referencing.</summary>
+    [JsonPropertyName("policy")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnRefPolicy? Policy { get; set; }
+}
+
+/// <summary>
+/// Resolution specifies whether resolution of this reference is required.
+/// The default is &apos;Required&apos;, which means the reconcile will fail if the
+/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+/// a no-op if it cannot be resolved.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicyResolutionEnum>))]
+public enum V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicyResolutionEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
+/// Resolve specifies when this reference should be resolved. The default
+/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+/// reference on every reconcile.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicyResolveEnum>))]
+public enum V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicyResolveEnum
+{
+    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
+    Always,
+    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
+    IfNotPresent
+}
+
+/// <summary>Policies for selection.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicy
+{
+    /// <summary>
+    /// Resolution specifies whether resolution of this reference is required.
+    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
+    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+    /// a no-op if it cannot be resolved.
+    /// </summary>
+    [JsonPropertyName("resolution")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicyResolutionEnum? Resolution { get; set; }
+
+    /// <summary>
+    /// Resolve specifies when this reference should be resolved. The default
+    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+    /// reference on every reconcile.
+    /// </summary>
+    [JsonPropertyName("resolve")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicyResolveEnum? Resolve { get; set; }
+}
+
+/// <summary>Selector for a Role in iam to populate operatorAppRoleArn.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnSelector
+{
+    /// <summary>
+    /// MatchControllerRef ensures an object with the same controller reference
+    /// as the selecting object is selected.
+    /// </summary>
+    [JsonPropertyName("matchControllerRef")]
+    public bool? MatchControllerRef { get; set; }
+
+    /// <summary>MatchLabels ensures an object with matching labels is selected.</summary>
+    [JsonPropertyName("matchLabels")]
+    public IDictionary<string, string>? MatchLabels { get; set; }
+
+    /// <summary>Namespace for the selector</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+
+    /// <summary>Policies for selection.</summary>
+    [JsonPropertyName("policy")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicy? Policy { get; set; }
+}
+
+/// <summary>IAM Identity Center authentication flow.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIdc
+{
+    /// <summary>
+    /// ARN of the IAM Identity Center instance used to create the application.
+    /// ARN of the IAM Identity Center instance used to create the application.
+    /// </summary>
+    [JsonPropertyName("idcInstanceArn")]
+    public string? IdcInstanceArn { get; set; }
+
+    /// <summary>
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// </summary>
+    [JsonPropertyName("operatorAppRoleArn")]
+    public string? OperatorAppRoleArn { get; set; }
+
+    /// <summary>Reference to a Role in iam to populate operatorAppRoleArn.</summary>
+    [JsonPropertyName("operatorAppRoleArnRef")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnRef? OperatorAppRoleArnRef { get; set; }
+
+    /// <summary>Selector for a Role in iam to populate operatorAppRoleArn.</summary>
+    [JsonPropertyName("operatorAppRoleArnSelector")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdcOperatorAppRoleArnSelector? OperatorAppRoleArnSelector { get; set; }
+}
+
+/// <summary>
+/// OIDC client secret of the external identity provider application. The API does not return the secret.
+/// OIDC client secret of the external identity provider application.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIdpClientSecretSecretRef
+{
+    [JsonPropertyName("key")]
+    public required string Key { get; set; }
+
+    /// <summary>Name of the secret.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+}
+
+/// <summary>
+/// Resolution specifies whether resolution of this reference is required.
+/// The default is &apos;Required&apos;, which means the reconcile will fail if the
+/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+/// a no-op if it cannot be resolved.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnRefPolicyResolutionEnum>))]
+public enum V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnRefPolicyResolutionEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
+/// Resolve specifies when this reference should be resolved. The default
+/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+/// reference on every reconcile.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnRefPolicyResolveEnum>))]
+public enum V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnRefPolicyResolveEnum
+{
+    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
+    Always,
+    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
+    IfNotPresent
+}
+
+/// <summary>Policies for referencing.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnRefPolicy
+{
+    /// <summary>
+    /// Resolution specifies whether resolution of this reference is required.
+    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
+    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+    /// a no-op if it cannot be resolved.
+    /// </summary>
+    [JsonPropertyName("resolution")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnRefPolicyResolutionEnum? Resolution { get; set; }
+
+    /// <summary>
+    /// Resolve specifies when this reference should be resolved. The default
+    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+    /// reference on every reconcile.
+    /// </summary>
+    [JsonPropertyName("resolve")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnRefPolicyResolveEnum? Resolve { get; set; }
+}
+
+/// <summary>Reference to a Role in iam to populate operatorAppRoleArn.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnRef
+{
+    /// <summary>Name of the referenced object.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Namespace of the referenced object</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+
+    /// <summary>Policies for referencing.</summary>
+    [JsonPropertyName("policy")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnRefPolicy? Policy { get; set; }
+}
+
+/// <summary>
+/// Resolution specifies whether resolution of this reference is required.
+/// The default is &apos;Required&apos;, which means the reconcile will fail if the
+/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+/// a no-op if it cannot be resolved.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicyResolutionEnum>))]
+public enum V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicyResolutionEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
+/// Resolve specifies when this reference should be resolved. The default
+/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+/// reference on every reconcile.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicyResolveEnum>))]
+public enum V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicyResolveEnum
+{
+    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
+    Always,
+    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
+    IfNotPresent
+}
+
+/// <summary>Policies for selection.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicy
+{
+    /// <summary>
+    /// Resolution specifies whether resolution of this reference is required.
+    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
+    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+    /// a no-op if it cannot be resolved.
+    /// </summary>
+    [JsonPropertyName("resolution")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicyResolutionEnum? Resolution { get; set; }
+
+    /// <summary>
+    /// Resolve specifies when this reference should be resolved. The default
+    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+    /// reference on every reconcile.
+    /// </summary>
+    [JsonPropertyName("resolve")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicyResolveEnum? Resolve { get; set; }
+}
+
+/// <summary>Selector for a Role in iam to populate operatorAppRoleArn.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnSelector
+{
+    /// <summary>
+    /// MatchControllerRef ensures an object with the same controller reference
+    /// as the selecting object is selected.
+    /// </summary>
+    [JsonPropertyName("matchControllerRef")]
+    public bool? MatchControllerRef { get; set; }
+
+    /// <summary>MatchLabels ensures an object with matching labels is selected.</summary>
+    [JsonPropertyName("matchLabels")]
+    public IDictionary<string, string>? MatchLabels { get; set; }
+
+    /// <summary>Namespace for the selector</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+
+    /// <summary>Policies for selection.</summary>
+    [JsonPropertyName("policy")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicy? Policy { get; set; }
+}
+
+/// <summary>External identity provider authentication flow.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorAppIdp
+{
+    /// <summary>
+    /// OIDC client ID of the external identity provider application.
+    /// OIDC client ID of the external identity provider application.
+    /// </summary>
+    [JsonPropertyName("clientId")]
+    public string? ClientId { get; set; }
+
+    /// <summary>
+    /// OIDC client secret of the external identity provider application. The API does not return the secret.
+    /// OIDC client secret of the external identity provider application.
+    /// </summary>
+    [JsonPropertyName("clientSecretSecretRef")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdpClientSecretSecretRef? ClientSecretSecretRef { get; set; }
+
+    /// <summary>
+    /// OIDC issuer URL of the external identity provider.
+    /// OIDC issuer URL of the external identity provider.
+    /// </summary>
+    [JsonPropertyName("issuerUrl")]
+    public string? IssuerUrl { get; set; }
+
+    /// <summary>
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// </summary>
+    [JsonPropertyName("operatorAppRoleArn")]
+    public string? OperatorAppRoleArn { get; set; }
+
+    /// <summary>Reference to a Role in iam to populate operatorAppRoleArn.</summary>
+    [JsonPropertyName("operatorAppRoleArnRef")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnRef? OperatorAppRoleArnRef { get; set; }
+
+    /// <summary>Selector for a Role in iam to populate operatorAppRoleArn.</summary>
+    [JsonPropertyName("operatorAppRoleArnSelector")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdpOperatorAppRoleArnSelector? OperatorAppRoleArnSelector { get; set; }
+
+    /// <summary>
+    /// Name of the external identity provider. Valid values: okta, entra.
+    /// Name of the external identity provider. Valid values: `okta`, `entra`.
+    /// </summary>
+    [JsonPropertyName("provider")]
+    public string? Provider { get; set; }
+}
+
+/// <summary>Operator App configuration. At least one of iam, idc or idp is required, and more than one authentication flow can be enabled at the same time. The API only supports updating the idp client_secret in place, so changing any other argument of an enabled flow disables and re-enables that flow. Removing the block disables all flows.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecForProviderOperatorApp
+{
+    /// <summary>IAM authentication flow.</summary>
+    [JsonPropertyName("iam")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIam? Iam { get; set; }
+
+    /// <summary>IAM Identity Center authentication flow.</summary>
+    [JsonPropertyName("idc")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdc? Idc { get; set; }
+
+    /// <summary>External identity provider authentication flow.</summary>
+    [JsonPropertyName("idp")]
+    public V1beta1AgentSpaceSpecForProviderOperatorAppIdp? Idp { get; set; }
+}
+
 [global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AgentSpaceSpecForProvider
@@ -231,6 +828,10 @@ public partial class V1beta1AgentSpaceSpecForProvider
     /// </summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
+
+    /// <summary>Operator App configuration. At least one of iam, idc or idp is required, and more than one authentication flow can be enabled at the same time. The API only supports updating the idp client_secret in place, so changing any other argument of an enabled flow disables and re-enables that flow. Removing the block disables all flows.</summary>
+    [JsonPropertyName("operatorApp")]
+    public V1beta1AgentSpaceSpecForProviderOperatorApp? OperatorApp { get; set; }
 
     /// <summary>
     /// Region where this resource will be managed. Defaults to the Region set in the provider configuration.
@@ -400,6 +1001,603 @@ public partial class V1beta1AgentSpaceSpecInitProviderKmsKeyArnSelector
 }
 
 /// <summary>
+/// Resolution specifies whether resolution of this reference is required.
+/// The default is &apos;Required&apos;, which means the reconcile will fail if the
+/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+/// a no-op if it cannot be resolved.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnRefPolicyResolutionEnum>))]
+public enum V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnRefPolicyResolutionEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
+/// Resolve specifies when this reference should be resolved. The default
+/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+/// reference on every reconcile.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnRefPolicyResolveEnum>))]
+public enum V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnRefPolicyResolveEnum
+{
+    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
+    Always,
+    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
+    IfNotPresent
+}
+
+/// <summary>Policies for referencing.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnRefPolicy
+{
+    /// <summary>
+    /// Resolution specifies whether resolution of this reference is required.
+    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
+    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+    /// a no-op if it cannot be resolved.
+    /// </summary>
+    [JsonPropertyName("resolution")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnRefPolicyResolutionEnum? Resolution { get; set; }
+
+    /// <summary>
+    /// Resolve specifies when this reference should be resolved. The default
+    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+    /// reference on every reconcile.
+    /// </summary>
+    [JsonPropertyName("resolve")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnRefPolicyResolveEnum? Resolve { get; set; }
+}
+
+/// <summary>Reference to a Role in iam to populate operatorAppRoleArn.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnRef
+{
+    /// <summary>Name of the referenced object.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Namespace of the referenced object</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+
+    /// <summary>Policies for referencing.</summary>
+    [JsonPropertyName("policy")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnRefPolicy? Policy { get; set; }
+}
+
+/// <summary>
+/// Resolution specifies whether resolution of this reference is required.
+/// The default is &apos;Required&apos;, which means the reconcile will fail if the
+/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+/// a no-op if it cannot be resolved.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnSelectorPolicyResolutionEnum>))]
+public enum V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnSelectorPolicyResolutionEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
+/// Resolve specifies when this reference should be resolved. The default
+/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+/// reference on every reconcile.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnSelectorPolicyResolveEnum>))]
+public enum V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnSelectorPolicyResolveEnum
+{
+    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
+    Always,
+    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
+    IfNotPresent
+}
+
+/// <summary>Policies for selection.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnSelectorPolicy
+{
+    /// <summary>
+    /// Resolution specifies whether resolution of this reference is required.
+    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
+    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+    /// a no-op if it cannot be resolved.
+    /// </summary>
+    [JsonPropertyName("resolution")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnSelectorPolicyResolutionEnum? Resolution { get; set; }
+
+    /// <summary>
+    /// Resolve specifies when this reference should be resolved. The default
+    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+    /// reference on every reconcile.
+    /// </summary>
+    [JsonPropertyName("resolve")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnSelectorPolicyResolveEnum? Resolve { get; set; }
+}
+
+/// <summary>Selector for a Role in iam to populate operatorAppRoleArn.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnSelector
+{
+    /// <summary>
+    /// MatchControllerRef ensures an object with the same controller reference
+    /// as the selecting object is selected.
+    /// </summary>
+    [JsonPropertyName("matchControllerRef")]
+    public bool? MatchControllerRef { get; set; }
+
+    /// <summary>MatchLabels ensures an object with matching labels is selected.</summary>
+    [JsonPropertyName("matchLabels")]
+    public IDictionary<string, string>? MatchLabels { get; set; }
+
+    /// <summary>Namespace for the selector</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+
+    /// <summary>Policies for selection.</summary>
+    [JsonPropertyName("policy")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnSelectorPolicy? Policy { get; set; }
+}
+
+/// <summary>IAM authentication flow.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIam
+{
+    /// <summary>
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// </summary>
+    [JsonPropertyName("operatorAppRoleArn")]
+    public string? OperatorAppRoleArn { get; set; }
+
+    /// <summary>Reference to a Role in iam to populate operatorAppRoleArn.</summary>
+    [JsonPropertyName("operatorAppRoleArnRef")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnRef? OperatorAppRoleArnRef { get; set; }
+
+    /// <summary>Selector for a Role in iam to populate operatorAppRoleArn.</summary>
+    [JsonPropertyName("operatorAppRoleArnSelector")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIamOperatorAppRoleArnSelector? OperatorAppRoleArnSelector { get; set; }
+}
+
+/// <summary>
+/// Resolution specifies whether resolution of this reference is required.
+/// The default is &apos;Required&apos;, which means the reconcile will fail if the
+/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+/// a no-op if it cannot be resolved.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnRefPolicyResolutionEnum>))]
+public enum V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnRefPolicyResolutionEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
+/// Resolve specifies when this reference should be resolved. The default
+/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+/// reference on every reconcile.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnRefPolicyResolveEnum>))]
+public enum V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnRefPolicyResolveEnum
+{
+    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
+    Always,
+    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
+    IfNotPresent
+}
+
+/// <summary>Policies for referencing.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnRefPolicy
+{
+    /// <summary>
+    /// Resolution specifies whether resolution of this reference is required.
+    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
+    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+    /// a no-op if it cannot be resolved.
+    /// </summary>
+    [JsonPropertyName("resolution")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnRefPolicyResolutionEnum? Resolution { get; set; }
+
+    /// <summary>
+    /// Resolve specifies when this reference should be resolved. The default
+    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+    /// reference on every reconcile.
+    /// </summary>
+    [JsonPropertyName("resolve")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnRefPolicyResolveEnum? Resolve { get; set; }
+}
+
+/// <summary>Reference to a Role in iam to populate operatorAppRoleArn.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnRef
+{
+    /// <summary>Name of the referenced object.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Namespace of the referenced object</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+
+    /// <summary>Policies for referencing.</summary>
+    [JsonPropertyName("policy")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnRefPolicy? Policy { get; set; }
+}
+
+/// <summary>
+/// Resolution specifies whether resolution of this reference is required.
+/// The default is &apos;Required&apos;, which means the reconcile will fail if the
+/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+/// a no-op if it cannot be resolved.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicyResolutionEnum>))]
+public enum V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicyResolutionEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
+/// Resolve specifies when this reference should be resolved. The default
+/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+/// reference on every reconcile.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicyResolveEnum>))]
+public enum V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicyResolveEnum
+{
+    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
+    Always,
+    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
+    IfNotPresent
+}
+
+/// <summary>Policies for selection.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicy
+{
+    /// <summary>
+    /// Resolution specifies whether resolution of this reference is required.
+    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
+    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+    /// a no-op if it cannot be resolved.
+    /// </summary>
+    [JsonPropertyName("resolution")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicyResolutionEnum? Resolution { get; set; }
+
+    /// <summary>
+    /// Resolve specifies when this reference should be resolved. The default
+    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+    /// reference on every reconcile.
+    /// </summary>
+    [JsonPropertyName("resolve")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicyResolveEnum? Resolve { get; set; }
+}
+
+/// <summary>Selector for a Role in iam to populate operatorAppRoleArn.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnSelector
+{
+    /// <summary>
+    /// MatchControllerRef ensures an object with the same controller reference
+    /// as the selecting object is selected.
+    /// </summary>
+    [JsonPropertyName("matchControllerRef")]
+    public bool? MatchControllerRef { get; set; }
+
+    /// <summary>MatchLabels ensures an object with matching labels is selected.</summary>
+    [JsonPropertyName("matchLabels")]
+    public IDictionary<string, string>? MatchLabels { get; set; }
+
+    /// <summary>Namespace for the selector</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+
+    /// <summary>Policies for selection.</summary>
+    [JsonPropertyName("policy")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnSelectorPolicy? Policy { get; set; }
+}
+
+/// <summary>IAM Identity Center authentication flow.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIdc
+{
+    /// <summary>
+    /// ARN of the IAM Identity Center instance used to create the application.
+    /// ARN of the IAM Identity Center instance used to create the application.
+    /// </summary>
+    [JsonPropertyName("idcInstanceArn")]
+    public string? IdcInstanceArn { get; set; }
+
+    /// <summary>
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// </summary>
+    [JsonPropertyName("operatorAppRoleArn")]
+    public string? OperatorAppRoleArn { get; set; }
+
+    /// <summary>Reference to a Role in iam to populate operatorAppRoleArn.</summary>
+    [JsonPropertyName("operatorAppRoleArnRef")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnRef? OperatorAppRoleArnRef { get; set; }
+
+    /// <summary>Selector for a Role in iam to populate operatorAppRoleArn.</summary>
+    [JsonPropertyName("operatorAppRoleArnSelector")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdcOperatorAppRoleArnSelector? OperatorAppRoleArnSelector { get; set; }
+}
+
+/// <summary>
+/// OIDC client secret of the external identity provider application. The API does not return the secret.
+/// OIDC client secret of the external identity provider application.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIdpClientSecretSecretRef
+{
+    [JsonPropertyName("key")]
+    public required string Key { get; set; }
+
+    /// <summary>Name of the secret.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+}
+
+/// <summary>
+/// Resolution specifies whether resolution of this reference is required.
+/// The default is &apos;Required&apos;, which means the reconcile will fail if the
+/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+/// a no-op if it cannot be resolved.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnRefPolicyResolutionEnum>))]
+public enum V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnRefPolicyResolutionEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
+/// Resolve specifies when this reference should be resolved. The default
+/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+/// reference on every reconcile.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnRefPolicyResolveEnum>))]
+public enum V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnRefPolicyResolveEnum
+{
+    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
+    Always,
+    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
+    IfNotPresent
+}
+
+/// <summary>Policies for referencing.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnRefPolicy
+{
+    /// <summary>
+    /// Resolution specifies whether resolution of this reference is required.
+    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
+    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+    /// a no-op if it cannot be resolved.
+    /// </summary>
+    [JsonPropertyName("resolution")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnRefPolicyResolutionEnum? Resolution { get; set; }
+
+    /// <summary>
+    /// Resolve specifies when this reference should be resolved. The default
+    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+    /// reference on every reconcile.
+    /// </summary>
+    [JsonPropertyName("resolve")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnRefPolicyResolveEnum? Resolve { get; set; }
+}
+
+/// <summary>Reference to a Role in iam to populate operatorAppRoleArn.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnRef
+{
+    /// <summary>Name of the referenced object.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>Namespace of the referenced object</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+
+    /// <summary>Policies for referencing.</summary>
+    [JsonPropertyName("policy")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnRefPolicy? Policy { get; set; }
+}
+
+/// <summary>
+/// Resolution specifies whether resolution of this reference is required.
+/// The default is &apos;Required&apos;, which means the reconcile will fail if the
+/// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+/// a no-op if it cannot be resolved.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicyResolutionEnum>))]
+public enum V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicyResolutionEnum
+{
+    [EnumMember(Value = "Required"), JsonStringEnumMemberName("Required")]
+    Required,
+    [EnumMember(Value = "Optional"), JsonStringEnumMemberName("Optional")]
+    Optional
+}
+
+/// <summary>
+/// Resolve specifies when this reference should be resolved. The default
+/// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+/// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+/// reference on every reconcile.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[JsonConverter(typeof(JsonStringEnumConverter<V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicyResolveEnum>))]
+public enum V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicyResolveEnum
+{
+    [EnumMember(Value = "Always"), JsonStringEnumMemberName("Always")]
+    Always,
+    [EnumMember(Value = "IfNotPresent"), JsonStringEnumMemberName("IfNotPresent")]
+    IfNotPresent
+}
+
+/// <summary>Policies for selection.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicy
+{
+    /// <summary>
+    /// Resolution specifies whether resolution of this reference is required.
+    /// The default is &apos;Required&apos;, which means the reconcile will fail if the
+    /// reference cannot be resolved. &apos;Optional&apos; means this reference will be
+    /// a no-op if it cannot be resolved.
+    /// </summary>
+    [JsonPropertyName("resolution")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicyResolutionEnum? Resolution { get; set; }
+
+    /// <summary>
+    /// Resolve specifies when this reference should be resolved. The default
+    /// is &apos;IfNotPresent&apos;, which will attempt to resolve the reference only when
+    /// the corresponding field is not present. Use &apos;Always&apos; to resolve the
+    /// reference on every reconcile.
+    /// </summary>
+    [JsonPropertyName("resolve")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicyResolveEnum? Resolve { get; set; }
+}
+
+/// <summary>Selector for a Role in iam to populate operatorAppRoleArn.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnSelector
+{
+    /// <summary>
+    /// MatchControllerRef ensures an object with the same controller reference
+    /// as the selecting object is selected.
+    /// </summary>
+    [JsonPropertyName("matchControllerRef")]
+    public bool? MatchControllerRef { get; set; }
+
+    /// <summary>MatchLabels ensures an object with matching labels is selected.</summary>
+    [JsonPropertyName("matchLabels")]
+    public IDictionary<string, string>? MatchLabels { get; set; }
+
+    /// <summary>Namespace for the selector</summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+
+    /// <summary>Policies for selection.</summary>
+    [JsonPropertyName("policy")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnSelectorPolicy? Policy { get; set; }
+}
+
+/// <summary>External identity provider authentication flow.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorAppIdp
+{
+    /// <summary>
+    /// OIDC client ID of the external identity provider application.
+    /// OIDC client ID of the external identity provider application.
+    /// </summary>
+    [JsonPropertyName("clientId")]
+    public string? ClientId { get; set; }
+
+    /// <summary>
+    /// OIDC client secret of the external identity provider application. The API does not return the secret.
+    /// OIDC client secret of the external identity provider application.
+    /// </summary>
+    [JsonPropertyName("clientSecretSecretRef")]
+    public required V1beta1AgentSpaceSpecInitProviderOperatorAppIdpClientSecretSecretRef ClientSecretSecretRef { get; set; }
+
+    /// <summary>
+    /// OIDC issuer URL of the external identity provider.
+    /// OIDC issuer URL of the external identity provider.
+    /// </summary>
+    [JsonPropertyName("issuerUrl")]
+    public string? IssuerUrl { get; set; }
+
+    /// <summary>
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// </summary>
+    [JsonPropertyName("operatorAppRoleArn")]
+    public string? OperatorAppRoleArn { get; set; }
+
+    /// <summary>Reference to a Role in iam to populate operatorAppRoleArn.</summary>
+    [JsonPropertyName("operatorAppRoleArnRef")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnRef? OperatorAppRoleArnRef { get; set; }
+
+    /// <summary>Selector for a Role in iam to populate operatorAppRoleArn.</summary>
+    [JsonPropertyName("operatorAppRoleArnSelector")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdpOperatorAppRoleArnSelector? OperatorAppRoleArnSelector { get; set; }
+
+    /// <summary>
+    /// Name of the external identity provider. Valid values: okta, entra.
+    /// Name of the external identity provider. Valid values: `okta`, `entra`.
+    /// </summary>
+    [JsonPropertyName("provider")]
+    public string? Provider { get; set; }
+}
+
+/// <summary>Operator App configuration. At least one of iam, idc or idp is required, and more than one authentication flow can be enabled at the same time. The API only supports updating the idp client_secret in place, so changing any other argument of an enabled flow disables and re-enables that flow. Removing the block disables all flows.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceSpecInitProviderOperatorApp
+{
+    /// <summary>IAM authentication flow.</summary>
+    [JsonPropertyName("iam")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIam? Iam { get; set; }
+
+    /// <summary>IAM Identity Center authentication flow.</summary>
+    [JsonPropertyName("idc")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdc? Idc { get; set; }
+
+    /// <summary>External identity provider authentication flow.</summary>
+    [JsonPropertyName("idp")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorAppIdp? Idp { get; set; }
+}
+
+/// <summary>
 /// THIS IS A BETA FIELD. It will be honored
 /// unless the Management Policies feature flag is disabled.
 /// InitProvider holds the same fields as ForProvider, with the exception
@@ -450,6 +1648,10 @@ public partial class V1beta1AgentSpaceSpecInitProvider
     /// </summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
+
+    /// <summary>Operator App configuration. At least one of iam, idc or idp is required, and more than one authentication flow can be enabled at the same time. The API only supports updating the idp client_secret in place, so changing any other argument of an enabled flow disables and re-enables that flow. Removing the block disables all flows.</summary>
+    [JsonPropertyName("operatorApp")]
+    public V1beta1AgentSpaceSpecInitProviderOperatorApp? OperatorApp { get; set; }
 
     /// <summary>Key-value map of resource tags.</summary>
     [JsonPropertyName("tags")]
@@ -563,6 +1765,105 @@ public partial class V1beta1AgentSpaceSpec
     public V1beta1AgentSpaceSpecWriteConnectionSecretToRef? WriteConnectionSecretToRef { get; set; }
 }
 
+/// <summary>IAM authentication flow.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceStatusAtProviderOperatorAppIam
+{
+    /// <summary>
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// </summary>
+    [JsonPropertyName("operatorAppRoleArn")]
+    public string? OperatorAppRoleArn { get; set; }
+}
+
+/// <summary>IAM Identity Center authentication flow.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceStatusAtProviderOperatorAppIdc
+{
+    /// <summary>
+    /// ARN of the IAM Identity Center application created for the Operator App.
+    /// ARN of the IAM Identity Center application created for the Operator App.
+    /// </summary>
+    [JsonPropertyName("idcApplicationArn")]
+    public string? IdcApplicationArn { get; set; }
+
+    /// <summary>
+    /// ARN of the IAM Identity Center instance used to create the application.
+    /// ARN of the IAM Identity Center instance used to create the application.
+    /// </summary>
+    [JsonPropertyName("idcInstanceArn")]
+    public string? IdcInstanceArn { get; set; }
+
+    /// <summary>
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// </summary>
+    [JsonPropertyName("operatorAppRoleArn")]
+    public string? OperatorAppRoleArn { get; set; }
+}
+
+/// <summary>External identity provider authentication flow.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceStatusAtProviderOperatorAppIdp
+{
+    /// <summary>
+    /// OIDC client ID of the external identity provider application.
+    /// OIDC client ID of the external identity provider application.
+    /// </summary>
+    [JsonPropertyName("clientId")]
+    public string? ClientId { get; set; }
+
+    /// <summary>
+    /// OIDC issuer URL of the external identity provider.
+    /// OIDC issuer URL of the external identity provider.
+    /// </summary>
+    [JsonPropertyName("issuerUrl")]
+    public string? IssuerUrl { get; set; }
+
+    /// <summary>
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// ARN of the IAM role that Operator App users assume to access DevOps Agent APIs.
+    /// </summary>
+    [JsonPropertyName("operatorAppRoleArn")]
+    public string? OperatorAppRoleArn { get; set; }
+
+    /// <summary>
+    /// Name of the external identity provider. Valid values: okta, entra.
+    /// Name of the external identity provider. Valid values: `okta`, `entra`.
+    /// </summary>
+    [JsonPropertyName("provider")]
+    public string? Provider { get; set; }
+}
+
+/// <summary>Operator App configuration. At least one of iam, idc or idp is required, and more than one authentication flow can be enabled at the same time. The API only supports updating the idp client_secret in place, so changing any other argument of an enabled flow disables and re-enables that flow. Removing the block disables all flows.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1AgentSpaceStatusAtProviderOperatorApp
+{
+    /// <summary>IAM authentication flow.</summary>
+    [JsonPropertyName("iam")]
+    public V1beta1AgentSpaceStatusAtProviderOperatorAppIam? Iam { get; set; }
+
+    /// <summary>IAM Identity Center authentication flow.</summary>
+    [JsonPropertyName("idc")]
+    public V1beta1AgentSpaceStatusAtProviderOperatorAppIdc? Idc { get; set; }
+
+    /// <summary>External identity provider authentication flow.</summary>
+    [JsonPropertyName("idp")]
+    public V1beta1AgentSpaceStatusAtProviderOperatorAppIdp? Idp { get; set; }
+
+    /// <summary>
+    /// URL of the Operator App.
+    /// URL of the Operator App.
+    /// </summary>
+    [JsonPropertyName("operatorAppUrl")]
+    public string? OperatorAppUrl { get; set; }
+}
+
 [global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1AgentSpaceStatusAtProvider
@@ -612,6 +1913,10 @@ public partial class V1beta1AgentSpaceStatusAtProvider
     /// </summary>
     [JsonPropertyName("name")]
     public string? Name { get; set; }
+
+    /// <summary>Operator App configuration. At least one of iam, idc or idp is required, and more than one authentication flow can be enabled at the same time. The API only supports updating the idp client_secret in place, so changing any other argument of an enabled flow disables and re-enables that flow. Removing the block disables all flows.</summary>
+    [JsonPropertyName("operatorApp")]
+    public V1beta1AgentSpaceStatusAtProviderOperatorApp? OperatorApp { get; set; }
 
     /// <summary>
     /// Region where this resource will be managed. Defaults to the Region set in the provider configuration.

@@ -192,6 +192,36 @@ public partial class V1beta1ProviderConfigSpecCredentialsUpboundWebIdentityToken
     public required string Namespace { get; set; }
 }
 
+/// <summary>
+/// ServiceAccountRef references a Kubernetes ServiceAccount whose token,
+/// obtained via the TokenRequest API, is used as the web identity token.
+/// Only consulted when source is &quot;ServiceAccount&quot;.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ProviderConfigSpecCredentialsUpboundWebIdentityTokenConfigServiceAccountRef
+{
+    /// <summary>
+    /// Audience is the intended audience of the requested ServiceAccount token.
+    /// It must match the audience configured in the AWS IAM OIDC identity
+    /// provider&apos;s trust policy, and is &quot;sts.amazonaws.com&quot; by convention.
+    /// </summary>
+    [JsonPropertyName("audience")]
+    public string? Audience { get; set; }
+
+    /// <summary>Name of the ServiceAccount.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>
+    /// Namespace of the ServiceAccount.
+    /// Required for ClusterProviderConfig. Must not be set for the
+    /// namespace-scoped ProviderConfig, whose own namespace is always used.
+    /// </summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
 /// <summary>Source is the source of the web identity token.</summary>
 [global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProviderConfigSpecCredentialsUpboundWebIdentityTokenConfigSourceEnum>))]
@@ -200,7 +230,9 @@ public enum V1beta1ProviderConfigSpecCredentialsUpboundWebIdentityTokenConfigSou
     [EnumMember(Value = "Secret"), JsonStringEnumMemberName("Secret")]
     Secret,
     [EnumMember(Value = "Filesystem"), JsonStringEnumMemberName("Filesystem")]
-    Filesystem
+    Filesystem,
+    [EnumMember(Value = "ServiceAccount"), JsonStringEnumMemberName("ServiceAccount")]
+    ServiceAccount
 }
 
 /// <summary>TokenConfig is the Web Identity Token config to assume the role.</summary>
@@ -221,6 +253,14 @@ public partial class V1beta1ProviderConfigSpecCredentialsUpboundWebIdentityToken
     /// </summary>
     [JsonPropertyName("secretRef")]
     public V1beta1ProviderConfigSpecCredentialsUpboundWebIdentityTokenConfigSecretRef? SecretRef { get; set; }
+
+    /// <summary>
+    /// ServiceAccountRef references a Kubernetes ServiceAccount whose token,
+    /// obtained via the TokenRequest API, is used as the web identity token.
+    /// Only consulted when source is &quot;ServiceAccount&quot;.
+    /// </summary>
+    [JsonPropertyName("serviceAccountRef")]
+    public V1beta1ProviderConfigSpecCredentialsUpboundWebIdentityTokenConfigServiceAccountRef? ServiceAccountRef { get; set; }
 
     /// <summary>Source is the source of the web identity token.</summary>
     [JsonPropertyName("source")]
@@ -295,6 +335,36 @@ public partial class V1beta1ProviderConfigSpecCredentialsWebIdentityTokenConfigS
     public required string Namespace { get; set; }
 }
 
+/// <summary>
+/// ServiceAccountRef references a Kubernetes ServiceAccount whose token,
+/// obtained via the TokenRequest API, is used as the web identity token.
+/// Only consulted when source is &quot;ServiceAccount&quot;.
+/// </summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ProviderConfigSpecCredentialsWebIdentityTokenConfigServiceAccountRef
+{
+    /// <summary>
+    /// Audience is the intended audience of the requested ServiceAccount token.
+    /// It must match the audience configured in the AWS IAM OIDC identity
+    /// provider&apos;s trust policy, and is &quot;sts.amazonaws.com&quot; by convention.
+    /// </summary>
+    [JsonPropertyName("audience")]
+    public string? Audience { get; set; }
+
+    /// <summary>Name of the ServiceAccount.</summary>
+    [JsonPropertyName("name")]
+    public required string Name { get; set; }
+
+    /// <summary>
+    /// Namespace of the ServiceAccount.
+    /// Required for ClusterProviderConfig. Must not be set for the
+    /// namespace-scoped ProviderConfig, whose own namespace is always used.
+    /// </summary>
+    [JsonPropertyName("namespace")]
+    public string? Namespace { get; set; }
+}
+
 /// <summary>Source is the source of the web identity token.</summary>
 [global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [JsonConverter(typeof(JsonStringEnumConverter<V1beta1ProviderConfigSpecCredentialsWebIdentityTokenConfigSourceEnum>))]
@@ -303,7 +373,9 @@ public enum V1beta1ProviderConfigSpecCredentialsWebIdentityTokenConfigSourceEnum
     [EnumMember(Value = "Secret"), JsonStringEnumMemberName("Secret")]
     Secret,
     [EnumMember(Value = "Filesystem"), JsonStringEnumMemberName("Filesystem")]
-    Filesystem
+    Filesystem,
+    [EnumMember(Value = "ServiceAccount"), JsonStringEnumMemberName("ServiceAccount")]
+    ServiceAccount
 }
 
 /// <summary>TokenConfig is the Web Identity Token config to assume the role.</summary>
@@ -324,6 +396,14 @@ public partial class V1beta1ProviderConfigSpecCredentialsWebIdentityTokenConfig
     /// </summary>
     [JsonPropertyName("secretRef")]
     public V1beta1ProviderConfigSpecCredentialsWebIdentityTokenConfigSecretRef? SecretRef { get; set; }
+
+    /// <summary>
+    /// ServiceAccountRef references a Kubernetes ServiceAccount whose token,
+    /// obtained via the TokenRequest API, is used as the web identity token.
+    /// Only consulted when source is &quot;ServiceAccount&quot;.
+    /// </summary>
+    [JsonPropertyName("serviceAccountRef")]
+    public V1beta1ProviderConfigSpecCredentialsWebIdentityTokenConfigServiceAccountRef? ServiceAccountRef { get; set; }
 
     /// <summary>Source is the source of the web identity token.</summary>
     [JsonPropertyName("source")]

@@ -433,6 +433,16 @@ public partial class V1beta1ApplicationSpecForProviderApplicationConfigurationAp
     public bool? SnapshotsEnabled { get; set; }
 }
 
+/// <summary>System rollback configuration for a Flink-based application.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ApplicationSpecForProviderApplicationConfigurationApplicationSystemRollbackConfiguration
+{
+    /// <summary>Whether system rollbacks are enabled for a Flink-based application. When enabled, the service automatically reverts the application to its previous running version if an update fails.</summary>
+    [JsonPropertyName("rollbackEnabled")]
+    public bool? RollbackEnabled { get; set; }
+}
+
 [global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 public partial class V1beta1ApplicationSpecForProviderApplicationConfigurationEnvironmentPropertiesPropertyGroup
@@ -1965,6 +1975,10 @@ public partial class V1beta1ApplicationSpecForProviderApplicationConfiguration
     [JsonPropertyName("applicationSnapshotConfiguration")]
     public V1beta1ApplicationSpecForProviderApplicationConfigurationApplicationSnapshotConfiguration? ApplicationSnapshotConfiguration { get; set; }
 
+    /// <summary>System rollback configuration for a Flink-based application.</summary>
+    [JsonPropertyName("applicationSystemRollbackConfiguration")]
+    public V1beta1ApplicationSpecForProviderApplicationConfigurationApplicationSystemRollbackConfiguration? ApplicationSystemRollbackConfiguration { get; set; }
+
     /// <summary>Execution properties for a Flink-based application. See environment_properties Block below.</summary>
     [JsonPropertyName("environmentProperties")]
     public V1beta1ApplicationSpecForProviderApplicationConfigurationEnvironmentProperties? EnvironmentProperties { get; set; }
@@ -1984,6 +1998,16 @@ public partial class V1beta1ApplicationSpecForProviderApplicationConfiguration
     /// <summary>VPC configuration of a Flink-based application. See vpc_configuration Block below.</summary>
     [JsonPropertyName("vpcConfiguration")]
     public V1beta1ApplicationSpecForProviderApplicationConfigurationVpcConfiguration? VpcConfiguration { get; set; }
+}
+
+/// <summary>Maintenance window configuration for a Flink-based application.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ApplicationSpecForProviderApplicationMaintenanceConfiguration
+{
+    /// <summary>Start time, in UTC, of the daily eight-hour maintenance window, in HH:MM 24-hour format.</summary>
+    [JsonPropertyName("applicationMaintenanceWindowStartTime")]
+    public string? ApplicationMaintenanceWindowStartTime { get; set; }
 }
 
 /// <summary>
@@ -2321,6 +2345,10 @@ public partial class V1beta1ApplicationSpecForProvider
     /// <summary>Application configuration. See application_configuration Block below.</summary>
     [JsonPropertyName("applicationConfiguration")]
     public V1beta1ApplicationSpecForProviderApplicationConfiguration? ApplicationConfiguration { get; set; }
+
+    /// <summary>Maintenance window configuration for a Flink-based application.</summary>
+    [JsonPropertyName("applicationMaintenanceConfiguration")]
+    public V1beta1ApplicationSpecForProviderApplicationMaintenanceConfiguration? ApplicationMaintenanceConfiguration { get; set; }
 
     /// <summary>Application&apos;s mode. Valid values are STREAMING, INTERACTIVE.</summary>
     [JsonPropertyName("applicationMode")]
@@ -2764,6 +2792,16 @@ public partial class V1beta1ApplicationSpecInitProviderApplicationConfigurationA
     /// <summary>Whether snapshots are enabled for a Flink-based application.</summary>
     [JsonPropertyName("snapshotsEnabled")]
     public bool? SnapshotsEnabled { get; set; }
+}
+
+/// <summary>System rollback configuration for a Flink-based application.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ApplicationSpecInitProviderApplicationConfigurationApplicationSystemRollbackConfiguration
+{
+    /// <summary>Whether system rollbacks are enabled for a Flink-based application. When enabled, the service automatically reverts the application to its previous running version if an update fails.</summary>
+    [JsonPropertyName("rollbackEnabled")]
+    public bool? RollbackEnabled { get; set; }
 }
 
 [global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
@@ -4298,6 +4336,10 @@ public partial class V1beta1ApplicationSpecInitProviderApplicationConfiguration
     [JsonPropertyName("applicationSnapshotConfiguration")]
     public V1beta1ApplicationSpecInitProviderApplicationConfigurationApplicationSnapshotConfiguration? ApplicationSnapshotConfiguration { get; set; }
 
+    /// <summary>System rollback configuration for a Flink-based application.</summary>
+    [JsonPropertyName("applicationSystemRollbackConfiguration")]
+    public V1beta1ApplicationSpecInitProviderApplicationConfigurationApplicationSystemRollbackConfiguration? ApplicationSystemRollbackConfiguration { get; set; }
+
     /// <summary>Execution properties for a Flink-based application. See environment_properties Block below.</summary>
     [JsonPropertyName("environmentProperties")]
     public V1beta1ApplicationSpecInitProviderApplicationConfigurationEnvironmentProperties? EnvironmentProperties { get; set; }
@@ -4317,6 +4359,16 @@ public partial class V1beta1ApplicationSpecInitProviderApplicationConfiguration
     /// <summary>VPC configuration of a Flink-based application. See vpc_configuration Block below.</summary>
     [JsonPropertyName("vpcConfiguration")]
     public V1beta1ApplicationSpecInitProviderApplicationConfigurationVpcConfiguration? VpcConfiguration { get; set; }
+}
+
+/// <summary>Maintenance window configuration for a Flink-based application.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ApplicationSpecInitProviderApplicationMaintenanceConfiguration
+{
+    /// <summary>Start time, in UTC, of the daily eight-hour maintenance window, in HH:MM 24-hour format.</summary>
+    [JsonPropertyName("applicationMaintenanceWindowStartTime")]
+    public string? ApplicationMaintenanceWindowStartTime { get; set; }
 }
 
 /// <summary>
@@ -4667,6 +4719,10 @@ public partial class V1beta1ApplicationSpecInitProvider
     [JsonPropertyName("applicationConfiguration")]
     public V1beta1ApplicationSpecInitProviderApplicationConfiguration? ApplicationConfiguration { get; set; }
 
+    /// <summary>Maintenance window configuration for a Flink-based application.</summary>
+    [JsonPropertyName("applicationMaintenanceConfiguration")]
+    public V1beta1ApplicationSpecInitProviderApplicationMaintenanceConfiguration? ApplicationMaintenanceConfiguration { get; set; }
+
     /// <summary>Application&apos;s mode. Valid values are STREAMING, INTERACTIVE.</summary>
     [JsonPropertyName("applicationMode")]
     public string? ApplicationMode { get; set; }
@@ -4883,6 +4939,16 @@ public partial class V1beta1ApplicationStatusAtProviderApplicationConfigurationA
     /// <summary>Whether snapshots are enabled for a Flink-based application.</summary>
     [JsonPropertyName("snapshotsEnabled")]
     public bool? SnapshotsEnabled { get; set; }
+}
+
+/// <summary>System rollback configuration for a Flink-based application.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ApplicationStatusAtProviderApplicationConfigurationApplicationSystemRollbackConfiguration
+{
+    /// <summary>Whether system rollbacks are enabled for a Flink-based application. When enabled, the service automatically reverts the application to its previous running version if an update fails.</summary>
+    [JsonPropertyName("rollbackEnabled")]
+    public bool? RollbackEnabled { get; set; }
 }
 
 [global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
@@ -5463,6 +5529,10 @@ public partial class V1beta1ApplicationStatusAtProviderApplicationConfiguration
     [JsonPropertyName("applicationSnapshotConfiguration")]
     public V1beta1ApplicationStatusAtProviderApplicationConfigurationApplicationSnapshotConfiguration? ApplicationSnapshotConfiguration { get; set; }
 
+    /// <summary>System rollback configuration for a Flink-based application.</summary>
+    [JsonPropertyName("applicationSystemRollbackConfiguration")]
+    public V1beta1ApplicationStatusAtProviderApplicationConfigurationApplicationSystemRollbackConfiguration? ApplicationSystemRollbackConfiguration { get; set; }
+
     /// <summary>Execution properties for a Flink-based application. See environment_properties Block below.</summary>
     [JsonPropertyName("environmentProperties")]
     public V1beta1ApplicationStatusAtProviderApplicationConfigurationEnvironmentProperties? EnvironmentProperties { get; set; }
@@ -5482,6 +5552,20 @@ public partial class V1beta1ApplicationStatusAtProviderApplicationConfiguration
     /// <summary>VPC configuration of a Flink-based application. See vpc_configuration Block below.</summary>
     [JsonPropertyName("vpcConfiguration")]
     public V1beta1ApplicationStatusAtProviderApplicationConfigurationVpcConfiguration? VpcConfiguration { get; set; }
+}
+
+/// <summary>Maintenance window configuration for a Flink-based application.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
+[global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
+public partial class V1beta1ApplicationStatusAtProviderApplicationMaintenanceConfiguration
+{
+    /// <summary>End time of the daily maintenance window.</summary>
+    [JsonPropertyName("applicationMaintenanceWindowEndTime")]
+    public string? ApplicationMaintenanceWindowEndTime { get; set; }
+
+    /// <summary>Start time, in UTC, of the daily eight-hour maintenance window, in HH:MM 24-hour format.</summary>
+    [JsonPropertyName("applicationMaintenanceWindowStartTime")]
+    public string? ApplicationMaintenanceWindowStartTime { get; set; }
 }
 
 /// <summary>CloudWatch log stream to monitor application configuration errors. See cloudwatch_logging_options Block below.</summary>
@@ -5505,6 +5589,10 @@ public partial class V1beta1ApplicationStatusAtProvider
     /// <summary>Application configuration. See application_configuration Block below.</summary>
     [JsonPropertyName("applicationConfiguration")]
     public V1beta1ApplicationStatusAtProviderApplicationConfiguration? ApplicationConfiguration { get; set; }
+
+    /// <summary>Maintenance window configuration for a Flink-based application.</summary>
+    [JsonPropertyName("applicationMaintenanceConfiguration")]
+    public V1beta1ApplicationStatusAtProviderApplicationMaintenanceConfiguration? ApplicationMaintenanceConfiguration { get; set; }
 
     /// <summary>Application&apos;s mode. Valid values are STREAMING, INTERACTIVE.</summary>
     [JsonPropertyName("applicationMode")]

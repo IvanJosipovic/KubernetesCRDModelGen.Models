@@ -279,6 +279,15 @@ spec:
                                 type: boolean
                             type: object
                           type: array
+                        applicationSystemRollbackConfiguration:
+                          description: System rollback configuration for a Flink-based application.
+                          items:
+                            properties:
+                              rollbackEnabled:
+                                description: Whether system rollbacks are enabled for a Flink-based application. When enabled, the service automatically reverts the application to its previous running version if an update fails.
+                                type: boolean
+                            type: object
+                          type: array
                         environmentProperties:
                           description: Describes execution properties for a Flink-based application.
                           items:
@@ -1100,6 +1109,15 @@ spec:
                                 type: object
                             type: object
                           type: array
+                      type: object
+                    type: array
+                  applicationMaintenanceConfiguration:
+                    description: Maintenance window configuration for a Flink-based application.
+                    items:
+                      properties:
+                        applicationMaintenanceWindowStartTime:
+                          description: Start time, in UTC, of the daily eight-hour maintenance window, in HH:MM 24-hour format.
+                          type: string
                       type: object
                     type: array
                   applicationMode:
@@ -1506,6 +1524,15 @@ spec:
                                 type: boolean
                             type: object
                           type: array
+                        applicationSystemRollbackConfiguration:
+                          description: System rollback configuration for a Flink-based application.
+                          items:
+                            properties:
+                              rollbackEnabled:
+                                description: Whether system rollbacks are enabled for a Flink-based application. When enabled, the service automatically reverts the application to its previous running version if an update fails.
+                                type: boolean
+                            type: object
+                          type: array
                         environmentProperties:
                           description: Describes execution properties for a Flink-based application.
                           items:
@@ -2329,6 +2356,15 @@ spec:
                           type: array
                       type: object
                     type: array
+                  applicationMaintenanceConfiguration:
+                    description: Maintenance window configuration for a Flink-based application.
+                    items:
+                      properties:
+                        applicationMaintenanceWindowStartTime:
+                          description: Start time, in UTC, of the daily eight-hour maintenance window, in HH:MM 24-hour format.
+                          type: string
+                      type: object
+                    type: array
                   applicationMode:
                     description: The application's mode. Valid values are STREAMING, INTERACTIVE.
                     type: string
@@ -2658,6 +2694,15 @@ spec:
                             properties:
                               snapshotsEnabled:
                                 description: Describes whether snapshots are enabled for a Flink-based Kinesis Data Analytics application.
+                                type: boolean
+                            type: object
+                          type: array
+                        applicationSystemRollbackConfiguration:
+                          description: System rollback configuration for a Flink-based application.
+                          items:
+                            properties:
+                              rollbackEnabled:
+                                description: Whether system rollbacks are enabled for a Flink-based application. When enabled, the service automatically reverts the application to its previous running version if an update fails.
                                 type: boolean
                             type: object
                           type: array
@@ -3059,6 +3104,18 @@ spec:
                           type: array
                       type: object
                     type: array
+                  applicationMaintenanceConfiguration:
+                    description: Maintenance window configuration for a Flink-based application.
+                    items:
+                      properties:
+                        applicationMaintenanceWindowEndTime:
+                          description: End time of the daily maintenance window.
+                          type: string
+                        applicationMaintenanceWindowStartTime:
+                          description: Start time, in UTC, of the daily eight-hour maintenance window, in HH:MM 24-hour format.
+                          type: string
+                      type: object
+                    type: array
                   applicationMode:
                     description: The application's mode. Valid values are STREAMING, INTERACTIVE.
                     type: string
@@ -3436,6 +3493,13 @@ spec:
                         properties:
                           snapshotsEnabled:
                             description: Whether snapshots are enabled for a Flink-based application.
+                            type: boolean
+                        type: object
+                      applicationSystemRollbackConfiguration:
+                        description: System rollback configuration for a Flink-based application.
+                        properties:
+                          rollbackEnabled:
+                            description: Whether system rollbacks are enabled for a Flink-based application. When enabled, the service automatically reverts the application to its previous running version if an update fails.
                             type: boolean
                         type: object
                       environmentProperties:
@@ -4193,6 +4257,13 @@ spec:
                                 type: object
                             type: object
                         type: object
+                    type: object
+                  applicationMaintenanceConfiguration:
+                    description: Maintenance window configuration for a Flink-based application.
+                    properties:
+                      applicationMaintenanceWindowStartTime:
+                        description: Start time, in UTC, of the daily eight-hour maintenance window, in HH:MM 24-hour format.
+                        type: string
                     type: object
                   applicationMode:
                     description: Application's mode. Valid values are STREAMING, INTERACTIVE.
@@ -4585,6 +4656,13 @@ spec:
                             description: Whether snapshots are enabled for a Flink-based application.
                             type: boolean
                         type: object
+                      applicationSystemRollbackConfiguration:
+                        description: System rollback configuration for a Flink-based application.
+                        properties:
+                          rollbackEnabled:
+                            description: Whether system rollbacks are enabled for a Flink-based application. When enabled, the service automatically reverts the application to its previous running version if an update fails.
+                            type: boolean
+                        type: object
                       environmentProperties:
                         description: Execution properties for a Flink-based application. See environment_properties Block below.
                         properties:
@@ -5341,6 +5419,13 @@ spec:
                             type: object
                         type: object
                     type: object
+                  applicationMaintenanceConfiguration:
+                    description: Maintenance window configuration for a Flink-based application.
+                    properties:
+                      applicationMaintenanceWindowStartTime:
+                        description: Start time, in UTC, of the daily eight-hour maintenance window, in HH:MM 24-hour format.
+                        type: string
+                    type: object
                   applicationMode:
                     description: Application's mode. Valid values are STREAMING, INTERACTIVE.
                     type: string
@@ -5658,6 +5743,13 @@ spec:
                         properties:
                           snapshotsEnabled:
                             description: Whether snapshots are enabled for a Flink-based application.
+                            type: boolean
+                        type: object
+                      applicationSystemRollbackConfiguration:
+                        description: System rollback configuration for a Flink-based application.
+                        properties:
+                          rollbackEnabled:
+                            description: Whether system rollbacks are enabled for a Flink-based application. When enabled, the service automatically reverts the application to its previous running version if an update fails.
                             type: boolean
                         type: object
                       environmentProperties:
@@ -5991,6 +6083,16 @@ spec:
                             description: Identifier of the VPC.
                             type: string
                         type: object
+                    type: object
+                  applicationMaintenanceConfiguration:
+                    description: Maintenance window configuration for a Flink-based application.
+                    properties:
+                      applicationMaintenanceWindowEndTime:
+                        description: End time of the daily maintenance window.
+                        type: string
+                      applicationMaintenanceWindowStartTime:
+                        description: Start time, in UTC, of the daily eight-hour maintenance window, in HH:MM 24-hour format.
+                        type: string
                     type: object
                   applicationMode:
                     description: Application's mode. Valid values are STREAMING, INTERACTIVE.

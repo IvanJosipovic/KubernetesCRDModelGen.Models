@@ -10,7 +10,7 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 
 namespace KubernetesCRDModelGen.Models.kafkaconnect.aws.m.upbound.io;
-/// <summary>Connector is the Schema for the Connectors API. Provides an Amazon MSK Connect Connector resource. Changes to any parameter besides &quot;scaling&quot; will be rejected. Instead you must create a new resource.</summary>
+/// <summary>Connector is the Schema for the Connectors API. Provides an Amazon MSK Connect Connector resource. Only &quot;capacity&quot;, &quot;connectorConfiguration&quot;, &quot;plugin&quot;, &quot;workerConfiguration&quot; and &quot;tags&quot; can be updated in place. Changes to any other parameter will be rejected. Instead you must create a new resource.</summary>
 [global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
@@ -3762,7 +3762,7 @@ public partial class V1beta1ConnectorStatus
     public long? ObservedGeneration { get; set; }
 }
 
-/// <summary>Connector is the Schema for the Connectors API. Provides an Amazon MSK Connect Connector resource. Changes to any parameter besides &quot;scaling&quot; will be rejected. Instead you must create a new resource.</summary>
+/// <summary>Connector is the Schema for the Connectors API. Provides an Amazon MSK Connect Connector resource. Only &quot;capacity&quot;, &quot;connectorConfiguration&quot;, &quot;plugin&quot;, &quot;workerConfiguration&quot; and &quot;tags&quot; can be updated in place. Changes to any other parameter will be rejected. Instead you must create a new resource.</summary>
 [global::System.CodeDom.Compiler.GeneratedCode("KubernetesCRDModelGen", "1.8.11+597490b23189d7d9771fae3a4ffe9f8147d13f24")]
 [global::System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverage]
 [KubernetesEntity(Group = KubeGroup, Kind = KubeKind, ApiVersion = KubeApiVersion, PluralName = KubePluralName)]
